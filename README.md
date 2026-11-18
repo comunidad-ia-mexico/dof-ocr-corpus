@@ -67,6 +67,12 @@ fine-tuning quality gain. Training is a separate, resource-approved experiment.
 
 ## Current state
 
-Repository initialized for future OCR batches. No bulk extraction, historical
-download, production corpus import, or fine-tuning has been started by creating
-this repository. Download dates and compute scheduling still need confirmation.
+First-pass download bounds are 1920–1924 and 2022–2026 through 2026-11-18,
+MAT/VES filename candidates. Source PDFs are stored in `../dof-pdf-archive`;
+download status is tracked outside Git in the application's SQLite inventory.
+Candidate URLs are not a complete official edition listing. Source receipts
+appear here under `provenance/` as PDFs download.
+
+Bulk extraction, production corpus import, and fine-tuning have not started.
+The isolated small-cache Ovis test succeeded; simultaneous chat + OCR memory
+and latency still need validation before concurrent bulk inference.
