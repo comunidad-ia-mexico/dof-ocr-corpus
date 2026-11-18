@@ -1,0 +1,71 @@
+{
+  "source": {
+    "edition_id": "26051920-MAT",
+    "year": "1920",
+    "page": 1,
+    "pdf": "/home/jackbravo/Documents/dof/dof-pdf-archive/1920/05/26051920-MAT.pdf",
+    "pdf_sha256": "4446a279876e23924a9165d86d4d3ce413abd84633bdbd67f800e480931fe42e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=26051920-MAT.pdf&anio=1920&repo=repositorio/",
+    "renderer_command": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-r",
+      "150",
+      "-png",
+      "-singlefile",
+      "/home/jackbravo/Documents/dof/dof-pdf-archive/1920/05/26051920-MAT.pdf",
+      "/home/jackbravo/Documents/dof/dof-rag/var/ocr-benchmark/corpus-first-page-2026-11-18/page"
+    ],
+    "renderer_version": "pdftoppm version 24.02.0\nCopyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC"
+  },
+  "input": {
+    "id": "26051920-MAT-p0001",
+    "image": "/home/jackbravo/Documents/dof/dof-rag/var/ocr-benchmark/corpus-first-page-2026-11-18/page.png",
+    "image_sha256": "e33f143c25bf087d68d34576e1b3c609c8e6e880977b5bc6d57f51325dd0e2be",
+    "scope": "whole page"
+  },
+  "extraction": {
+    "id": "26051920-MAT-p0001",
+    "image": "/home/jackbravo/Documents/dof/dof-rag/var/ocr-benchmark/corpus-first-page-2026-11-18/page.png",
+    "image_sha256": "e33f143c25bf087d68d34576e1b3c609c8e6e880977b5bc6d57f51325dd0e2be",
+    "scope": "whole page",
+    "mode": "document_markdown",
+    "repository": "ATH-MaaS/OvisOCR3",
+    "revision": "4833d5d2afa6e769ee933f024504d67ace80a24c",
+    "prompt": "Extract all readable content from the image in natural human reading order and output the result as a single Markdown document. For charts or images, represent them using an HTML image tag: <img src=\"images/bbox_{left}_{top}_{right}_{bottom}.jpg\" />, where left, top, right, bottom are bounding box coordinates scaled to [0, 1000). Format formulas as LaTeX. Format tables as HTML: <table>...</table>. Transcribe all other text as standard Markdown. Preserve the original text without translation or paraphrasing.",
+    "generation": {
+      "max_tokens": 8192,
+      "temperature": 0.0,
+      "seed": 1234
+    },
+    "finish_reason": "stop",
+    "latency_seconds": 26.98865726508666,
+    "output_tokens": 987,
+    "raw_sha256": "5b0e580f8660588ce2f477df0788d8e87e8a3c4c1c2c097d3b82863fdd538f17",
+    "runtime_settings": {
+      "gpu_memory_utilization": 0.1,
+      "kv_cache_memory_bytes": 1073741824,
+      "max_num_seqs": 1,
+      "max_num_batched_tokens": 2048,
+      "enforce_eager": true
+    },
+    "runtime": "vllm==0.22.1"
+  },
+  "validation": {
+    "errors": [],
+    "tables": 1,
+    "human_review": "pending",
+    "quality_verified": false,
+    "training_eligible": false
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr-benchmark/corpus-first-page-2026-11-18",
+  "plan_sha256": "6b41c9aca8840df9fafdf7be0acb1e9d26c0e0aa91da29006e3be2dc011c55dc",
+  "implementation_sha256": {
+    "ocr_corpus.py": "deac844bce3789d68f093336ebd30e8a7a4aa69de2bd444be2e48b8302d19ea1",
+    "run_native_table_pilot.py": "479374a6d2932b459beba50491fb2364266452d89361e8290417bb13cd8c0997",
+    "test_ocr_coexistence.py": "3509e7417ce98816ccaf74867331b0874d842cce8fb6bbf0353fc7c109b4c307"
+  }
+}
