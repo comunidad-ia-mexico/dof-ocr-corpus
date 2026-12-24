@@ -1,0 +1,412 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 44,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0044-cw90.png",
+    "rendered_sha256": "cbeb6ce07630f36eb90adc796dd443f6169ae2f6f6272c2383e1452499d7fb67",
+    "input_sha256": "62a609f04564e589f6051ede59bce54b071b3cc23b28e96aa1f458eccbe2b485",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e4ed20b211f21ad47cef4d3496252d3c632770fa44a2f6a748e54fc198181a5b",
+    "output_sha256": "b7bcda41c32d97b59b675fbd2af873f12db611b269274a37f46caa0a02df3222",
+    "finish_reason": "stop",
+    "tokens": 1236,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 10
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          15
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              17,
+              8
+            ]
+          ],
+          [
+            [
+              17,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            30,
+            31,
+            30,
+            31
+          ],
+          "spark": [
+            "J"
+          ],
+          "alternative": [
+            "COMERCIO"
+          ],
+          "before": [
+            "UNIFAMILIAR",
+            ".",
+            "VIVIENDA",
+            "PLURIFAMILIAR",
+            "."
+          ],
+          "after": [
+            ".",
+            "XIMENES",
+            ".",
+            "J",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            32,
+            34,
+            32,
+            34
+          ],
+          "spark": [
+            "XIMENES",
+            "."
+          ],
+          "alternative": [
+            "JUICIOS",
+            "PUBLICOS"
+          ],
+          "before": [
+            "VIVIENDA",
+            "PLURIFAMILIAR",
+            ".",
+            "J",
+            "."
+          ],
+          "after": [
+            "J",
+            ".",
+            "JIMENEZ",
+            "OTERO",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            34,
+            35,
+            34,
+            34
+          ],
+          "spark": [
+            "J"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "J",
+            ".",
+            "XIMENES",
+            "."
+          ],
+          "after": [
+            ".",
+            "JIMENEZ",
+            "OTERO",
+            ".",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            36,
+            39,
+            35,
+            35
+          ],
+          "spark": [
+            "JIMENEZ",
+            "OTERO",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "XIMENES",
+            ".",
+            "J",
+            "."
+          ],
+          "after": [
+            "A",
+            ".",
+            "Y",
+            ".",
+            "HABITACIONAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            133,
+            134,
+            129,
+            130
+          ],
+          "spark": [
+            "ESPECIALIDADES"
+          ],
+          "alternative": [
+            "ESPECTALIDADES"
+          ],
+          "before": [
+            "O",
+            "O",
+            "X",
+            "TIENDA",
+            "DE"
+          ],
+          "after": [
+            "VENTA",
+            "DE",
+            "ADARROTES",
+            ",",
+            "COMESTIBLES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            136,
+            137,
+            132,
+            133
+          ],
+          "spark": [
+            "ADARROTES"
+          ],
+          "alternative": [
+            "ADARROBES"
+          ],
+          "before": [
+            "TIENDA",
+            "DE",
+            "ESPECIALIDADES",
+            "VENTA",
+            "DE"
+          ],
+          "after": [
+            ",",
+            "COMESTIBLES",
+            "Y",
+            "COMIDA",
+            "ELABORADA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            226,
+            228,
+            222,
+            224
+          ],
+          "spark": [
+            "VINOS",
+            "Y"
+          ],
+          "alternative": [
+            "Vinos",
+            "y"
+          ],
+          "before": [
+            "DE",
+            "COMEDOR",
+            ",",
+            "VENTA",
+            "DE"
+          ],
+          "after": [
+            "CERVEZA",
+            "CON",
+            "ALIMENTOS",
+            ".",
+            "X"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            239,
+            240,
+            235,
+            236
+          ],
+          "spark": [
+            "ESTACIONAMIENTOS"
+          ],
+          "alternative": [
+            "ESTACIONAMIENTO"
+          ],
+          "before": [
+            "X",
+            "O",
+            "X",
+            "TRANSPORTE",
+            "TERRESTRE"
+          ],
+          "after": [
+            "PUBLICOS",
+            "Y",
+            "PRIVADOS",
+            ".",
+            "X"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            272,
+            273,
+            268,
+            269
+          ],
+          "spark": [
+            "CIROS"
+          ],
+          "alternative": [
+            "CÍROS"
+          ],
+          "before": [
+            "O",
+            "X",
+            "NOTA",
+            ":",
+            "LOS"
+          ],
+          "after": [
+            "NO",
+            "CONTEMPLADOS",
+            "EN",
+            "ESTA",
+            "TABLA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            314,
+            315,
+            310,
+            311
+          ],
+          "spark": [
+            "Delegacion"
+          ],
+          "alternative": [
+            "Delegación"
+          ],
+          "before": [
+            "Bosques",
+            "de",
+            "las",
+            "Lomas",
+            ","
+          ],
+          "after": [
+            "Miguel",
+            "Hidalgo",
+            ",",
+            "publicado",
+            "el"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

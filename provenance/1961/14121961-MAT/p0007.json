@@ -1,0 +1,67 @@
+{
+  "source": {
+    "edition_id": "14121961-MAT",
+    "year": 1961,
+    "page": 7,
+    "path": "1961/12/14121961-MAT.pdf",
+    "pdf_sha256": "9ac33b1e6cbfc25c70ca3dd9d7338dcebf1edc70c0beebf0a62baafd41d784f8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14121961-MAT.pdf&anio=1961&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/14121961-MAT-p0007.png",
+    "rendered_sha256": "7941d148a91d5ac8d7210b0b078ea9c5eecbd4fd867bcdb8b6347a84a864a54f",
+    "input_sha256": "7941d148a91d5ac8d7210b0b078ea9c5eecbd4fd867bcdb8b6347a84a864a54f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2238c2d74f94b3b25d57a587ac1eddd72fdd3166fad244c1f18176797eb4f1bb",
+    "output_sha256": "150e5f0269ef66b87a78ccec2b807dbb6da231717fcc3a4ee38adb4a7574e73a",
+    "finish_reason": "stop",
+    "tokens": 1737,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "repeat"
+    ],
+    "reasons": [
+      "repeat"
+    ],
+    "counts": {
+      "repeat": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

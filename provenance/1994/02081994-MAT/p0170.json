@@ -1,0 +1,429 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 170,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0170.png",
+    "rendered_sha256": "d879309ebbace709a31c2db87979d18f05cf6ce8c05c5716934ac79f01e7e104",
+    "input_sha256": "d879309ebbace709a31c2db87979d18f05cf6ce8c05c5716934ac79f01e7e104",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3fa68b3121550cba926c9daef09b6727d4b9877ceb7bd604f2b423a2b4696061",
+    "output_sha256": "406beb2204e0b040cb0d6b324294fced4f8042a03eed5b60947ea1423b01b053",
+    "finish_reason": "stop",
+    "tokens": 1057,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 4,
+      "text": 4,
+      "number": 3
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          12
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          12
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              10,
+              5
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              10,
+              5
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16 de agosto de 1994",
+          [
+            [
+              2,
+              "Acto de apertura de ofertas técnicas y entrega de ofertas económicas",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              2,
+              "Acto de apertura de ofertas técnicas",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Del 2 al 7 de agosto",
+          [
+            [
+              1,
+              "DG/VII/02/94",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "DG/VII/02/94",
+              "DE LAS BASES"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "a las 11:00 horas",
+          [
+            [
+              2,
+              "Acto de apertura de ofertas técnicas y entrega de ofertas económicas",
+              "column 2"
+            ],
+            [
+              2,
+              "Acto de fallo técnico y acto de apertura de ofertas económicas",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              2,
+              "y entrega de ofertas económicas",
+              "column 2"
+            ],
+            [
+              2,
+              "Acto de fallo técnico y acto de apertura de ofertas económicas",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "de 1994",
+          [
+            [
+              1,
+              "DG/VII/02/94",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "DG/VII/02/94",
+              "DE LAS BASES"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            102,
+            102,
+            104
+          ],
+          "spark": [],
+          "alternative": [
+            "CANTIDAD",
+            "UNIDAD"
+          ],
+          "before": [
+            "A",
+            "ADQUIRIR",
+            "FECHA",
+            "DE",
+            "ENTREGA"
+          ],
+          "after": [
+            "DE",
+            "LAS",
+            "BASES",
+            "CANTIDAD",
+            "UNIDAD"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            105,
+            107,
+            107,
+            107
+          ],
+          "spark": [
+            "CANTIDAD",
+            "UNIDAD"
+          ],
+          "alternative": [],
+          "before": [
+            "DE",
+            "ENTREGA",
+            "DE",
+            "LAS",
+            "BASES"
+          ],
+          "after": [
+            "DG",
+            "/",
+            "VII",
+            "/",
+            "02"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            181,
+            181,
+            181,
+            182
+          ],
+          "spark": [],
+          "alternative": [
+            "16"
+          ],
+          "before": [
+            "de",
+            "apertura",
+            "de",
+            "ofertas",
+            "técnicas"
+          ],
+          "after": [
+            "y",
+            "entrega",
+            "de",
+            "ofertas",
+            "económicas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            181,
+            183,
+            182,
+            184
+          ],
+          "spark": [
+            "y",
+            "entrega"
+          ],
+          "alternative": [
+            "de",
+            "agosto"
+          ],
+          "before": [
+            "de",
+            "apertura",
+            "de",
+            "ofertas",
+            "técnicas"
+          ],
+          "after": [
+            "de",
+            "ofertas",
+            "económicas",
+            "16",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            184,
+            187,
+            185,
+            188
+          ],
+          "spark": [
+            "ofertas",
+            "económicas",
+            "16"
+          ],
+          "alternative": [
+            "1994",
+            "y",
+            "entrega"
+          ],
+          "before": [
+            "ofertas",
+            "técnicas",
+            "y",
+            "entrega",
+            "de"
+          ],
+          "after": [
+            "de",
+            "agosto",
+            "de",
+            "1994",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            188,
+            190,
+            189,
+            191
+          ],
+          "spark": [
+            "agosto",
+            "de"
+          ],
+          "alternative": [
+            "ofertas",
+            "económicas"
+          ],
+          "before": [
+            "de",
+            "ofertas",
+            "económicas",
+            "16",
+            "de"
+          ],
+          "after": [
+            "1994",
+            "a",
+            "las",
+            "11",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            190,
+            191,
+            191,
+            191
+          ],
+          "spark": [
+            "1994"
+          ],
+          "alternative": [],
+          "before": [
+            "económicas",
+            "16",
+            "de",
+            "agosto",
+            "de"
+          ],
+          "after": [
+            "a",
+            "las",
+            "11",
+            ":",
+            "00"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

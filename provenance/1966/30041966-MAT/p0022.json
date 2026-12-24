@@ -1,0 +1,582 @@
+{
+  "source": {
+    "edition_id": "30041966-MAT",
+    "year": 1966,
+    "page": 22,
+    "path": "1966/04/30041966-MAT.pdf",
+    "pdf_sha256": "aac79161cc1a5fa4d0dfa88441876a5265b734b887257a644a1bc23309f3dffa",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30041966-MAT.pdf&anio=1966&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/30041966-MAT-p0022.png",
+    "rendered_sha256": "0c3f29c0f37347fa5e42c95ab548b51b8d64fbd8b0d7c498b74d2bf14ca223a6",
+    "input_sha256": "0c3f29c0f37347fa5e42c95ab548b51b8d64fbd8b0d7c498b74d2bf14ca223a6",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4251ad77095b61411af08221df82ca88ae7a854453a0d184a36175fa4b5c3202",
+    "output_sha256": "413df417a4370312c05eb1873a7bedfc4843687097fcfeaf41aad80a5ae4698c",
+    "finish_reason": "stop",
+    "tokens": 1938,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 16,
+      "number": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              24,
+              4
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              28,
+              3
+            ],
+            [
+              19,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 23.582,090.33",
+          [
+            [
+              2,
+              "Suma",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "Suma",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 23.866,203.27",
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ],
+            [
+              2,
+              "",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 7.937,861.28",
+          [
+            [
+              2,
+              "Reserva para Seguros Especializados",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1.513,496.38",
+          [
+            [
+              3,
+              "II.—Cuentas de Registro",
+              "column 3"
+            ],
+            [
+              3,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              3,
+              "II.—Cuentas de Registro",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10.040,354.91",
+          [
+            [
+              1,
+              "Participación de Reaseguradores por Siniestros Pendientes",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11.094,260.30",
+          [
+            [
+              2,
+              "Instituciones de Seguros",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "Instituciones de Seguros",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2.195,574.47",
+          [
+            [
+              1,
+              "Reserva por Valuación y Depreciación",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2.902,231.51",
+          [
+            [
+              1,
+              "Reservas para Castigos",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "284,112.94",
+          [
+            [
+              2,
+              "Utilidad del Ejercicio",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "Utilidad del Ejercicio",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3.300,000.00",
+          [
+            [
+              2,
+              "Capital no Suscrito",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "320,687.18",
+          [
+            [
+              1,
+              "Reservas para Depreciación",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "445,796.89",
+          [
+            [
+              1,
+              "Cargos Diferidos",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "Cargos Diferidos",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "448,122.46",
+          [
+            [
+              2,
+              "Sobrante de Años Anteriores",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "53,999.80",
+          [
+            [
+              1,
+              "Préstamos y Descuentos",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "Préstamos y Descuentos",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "533,570.01",
+          [
+            [
+              1,
+              "Caja y Bancos",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "Caja y Bancos",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "801,846.29",
+          [
+            [
+              2,
+              "Otras Obligaciones",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "Otras Obligaciones",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            144,
+            144,
+            144,
+            146
+          ],
+          "spark": [],
+          "alternative": [
+            "6.10",
+            ","
+          ],
+          "before": [
+            "para",
+            "Riesgos",
+            "en",
+            "Curso",
+            "$"
+          ],
+          "after": [
+            "6.10,157.74",
+            "Reserva",
+            "para",
+            "Obligaciones",
+            "Pendientes"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            144,
+            145,
+            146,
+            147
+          ],
+          "spark": [
+            "6.10,157.74"
+          ],
+          "alternative": [
+            "157.74"
+          ],
+          "before": [
+            "para",
+            "Riesgos",
+            "en",
+            "Curso",
+            "$"
+          ],
+          "after": [
+            "Reserva",
+            "para",
+            "Obligaciones",
+            "Pendientes",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            222,
+            222,
+            224,
+            225
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Valores",
+            "en",
+            "Depósito",
+            "$",
+            "—"
+          ],
+          "after": [
+            "—",
+            "II",
+            ".",
+            "—",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            321,
+            321,
+            324,
+            325
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ",",
+            "Presidente",
+            ".",
+            "30",
+            "abril"
+          ],
+          "after": [
+            "(",
+            "R",
+            ".",
+            "—",
+            "1591"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,438 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 162,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0162.png",
+    "rendered_sha256": "a9386c0e0dc620f7e5b6760eec268fb1558c3954a7165354e4e74bc33c2ce017",
+    "input_sha256": "a9386c0e0dc620f7e5b6760eec268fb1558c3954a7165354e4e74bc33c2ce017",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0ac989117b448abfe72c1f19e7e607d2aea64280f2afd1af50c8e4dd801ac937",
+    "output_sha256": "fd3b5c426d4b9ff5b1dca20e0b60cb490e8dca395ebe27513887822bdb5b53c6",
+    "finish_reason": "stop",
+    "tokens": 1296,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 8,
+      "block": 1,
+      "number": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            106,
+            106,
+            106,
+            109
+          ],
+          "spark": [],
+          "alternative": [
+            "O",
+            "B",
+            "R"
+          ],
+          "before": [
+            "SE",
+            "INDICA",
+            "A",
+            "CONTINUACION",
+            ":"
+          ],
+          "after": [
+            "OBRA",
+            "(",
+            "S",
+            ")",
+            "FECHAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            106,
+            107,
+            109,
+            110
+          ],
+          "spark": [
+            "OBRA"
+          ],
+          "alternative": [
+            "A"
+          ],
+          "before": [
+            "SE",
+            "INDICA",
+            "A",
+            "CONTINUACION",
+            ":"
+          ],
+          "after": [
+            "(",
+            "S",
+            ")",
+            "FECHAS",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            110,
+            110,
+            113,
+            127
+          ],
+          "spark": [],
+          "alternative": [
+            "F",
+            "E",
+            "C",
+            "H",
+            "A",
+            "S",
+            "D",
+            "E",
+            "L",
+            "O",
+            "S",
+            "E",
+            "V",
+            "E"
+          ],
+          "before": [
+            ":",
+            "OBRA",
+            "(",
+            "S",
+            ")"
+          ],
+          "after": [
+            "FECHAS",
+            "DE",
+            "LOS",
+            "EVENTOS",
+            "NUMERO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            114,
+            127,
+            131
+          ],
+          "spark": [
+            "FECHAS",
+            "DE",
+            "LOS",
+            "EVENTOS"
+          ],
+          "alternative": [
+            "N",
+            "T",
+            "O",
+            "S"
+          ],
+          "before": [
+            ":",
+            "OBRA",
+            "(",
+            "S",
+            ")"
+          ],
+          "after": [
+            "NUMERO",
+            "DE",
+            "LICITACION",
+            "UBICACION",
+            "DESCRIPCION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            158,
+            158,
+            175,
+            178
+          ],
+          "spark": [],
+          "alternative": [
+            "DIA",
+            "MES",
+            "AÑO"
+          ],
+          "before": [
+            "AÑO",
+            "DIA",
+            "MES",
+            "AÑO",
+            "HORA"
+          ],
+          "after": [
+            "COP",
+            "-",
+            "DV",
+            "-",
+            "29"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            712,
+            713,
+            732,
+            733
+          ],
+          "spark": [
+            "34"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "R",
+            ".",
+            "-",
+            "55672",
+            ")"
+          ],
+          "after": [
+            "*",
+            "(",
+            "Segunda",
+            "Sección",
+            ")"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            713,
+            714,
+            733,
+            733
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "-",
+            "55672",
+            ")",
+            "34"
+          ],
+          "after": [
+            "(",
+            "Segunda",
+            "Sección",
+            ")",
+            "*"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            718,
+            719,
+            737,
+            738
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "*",
+            "(",
+            "Segunda",
+            "Sección",
+            ")"
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "*",
+            "Martes",
+            "2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            721,
+            722,
+            740,
+            741
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "Sección",
+            ")",
+            "*",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Martes",
+            "2",
+            "de",
+            "agosto",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            728,
+            728,
+            747,
+            748
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "2",
+            "de",
+            "agosto",
+            "de",
+            "1994"
+          ],
+          "after": [
+            "*"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            728,
+            729,
+            748,
+            749
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [
+            "34"
+          ],
+          "before": [
+            "2",
+            "de",
+            "agosto",
+            "de",
+            "1994"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

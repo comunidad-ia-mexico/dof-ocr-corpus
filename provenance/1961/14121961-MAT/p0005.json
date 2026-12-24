@@ -1,0 +1,59 @@
+{
+  "source": {
+    "edition_id": "14121961-MAT",
+    "year": 1961,
+    "page": 5,
+    "path": "1961/12/14121961-MAT.pdf",
+    "pdf_sha256": "9ac33b1e6cbfc25c70ca3dd9d7338dcebf1edc70c0beebf0a62baafd41d784f8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14121961-MAT.pdf&anio=1961&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/14121961-MAT-p0005.png",
+    "rendered_sha256": "e5605ffd16bb4bd6686c61507b0baa607d31d2fb58b5696481361f408bb27b90",
+    "input_sha256": "e5605ffd16bb4bd6686c61507b0baa607d31d2fb58b5696481361f408bb27b90",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "df2a5f6a66442fe138fd0932090e3cd6e0072d578f030e90aaf4b84fa62f6f10",
+    "output_sha256": "e2f1e14b25a502c7c18ef2b97224ab5359eda681b1be38083be29e22935e27b0",
+    "finish_reason": "stop",
+    "tokens": 2182,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "unchecked",
+    "priority": 0,
+    "flags": [
+      "number-density-audit"
+    ],
+    "reasons": [
+      "number-density-audit"
+    ],
+    "counts": {},
+    "findings": [],
+    "retry": false
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

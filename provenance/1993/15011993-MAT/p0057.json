@@ -1,0 +1,507 @@
+{
+  "source": {
+    "edition_id": "15011993-MAT",
+    "year": 1993,
+    "page": 57,
+    "path": "1993/01/15011993-MAT.pdf",
+    "pdf_sha256": "363a0e790dad3e08887b058ff7ca325713fe85657bec39cc8568bff762ff1235",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15011993-MAT.pdf&anio=1993&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/15011993-MAT-p0057.png",
+    "rendered_sha256": "e8e5633fc2e72ab4e468dabee5f505878dc098f38c6ae87cec950c25ef693131",
+    "input_sha256": "e8e5633fc2e72ab4e468dabee5f505878dc098f38c6ae87cec950c25ef693131",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "80150a41eaa263a1f46ca7bba883fa95c83ce4f3ad999619ae0224f440329f32",
+    "output_sha256": "d17344a80b3a8316cbe9ad4114a74f3d4a94ce766fece7585ee4d477d924a3ce",
+    "finish_reason": "stop",
+    "tokens": 1172,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 7,
+      "number": 4,
+      "text": 1,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              10,
+              3
+            ],
+            [
+              5,
+              4
+            ]
+          ],
+          [
+            [
+              10,
+              4
+            ],
+            [
+              5,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1 000",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 12 889",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 69",
+          [
+            [
+              1,
+              "Contribuciones a favor",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "Contribuciones a favor",
+              ""
+            ],
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 803",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 872",
+          [
+            [
+              1,
+              "Total activo",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "Contribuciones a favor",
+              ""
+            ],
+            [
+              1,
+              "Total activo",
+              ""
+            ],
+            [
+              1,
+              "Total activo",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "($ 13 086)",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "N$ 000.00",
+          [
+            [
+              2,
+              "Activo",
+              "column 2"
+            ],
+            [
+              2,
+              "Activo",
+              "column 4"
+            ],
+            [
+              2,
+              "",
+              "column 4"
+            ],
+            [
+              2,
+              "",
+              "column 4"
+            ],
+            [
+              2,
+              "",
+              "column 4"
+            ],
+            [
+              2,
+              "Suma el activo",
+              "column 2"
+            ],
+            [
+              2,
+              "Suma el activo",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "N$ 000.00"
+            ],
+            [
+              2,
+              "",
+              "N$ 000.00"
+            ],
+            [
+              2,
+              "",
+              "N$ 000.00"
+            ],
+            [
+              2,
+              "Suma el activo",
+              "N$ 000.00"
+            ],
+            [
+              2,
+              "Suma el activo",
+              "N$ 000.00"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            105,
+            105,
+            105,
+            107
+          ],
+          "spark": [],
+          "alternative": [
+            "$",
+            "872"
+          ],
+          "before": [
+            "Corto",
+            "plazo",
+            "Contribuciones",
+            "a",
+            "favor"
+          ],
+          "after": [
+            "Cuentas",
+            "por",
+            "pagar",
+            "$",
+            "69"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            143,
+            143,
+            145,
+            147
+          ],
+          "spark": [],
+          "alternative": [
+            "$",
+            "872"
+          ],
+          "before": [
+            "contable",
+            "$",
+            "803",
+            "Total",
+            "activo"
+          ],
+          "after": [
+            "Total",
+            "pasivo",
+            "y",
+            "capital",
+            "contable"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            250,
+            249,
+            249
+          ],
+          "spark": [
+            "BONOS",
+            "BANCARIOS",
+            "PARA",
+            "LA",
+            "VIVIENDA"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ],
+          "after": [
+            "(",
+            "BBCOMEX",
+            "1",
+            "-",
+            "91"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            256,
+            262,
+            255,
+            255
+          ],
+          "spark": [
+            "(",
+            "BBCOMEX",
+            "1",
+            "-",
+            "91",
+            ")"
+          ],
+          "alternative": [],
+          "before": [
+            "BBCOMEX",
+            "1",
+            "-",
+            "91",
+            ")"
+          ],
+          "after": [
+            ",",
+            "del",
+            "14",
+            "de",
+            "enero"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            287,
+            287,
+            280,
+            291
+          ],
+          "spark": [],
+          "alternative": [
+            "BONOS",
+            "BANCARIOS",
+            "PARA",
+            "LA",
+            "VIVIENDA",
+            "(",
+            "BBCOMEX",
+            "1",
+            "-",
+            "91",
+            ")"
+          ],
+          "before": [
+            "actualizado",
+            "de",
+            "los",
+            "mismos",
+            "."
+          ],
+          "after": [
+            "Atentamente",
+            "7",
+            "de",
+            "enero",
+            "de"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "(",
+            "BBCOMEX",
+            "1",
+            "-",
+            "91",
+            ")",
+            ",",
+            "del"
+          ],
+          256,
+          249
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

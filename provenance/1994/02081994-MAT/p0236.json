@@ -1,0 +1,156 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 236,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0236.png",
+    "rendered_sha256": "8bd345455d6164791b286835f18457993aa14d373e0b2a17245a20944368916c",
+    "input_sha256": "8bd345455d6164791b286835f18457993aa14d373e0b2a17245a20944368916c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c85a1a8ee23554e7672aa670455622b2bb96750013c5613f9494d5a010149361",
+    "output_sha256": "8ed6584353f813c25b84964b362d21f0fa2799aa90038c57ff1f3bdbc277821b",
+    "finish_reason": "stop",
+    "tokens": 1155,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 2,
+      "text": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "315,100. PZ.",
+          [
+            [
+              1,
+              "LPN-94090",
+              "DESCRIPCION SINTEZADA DE LOS BIENES, CANTIDAD Y UNIDAD"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPN-94090",
+              "DESCRIPCION SINTEZIZADA DE LOS BIENES, CANTIDAD Y UNIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "66 PZ.",
+          [
+            [
+              1,
+              "",
+              "DESCRIPCION SINTEZADA DE LOS BIENES, CANTIDAD Y UNIDAD"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "DESCRIPCION SINTEZIZADA DE LOS BIENES, CANTIDAD Y UNIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            64,
+            65,
+            64,
+            65
+          ],
+          "spark": [
+            "SINTEZADA"
+          ],
+          "alternative": [
+            "SINTEZIZADA"
+          ],
+          "before": [
+            "SE",
+            "MENCIONAN",
+            ":",
+            "LICITACION",
+            "DESCRIPCION"
+          ],
+          "after": [
+            "DE",
+            "LOS",
+            "BIENES",
+            ",",
+            "CANTIDAD"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

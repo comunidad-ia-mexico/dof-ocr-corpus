@@ -1,0 +1,182 @@
+{
+  "source": {
+    "edition_id": "15011993-MAT",
+    "year": 1993,
+    "page": 13,
+    "path": "1993/01/15011993-MAT.pdf",
+    "pdf_sha256": "363a0e790dad3e08887b058ff7ca325713fe85657bec39cc8568bff762ff1235",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15011993-MAT.pdf&anio=1993&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/15011993-MAT-p0013.png",
+    "rendered_sha256": "b4532838f42cd546b27e7dcb3905596ef348132eb97c014a942c73c0645ea888",
+    "input_sha256": "b4532838f42cd546b27e7dcb3905596ef348132eb97c014a942c73c0645ea888",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1d46078f7b8deef197b658d666d3b25e403ade131137d14a73d9b42ede2a8187",
+    "output_sha256": "a19ef4d846df0f07fedc3337c2dd4c9eda6ffc53317bde554041097d533bc42d",
+    "finish_reason": "stop",
+    "tokens": 1056,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 5,
+      "text": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          3,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          3,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          4,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          5,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              2,
+              15
+            ]
+          ],
+          [
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              14
+            ],
+            [
+              2,
+              15
+            ],
+            [
+              2,
+              15
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            242,
+            238,
+            238
+          ],
+          "spark": [
+            "HOM",
+            ".",
+            "D",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "REGISTRO",
+            "FEDERAL",
+            "DE",
+            "CONTRIBUYENTES"
+          ],
+          "after": [
+            "B",
+            "M",
+            "E",
+            "8",
+            "2"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

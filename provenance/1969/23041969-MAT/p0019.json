@@ -1,0 +1,55 @@
+{
+  "source": {
+    "edition_id": "23041969-MAT",
+    "year": 1969,
+    "page": 19,
+    "path": "1969/04/23041969-MAT.pdf",
+    "pdf_sha256": "5e445e325e6304797c56a306df5b7ef425e57e0328fd660b317f769436d0ac0e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23041969-MAT.pdf&anio=1969&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/23041969-MAT-p0019.png",
+    "rendered_sha256": "05eb6f18ef3c7bcb51732c3b50da478f2458ed43c1cad17134c3ac19da4bbd47",
+    "input_sha256": "05eb6f18ef3c7bcb51732c3b50da478f2458ed43c1cad17134c3ac19da4bbd47",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "71ab2aaf3250837c9eab13e775cc61d483a51424c18ed1226bc1d3d28abbbb70",
+    "output_sha256": "99db0ceb7cea58846c9e0612c277ba49ab9b6e262df814b67515ad117cba4aae",
+    "finish_reason": "stop",
+    "tokens": 1940,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "unverified",
+    "level": "unchecked",
+    "priority": 0,
+    "flags": [],
+    "reasons": [],
+    "counts": {},
+    "findings": [],
+    "retry": false
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

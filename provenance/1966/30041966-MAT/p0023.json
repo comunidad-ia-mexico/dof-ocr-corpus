@@ -1,0 +1,1535 @@
+{
+  "source": {
+    "edition_id": "30041966-MAT",
+    "year": 1966,
+    "page": 23,
+    "path": "1966/04/30041966-MAT.pdf",
+    "pdf_sha256": "aac79161cc1a5fa4d0dfa88441876a5265b734b887257a644a1bc23309f3dffa",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30041966-MAT.pdf&anio=1966&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/30041966-MAT-p0023.png",
+    "rendered_sha256": "36768757487022a94680c5d72f460811f7f27abac9728c318bce48bb3f379c5d",
+    "input_sha256": "36768757487022a94680c5d72f460811f7f27abac9728c318bce48bb3f379c5d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "695a5db7e2e4edfd89ef7ba9b331332cde5a4a13c85ed8c9e26891884bd17dec",
+    "output_sha256": "d820483a814f0124c0598b2aee795ae7df8011d614a181905d98a59b0b51af84",
+    "finish_reason": "stop",
+    "tokens": 1840,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "number": 41,
+      "text": 4
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              27,
+              3
+            ],
+            [
+              19,
+              4
+            ]
+          ],
+          [
+            [
+              27,
+              3
+            ],
+            [
+              20,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            35,
+            36,
+            35,
+            36
+          ],
+          "spark": [
+            "11.404.325.20"
+          ],
+          "alternative": [
+            "11.404,325.20"
+          ],
+          "before": [
+            "O",
+            "Valores",
+            "de",
+            "Estado",
+            "$"
+          ],
+          "after": [
+            "Bonos",
+            "y",
+            "Valores",
+            "de",
+            "Instituciones"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            44,
+            45,
+            44,
+            45
+          ],
+          "spark": [
+            "2.182.440.00"
+          ],
+          "alternative": [
+            "2.182,440.00"
+          ],
+          "before": [
+            "de",
+            "Instituciones",
+            "Privadas",
+            "12.555.896.00",
+            "Acciones"
+          ],
+          "after": [
+            "$",
+            "26.142.661.20",
+            "Menos",
+            ":",
+            "Reserva"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            54,
+            55
+          ],
+          "spark": [
+            "382.380.22"
+          ],
+          "alternative": [
+            "382,380.22"
+          ],
+          "before": [
+            "Reserva",
+            "por",
+            "Fluctuación",
+            "de",
+            "Valores"
+          ],
+          "after": [
+            "$",
+            "25.760.280.98",
+            "Inmuebles",
+            "1.000.000.00",
+            "Préstamos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            56,
+            57,
+            56,
+            57
+          ],
+          "spark": [
+            "25.760.280.98"
+          ],
+          "alternative": [
+            "25.760,280.98"
+          ],
+          "before": [
+            "Fluctuación",
+            "de",
+            "Valores",
+            "382.380.22",
+            "$"
+          ],
+          "after": [
+            "Inmuebles",
+            "1.000.000.00",
+            "Préstamos",
+            "sobre",
+            "Pólizas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            58,
+            59,
+            58,
+            59
+          ],
+          "spark": [
+            "1.000.000.00"
+          ],
+          "alternative": [
+            "1.000,000.00"
+          ],
+          "before": [
+            "Valores",
+            "382.380.22",
+            "$",
+            "25.760.280.98",
+            "Inmuebles"
+          ],
+          "after": [
+            "Préstamos",
+            "sobre",
+            "Pólizas",
+            "$",
+            "3.546.589.49"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            63,
+            64,
+            63,
+            64
+          ],
+          "spark": [
+            "3.546.589.49"
+          ],
+          "alternative": [
+            "3.546,589.49"
+          ],
+          "before": [
+            "1.000.000.00",
+            "Préstamos",
+            "sobre",
+            "Pólizas",
+            "$"
+          ],
+          "after": [
+            "Préstamos",
+            "con",
+            "Garantía",
+            "Prendaria",
+            "5.987.500.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            68,
+            69,
+            68,
+            69
+          ],
+          "spark": [
+            "5.987.500.00"
+          ],
+          "alternative": [
+            "5.987,500.00"
+          ],
+          "before": [
+            "3.546.589.49",
+            "Préstamos",
+            "con",
+            "Garantía",
+            "Prendaria"
+          ],
+          "after": [
+            "Préstamos",
+            "Hipotecarios",
+            "1.811.989.53",
+            "11.346.079.02",
+            "Caja"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            71,
+            73,
+            71,
+            73
+          ],
+          "spark": [
+            "1.811.989.53",
+            "11.346.079.02"
+          ],
+          "alternative": [
+            "1.811,989.53",
+            "11.346,079.02"
+          ],
+          "before": [
+            "Garantía",
+            "Prendaria",
+            "5.987.500.00",
+            "Préstamos",
+            "Hipotecarios"
+          ],
+          "after": [
+            "Caja",
+            "y",
+            "Bancos",
+            "774.504.50",
+            "Instituciones"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            76,
+            77,
+            76,
+            77
+          ],
+          "spark": [
+            "774.504.50"
+          ],
+          "alternative": [
+            "774,504.50"
+          ],
+          "before": [
+            "1.811.989.53",
+            "11.346.079.02",
+            "Caja",
+            "y",
+            "Bancos"
+          ],
+          "after": [
+            "Instituciones",
+            "de",
+            "Seguros",
+            "$",
+            "11.509.154.50"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            81,
+            82,
+            81,
+            82
+          ],
+          "spark": [
+            "11.509.154.50"
+          ],
+          "alternative": [
+            "11.509,154.50"
+          ],
+          "before": [
+            "774.504.50",
+            "Instituciones",
+            "de",
+            "Seguros",
+            "$"
+          ],
+          "after": [
+            "Participación",
+            "de",
+            "Reaseguradores",
+            "por",
+            "Siniestros"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            89,
+            90,
+            89,
+            90
+          ],
+          "spark": [
+            "16.436.577.04"
+          ],
+          "alternative": [
+            "16.436,577.04"
+          ],
+          "before": [
+            "Reaseguradores",
+            "por",
+            "Siniestros",
+            "Pendientes",
+            "4.927.422.54"
+          ],
+          "after": [
+            "Primas",
+            "Pendientes",
+            "de",
+            "Cobro",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            95,
+            96,
+            95,
+            96
+          ],
+          "spark": [
+            "6.183.674.33"
+          ],
+          "alternative": [
+            "6.183,674.33"
+          ],
+          "before": [
+            "Primas",
+            "Pendientes",
+            "de",
+            "Cobro",
+            "$"
+          ],
+          "after": [
+            "Agentes",
+            "3.316.156.34",
+            "Otros",
+            "Deudores",
+            "1.579.242.07"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            97,
+            98,
+            97,
+            98
+          ],
+          "spark": [
+            "3.316.156.34"
+          ],
+          "alternative": [
+            "3.316,156.34"
+          ],
+          "before": [
+            "de",
+            "Cobro",
+            "$",
+            "6.183.674.33",
+            "Agentes"
+          ],
+          "after": [
+            "Otros",
+            "Deudores",
+            "1.579.242.07",
+            "$",
+            "11.079.072.74"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            100,
+            101,
+            100,
+            101
+          ],
+          "spark": [
+            "1.579.242.07"
+          ],
+          "alternative": [
+            "1.579,242.07"
+          ],
+          "before": [
+            "6.183.674.33",
+            "Agentes",
+            "3.316.156.34",
+            "Otros",
+            "Deudores"
+          ],
+          "after": [
+            "$",
+            "11.079.072.74",
+            "Menos",
+            ":",
+            "Reservas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            102,
+            103,
+            102,
+            103
+          ],
+          "spark": [
+            "11.079.072.74"
+          ],
+          "alternative": [
+            "11.079,072.74"
+          ],
+          "before": [
+            "3.316.156.34",
+            "Otros",
+            "Deudores",
+            "1.579.242.07",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Reservas",
+            "para",
+            "Castigos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            108,
+            110,
+            108,
+            110
+          ],
+          "spark": [
+            "1.102.980.52",
+            "9.976.092.22"
+          ],
+          "alternative": [
+            "1.102,980.52",
+            "9.976,092.22"
+          ],
+          "before": [
+            "Menos",
+            ":",
+            "Reservas",
+            "para",
+            "Castigos"
+          ],
+          "after": [
+            "Mobiliario",
+            "y",
+            "Equipo",
+            "$",
+            "3.031.308.19"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            114,
+            115,
+            114,
+            115
+          ],
+          "spark": [
+            "3.031.308.19"
+          ],
+          "alternative": [
+            "3.031,308.19"
+          ],
+          "before": [
+            "9.976.092.22",
+            "Mobiliario",
+            "y",
+            "Equipo",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Reservas",
+            "para",
+            "Depreciación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            120,
+            122,
+            120,
+            122
+          ],
+          "spark": [
+            "1.342.583.80",
+            "1.688.724.39"
+          ],
+          "alternative": [
+            "1.342,583.80",
+            "1.688,724.39"
+          ],
+          "before": [
+            "Menos",
+            ":",
+            "Reservas",
+            "para",
+            "Depreciación"
+          ],
+          "after": [
+            "Gastos",
+            "de",
+            "Establecimiento",
+            "y",
+            "Organización"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            128,
+            129,
+            128,
+            129
+          ],
+          "spark": [
+            "639.087.01"
+          ],
+          "alternative": [
+            "639,087.01"
+          ],
+          "before": [
+            "de",
+            "Establecimiento",
+            "y",
+            "Organización",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Reserva",
+            "para",
+            "Amortización"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            134,
+            134,
+            134,
+            135
+          ],
+          "spark": [],
+          "alternative": [
+            "639,087.01"
+          ],
+          "before": [
+            "Menos",
+            ":",
+            "Reserva",
+            "para",
+            "Amortización"
+          ],
+          "after": [
+            "639.087.01",
+            "Cargos",
+            "Diferidos",
+            "194.430.90",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            134,
+            135,
+            135,
+            136
+          ],
+          "spark": [
+            "639.087.01"
+          ],
+          "alternative": [
+            "—"
+          ],
+          "before": [
+            "Menos",
+            ":",
+            "Reserva",
+            "para",
+            "Amortización"
+          ],
+          "after": [
+            "Cargos",
+            "Diferidos",
+            "194.430.90",
+            "$",
+            "67.278.689.05"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            137,
+            138,
+            138,
+            139
+          ],
+          "spark": [
+            "194.430.90"
+          ],
+          "alternative": [
+            "134,430.90"
+          ],
+          "before": [
+            "para",
+            "Amortización",
+            "639.087.01",
+            "Cargos",
+            "Diferidos"
+          ],
+          "after": [
+            "$",
+            "67.278.689.05",
+            "P",
+            "A",
+            "S"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            139,
+            140,
+            140,
+            141
+          ],
+          "spark": [
+            "67.278.689.05"
+          ],
+          "alternative": [
+            "67.278,689.05"
+          ],
+          "before": [
+            "639.087.01",
+            "Cargos",
+            "Diferidos",
+            "194.430.90",
+            "$"
+          ],
+          "after": [
+            "P",
+            "A",
+            "S",
+            "I",
+            "V"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            149,
+            150,
+            150,
+            151
+          ],
+          "spark": [
+            "25.880.651.00"
+          ],
+          "alternative": [
+            "25.880,651.00"
+          ],
+          "before": [
+            "V",
+            "O",
+            "Reserva",
+            "Matemática",
+            "$"
+          ],
+          "after": [
+            "Obligaciones",
+            "Pend",
+            ".",
+            "de",
+            "Cumplir"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            163,
+            164,
+            164,
+            165
+          ],
+          "spark": [
+            "774.430.60"
+          ],
+          "alternative": [
+            "774,430.60"
+          ],
+          "before": [
+            "Vencimientos",
+            ".",
+            "Dividendos",
+            "y",
+            "Depósitos"
+          ],
+          "after": [
+            "$",
+            "26.655.081.60",
+            "Reserva",
+            "para",
+            "Riesgos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            165,
+            166,
+            166,
+            167
+          ],
+          "spark": [
+            "26.655.081.60"
+          ],
+          "alternative": [
+            "26.655,081.60"
+          ],
+          "before": [
+            "Dividendos",
+            "y",
+            "Depósitos",
+            "774.430.60",
+            "$"
+          ],
+          "after": [
+            "Reserva",
+            "para",
+            "Riesgos",
+            "en",
+            "Curso"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            172,
+            173,
+            173,
+            174
+          ],
+          "spark": [
+            "9.436.611.20"
+          ],
+          "alternative": [
+            "9.436,611.20"
+          ],
+          "before": [
+            "para",
+            "Riesgos",
+            "en",
+            "Curso",
+            "$"
+          ],
+          "after": [
+            "Reserva",
+            "para",
+            "Obligaciones",
+            "Pendientes",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            181,
+            183,
+            182,
+            184
+          ],
+          "spark": [
+            "5.178.401.40",
+            "14.615.012.60"
+          ],
+          "alternative": [
+            "5.178,401.40",
+            "14.615,012.60"
+          ],
+          "before": [
+            "Pendientes",
+            "de",
+            "Cumplir",
+            "por",
+            "Siniestros"
+          ],
+          "after": [
+            "Reserva",
+            "de",
+            "Previsión",
+            "1.502.636.15",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            186,
+            187,
+            187,
+            188
+          ],
+          "spark": [
+            "1.502.636.15"
+          ],
+          "alternative": [
+            "1.502,636.15"
+          ],
+          "before": [
+            "5.178.401.40",
+            "14.615.012.60",
+            "Reserva",
+            "de",
+            "Previsión"
+          ],
+          "after": [
+            "$",
+            "42.772.730.35",
+            "Instituciones",
+            "de",
+            "Seguros"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            187,
+            189,
+            188,
+            188
+          ],
+          "spark": [
+            "$",
+            "42.772.730.35"
+          ],
+          "alternative": [],
+          "before": [
+            "14.615.012.60",
+            "Reserva",
+            "de",
+            "Previsión",
+            "1.502.636.15"
+          ],
+          "after": [
+            "Instituciones",
+            "de",
+            "Seguros",
+            "15.371.734.47",
+            "Otras"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            192,
+            192,
+            191,
+            192
+          ],
+          "spark": [],
+          "alternative": [
+            "$"
+          ],
+          "before": [
+            "$",
+            "42.772.730.35",
+            "Instituciones",
+            "de",
+            "Seguros"
+          ],
+          "after": [
+            "15.371.734.47",
+            "Otras",
+            "Obligaciones",
+            "3.023.543.91",
+            "Créditos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            192,
+            193,
+            192,
+            193
+          ],
+          "spark": [
+            "15.371.734.47"
+          ],
+          "alternative": [
+            "42.772,730.35"
+          ],
+          "before": [
+            "$",
+            "42.772.730.35",
+            "Instituciones",
+            "de",
+            "Seguros"
+          ],
+          "after": [
+            "Otras",
+            "Obligaciones",
+            "3.023.543.91",
+            "Créditos",
+            "Diferidos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            195,
+            196,
+            195,
+            196
+          ],
+          "spark": [
+            "3.023.543.91"
+          ],
+          "alternative": [
+            "15.371,734.47"
+          ],
+          "before": [
+            "de",
+            "Seguros",
+            "15.371.734.47",
+            "Otras",
+            "Obligaciones"
+          ],
+          "after": [
+            "Créditos",
+            "Diferidos",
+            "7.000.00",
+            "Capital",
+            "Social"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            198,
+            199,
+            198,
+            199
+          ],
+          "spark": [
+            "7.000.00"
+          ],
+          "alternative": [
+            "3.023,543.91"
+          ],
+          "before": [
+            "Otras",
+            "Obligaciones",
+            "3.023.543.91",
+            "Créditos",
+            "Diferidos"
+          ],
+          "after": [
+            "Capital",
+            "Social",
+            "15.000.000.00",
+            "Menos",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            201,
+            202,
+            201,
+            202
+          ],
+          "spark": [
+            "15.000.000.00"
+          ],
+          "alternative": [
+            "7,000.00"
+          ],
+          "before": [
+            "Créditos",
+            "Diferidos",
+            "7.000.00",
+            "Capital",
+            "Social"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Capital",
+            "no",
+            "Suscrito"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            207,
+            208,
+            207,
+            208
+          ],
+          "spark": [
+            "25.000.000.00"
+          ],
+          "alternative": [
+            "15.000,000.00"
+          ],
+          "before": [
+            "Menos",
+            ":",
+            "Capital",
+            "no",
+            "Suscrito"
+          ],
+          "after": [
+            "Capital",
+            "No",
+            "Exhibido",
+            "—",
+            "Suma"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            214,
+            215,
+            214,
+            215
+          ],
+          "spark": [
+            "78.175.000.78"
+          ],
+          "alternative": [
+            "76.175,000.76"
+          ],
+          "before": [
+            "No",
+            "Exhibido",
+            "—",
+            "Suma",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Déficit",
+            "de",
+            "Años"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            222,
+            223
+          ],
+          "spark": [
+            "8.936.366.25"
+          ],
+          "alternative": [
+            "8.956,366.25"
+          ],
+          "before": [
+            "Déficit",
+            "de",
+            "Años",
+            "Anteriores",
+            "$"
+          ],
+          "after": [
+            "Pérdida",
+            "del",
+            "Ejercicio",
+            "—",
+            "8.936.366.25"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            227,
+            228,
+            227,
+            228
+          ],
+          "spark": [
+            "8.936.366.25"
+          ],
+          "alternative": [
+            "8.956,366.25"
+          ],
+          "before": [
+            "8.936.366.25",
+            "Pérdida",
+            "del",
+            "Ejercicio",
+            "—"
+          ],
+          "after": [
+            "Neto",
+            ":",
+            "$",
+            "67.218.642.48",
+            "Utilidad"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            231,
+            232,
+            231,
+            232
+          ],
+          "spark": [
+            "67.218.642.48"
+          ],
+          "alternative": [
+            "67.218,642.48"
+          ],
+          "before": [
+            "—",
+            "8.936.366.25",
+            "Neto",
+            ":",
+            "$"
+          ],
+          "after": [
+            "Utilidad",
+            "del",
+            "Ejercicio",
+            "60.048.57",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            235,
+            236,
+            235,
+            236
+          ],
+          "spark": [
+            "60.048.57"
+          ],
+          "alternative": [
+            "60,046.57"
+          ],
+          "before": [
+            "$",
+            "67.218.642.48",
+            "Utilidad",
+            "del",
+            "Ejercicio"
+          ],
+          "after": [
+            "$",
+            "67.278.691.05",
+            "CUENTAS",
+            "DE",
+            "ORDEN"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            237,
+            238,
+            237,
+            238
+          ],
+          "spark": [
+            "67.278.691.05"
+          ],
+          "alternative": [
+            "67.278,689.05"
+          ],
+          "before": [
+            "Utilidad",
+            "del",
+            "Ejercicio",
+            "60.048.57",
+            "$"
+          ],
+          "after": [
+            "CUENTAS",
+            "DE",
+            "ORDEN",
+            "I",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            247,
+            248,
+            247,
+            247
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "Valores",
+            "en",
+            "Depósito"
+          ],
+          "after": [
+            "II",
+            ".",
+            "—",
+            "Opciones",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            251,
+            252,
+            250,
+            251
+          ],
+          "spark": [
+            "Opciones"
+          ],
+          "alternative": [
+            "Cuentas"
+          ],
+          "before": [
+            "Depósito",
+            "|",
+            "II",
+            ".",
+            "—"
+          ],
+          "after": [
+            "de",
+            "Registro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            254,
+            253,
+            260
+          ],
+          "spark": [],
+          "alternative": [
+            "!",
+            "[",
+            "logo",
+            ":",
+            "official",
+            "stamp",
+            "]"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Opciones",
+            "de",
+            "Registro"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

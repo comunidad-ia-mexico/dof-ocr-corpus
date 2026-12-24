@@ -1,0 +1,6730 @@
+{
+  "source": {
+    "edition_id": "31101984-MAT",
+    "year": 1984,
+    "page": 62,
+    "path": "1984/10/31101984-MAT.pdf",
+    "pdf_sha256": "16a484d9f1272a7df9455d5e5ece825ed09fadf1a1ecd3b287ffefd09b44cab0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=31101984-MAT.pdf&anio=1984&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/31101984-MAT-p0062.png",
+    "rendered_sha256": "0bc1ebea0854b92b58c15ad29e8bc21330b6666b039bbc6851eb57cda95a3290",
+    "input_sha256": "0bc1ebea0854b92b58c15ad29e8bc21330b6666b039bbc6851eb57cda95a3290",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "aa592fe0ef003bee9a313fb618052b945111098c1c0c2846da001c2fd4263217",
+    "output_sha256": "2eece6e717f90d16890734c2dc0c5f4ae8a224c47023ccda0e367f314c54deee",
+    "finish_reason": "stop",
+    "tokens": 3472,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 2,
+      "legal": 2,
+      "text": 104,
+      "number": 80,
+      "block": 7
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              32,
+              5
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          [
+            [
+              28,
+              4
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 408 692",
+          [
+            [
+              2,
+              "Avalúos Ofrecidos",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              2,
+              "Ajales Otorgados",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "114",
+          [
+            [
+              1,
+              "Valores Gubernamentales",
+              "ACTIVO"
+            ]
+          ],
+          [
+            [
+              1,
+              "Valores Gubernamentales",
+              "MILLARES DE PESOS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            16,
+            26,
+            16,
+            26
+          ],
+          "spark": [
+            "BANCO",
+            "Internacional",
+            "SOCIEDAD",
+            "NACIONAL",
+            "DE",
+            "CREDITO",
+            "PASEO",
+            "DE",
+            "LA",
+            "REFORMA"
+          ],
+          "alternative": [
+            "Sociedad",
+            "Nacional",
+            "de",
+            "Crédito",
+            "Paseo",
+            "de",
+            "la",
+            "Reforma",
+            "No",
+            "."
+          ],
+          "before": [
+            "logo",
+            ":",
+            "Banco",
+            "Internacional",
+            "]"
+          ],
+          "after": [
+            "No",
+            "156",
+            "C",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            26,
+            27,
+            26,
+            26
+          ],
+          "spark": [
+            "No"
+          ],
+          "alternative": [],
+          "before": [
+            "CREDITO",
+            "PASEO",
+            "DE",
+            "LA",
+            "REFORMA"
+          ],
+          "after": [
+            "156",
+            "C",
+            ".",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            33,
+            34,
+            32,
+            33
+          ],
+          "spark": [
+            "MEXICO"
+          ],
+          "alternative": [
+            "Mexico"
+          ],
+          "before": [
+            "C",
+            ".",
+            "P",
+            ".",
+            "06600"
+          ],
+          "after": [
+            ",",
+            "D",
+            ".",
+            "F",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            53,
+            54
+          ],
+          "spark": [
+            "Caixa"
+          ],
+          "alternative": [
+            "Caja"
+          ],
+          "before": [
+            "DE",
+            "PESOS",
+            "PASIVO",
+            "Y",
+            "CAPITAL"
+          ],
+          "after": [
+            "$",
+            "1",
+            "344",
+            "14",
+            "Depósitos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            55,
+            56,
+            54,
+            54
+          ],
+          "spark": [
+            "$"
+          ],
+          "alternative": [],
+          "before": [
+            "PESOS",
+            "PASIVO",
+            "Y",
+            "CAPITAL",
+            "Caixa"
+          ],
+          "after": [
+            "1",
+            "344",
+            "14",
+            "Depósitos",
+            "a"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            57,
+            58,
+            55,
+            56
+          ],
+          "spark": [
+            "344"
+          ],
+          "alternative": [
+            "343"
+          ],
+          "before": [
+            "Y",
+            "CAPITAL",
+            "Caixa",
+            "$",
+            "1"
+          ],
+          "after": [
+            "14",
+            "Depósitos",
+            "a",
+            "la",
+            "Vista"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            64,
+            64,
+            62,
+            64
+          ],
+          "spark": [],
+          "alternative": [
+            "43",
+            "637"
+          ],
+          "before": [
+            "Depósitos",
+            "a",
+            "la",
+            "Vista",
+            "$"
+          ],
+          "after": [
+            "4",
+            "634",
+            "061",
+            "Depósitos",
+            "en"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            64,
+            67,
+            64,
+            67
+          ],
+          "spark": [
+            "4",
+            "634",
+            "061"
+          ],
+          "alternative": [
+            "6",
+            "F",
+            "1"
+          ],
+          "before": [
+            "Depósitos",
+            "a",
+            "la",
+            "Vista",
+            "$"
+          ],
+          "after": [
+            "Depósitos",
+            "en",
+            "Banco",
+            "de",
+            "México"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            72,
+            73,
+            72,
+            73
+          ],
+          "spark": [
+            "57"
+          ],
+          "alternative": [
+            "67"
+          ],
+          "before": [
+            "Depósitos",
+            "en",
+            "Banco",
+            "de",
+            "México"
+          ],
+          "after": [
+            "410",
+            "056",
+            "Depósitos",
+            "de",
+            "Ahorro"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            74,
+            75,
+            74,
+            75
+          ],
+          "spark": [
+            "056"
+          ],
+          "alternative": [
+            "050"
+          ],
+          "before": [
+            "Banco",
+            "de",
+            "México",
+            "57",
+            "410"
+          ],
+          "after": [
+            "Depósitos",
+            "de",
+            "Ahorro",
+            "10",
+            "768"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            79,
+            79,
+            79,
+            80
+          ],
+          "spark": [],
+          "alternative": [
+            "788"
+          ],
+          "before": [
+            "056",
+            "Depósitos",
+            "de",
+            "Ahorro",
+            "10"
+          ],
+          "after": [
+            "768",
+            "147",
+            "Banco",
+            "de",
+            "Pays"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            79,
+            84,
+            80,
+            85
+          ],
+          "spark": [
+            "768",
+            "147",
+            "Banco",
+            "de",
+            "Pays"
+          ],
+          "alternative": [
+            "347",
+            "Bancos",
+            "del",
+            "País",
+            "y"
+          ],
+          "before": [
+            "056",
+            "Depósitos",
+            "de",
+            "Ahorro",
+            "10"
+          ],
+          "after": [
+            "del",
+            "Extranjero",
+            "20",
+            "461",
+            "Otras"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            86,
+            87,
+            87,
+            88
+          ],
+          "spark": [
+            "20"
+          ],
+          "alternative": [
+            "24"
+          ],
+          "before": [
+            "Banco",
+            "de",
+            "Pays",
+            "del",
+            "Extranjero"
+          ],
+          "after": [
+            "461",
+            "Otras",
+            "Obligaciones",
+            "a",
+            "la"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            93,
+            93,
+            94,
+            100
+          ],
+          "spark": [],
+          "alternative": [
+            "14",
+            "757",
+            "6",
+            "F",
+            "1",
+            "4"
+          ],
+          "before": [
+            "Otras",
+            "Obligaciones",
+            "a",
+            "la",
+            "Vista"
+          ],
+          "after": [
+            "40",
+            "756",
+            "961",
+            "Otras",
+            "Disponibilidades"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            93,
+            96,
+            100,
+            103
+          ],
+          "spark": [
+            "40",
+            "756",
+            "961"
+          ],
+          "alternative": [
+            "84",
+            "44",
+            "177"
+          ],
+          "before": [
+            "Otras",
+            "Obligaciones",
+            "a",
+            "la",
+            "Vista"
+          ],
+          "after": [
+            "Otras",
+            "Disponibilidades",
+            "1",
+            "165",
+            "114"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            99,
+            100,
+            106,
+            107
+          ],
+          "spark": [
+            "165"
+          ],
+          "alternative": [
+            "160"
+          ],
+          "before": [
+            "756",
+            "961",
+            "Otras",
+            "Disponibilidades",
+            "1"
+          ],
+          "after": [
+            "114",
+            "1",
+            "190",
+            "420",
+            "138"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            102,
+            104,
+            109,
+            111
+          ],
+          "spark": [
+            "190",
+            "420"
+          ],
+          "alternative": [
+            "100",
+            "424"
+          ],
+          "before": [
+            "Disponibilidades",
+            "1",
+            "165",
+            "114",
+            "1"
+          ],
+          "after": [
+            "138",
+            "Valores",
+            "Gubernamentales",
+            "114",
+            "Depósitos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            112,
+            112,
+            119,
+            120
+          ],
+          "spark": [],
+          "alternative": [
+            "70"
+          ],
+          "before": [
+            "114",
+            "Depósitos",
+            "a",
+            "Plazo",
+            "5"
+          ],
+          "after": [
+            "701",
+            "48",
+            "Acciones",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            112,
+            114,
+            120,
+            122
+          ],
+          "spark": [
+            "701",
+            "48"
+          ],
+          "alternative": [
+            "4",
+            "8"
+          ],
+          "before": [
+            "114",
+            "Depósitos",
+            "a",
+            "Plazo",
+            "5"
+          ],
+          "after": [
+            "Acciones",
+            "3",
+            "1",
+            "1",
+            "141"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            115,
+            116,
+            123,
+            124
+          ],
+          "spark": [
+            "3"
+          ],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            "Plazo",
+            "5",
+            "701",
+            "48",
+            "Acciones"
+          ],
+          "after": [
+            "1",
+            "1",
+            "141",
+            "Prestamos",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            118,
+            119,
+            126,
+            127
+          ],
+          "spark": [
+            "141"
+          ],
+          "alternative": [
+            "13"
+          ],
+          "before": [
+            "48",
+            "Acciones",
+            "3",
+            "1",
+            "1"
+          ],
+          "after": [
+            "Prestamos",
+            "de",
+            "Organismos",
+            "Oficiales",
+            "4"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            124,
+            126,
+            132,
+            134
+          ],
+          "spark": [
+            "564",
+            "800"
+          ],
+          "alternative": [
+            "664",
+            "846"
+          ],
+          "before": [
+            "Prestamos",
+            "de",
+            "Organismos",
+            "Oficiales",
+            "4"
+          ],
+          "after": [
+            "Valores",
+            "de",
+            "Renta",
+            "Fija",
+            "35"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            130,
+            132,
+            138,
+            140
+          ],
+          "spark": [
+            "35",
+            "111"
+          ],
+          "alternative": [
+            "32",
+            "171"
+          ],
+          "before": [
+            "800",
+            "Valores",
+            "de",
+            "Renta",
+            "Fija"
+          ],
+          "after": [
+            "Otras",
+            "Obligaciones",
+            "a",
+            "Plazo",
+            "2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            137,
+            137,
+            145,
+            146
+          ],
+          "spark": [],
+          "alternative": [
+            "F"
+          ],
+          "before": [
+            "Otras",
+            "Obligaciones",
+            "a",
+            "Plazo",
+            "2"
+          ],
+          "after": [
+            "713",
+            "3",
+            "Incremento",
+            "por",
+            "Revaluación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            137,
+            138,
+            146,
+            147
+          ],
+          "spark": [
+            "713"
+          ],
+          "alternative": [
+            "33"
+          ],
+          "before": [
+            "Otras",
+            "Obligaciones",
+            "a",
+            "Plazo",
+            "2"
+          ],
+          "after": [
+            "3",
+            "Incremento",
+            "por",
+            "Revaluación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            139,
+            139,
+            148,
+            151
+          ],
+          "spark": [],
+          "alternative": [
+            "15",
+            "106",
+            "UR"
+          ],
+          "before": [
+            "a",
+            "Plazo",
+            "2",
+            "713",
+            "3"
+          ],
+          "after": [
+            "Incremento",
+            "por",
+            "Revaluación",
+            "de",
+            "Valores"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            145,
+            146,
+            157,
+            158
+          ],
+          "spark": [
+            "+"
+          ],
+          "alternative": [
+            "F"
+          ],
+          "before": [
+            "por",
+            "Revaluación",
+            "de",
+            "Valores",
+            "8"
+          ],
+          "after": [
+            "1",
+            "15",
+            "106",
+            "408",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            147,
+            153,
+            159,
+            159
+          ],
+          "spark": [
+            "15",
+            "106",
+            "408",
+            "1",
+            "192",
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "Valores",
+            "8",
+            "+",
+            "1"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Estimación",
+            "por",
+            "Baja"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            159,
+            160,
+            165,
+            166
+          ],
+          "spark": [
+            "Valor"
+          ],
+          "alternative": [
+            "Valores"
+          ],
+          "before": [
+            ":",
+            "Estimación",
+            "por",
+            "Baja",
+            "de"
+          ],
+          "after": [
+            "1",
+            "111",
+            "F",
+            "1",
+            "464"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            161,
+            165,
+            167,
+            171
+          ],
+          "spark": [
+            "111",
+            "F",
+            "1",
+            "464"
+          ],
+          "alternative": [
+            "1",
+            "181",
+            "34",
+            "11"
+          ],
+          "before": [
+            "por",
+            "Baja",
+            "de",
+            "Valor",
+            "1"
+          ],
+          "after": [
+            "Banco",
+            "y",
+            "Corresponsales",
+            "5",
+            "46"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            169,
+            169,
+            175,
+            176
+          ],
+          "spark": [],
+          "alternative": [
+            "4"
+          ],
+          "before": [
+            "464",
+            "Banco",
+            "y",
+            "Corresponsales",
+            "5"
+          ],
+          "after": [
+            "46",
+            "02",
+            "411",
+            "Prestamos",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            169,
+            172,
+            176,
+            179
+          ],
+          "spark": [
+            "46",
+            "02",
+            "411"
+          ],
+          "alternative": [
+            "6",
+            "12",
+            "414"
+          ],
+          "before": [
+            "464",
+            "Banco",
+            "y",
+            "Corresponsales",
+            "5"
+          ],
+          "after": [
+            "Prestamos",
+            "de",
+            "Bancos",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            175,
+            176,
+            182,
+            183
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            "02",
+            "411",
+            "Prestamos",
+            "de",
+            "Bancos"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            179,
+            183,
+            186,
+            190
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "435",
+            "24",
+            "039",
+            "444"
+          ],
+          "before": [
+            "Bancos",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "Descuentos",
+            "2",
+            "1",
+            "92",
+            "72"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            186,
+            188,
+            193,
+            195
+          ],
+          "spark": [
+            "92",
+            "72"
+          ],
+          "alternative": [
+            "94",
+            "742"
+          ],
+          "before": [
+            "1",
+            "1",
+            "Descuentos",
+            "2",
+            "1"
+          ],
+          "after": [
+            "20",
+            "039",
+            "440",
+            "Prestamos",
+            "Quinquenales"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            188,
+            199,
+            195,
+            195
+          ],
+          "spark": [
+            "20",
+            "039",
+            "440",
+            "Prestamos",
+            "Quinquenales",
+            "y",
+            "Prendarios",
+            "2",
+            "36",
+            "78",
+            "310"
+          ],
+          "alternative": [],
+          "before": [
+            "Descuentos",
+            "2",
+            "1",
+            "92",
+            "72"
+          ],
+          "after": [
+            "Futuros",
+            "a",
+            "Entregar",
+            "5",
+            "3"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            206,
+            207,
+            202,
+            203
+          ],
+          "spark": [
+            "8"
+          ],
+          "alternative": [
+            "847"
+          ],
+          "before": [
+            "Entregar",
+            "5",
+            "3",
+            "4",
+            "0"
+          ],
+          "after": [
+            "11",
+            "Prestamos",
+            "con",
+            "Garantía",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            207,
+            208,
+            203,
+            203
+          ],
+          "spark": [
+            "11"
+          ],
+          "alternative": [],
+          "before": [
+            "5",
+            "3",
+            "4",
+            "0",
+            "8"
+          ],
+          "after": [
+            "Prestamos",
+            "con",
+            "Garantía",
+            "de",
+            "Unidades"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            209,
+            216,
+            204,
+            211
+          ],
+          "spark": [
+            "con",
+            "Garantía",
+            "de",
+            "Unidades",
+            "Industriales",
+            "2",
+            "38"
+          ],
+          "alternative": [
+            "Quincenales",
+            "y",
+            "Prendarios",
+            "2",
+            "3",
+            "878",
+            "317"
+          ],
+          "before": [
+            "4",
+            "0",
+            "8",
+            "11",
+            "Prestamos"
+          ],
+          "after": [
+            "940",
+            "Valores",
+            "a",
+            "Entregar",
+            "por"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            216,
+            217,
+            211,
+            211
+          ],
+          "spark": [
+            "940"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "Unidades",
+            "Industriales",
+            "2",
+            "38"
+          ],
+          "after": [
+            "Valores",
+            "a",
+            "Entregar",
+            "por",
+            "Reporte"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            223,
+            217,
+            218
+          ],
+          "spark": [],
+          "alternative": [
+            "0"
+          ],
+          "before": [
+            "a",
+            "Entregar",
+            "por",
+            "Reporte",
+            "1"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            230,
+            218,
+            225
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "0",
+            "0",
+            "4",
+            "4",
+            "0",
+            "0",
+            "846"
+          ],
+          "before": [
+            "a",
+            "Entregar",
+            "por",
+            "Reporte",
+            "1"
+          ],
+          "after": [
+            "Prestamos",
+            "de",
+            "Habilitación",
+            "o",
+            "Avío"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            231,
+            231,
+            226,
+            228
+          ],
+          "spark": [],
+          "alternative": [
+            "con",
+            "Garantía"
+          ],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "Prestamos"
+          ],
+          "after": [
+            "de",
+            "Habilitación",
+            "o",
+            "Avío",
+            "1"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            232,
+            232,
+            229,
+            230
+          ],
+          "spark": [],
+          "alternative": [
+            "Unidades"
+          ],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "Prestamos",
+            "de"
+          ],
+          "after": [
+            "Habilitación",
+            "o",
+            "Avío",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            232,
+            249,
+            230,
+            247
+          ],
+          "spark": [
+            "Habilitación",
+            "o",
+            "Avío",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "4",
+            "0",
+            "1",
+            "1",
+            "8",
+            "11"
+          ],
+          "alternative": [
+            "Industriales",
+            "2",
+            "048",
+            "940",
+            "Prestamos",
+            "de",
+            "Habilitación",
+            "o",
+            "Avío",
+            "5",
+            "957",
+            "496",
+            "Otros",
+            "Cuentos",
+            "y",
+            "Obligaciones",
+            "2411"
+          ],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "Prestamos",
+            "de"
+          ],
+          "after": [
+            "Prestamos",
+            "Relación",
+            "de",
+            "15",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            250,
+            252,
+            248,
+            250
+          ],
+          "spark": [
+            "Relación",
+            "de"
+          ],
+          "alternative": [
+            "Refaccionarios",
+            "4"
+          ],
+          "before": [
+            "1",
+            "1",
+            "8",
+            "11",
+            "Prestamos"
+          ],
+          "after": [
+            "15",
+            "1",
+            "15",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            253,
+            254,
+            251,
+            252
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "127"
+          ],
+          "before": [
+            "11",
+            "Prestamos",
+            "Relación",
+            "de",
+            "15"
+          ],
+          "after": [
+            "15",
+            "1",
+            "1",
+            "1",
+            "Prestamos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            254,
+            258,
+            252,
+            252
+          ],
+          "spark": [
+            "15",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "Prestamos",
+            "Relación",
+            "de",
+            "15",
+            "1"
+          ],
+          "after": [
+            "Prestamos",
+            "con",
+            "Garantía",
+            "Inmobiliaria",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            263,
+            264,
+            257,
+            258
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "4"
+          ],
+          "before": [
+            "Prestamos",
+            "con",
+            "Garantía",
+            "Inmobiliaria",
+            "1"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            265,
+            267,
+            259,
+            261
+          ],
+          "spark": [
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "4",
+            "6"
+          ],
+          "before": [
+            "Garantía",
+            "Inmobiliaria",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "81",
+            "591"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            267,
+            270,
+            261,
+            261
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "81",
+            "591",
+            "1",
+            "5",
+            "Otros"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            272,
+            277,
+            263,
+            268
+          ],
+          "spark": [
+            "1",
+            "5",
+            "Otros",
+            "Créditos",
+            "-"
+          ],
+          "alternative": [
+            "14",
+            "Reservas",
+            "y",
+            "Fracciones",
+            "para"
+          ],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "81",
+            "591"
+          ],
+          "after": [
+            "Obligaciones",
+            "2401",
+            "Futuros",
+            "a",
+            "Recibir"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            278,
+            278,
+            269,
+            271
+          ],
+          "spark": [],
+          "alternative": [
+            "Liberadas",
+            "900"
+          ],
+          "before": [
+            "5",
+            "Otros",
+            "Créditos",
+            "-",
+            "Obligaciones"
+          ],
+          "after": [
+            "2401",
+            "Futuros",
+            "a",
+            "Recibir",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            278,
+            279,
+            271,
+            272
+          ],
+          "spark": [
+            "2401"
+          ],
+          "alternative": [
+            "39"
+          ],
+          "before": [
+            "5",
+            "Otros",
+            "Créditos",
+            "-",
+            "Obligaciones"
+          ],
+          "after": [
+            "Futuros",
+            "a",
+            "Recibir",
+            "$",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            284,
+            285,
+            277,
+            278
+          ],
+          "spark": [
+            "841"
+          ],
+          "alternative": [
+            "831"
+          ],
+          "before": [
+            "Futuros",
+            "a",
+            "Recibir",
+            "$",
+            "1"
+          ],
+          "after": [
+            "74",
+            "Deudores",
+            "por",
+            "Reporte",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            286,
+            296,
+            279,
+            289
+          ],
+          "spark": [
+            "Deudores",
+            "por",
+            "Reporte",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "Creditos",
+            "Otendos",
+            "4",
+            "243",
+            "71",
+            "Deudores",
+            "por",
+            "Reporte",
+            "71",
+            "017"
+          ],
+          "before": [
+            "Recibir",
+            "$",
+            "1",
+            "841",
+            "74"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            297,
+            299,
+            290,
+            292
+          ],
+          "spark": [
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "484",
+            "461"
+          ],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            299,
+            313,
+            292,
+            292
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "Reservas",
+            "y",
+            "Frecuentemente",
+            "a",
+            "Obligaciones",
+            "Llevadas",
+            "900",
+            "30"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "Amortizaciones",
+            "y",
+            "Créditos",
+            "Vencidos",
+            "("
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            323,
+            329,
+            302,
+            308
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1",
+            "Creditos",
+            "Quedados",
+            "4"
+          ],
+          "alternative": [
+            "17",
+            "Capital",
+            "Social",
+            "40",
+            "71",
+            "1"
+          ],
+          "before": [
+            "Neto",
+            ")",
+            "5",
+            "17",
+            "1"
+          ],
+          "after": [
+            "244",
+            "70",
+            "Deudores",
+            "D",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            329,
+            331,
+            308,
+            308
+          ],
+          "spark": [
+            "244",
+            "70"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            "1",
+            "Creditos",
+            "Quedados",
+            "4"
+          ],
+          "after": [
+            "Deudores",
+            "D",
+            ".",
+            "V",
+            "."
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            332,
+            354,
+            309,
+            331
+          ],
+          "spark": [
+            "D",
+            ".",
+            "V",
+            ".",
+            "A",
+            ".",
+            "(",
+            "Neto",
+            ")",
+            "5",
+            "1",
+            "2",
+            "7",
+            "213",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "Diversos",
+            "(",
+            "Neto",
+            ")",
+            "$",
+            "1",
+            "27",
+            "214",
+            "14",
+            "911",
+            "14",
+            "Menos",
+            ":",
+            "Capital",
+            "Social",
+            "no",
+            "Exhibido",
+            "142",
+            "13",
+            "5",
+            "354",
+            "287"
+          ],
+          "before": [
+            "Quedados",
+            "4",
+            "244",
+            "70",
+            "Deudores"
+          ],
+          "after": [
+            "Valores",
+            "Muebles",
+            "e",
+            "Inmuebles",
+            "Adquisidos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            358,
+            359,
+            335,
+            336
+          ],
+          "spark": [
+            "Adquisidos"
+          ],
+          "alternative": [
+            "Adquiridos"
+          ],
+          "before": [
+            "1",
+            "Valores",
+            "Muebles",
+            "e",
+            "Inmuebles"
+          ],
+          "after": [
+            "(",
+            "Neto",
+            ")",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            363,
+            363,
+            340,
+            342
+          ],
+          "spark": [],
+          "alternative": [
+            "84",
+            "16"
+          ],
+          "before": [
+            "Adquisidos",
+            "(",
+            "Neto",
+            ")",
+            "1"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            363,
+            373,
+            342,
+            352
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "Capital",
+            "Social",
+            "40",
+            "11",
+            "Otras"
+          ],
+          "alternative": [
+            "Reservas",
+            "Legales",
+            "y",
+            "Otras",
+            "Reservas",
+            "$",
+            "4",
+            "6",
+            "126",
+            "Otros"
+          ],
+          "before": [
+            "Adquisidos",
+            "(",
+            "Neto",
+            ")",
+            "1"
+          ],
+          "after": [
+            "Inversiones",
+            "(",
+            "Neto",
+            ")",
+            "1"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            377,
+            390,
+            356,
+            369
+          ],
+          "spark": [
+            "1",
+            "86",
+            "172",
+            "4",
+            "Menos",
+            ":",
+            "Capital",
+            "Social",
+            "no",
+            "Emitido",
+            "144",
+            "11",
+            "5"
+          ],
+          "alternative": [
+            "4",
+            "85",
+            "974",
+            "Utilidad",
+            "del",
+            "Ejercicio",
+            "de",
+            "1983",
+            "11",
+            "45",
+            "31",
+            "493",
+            "874"
+          ],
+          "before": [
+            "Otras",
+            "Inversiones",
+            "(",
+            "Neto",
+            ")"
+          ],
+          "after": [
+            "Mobiliario",
+            "y",
+            "Equipo",
+            "(",
+            "Neto"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            396,
+            405,
+            375,
+            384
+          ],
+          "spark": [
+            "Reservas",
+            "Legales",
+            "y",
+            "Otras",
+            "Reservas",
+            "$",
+            "4",
+            "6",
+            "120"
+          ],
+          "alternative": [
+            "37",
+            "644",
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de",
+            "Cartera",
+            "414",
+            "714"
+          ],
+          "before": [
+            "y",
+            "Equipo",
+            "(",
+            "Neto",
+            ")"
+          ],
+          "after": [
+            "Acciones",
+            "y",
+            "Emisiones",
+            "de",
+            "Servicios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            406,
+            408,
+            385,
+            387
+          ],
+          "spark": [
+            "y",
+            "Emisiones"
+          ],
+          "alternative": [
+            "de",
+            "Empresas"
+          ],
+          "before": [
+            "$",
+            "4",
+            "6",
+            "120",
+            "Acciones"
+          ],
+          "after": [
+            "de",
+            "Servicios",
+            "Complementarios",
+            "(",
+            "Neto"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            414,
+            429,
+            393,
+            408
+          ],
+          "spark": [
+            "3",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "Utilidad",
+            "Acumulada",
+            "1983",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "73",
+            "444",
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de",
+            "Acciones",
+            "de",
+            "Empresas",
+            "de",
+            "Servicios",
+            "con",
+            "pliegos",
+            "646",
+            "344"
+          ],
+          "before": [
+            "Servicios",
+            "Complementarios",
+            "(",
+            "Neto",
+            ")"
+          ],
+          "after": [
+            "Inmuebles",
+            "Destinados",
+            "a",
+            "Oficinas",
+            "("
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            436,
+            438,
+            415,
+            417
+          ],
+          "spark": [
+            "72",
+            "461"
+          ],
+          "alternative": [
+            "717",
+            "7"
+          ],
+          "before": [
+            "a",
+            "Oficinas",
+            "(",
+            "Neto",
+            ")"
+          ],
+          "after": [
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de",
+            "Activos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            442,
+            445,
+            421,
+            424
+          ],
+          "spark": [
+            "Activos",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "Inmuebles",
+            "24",
+            "234"
+          ],
+          "before": [
+            "461",
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "Incrementos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            446,
+            448,
+            425,
+            427
+          ],
+          "spark": [
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "44",
+            "451"
+          ],
+          "before": [
+            "de",
+            "Activos",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "1",
+            "Incrementos",
+            "por",
+            "Revaluación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            448,
+            449,
+            427,
+            427
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "Incrementos",
+            "por",
+            "Revaluación",
+            "de",
+            "Activos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            453,
+            454,
+            431,
+            432
+          ],
+          "spark": [
+            "Activos"
+          ],
+          "alternative": [
+            "Acciones"
+          ],
+          "before": [
+            "1",
+            "Incrementos",
+            "por",
+            "Revaluación",
+            "de"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            454,
+            463,
+            432,
+            432
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "Superávit",
+            "por",
+            "Revaluación"
+          ],
+          "alternative": [],
+          "before": [
+            "Incrementos",
+            "por",
+            "Revaluación",
+            "de",
+            "Activos"
+          ],
+          "after": [
+            "de",
+            "Pasivos",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            464,
+            471,
+            433,
+            433
+          ],
+          "spark": [
+            "Pasivos",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de"
+          ],
+          "after": [
+            "Empresas",
+            "de",
+            "Servicios",
+            "Complementarios",
+            "696"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            475,
+            477,
+            437,
+            439
+          ],
+          "spark": [
+            "696",
+            "10"
+          ],
+          "alternative": [
+            "694",
+            "44"
+          ],
+          "before": [
+            "1",
+            "Empresas",
+            "de",
+            "Servicios",
+            "Complementarios"
+          ],
+          "after": [
+            "2",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            478,
+            479,
+            440,
+            441
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "4"
+          ],
+          "before": [
+            "Servicios",
+            "Complementarios",
+            "696",
+            "10",
+            "2"
+          ],
+          "after": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            480,
+            483,
+            442,
+            445
+          ],
+          "spark": [
+            "1",
+            "1",
+            "1"
+          ],
+          "alternative": [
+            "047",
+            "748",
+            "144"
+          ],
+          "before": [
+            "696",
+            "10",
+            "2",
+            "1",
+            "1"
+          ],
+          "after": [
+            "1",
+            "1",
+            "Superávit",
+            "por",
+            "Revaluación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            483,
+            485,
+            445,
+            445
+          ],
+          "spark": [
+            "1",
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "after": [
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de",
+            "Pliegos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            489,
+            489,
+            449,
+            451
+          ],
+          "spark": [],
+          "alternative": [
+            "Inmuebles",
+            "5"
+          ],
+          "before": [
+            "1",
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de"
+          ],
+          "after": [
+            "Pliegos",
+            "696",
+            "10",
+            "Cargos",
+            "Diferidos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            489,
+            492,
+            451,
+            454
+          ],
+          "spark": [
+            "Pliegos",
+            "696",
+            "10"
+          ],
+          "alternative": [
+            "407",
+            "754",
+            "194"
+          ],
+          "before": [
+            "1",
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de"
+          ],
+          "after": [
+            "Cargos",
+            "Diferidos",
+            "(",
+            "Neto",
+            ")"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            498,
+            499,
+            460,
+            461
+          ],
+          "spark": [
+            "114"
+          ],
+          "alternative": [
+            "144"
+          ],
+          "before": [
+            "Diferidos",
+            "(",
+            "Neto",
+            ")",
+            "748"
+          ],
+          "after": [
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de",
+            "Inventarios"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            499,
+            518,
+            461,
+            461
+          ],
+          "spark": [
+            "Superávit",
+            "por",
+            "Revaluación",
+            "de",
+            "Inventarios",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "5",
+            "407",
+            "750",
+            "197",
+            "5",
+            "107",
+            "750",
+            "197"
+          ],
+          "alternative": [],
+          "before": [
+            "(",
+            "Neto",
+            ")",
+            "748",
+            "114"
+          ],
+          "after": [
+            "CUENTAS",
+            "DE",
+            "ORDEN",
+            "Títulos",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            523,
+            524,
+            466,
+            467
+          ],
+          "spark": [
+            "Descuento"
+          ],
+          "alternative": [
+            "Descuentos"
+          ],
+          "before": [
+            "CUENTAS",
+            "DE",
+            "ORDEN",
+            "Títulos",
+            "a"
+          ],
+          "after": [
+            "con",
+            "Nuestras",
+            "Fracciones",
+            "$",
+            "34"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            525,
+            527,
+            468,
+            470
+          ],
+          "spark": [
+            "Nuestras",
+            "Fracciones"
+          ],
+          "alternative": [
+            "Nuestro",
+            "Fondo"
+          ],
+          "before": [
+            "ORDEN",
+            "Títulos",
+            "a",
+            "Descuento",
+            "con"
+          ],
+          "after": [
+            "$",
+            "34",
+            "768",
+            "51",
+            "Avalúos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            529,
+            533,
+            472,
+            476
+          ],
+          "spark": [
+            "768",
+            "51",
+            "Avalúos",
+            "Ofrecidos"
+          ],
+          "alternative": [
+            "764",
+            "54",
+            "Ajales",
+            "Otorgados"
+          ],
+          "before": [
+            "con",
+            "Nuestras",
+            "Fracciones",
+            "$",
+            "34"
+          ],
+          "after": [
+            "1",
+            "408",
+            "692",
+            "Ajustes",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            540,
+            540,
+            483,
+            484
+          ],
+          "spark": [],
+          "alternative": [
+            "$"
+          ],
+          "before": [
+            "692",
+            "Ajustes",
+            "de",
+            "Crédito",
+            "Irrevocables"
+          ],
+          "after": [
+            "155",
+            "483",
+            "Otras",
+            "Obligaciones",
+            "Contingentes"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            541,
+            542,
+            485,
+            486
+          ],
+          "spark": [
+            "483"
+          ],
+          "alternative": [
+            "583"
+          ],
+          "before": [
+            "Ajustes",
+            "de",
+            "Crédito",
+            "Irrevocables",
+            "155"
+          ],
+          "after": [
+            "Otras",
+            "Obligaciones",
+            "Contingentes",
+            "253",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            547,
+            549,
+            491,
+            493
+          ],
+          "spark": [
+            "11",
+            "141"
+          ],
+          "alternative": [
+            "41",
+            "441"
+          ],
+          "before": [
+            "Otras",
+            "Obligaciones",
+            "Contingentes",
+            "253",
+            "$"
+          ],
+          "after": [
+            "C",
+            "4",
+            "Bienes",
+            "en",
+            "Fermentación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            553,
+            557,
+            497,
+            501
+          ],
+          "spark": [
+            "Fermentación",
+            "a",
+            "Mantener",
+            "2"
+          ],
+          "alternative": [
+            "Ferrocarriles",
+            "y",
+            "Mandato",
+            "$"
+          ],
+          "before": [
+            "141",
+            "C",
+            "4",
+            "Bienes",
+            "en"
+          ],
+          "after": [
+            "418",
+            "148",
+            "Bienes",
+            "en",
+            "Curto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            561,
+            562,
+            505,
+            506
+          ],
+          "spark": [
+            "Curto"
+          ],
+          "alternative": [
+            "Curaduría"
+          ],
+          "before": [
+            "2",
+            "418",
+            "148",
+            "Bienes",
+            "en"
+          ],
+          "after": [
+            "Plazo",
+            "o",
+            "en",
+            "Administración",
+            "191"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            562,
+            563,
+            506,
+            506
+          ],
+          "spark": [
+            "Plazo"
+          ],
+          "alternative": [],
+          "before": [
+            "418",
+            "148",
+            "Bienes",
+            "en",
+            "Curto"
+          ],
+          "after": [
+            "o",
+            "en",
+            "Administración",
+            "191",
+            "417"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            567,
+            570,
+            510,
+            513
+          ],
+          "spark": [
+            "417",
+            "336",
+            "217"
+          ],
+          "alternative": [
+            "913",
+            "334",
+            "237"
+          ],
+          "before": [
+            "Plazo",
+            "o",
+            "en",
+            "Administración",
+            "191"
+          ],
+          "after": [
+            "955",
+            "481",
+            "Cuentas",
+            "de",
+            "Registro"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            571,
+            572,
+            514,
+            515
+          ],
+          "spark": [
+            "481"
+          ],
+          "alternative": [
+            "484"
+          ],
+          "before": [
+            "191",
+            "417",
+            "336",
+            "217",
+            "955"
+          ],
+          "after": [
+            "Cuentas",
+            "de",
+            "Registro",
+            "1",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            575,
+            576,
+            518,
+            519
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "10"
+          ],
+          "before": [
+            "955",
+            "481",
+            "Cuentas",
+            "de",
+            "Registro"
+          ],
+          "after": [
+            "1",
+            "1",
+            "211",
+            "610",
+            "CONSEJO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            577,
+            579,
+            520,
+            522
+          ],
+          "spark": [
+            "1",
+            "211"
+          ],
+          "alternative": [
+            "243",
+            "654"
+          ],
+          "before": [
+            "Cuentas",
+            "de",
+            "Registro",
+            "1",
+            "1"
+          ],
+          "after": [
+            "610",
+            "CONSEJO",
+            "DIRECTIVO",
+            "PRESIDENTE",
+            "DEL"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            579,
+            580,
+            522,
+            522
+          ],
+          "spark": [
+            "610"
+          ],
+          "alternative": [],
+          "before": [
+            "Registro",
+            "1",
+            "1",
+            "1",
+            "211"
+          ],
+          "after": [
+            "CONSEJO",
+            "DIRECTIVO",
+            "PRESIDENTE",
+            "DEL",
+            "CONSEJO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            586,
+            587,
+            528,
+            529
+          ],
+          "spark": [
+            "L"
+          ],
+          "alternative": [
+            "Lic"
+          ],
+          "before": [
+            "DIRECTIVO",
+            "PRESIDENTE",
+            "DEL",
+            "CONSEJO",
+            "DIRECTIVO"
+          ],
+          "after": [
+            ".",
+            "C",
+            ".",
+            "Gustavo",
+            "Petricoli"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            588,
+            590,
+            530,
+            530
+          ],
+          "spark": [
+            "C",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "DEL",
+            "CONSEJO",
+            "DIRECTIVO",
+            "L",
+            "."
+          ],
+          "after": [
+            "Gustavo",
+            "Petricoli",
+            "CONSEJEROS",
+            "PROPIETARIOS",
+            "SERIE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            598,
+            599,
+            538,
+            539
+          ],
+          "spark": [
+            "L"
+          ],
+          "alternative": [
+            "C"
+          ],
+          "before": [
+            "PROPIETARIOS",
+            "SERIE",
+            "A",
+            "C",
+            "."
+          ],
+          "after": [
+            ".",
+            "C",
+            ".",
+            "Francisco",
+            "Alcaiz"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            600,
+            601,
+            540,
+            541
+          ],
+          "spark": [
+            "C"
+          ],
+          "alternative": [
+            "P"
+          ],
+          "before": [
+            "A",
+            "C",
+            ".",
+            "L",
+            "."
+          ],
+          "after": [
+            ".",
+            "Francisco",
+            "Alcaiz",
+            "Quintero",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            603,
+            604,
+            543,
+            544
+          ],
+          "spark": [
+            "Alcaiz"
+          ],
+          "alternative": [
+            "Alcaíá"
+          ],
+          "before": [
+            "L",
+            ".",
+            "C",
+            ".",
+            "Francisco"
+          ],
+          "after": [
+            "Quintero",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            609,
+            611,
+            549,
+            551
+          ],
+          "spark": [
+            "M",
+            "."
+          ],
+          "alternative": [
+            "Miguel",
+            "Alessio"
+          ],
+          "before": [
+            "Quintero",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Quer",
+            "Alsuio",
+            "Robles",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            611,
+            613,
+            551,
+            551
+          ],
+          "spark": [
+            "Quer",
+            "Alsuio"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Lic",
+            ".",
+            "M",
+            "."
+          ],
+          "after": [
+            "Robles",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            619,
+            620,
+            557,
+            558
+          ],
+          "spark": [
+            "Ameriana"
+          ],
+          "alternative": [
+            "Amerena"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Eduardo"
+          ],
+          "after": [
+            "Lagunes",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            633,
+            635,
+            571,
+            573
+          ],
+          "spark": [
+            "Hiriart",
+            "Balderama"
+          ],
+          "alternative": [
+            "Hinari",
+            "Balderrama"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Ing",
+            ".",
+            "Fernando"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Jorge"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            640,
+            641,
+            578,
+            579
+          ],
+          "spark": [
+            "Lergen"
+          ],
+          "alternative": [
+            "Leiben"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Jorge"
+          ],
+          "after": [
+            "Garay",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            646,
+            647,
+            584,
+            585
+          ],
+          "spark": [
+            "Eberio"
+          ],
+          "alternative": [
+            "Ezequiel"
+          ],
+          "before": [
+            "Garay",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Mendoza",
+            "Berruto",
+            "C",
+            ".",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            648,
+            649,
+            586,
+            587
+          ],
+          "spark": [
+            "Berruto"
+          ],
+          "alternative": [
+            "Berrueto"
+          ],
+          "before": [
+            ".",
+            "Lic",
+            ".",
+            "Eberio",
+            "Mendoza"
+          ],
+          "after": [
+            "C",
+            ".",
+            "C",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            655,
+            657,
+            593,
+            595
+          ],
+          "spark": [
+            "Joaquin",
+            "Munoz"
+          ],
+          "alternative": [
+            "Joaquín",
+            "Muñoz"
+          ],
+          "before": [
+            ".",
+            "C",
+            ".",
+            "P",
+            "."
+          ],
+          "after": [
+            "Izquierdo",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            663,
+            665,
+            601,
+            603
+          ],
+          "spark": [
+            "Oresta",
+            "Fautada"
+          ],
+          "alternative": [
+            "Cieda",
+            "Faulhada"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Pedro"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Prof",
+            ".",
+            "Enrique"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            670,
+            672,
+            608,
+            610
+          ],
+          "spark": [
+            "Olivares",
+            "Santiana"
+          ],
+          "alternative": [
+            "Divares",
+            "Santana"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Prof",
+            ".",
+            "Enrique"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Gustavo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            678,
+            679,
+            616,
+            617
+          ],
+          "spark": [
+            "Turbide"
+          ],
+          "alternative": [
+            "Hurbide"
+          ],
+          "before": [
+            ".",
+            "Lic",
+            ".",
+            "Gustavo",
+            "Petricoli"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Alfredo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            684,
+            686,
+            622,
+            624
+          ],
+          "spark": [
+            "Philips",
+            "Omedo"
+          ],
+          "alternative": [
+            "Phillips",
+            "Olmedo"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Alfredo"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Carlos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            691,
+            693,
+            629,
+            631
+          ],
+          "spark": [
+            "Saies",
+            "Gutierrez"
+          ],
+          "alternative": [
+            "Sales",
+            "Gutiérrez"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Carlos"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Leopoldo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            698,
+            699,
+            636,
+            637
+          ],
+          "spark": [
+            "Solis"
+          ],
+          "alternative": [
+            "Solís"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Leopoldo"
+          ],
+          "after": [
+            "Manjarrez",
+            "CONSEJEROS",
+            "SUPLENTES",
+            "SERIE",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            708,
+            709,
+            646,
+            647
+          ],
+          "spark": [
+            "Joaquin"
+          ],
+          "alternative": [
+            "Jorge"
+          ],
+          "before": [
+            "A",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Cardenas",
+            "E",
+            ".",
+            "zondo",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            712,
+            713,
+            650,
+            651
+          ],
+          "spark": [
+            "zondo"
+          ],
+          "alternative": [
+            "Zondo"
+          ],
+          "before": [
+            ".",
+            "Joaquin",
+            "Cardenas",
+            "E",
+            "."
+          ],
+          "after": [
+            "C",
+            ".",
+            "C",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            719,
+            721,
+            657,
+            659
+          ],
+          "spark": [
+            "M",
+            "."
+          ],
+          "alternative": [
+            "Miguel",
+            "Galán"
+          ],
+          "before": [
+            ".",
+            "C",
+            ".",
+            "P",
+            "."
+          ],
+          "after": [
+            "O",
+            "Galan",
+            "Trevino",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            721,
+            723,
+            659,
+            659
+          ],
+          "spark": [
+            "O",
+            "Galan"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "P",
+            ".",
+            "M",
+            "."
+          ],
+          "after": [
+            "Trevino",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            735,
+            737,
+            671,
+            673
+          ],
+          "spark": [
+            "Jose",
+            "Arando"
+          ],
+          "alternative": [
+            "José",
+            "Arango"
+          ],
+          "before": [
+            "Alonso",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Rojas",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            743,
+            744,
+            679,
+            680
+          ],
+          "spark": [
+            "Vilar"
+          ],
+          "alternative": [
+            "Villar"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Enrique"
+          ],
+          "after": [
+            "Munch",
+            "C",
+            ".",
+            "Ing",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            752,
+            753,
+            688,
+            689
+          ],
+          "spark": [
+            "Bruela"
+          ],
+          "alternative": [
+            "Brzuela"
+          ],
+          "before": [
+            "Ing",
+            ".",
+            "Luis",
+            "R",
+            "."
+          ],
+          "after": [
+            "Venegas",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            759,
+            760,
+            695,
+            696
+          ],
+          "spark": [
+            "Davia"
+          ],
+          "alternative": [
+            "Davila"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Roberto"
+          ],
+          "after": [
+            "Gomez",
+            "Páaco",
+            "C",
+            ".",
+            "Lic"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            761,
+            762,
+            697,
+            698
+          ],
+          "spark": [
+            "Páaco"
+          ],
+          "alternative": [
+            "Palacio"
+          ],
+          "before": [
+            "Lic",
+            ".",
+            "Roberto",
+            "Davia",
+            "Gomez"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Luis"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            767,
+            769,
+            703,
+            705
+          ],
+          "spark": [
+            "Arrevalejo",
+            "Pere"
+          ],
+          "alternative": [
+            "Arévalo",
+            "Pérez"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Luis"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Ferrando"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            773,
+            774,
+            709,
+            710
+          ],
+          "spark": [
+            "Ferrando"
+          ],
+          "alternative": [
+            "Fernando"
+          ],
+          "before": [
+            "Pere",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Castro",
+            "y",
+            "Castro",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            781,
+            782,
+            717,
+            718
+          ],
+          "spark": [
+            "Andres"
+          ],
+          "alternative": [
+            "Andrés"
+          ],
+          "before": [
+            "Castro",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Caso",
+            "Lombardo",
+            "C",
+            ".",
+            "Lic"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            798,
+            799,
+            734,
+            735
+          ],
+          "spark": [
+            "Maipica"
+          ],
+          "alternative": [
+            "Magica"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Luis"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Madrid",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            806,
+            807,
+            742,
+            743
+          ],
+          "spark": [
+            "Victor"
+          ],
+          "alternative": [
+            "Víctor"
+          ],
+          "before": [
+            "Madrid",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "M",
+            ".",
+            "Gonzalez",
+            "Gurman",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            809,
+            811,
+            745,
+            747
+          ],
+          "spark": [
+            "Gonzalez",
+            "Gurman"
+          ],
+          "alternative": [
+            "González",
+            "Guzmán"
+          ],
+          "before": [
+            "Lic",
+            ".",
+            "Victor",
+            "M",
+            "."
+          ],
+          "after": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "F"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            815,
+            818,
+            751,
+            754
+          ],
+          "spark": [
+            "F",
+            ".",
+            "Arredondo"
+          ],
+          "alternative": [
+            "Federico",
+            "Gil",
+            "Díaz"
+          ],
+          "before": [
+            "Gurman",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "G",
+            ".",
+            "Oraz",
+            "COMISARIOS",
+            "PROPIETARIOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            818,
+            821,
+            754,
+            754
+          ],
+          "spark": [
+            "G",
+            ".",
+            "Oraz"
+          ],
+          "alternative": [],
+          "before": [
+            "Lic",
+            ".",
+            "F",
+            ".",
+            "Arredondo"
+          ],
+          "after": [
+            "COMISARIOS",
+            "PROPIETARIOS",
+            "Lic",
+            ".",
+            "Arturo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            827,
+            828,
+            760,
+            761
+          ],
+          "spark": [
+            "Uruñita"
+          ],
+          "alternative": [
+            "Urrutia"
+          ],
+          "before": [
+            "PROPIETARIOS",
+            "Lic",
+            ".",
+            "Arturo",
+            "Alvarado"
+          ],
+          "after": [
+            "C",
+            ".",
+            "E",
+            ".",
+            "Rogelio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            830,
+            831,
+            763,
+            764
+          ],
+          "spark": [
+            "E"
+          ],
+          "alternative": [
+            "P"
+          ],
+          "before": [
+            "Arturo",
+            "Alvarado",
+            "Uruñita",
+            "C",
+            "."
+          ],
+          "after": [
+            ".",
+            "Rogelio",
+            "Casas",
+            "Alagaste",
+            "COMISARIOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            834,
+            835,
+            767,
+            768
+          ],
+          "spark": [
+            "Alagaste"
+          ],
+          "alternative": [
+            "Alariste"
+          ],
+          "before": [
+            ".",
+            "E",
+            ".",
+            "Rogelio",
+            "Casas"
+          ],
+          "after": [
+            "COMISARIOS",
+            "SUPLENTES",
+            "C",
+            ".",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            851,
+            852,
+            784,
+            785
+          ],
+          "spark": [
+            "Sanlamara"
+          ],
+          "alternative": [
+            "Santamaría"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Lic",
+            ".",
+            "Agustín"
+          ],
+          "after": [
+            "CONSEJEROS",
+            "PROPIETARIOS",
+            "SERIE",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            860,
+            861,
+            793,
+            794
+          ],
+          "spark": [
+            "Juan"
+          ],
+          "alternative": [
+            "Juana"
+          ],
+          "before": [
+            "B",
+            "C",
+            ".",
+            "Lic",
+            "."
+          ],
+          "after": [
+            "Sanchez",
+            "Navarro",
+            "C",
+            ".",
+            "Gabriel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            870,
+            872,
+            803,
+            805
+          ],
+          "spark": [
+            "Rumylo",
+            "A"
+          ],
+          "alternative": [
+            "Romulo",
+            "O"
+          ],
+          "before": [
+            "Gabriel",
+            "Alarcon",
+            "Chagoy",
+            "C",
+            "."
+          ],
+          "after": [
+            ".",
+            "Farri",
+            "Jr",
+            ".",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            881,
+            883,
+            814,
+            816
+          ],
+          "spark": [
+            "Martinez",
+            "Gutiron"
+          ],
+          "alternative": [
+            "Martínez",
+            "Guitrón"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Ing",
+            ".",
+            "Guillermo"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Rogelio",
+            "Chapa",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            886,
+            887,
+            819,
+            820
+          ],
+          "spark": [
+            "Chapa"
+          ],
+          "alternative": [
+            "Snapp"
+          ],
+          "before": [
+            "Martinez",
+            "Gutiron",
+            "C",
+            ".",
+            "Rogelio"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Francisco",
+            "Bernat",
+            "Solsona"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            894,
+            895,
+            827,
+            828
+          ],
+          "spark": [
+            "Higinio"
+          ],
+          "alternative": [
+            "Hipólito"
+          ],
+          "before": [
+            "Francisco",
+            "Bernat",
+            "Solsona",
+            "C",
+            "."
+          ],
+          "after": [
+            "Gerard",
+            "Cortes",
+            "CONSEJEROS",
+            "SUPLENTES",
+            "SERIE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            905,
+            906,
+            838,
+            839
+          ],
+          "spark": [
+            "Gonzalez"
+          ],
+          "alternative": [
+            "González"
+          ],
+          "before": [
+            "B",
+            "C",
+            ".",
+            "Enrique",
+            "Curzio"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Gustavo",
+            "Alarcon",
+            "Velazquez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            908,
+            909,
+            841,
+            842
+          ],
+          "spark": [
+            "Gustavo"
+          ],
+          "alternative": [
+            "Gabriel"
+          ],
+          "before": [
+            "Enrique",
+            "Curzio",
+            "Gonzalez",
+            "C",
+            "."
+          ],
+          "after": [
+            "Alarcon",
+            "Velazquez",
+            "C",
+            ".",
+            "Ing"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            910,
+            911,
+            843,
+            844
+          ],
+          "spark": [
+            "Velazquez"
+          ],
+          "alternative": [
+            "Velázquez"
+          ],
+          "before": [
+            "Gonzalez",
+            "C",
+            ".",
+            "Gustavo",
+            "Alarcon"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Ing",
+            ".",
+            "Raul"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            915,
+            918,
+            848,
+            851
+          ],
+          "spark": [
+            "Raul",
+            "N",
+            "."
+          ],
+          "alternative": [
+            "Raúl",
+            "Nieto",
+            "Gómez"
+          ],
+          "before": [
+            "Velazquez",
+            "C",
+            ".",
+            "Ing",
+            "."
+          ],
+          "after": [
+            "o",
+            "Gomez",
+            "C",
+            ".",
+            "Jose"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            918,
+            920,
+            851,
+            851
+          ],
+          "spark": [
+            "o",
+            "Gomez"
+          ],
+          "alternative": [],
+          "before": [
+            "Ing",
+            ".",
+            "Raul",
+            "N",
+            "."
+          ],
+          "after": [
+            "C",
+            ".",
+            "Jose",
+            "E",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            922,
+            923,
+            853,
+            854
+          ],
+          "spark": [
+            "Jose"
+          ],
+          "alternative": [
+            "José"
+          ],
+          "before": [
+            ".",
+            "o",
+            "Gomez",
+            "C",
+            "."
+          ],
+          "after": [
+            "E",
+            ".",
+            "Amarante",
+            "Uribe",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            932,
+            933,
+            863,
+            864
+          ],
+          "spark": [
+            "Arzpe"
+          ],
+          "alternative": [
+            "Arizpe"
+          ],
+          "before": [
+            "C",
+            ".",
+            "Ing",
+            ".",
+            "Emilio"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Maza",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            939,
+            941,
+            870,
+            872
+          ],
+          "spark": [
+            "M",
+            "."
+          ],
+          "alternative": [
+            "Mireille",
+            "Maraboto"
+          ],
+          "before": [
+            "la",
+            "Maza",
+            "C",
+            ".",
+            "Carlos"
+          ],
+          "after": [
+            "o",
+            "M",
+            ".",
+            "Morabito",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            941,
+            945,
+            872,
+            872
+          ],
+          "spark": [
+            "o",
+            "M",
+            ".",
+            "Morabito"
+          ],
+          "alternative": [],
+          "before": [
+            "C",
+            ".",
+            "Carlos",
+            "M",
+            "."
+          ],
+          "after": [
+            "C",
+            ".",
+            "Fernando",
+            "Martinez",
+            "Canales"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            948,
+            949,
+            875,
+            876
+          ],
+          "spark": [
+            "Martinez"
+          ],
+          "alternative": [
+            "Martínez"
+          ],
+          "before": [
+            ".",
+            "Morabito",
+            "C",
+            ".",
+            "Fernando"
+          ],
+          "after": [
+            "Canales",
+            "DIRECTOR",
+            "GENERAL",
+            "L",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            952,
+            953,
+            879,
+            880
+          ],
+          "spark": [
+            "L"
+          ],
+          "alternative": [
+            "Lic"
+          ],
+          "before": [
+            "Fernando",
+            "Martinez",
+            "Canales",
+            "DIRECTOR",
+            "GENERAL"
+          ],
+          "after": [
+            ".",
+            "C",
+            ".",
+            "Alfonso",
+            "Garcia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            954,
+            956,
+            881,
+            881
+          ],
+          "spark": [
+            "C",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Canales",
+            "DIRECTOR",
+            "GENERAL",
+            "L",
+            "."
+          ],
+          "after": [
+            "Alfonso",
+            "Garcia",
+            "Macias",
+            "LIC",
+            "ALFONSO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            957,
+            959,
+            882,
+            884
+          ],
+          "spark": [
+            "Garcia",
+            "Macias"
+          ],
+          "alternative": [
+            "García",
+            "Macías"
+          ],
+          "before": [
+            "L",
+            ".",
+            "C",
+            ".",
+            "Alfonso"
+          ],
+          "after": [
+            "LIC",
+            "ALFONSO",
+            "GARCIA",
+            "MACIAS",
+            "DIRECCION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            964,
+            965,
+            889,
+            889
+          ],
+          "spark": [
+            "GENERAL"
+          ],
+          "alternative": [],
+          "before": [
+            "LIC",
+            "ALFONSO",
+            "GARCIA",
+            "MACIAS",
+            "DIRECCION"
+          ],
+          "after": [
+            "C",
+            ".",
+            "P",
+            ".",
+            "ABEL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            968,
+            969,
+            892,
+            893
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            "ABELOTHON"
+          ],
+          "before": [
+            "DIRECCION",
+            "GENERAL",
+            "C",
+            ".",
+            "P"
+          ],
+          "after": [
+            "ABEL",
+            "OTOMON",
+            "GARCIA",
+            "OLIVARES",
+            "DIRECCION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            969,
+            971,
+            893,
+            893
+          ],
+          "spark": [
+            "ABEL",
+            "OTOMON"
+          ],
+          "alternative": [],
+          "before": [
+            "GENERAL",
+            "C",
+            ".",
+            "P",
+            "."
+          ],
+          "after": [
+            "GARCIA",
+            "OLIVARES",
+            "DIRECCION",
+            "GENERAL",
+            "ADMINISTRATIVA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            974,
+            976,
+            896,
+            898
+          ],
+          "spark": [
+            "GENERAL",
+            "ADMINISTRATIVA"
+          ],
+          "alternative": [
+            "DE",
+            "CONTROL"
+          ],
+          "before": [
+            "ABEL",
+            "OTOMON",
+            "GARCIA",
+            "OLIVARES",
+            "DIRECCION"
+          ],
+          "after": [
+            "C",
+            ".",
+            "P",
+            ".",
+            "MARCO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            979,
+            980,
+            901,
+            901
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "GENERAL",
+            "ADMINISTRATIVA",
+            "C",
+            ".",
+            "P"
+          ],
+          "after": [
+            "MARCO",
+            "A",
+            ".",
+            "DAVIESON",
+            "CERVANTES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            982,
+            983,
+            903,
+            904
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            "DAVIDSON"
+          ],
+          "before": [
+            ".",
+            "P",
+            ".",
+            "MARCO",
+            "A"
+          ],
+          "after": [
+            "DAVIESON",
+            "CERVANTES",
+            "DIRECCION",
+            "GENERAL",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            983,
+            984,
+            904,
+            904
+          ],
+          "spark": [
+            "DAVIESON"
+          ],
+          "alternative": [],
+          "before": [
+            "P",
+            ".",
+            "MARCO",
+            "A",
+            "."
+          ],
+          "after": [
+            "CERVANTES",
+            "DIRECCION",
+            "GENERAL",
+            "DE",
+            "CONTABILIDAD"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            986,
+            987,
+            906,
+            907
+          ],
+          "spark": [
+            "GENERAL"
+          ],
+          "alternative": [
+            "FINANCIERA"
+          ],
+          "before": [
+            "A",
+            ".",
+            "DAVIESON",
+            "CERVANTES",
+            "DIRECCION"
+          ],
+          "after": [
+            "DE",
+            "CONTABILIDAD",
+            "LIC",
+            ".",
+            "SERGIO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            987,
+            989,
+            907,
+            907
+          ],
+          "spark": [
+            "DE",
+            "CONTABILIDAD"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "DAVIESON",
+            "CERVANTES",
+            "DIRECCION",
+            "GENERAL"
+          ],
+          "after": [
+            "LIC",
+            ".",
+            "SERGIO",
+            "DAVID",
+            "ALARCON"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            990,
+            991,
+            908,
+            908
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "DIRECCION",
+            "GENERAL",
+            "DE",
+            "CONTABILIDAD",
+            "LIC"
+          ],
+          "after": [
+            "SERGIO",
+            "DAVID",
+            "ALARCON",
+            "MENDEZ",
+            "DIRECCION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            996,
+            996,
+            913,
+            915
+          ],
+          "spark": [],
+          "alternative": [
+            "DE",
+            "CONTROL"
+          ],
+          "before": [
+            "SERGIO",
+            "DAVID",
+            "ALARCON",
+            "MENDEZ",
+            "DIRECCION"
+          ],
+          "after": [
+            "GENERAL",
+            "DIRECCIONES",
+            "EJECUTIVAS",
+            "REGIONALES",
+            "Y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            996,
+            997,
+            915,
+            916
+          ],
+          "spark": [
+            "GENERAL"
+          ],
+          "alternative": [
+            "FINANCIERO"
+          ],
+          "before": [
+            "SERGIO",
+            "DAVID",
+            "ALARCON",
+            "MENDEZ",
+            "DIRECCION"
+          ],
+          "after": [
+            "DIRECCIONES",
+            "EJECUTIVAS",
+            "REGIONALES",
+            "Y",
+            "OFICINAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1020,
+            1021,
+            939,
+            940
+          ],
+          "spark": [
+            "Esq"
+          ],
+          "alternative": [
+            "esq"
+          ],
+          "before": [
+            "Calle",
+            "Segunda",
+            "No",
+            ".",
+            "129"
+          ],
+          "after": [
+            ".",
+            "Ave",
+            ".",
+            "Revolution",
+            "MEXICALLI"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1024,
+            1026,
+            943,
+            945
+          ],
+          "spark": [
+            "Revolution",
+            "MEXICALLI"
+          ],
+          "alternative": [
+            "Revolución",
+            "MEXICALI"
+          ],
+          "before": [
+            "129",
+            "Esq",
+            ".",
+            "Ave",
+            "."
+          ],
+          "after": [
+            "B",
+            "C",
+            "N",
+            "Vader",
+            "No"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1029,
+            1030,
+            948,
+            949
+          ],
+          "spark": [
+            "Vader"
+          ],
+          "alternative": [
+            "Madero"
+          ],
+          "before": [
+            "Revolution",
+            "MEXICALLI",
+            "B",
+            "C",
+            "N"
+          ],
+          "after": [
+            "No",
+            ".",
+            "642",
+            "CD",
+            "OBBREGON"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1032,
+            1033,
+            951,
+            952
+          ],
+          "spark": [
+            "642"
+          ],
+          "alternative": [
+            "612"
+          ],
+          "before": [
+            "C",
+            "N",
+            "Vader",
+            "No",
+            "."
+          ],
+          "after": [
+            "CD",
+            "OBBREGON",
+            "SON",
+            "Sáonora",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1034,
+            1035,
+            953,
+            954
+          ],
+          "spark": [
+            "OBBREGON"
+          ],
+          "alternative": [
+            "OBRAGON"
+          ],
+          "before": [
+            "Vader",
+            "No",
+            ".",
+            "642",
+            "CD"
+          ],
+          "after": [
+            "SON",
+            "Sáonora",
+            "y",
+            "Queretaro",
+            "MONTERREY"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1036,
+            1037,
+            955,
+            956
+          ],
+          "spark": [
+            "Sáonora"
+          ],
+          "alternative": [
+            "Sonora"
+          ],
+          "before": [
+            ".",
+            "642",
+            "CD",
+            "OBBREGON",
+            "SON"
+          ],
+          "after": [
+            "y",
+            "Queretaro",
+            "MONTERREY",
+            "N",
+            "L"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1038,
+            1039,
+            957,
+            958
+          ],
+          "spark": [
+            "Queretaro"
+          ],
+          "alternative": [
+            "Guerrero"
+          ],
+          "before": [
+            "CD",
+            "OBBREGON",
+            "SON",
+            "Sáonora",
+            "y"
+          ],
+          "after": [
+            "MONTERREY",
+            "N",
+            "L",
+            "Padre",
+            "Mier"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1048,
+            1048,
+            967,
+            968
+          ],
+          "spark": [],
+          "alternative": [
+            "Aterio"
+          ],
+          "before": [
+            "Mier",
+            "Oriente",
+            "450",
+            "SALTILLO",
+            "COAH"
+          ],
+          "after": [
+            "Aurelio",
+            "Nunez",
+            "No",
+            ".",
+            "217"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1048,
+            1050,
+            968,
+            970
+          ],
+          "spark": [
+            "Aurelio",
+            "Nunez"
+          ],
+          "alternative": [
+            "de",
+            "Norte"
+          ],
+          "before": [
+            "Mier",
+            "Oriente",
+            "450",
+            "SALTILLO",
+            "COAH"
+          ],
+          "after": [
+            "No",
+            ".",
+            "217",
+            "TORREON",
+            "CCAH"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1055,
+            1056,
+            975,
+            976
+          ],
+          "spark": [
+            "Hualarez"
+          ],
+          "alternative": [
+            "Suarez"
+          ],
+          "before": [
+            "No",
+            ".",
+            "217",
+            "TORREON",
+            "CCAH"
+          ],
+          "after": [
+            "y",
+            "F",
+            ".",
+            "Rodriguez",
+            "GUADALAJARA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1059,
+            1060,
+            979,
+            980
+          ],
+          "spark": [
+            "Rodriguez"
+          ],
+          "alternative": [
+            "Jiménez"
+          ],
+          "before": [
+            "CCAH",
+            "Hualarez",
+            "y",
+            "F",
+            "."
+          ],
+          "after": [
+            "GUADALAJARA",
+            "JAL",
+            "Av",
+            ".",
+            "16"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1072,
+            1073,
+            992,
+            993
+          ],
+          "spark": [
+            "Bvda"
+          ],
+          "alternative": [
+            "Blvd"
+          ],
+          "before": [
+            "No",
+            ".",
+            "400",
+            "LEON",
+            "GTO"
+          ],
+          "after": [
+            ".",
+            "A",
+            "17",
+            "de",
+            "Mayo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1075,
+            1078,
+            995,
+            998
+          ],
+          "spark": [
+            "17",
+            "de",
+            "Mayo"
+          ],
+          "alternative": [
+            ".",
+            "López",
+            "Mateos"
+          ],
+          "before": [
+            "LEON",
+            "GTO",
+            "Bvda",
+            ".",
+            "A"
+          ],
+          "after": [
+            "1509",
+            "Oriente",
+            "PUEBLA",
+            "PUE",
+            "Reforma"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1083,
+            1084,
+            1003,
+            1004
+          ],
+          "spark": [
+            "126"
+          ],
+          "alternative": [
+            "125"
+          ],
+          "before": [
+            "1509",
+            "Oriente",
+            "PUEBLA",
+            "PUE",
+            "Reforma"
+          ],
+          "after": [
+            "y",
+            "Pje",
+            ".",
+            "No",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1092,
+            1093,
+            1012,
+            1013
+          ],
+          "spark": [
+            "Juarez"
+          ],
+          "alternative": [
+            "Juárez"
+          ],
+          "before": [
+            "No",
+            ".",
+            "107",
+            "VILLAHERMOSA",
+            "TAB"
+          ],
+          "after": [
+            "No",
+            ".",
+            "601",
+            "Us",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1096,
+            1097,
+            1016,
+            1017
+          ],
+          "spark": [
+            "Us"
+          ],
+          "alternative": [
+            "esq"
+          ],
+          "before": [
+            "TAB",
+            "Juarez",
+            "No",
+            ".",
+            "601"
+          ],
+          "after": [
+            ".",
+            "Lerdo",
+            "TUXTLA",
+            "GUTIERREZ",
+            "CHIS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1105,
+            1106,
+            1025,
+            1026
+          ],
+          "spark": [
+            "Nunez"
+          ],
+          "alternative": [
+            "Norte"
+          ],
+          "before": [
+            "GUTIERREZ",
+            "CHIS",
+            "Av",
+            ".",
+            "Central"
+          ],
+          "after": [
+            "No",
+            ".",
+            "137",
+            "MERIDA",
+            "YUC"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1124,
+            1124,
+            1044,
+            1045
+          ],
+          "spark": [],
+          "alternative": [
+            "Calz"
+          ],
+          "before": [
+            "No",
+            ".",
+            "788",
+            "CULIACAN",
+            "SIN"
+          ],
+          "after": [
+            "Palz",
+            "Insurgentes",
+            "136",
+            "Sur",
+            "OFICINA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1124,
+            1125,
+            1045,
+            1046
+          ],
+          "spark": [
+            "Palz"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "No",
+            ".",
+            "788",
+            "CULIACAN",
+            "SIN"
+          ],
+          "after": [
+            "Insurgentes",
+            "136",
+            "Sur",
+            "OFICINA",
+            "N"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1129,
+            1133,
+            1050,
+            1054
+          ],
+          "spark": [
+            "N",
+            "Y",
+            "36",
+            "Wuli"
+          ],
+          "alternative": [
+            "GRAND",
+            "CAYMAN",
+            "George",
+            "Town"
+          ],
+          "before": [
+            "Palz",
+            "Insurgentes",
+            "136",
+            "Sur",
+            "OFICINA"
+          ],
+          "after": [
+            "Street",
+            "80",
+            "Piso",
+            "New",
+            "York"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            1133,
+            1160,
+            1054,
+            1054
+          ],
+          "spark": [
+            "Street",
+            "80",
+            "Piso",
+            "New",
+            "York",
+            "City",
+            "N",
+            "Y",
+            "10005",
+            "Tel",
+            ".",
+            "(",
+            "951",
+            ")",
+            "212",
+            "480",
+            "0110",
+            "Telfax",
+            "(",
+            "951",
+            ")",
+            "212",
+            "480",
+            "0111",
+            "OFICINA",
+            "GRAND",
+            "CAYMAN"
+          ],
+          "alternative": [],
+          "before": [
+            "OFICINA",
+            "N",
+            "Y",
+            "36",
+            "Wuli"
+          ],
+          "after": [
+            "Grand",
+            "Cayman",
+            "Island",
+            "British",
+            "West"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1168,
+            1171,
+            1062,
+            1065
+          ],
+          "spark": [
+            "971",
+            "26",
+            "Telfax"
+          ],
+          "alternative": [
+            "92",
+            "126",
+            "Telex"
+          ],
+          "before": [
+            "British",
+            "West",
+            "Indies",
+            "Tel",
+            "."
+          ],
+          "after": [
+            "CP",
+            "254",
+            "P",
+            ".",
+            "O"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1182,
+            1184,
+            1076,
+            1078
+          ],
+          "spark": [
+            "36",
+            "Wuli"
+          ],
+          "alternative": [
+            "30",
+            "Wall"
+          ],
+          "before": [
+            "Box",
+            "695",
+            "OFICINA",
+            "N",
+            "Y"
+          ],
+          "after": [
+            "Street",
+            "80",
+            "Piso",
+            "New",
+            "York"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1186,
+            1187,
+            1080,
+            1081
+          ],
+          "spark": [
+            "Piso"
+          ],
+          "alternative": [
+            "piso"
+          ],
+          "before": [
+            "Y",
+            "36",
+            "Wuli",
+            "Street",
+            "80"
+          ],
+          "after": [
+            "New",
+            "York",
+            "City",
+            "N",
+            "Y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1201,
+            1202,
+            1095,
+            1096
+          ],
+          "spark": [
+            "Telfax"
+          ],
+          "alternative": [
+            "Telex"
+          ],
+          "before": [
+            "951",
+            ")",
+            "212",
+            "480",
+            "0110"
+          ],
+          "after": [
+            "(",
+            "951",
+            ")",
+            "212",
+            "480"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1208,
+            1208,
+            1102,
+            1105
+          ],
+          "spark": [],
+          "alternative": [
+            "Telex",
+            "BANINT",
+            "427691"
+          ],
+          "before": [
+            "951",
+            ")",
+            "212",
+            "480",
+            "0111"
+          ],
+          "after": [
+            "31",
+            "de",
+            "octubre",
+            ".",
+            "("
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

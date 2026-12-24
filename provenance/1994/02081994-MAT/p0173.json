@@ -1,0 +1,383 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 173,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0173.png",
+    "rendered_sha256": "15d9b8da6c179c11c2e87e893acd1b20e5b1f7df58ef0281c8e8f951af737211",
+    "input_sha256": "15d9b8da6c179c11c2e87e893acd1b20e5b1f7df58ef0281c8e8f951af737211",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7e2132deaa76b6c21d552510a22afd1c5f797ad166ea44abe97a08d4e52927b7",
+    "output_sha256": "7deb7fd0a77b65e8e6ab6c93aabee3f1f70b37ec92e8506d0e9135c9297b1d11",
+    "finish_reason": "stop",
+    "tokens": 1003,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 4,
+      "number": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            115,
+            115,
+            115,
+            118
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            "QUINIENTOS",
+            "NUEVOS"
+          ],
+          "before": [
+            "PARA",
+            "SEÑALAMIENTO",
+            "N",
+            "$",
+            "500.00"
+          ],
+          "after": [
+            "DEL",
+            "2",
+            "AL",
+            "8",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            121,
+            121,
+            124,
+            127
+          ],
+          "spark": [],
+          "alternative": [
+            "DE",
+            "1994",
+            "DE"
+          ],
+          "before": [
+            "2",
+            "AL",
+            "8",
+            "DE",
+            "AGOSTO"
+          ],
+          "after": [
+            "16",
+            "DE",
+            "AGOSTO",
+            "DE",
+            "1994"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            127,
+            127,
+            133,
+            142
+          ],
+          "spark": [],
+          "alternative": [
+            "A",
+            "LAS",
+            "11",
+            ":",
+            "00",
+            "HRS",
+            ".",
+            "EN",
+            "LA"
+          ],
+          "before": [
+            "DE",
+            "AGOSTO",
+            "DE",
+            "1994",
+            ","
+          ],
+          "after": [
+            "-",
+            "MICROESFERA",
+            "NUEVOS",
+            "DE",
+            "1994"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            129,
+            133,
+            144,
+            148
+          ],
+          "spark": [
+            "NUEVOS",
+            "DE",
+            "1994",
+            "DE"
+          ],
+          "alternative": [
+            "10",
+            ":",
+            "00",
+            "A"
+          ],
+          "before": [
+            "DE",
+            "1994",
+            ",",
+            "-",
+            "MICROESFERA"
+          ],
+          "after": [
+            "SALA",
+            "DE",
+            "JUNTAS",
+            "DE",
+            "LA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            138,
+            153,
+            155
+          ],
+          "spark": [],
+          "alternative": [
+            "DELEGACION",
+            "REGIONAL"
+          ],
+          "before": [
+            "SALA",
+            "DE",
+            "JUNTAS",
+            "DE",
+            "LA"
+          ],
+          "after": [
+            "-",
+            "TRAFICONES",
+            "PESOS",
+            "10",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            141,
+            142,
+            158,
+            159
+          ],
+          "spark": [
+            "10"
+          ],
+          "alternative": [
+            "13"
+          ],
+          "before": [
+            "DE",
+            "LA",
+            "-",
+            "TRAFICONES",
+            "PESOS"
+          ],
+          "after": [
+            ":",
+            "00",
+            "A",
+            "DELEGACION",
+            "REGIONAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            146,
+            161,
+            163
+          ],
+          "spark": [
+            "A",
+            "DELEGACION"
+          ],
+          "alternative": [
+            "HRS",
+            "."
+          ],
+          "before": [
+            "TRAFICONES",
+            "PESOS",
+            "10",
+            ":",
+            "00"
+          ],
+          "after": [
+            "REGIONAL",
+            "-",
+            "PAPEL",
+            "REFLEJANTE",
+            "00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            146,
+            147,
+            163,
+            163
+          ],
+          "spark": [
+            "REGIONAL"
+          ],
+          "alternative": [],
+          "before": [
+            "10",
+            ":",
+            "00",
+            "A",
+            "DELEGACION"
+          ],
+          "after": [
+            "-",
+            "PAPEL",
+            "REFLEJANTE",
+            "00",
+            "/"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            158,
+            163,
+            174,
+            174
+          ],
+          "spark": [
+            "13",
+            ":",
+            "00",
+            "HRS",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "M",
+            ".",
+            "N",
+            ".",
+            ")"
+          ],
+          "after": [
+            "PLAZO",
+            "DE",
+            "ENTREGA",
+            ":",
+            "15"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

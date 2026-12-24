@@ -1,0 +1,273 @@
+{
+  "source": {
+    "edition_id": "22121938-MAT",
+    "year": 1938,
+    "page": 4,
+    "path": "1938/12/22121938-MAT.pdf",
+    "pdf_sha256": "0d5bfd249ffd6da03086f1850e8567d4cf51c0b4e40de67c9d33cf11ba82c62a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22121938-MAT.pdf&anio=1938&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/22121938-MAT-p0004.png",
+    "rendered_sha256": "5d4b97be05307ae57273c08a0f9cd655fd90ca2eaf02dc4debec4de8de704ee3",
+    "input_sha256": "5d4b97be05307ae57273c08a0f9cd655fd90ca2eaf02dc4debec4de8de704ee3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4b07033c6d7712fe74abfd0b8dbe0cf5115247c5c89ca64d99dab228b09c667c",
+    "output_sha256": "94dd9d53daa2f3b863fdee934321047d5bd5ca5c38f638e8be3e6bb04da088ef",
+    "finish_reason": "stop",
+    "tokens": 2662,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 1,
+      "text": 4,
+      "number": 2
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "0.1646",
+          [
+            [
+              1,
+              "„",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ],
+          [
+            [
+              1,
+              ",,",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            362,
+            362,
+            362,
+            363
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ")",
+            "1.1099",
+            "Bélgica",
+            "Belga",
+            "0.8230"
+          ],
+          "after": [
+            "„",
+            "Franco",
+            "0.1646",
+            "Bolivia",
+            "Boliviano"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            362,
+            363,
+            363,
+            364
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ")",
+            "1.1099",
+            "Bélgica",
+            "Belga",
+            "0.8230"
+          ],
+          "after": [
+            "Franco",
+            "0.1646",
+            "Bolivia",
+            "Boliviano",
+            "0.1656"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            389,
+            390,
+            390,
+            391
+          ],
+          "spark": [
+            "0.1960"
+          ],
+          "alternative": [
+            "0.1969"
+          ],
+          "before": [
+            "Checoeslovaquia",
+            "Corona",
+            "0.1676",
+            "Chile",
+            "Peso"
+          ],
+          "after": [
+            "China",
+            "(",
+            "Hongkong",
+            ")",
+            "Dólar"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            396,
+            396,
+            397,
+            398
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "(",
+            "Hongkong",
+            ")",
+            "Dólar",
+            "1.4230"
+          ],
+          "after": [
+            "„",
+            "(",
+            "Shanghai",
+            ")",
+            "Dólar"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            396,
+            397,
+            398,
+            399
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "(",
+            "Hongkong",
+            ")",
+            "Dólar",
+            "1.4230"
+          ],
+          "after": [
+            "(",
+            "Shanghai",
+            ")",
+            "Dólar",
+            "0.7702"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            401,
+            402,
+            403,
+            404
+          ],
+          "spark": [
+            "0.7702"
+          ],
+          "alternative": [
+            "0.7703"
+          ],
+          "before": [
+            "„",
+            "(",
+            "Shanghai",
+            ")",
+            "Dólar"
+          ],
+          "after": [
+            "Dantzig",
+            "Gulden",
+            "0.9114",
+            "PAISES",
+            "Monedas"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

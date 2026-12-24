@@ -1,0 +1,533 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 234,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0234.png",
+    "rendered_sha256": "f858bb7fce0ad0da90ea6f9f7c69c40fad13e509ba39bcb5b49102307951be92",
+    "input_sha256": "f858bb7fce0ad0da90ea6f9f7c69c40fad13e509ba39bcb5b49102307951be92",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0352bef2fca814f4fddb6dcf10b08e11d8a32af9ee1f22aa795c029153edac60",
+    "output_sha256": "126afa2db8aa277d9d7484c99b7fd8817989f571949739c28eea46dbe58a97cb",
+    "finish_reason": "stop",
+    "tokens": 1921,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 8,
+      "text": 7
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          61
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              22,
+              11
+            ]
+          ],
+          [
+            [
+              22,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12/AGO/1994",
+          [
+            [
+              1,
+              "LPI/ISEA/01/94",
+              "TECNICA"
+            ],
+            [
+              1,
+              "",
+              "COSTO Y PERIODO DE VENTAS"
+            ],
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/01/94",
+              "TECNICA"
+            ],
+            [
+              1,
+              "LPI/ISEA/04/94",
+              "TECNICA"
+            ],
+            [
+              1,
+              "LPI/ISEA/04/94",
+              "ECONÓMICA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16/AGO/1994",
+          [
+            [
+              1,
+              "LPI/ISEA/02/94",
+              "TECNICA"
+            ],
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/02/94",
+              "TECNICA"
+            ],
+            [
+              1,
+              "LPI/ISEA/03/94",
+              "TECNICA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "19/AGO/1994",
+          [
+            [
+              1,
+              "LPI/ISEA/02/94",
+              "ECONÓMICA"
+            ],
+            [
+              1,
+              "",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/02/94",
+              "ECONÓMICA"
+            ],
+            [
+              1,
+              "LPI/ISEA/03/94",
+              "ECONÓMICA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "318",
+          [
+            [
+              1,
+              "",
+              "ECONÓMICA"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/03/94",
+              "CANTIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "926",
+          [
+            [
+              1,
+              "",
+              "ECONÓMICA"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/04/94",
+              "CANTIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "CAJA/6 ROLLOS",
+          [
+            [
+              1,
+              "",
+              "TECNICA"
+            ],
+            [
+              1,
+              "",
+              "UNIDAD"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/03/94",
+              "UNIDAD"
+            ],
+            [
+              1,
+              "",
+              "UNIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "N$ 300.00 DEL 02/AGO/94 AL 04/AGO/94",
+          [
+            [
+              1,
+              "",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/04/94",
+              "COSTO Y PERIODO DE VENTAS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "N$150.00 DEL 02/AGO/94 AL 09/AGO/94",
+          [
+            [
+              1,
+              "",
+              "column 11"
+            ]
+          ],
+          [
+            [
+              1,
+              "LPI/ISEA/03/94",
+              "COSTO Y PERIODO DE VENTAS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            18,
+            17,
+            18
+          ],
+          "spark": [
+            "I"
+          ],
+          "alternative": [
+            "ISE"
+          ],
+          "before": [
+            "1994",
+            "!",
+            "[",
+            "logo",
+            ":"
+          ],
+          "after": [
+            ".",
+            "S",
+            ".",
+            "E",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            18,
+            23,
+            18,
+            18
+          ],
+          "spark": [
+            ".",
+            "S",
+            ".",
+            "E",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "!",
+            "[",
+            "logo",
+            ":",
+            "I"
+          ],
+          "after": [
+            "]",
+            "INSTITUTO",
+            "DE",
+            "SALUD",
+            "DEL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            221,
+            222,
+            216,
+            217
+          ],
+          "spark": [
+            "TAMAÑO"
+          ],
+          "alternative": [
+            "TAMANO"
+          ],
+          "before": [
+            "DE",
+            "OFICINA",
+            "-",
+            "PAPEL",
+            "BOND"
+          ],
+          "after": [
+            "CARTA",
+            "PAQ",
+            "/",
+            "500",
+            "HOJAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            256,
+            257,
+            251,
+            252
+          ],
+          "spark": [
+            "TAMAÑO"
+          ],
+          "alternative": [
+            "TAMANO"
+          ],
+          "before": [
+            "/",
+            "94",
+            "-",
+            "PAPEL",
+            "BOND"
+          ],
+          "after": [
+            "OFICIO",
+            "PAQ",
+            "/",
+            "500",
+            "HOJAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            265,
+            266,
+            260,
+            261
+          ],
+          "spark": [
+            "TAMAÑO"
+          ],
+          "alternative": [
+            "TAMANO"
+          ],
+          "before": [
+            "500",
+            "HOJAS",
+            "1048",
+            "-",
+            "FOLDER"
+          ],
+          "after": [
+            "CARTA",
+            "CAJA",
+            "/",
+            "100",
+            "518"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            273,
+            274,
+            268,
+            269
+          ],
+          "spark": [
+            "TAMAÑO"
+          ],
+          "alternative": [
+            "TAMANO"
+          ],
+          "before": [
+            "/",
+            "100",
+            "518",
+            "-",
+            "FOLDER"
+          ],
+          "after": [
+            "OFICIO",
+            "CAJA",
+            "/",
+            "100",
+            "550"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            353,
+            354,
+            348,
+            348
+          ],
+          "spark": [
+            "GALON"
+          ],
+          "alternative": [],
+          "before": [
+            "MANOS",
+            "CAJA",
+            "/",
+            "12",
+            "CART"
+          ],
+          "after": [
+            "200",
+            "-",
+            "CLORO",
+            "AL",
+            "6"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

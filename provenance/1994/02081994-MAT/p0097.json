@@ -1,0 +1,411 @@
+{
+  "source": {
+    "edition_id": "02081994-MAT",
+    "year": 1994,
+    "page": 97,
+    "path": "1994/08/02081994-MAT.pdf",
+    "pdf_sha256": "f4a5c735bca0d7983764ffe4ff45d6ff39125b72229f2758b371301abc388ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02081994-MAT.pdf&anio=1994&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1000-v1/images/02081994-MAT-p0097.png",
+    "rendered_sha256": "8d16f023b0297a6e0e2d78949a8ea5531d942db25cefd63b172b1a8a9d3edede",
+    "input_sha256": "8d16f023b0297a6e0e2d78949a8ea5531d942db25cefd63b172b1a8a9d3edede",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "e707464db0c3e5dc3592c46ade815079cf35ecc86d6a60be7718490198d90bb0",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7c33d0e2d35c5858cf8a2c2c93674d23f826e913f7660f9fa1c593aac6c94610",
+    "output_sha256": "5bcc6606add6a0ac9696c3b6800196bf5769a9e7af0721b9e05455518c83b773",
+    "finish_reason": "stop",
+    "tokens": 1051,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 2,
+      "text": 9
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              11,
+              5
+            ]
+          ],
+          [
+            [
+              9,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "320",
+          [
+            [
+              1,
+              "BATAS",
+              "DESCRIPCION DE BIENES"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "CAPACIDAD O CANTIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "500",
+          [
+            [
+              1,
+              "OVEROLES",
+              "DESCRIPCION DE BIENES"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "CAPACIDAD O CANTIDAD"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            77,
+            77,
+            77,
+            78
+          ],
+          "spark": [],
+          "alternative": [
+            "PROTECCION"
+          ],
+          "before": [
+            "XO",
+            "/",
+            "94",
+            "EQUIPO",
+            "DE"
+          ],
+          "after": [
+            "15",
+            "/",
+            "08",
+            "/",
+            "94"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            82,
+            83,
+            83,
+            83
+          ],
+          "spark": [
+            "PROTECCION"
+          ],
+          "alternative": [],
+          "before": [
+            "15",
+            "/",
+            "08",
+            "/",
+            "94"
+          ],
+          "after": [
+            "CASCO",
+            "DE",
+            "1174",
+            "PZAS",
+            "9"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            85,
+            85,
+            86
+          ],
+          "spark": [],
+          "alternative": [
+            "ALUMINIO"
+          ],
+          "before": [
+            "/",
+            "94",
+            "PROTECCION",
+            "CASCO",
+            "DE"
+          ],
+          "after": [
+            "1174",
+            "PZAS",
+            "9",
+            ":",
+            "00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            92,
+            93,
+            93,
+            93
+          ],
+          "spark": [
+            "ALUMINIO"
+          ],
+          "alternative": [],
+          "before": [
+            "9",
+            ":",
+            "00",
+            "HRS",
+            "."
+          ],
+          "after": [
+            "GUANTES",
+            "DE",
+            "2348",
+            "PARES",
+            "OSCARIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            95,
+            95,
+            95,
+            96
+          ],
+          "spark": [],
+          "alternative": [
+            "OSCARIA"
+          ],
+          "before": [
+            "HRS",
+            ".",
+            "ALUMINIO",
+            "GUANTES",
+            "DE"
+          ],
+          "after": [
+            "2348",
+            "PARES",
+            "OSCARIA",
+            "FAJILLA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            97,
+            98,
+            98,
+            98
+          ],
+          "spark": [
+            "OSCARIA"
+          ],
+          "alternative": [],
+          "before": [
+            "ALUMINIO",
+            "GUANTES",
+            "DE",
+            "2348",
+            "PARES"
+          ],
+          "after": [
+            "FAJILLA",
+            "DE",
+            "1257",
+            "PZAS",
+            "CUERO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            100,
+            100,
+            100,
+            101
+          ],
+          "spark": [],
+          "alternative": [
+            "CUERO"
+          ],
+          "before": [
+            "2348",
+            "PARES",
+            "OSCARIA",
+            "FAJILLA",
+            "DE"
+          ],
+          "after": [
+            "1257",
+            "PZAS",
+            "CUERO",
+            "OVEROLES",
+            "500"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            103,
+            103,
+            103
+          ],
+          "spark": [
+            "CUERO"
+          ],
+          "alternative": [],
+          "before": [
+            "OSCARIA",
+            "FAJILLA",
+            "DE",
+            "1257",
+            "PZAS"
+          ],
+          "after": [
+            "OVEROLES",
+            "500",
+            "PZAS",
+            "BATAS",
+            "320"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            432,
+            433,
+            432,
+            433
+          ],
+          "spark": [
+            "signature"
+          ],
+          "alternative": [
+            "handwritten"
+          ],
+          "before": [
+            ")",
+            "!",
+            "[",
+            "icon",
+            ":"
+          ],
+          "after": [
+            "mark",
+            "]"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "/home/jackbravo/Documents/dof/dof-rag/var/ocr100-v1/pipeline-1000-v1",
+  "plan_sha256": "14034127296966b0ddd650f49955004fe4debf4975743959ba60264a418def03",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
