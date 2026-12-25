@@ -1,0 +1,245 @@
+{
+  "source": {
+    "edition_id": "18011983-MAT",
+    "year": 1983,
+    "page": 46,
+    "path": "1983/01/18011983-MAT.pdf",
+    "pdf_sha256": "c1bfe98f012bce5e613f8b5061214117b3f78fb1e1cf9eb2d14eff80be264afd",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=18011983-MAT.pdf&anio=1983&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/18011983-MAT-p0046.png",
+    "rendered_sha256": "c98fe5a3ec9ed74f3908aad1279ff4131b200ccc0e6ebca308704fef6bf30958",
+    "input_sha256": "c98fe5a3ec9ed74f3908aad1279ff4131b200ccc0e6ebca308704fef6bf30958",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "25d1eea9c3a9e5bc6047e6f28344d1bef80599c2640eeb524018de52d87062e0",
+    "output_sha256": "b0fda9e07b9d0c201a396cec1e2d46c6ea63635ab02eafb1afbdb53bb84dbf18",
+    "finish_reason": "stop",
+    "tokens": 2645,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "text": 4,
+      "number": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.000,000.00",
+          "1.500,000.00",
+          "2.555,621.11",
+          "4.020,319.98",
+          "7.094,100.00"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.000,000.00",
+          "1.500,000.00",
+          "2.555,621.11",
+          "4.020,319.98",
+          "7.094,100.00"
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            35,
+            36,
+            35,
+            36
+          ],
+          "spark": [
+            "FEDALCN"
+          ],
+          "alternative": [
+            "FEDALON"
+          ],
+          "before": [
+            "82",
+            "821049904",
+            "$",
+            "156,434.33",
+            "LABORATORIOS"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            134,
+            135,
+            134,
+            135
+          ],
+          "spark": [
+            "005065"
+          ],
+          "alternative": [
+            "00565"
+          ],
+          "before": [
+            "1",
+            "/",
+            "2",
+            "HN",
+            "("
+          ],
+          "after": [
+            ")",
+            "90,000.00",
+            "48,000.00",
+            "256",
+            "Pzas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            174,
+            175,
+            174,
+            174
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "camisas",
+            "Dist",
+            ".",
+            "Tam"
+          ],
+          "after": [
+            "960,000.00",
+            "512,000.00",
+            "56",
+            "Pzas",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            287,
+            288,
+            286,
+            287
+          ],
+          "spark": [
+            "L"
+          ],
+          "alternative": [
+            "LW"
+          ],
+          "before": [
+            "1,600.00",
+            "40",
+            "Pzas",
+            ".",
+            "partes"
+          ],
+          "after": [
+            ".",
+            "W",
+            ".",
+            "AC",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            288,
+            290,
+            287,
+            287
+          ],
+          "spark": [
+            ".",
+            "W"
+          ],
+          "alternative": [],
+          "before": [
+            "40",
+            "Pzas",
+            ".",
+            "partes",
+            "L"
+          ],
+          "after": [
+            ".",
+            "AC",
+            ".",
+            "180,000.00",
+            "96,000.00"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

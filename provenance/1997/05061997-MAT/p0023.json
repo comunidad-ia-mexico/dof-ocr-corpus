@@ -1,0 +1,126 @@
+{
+  "source": {
+    "edition_id": "05061997-MAT",
+    "year": 1997,
+    "page": 23,
+    "path": "1997/06/05061997-MAT.pdf",
+    "pdf_sha256": "b9a9dbc8a87e142095f0651d8afebfbfddd87f0c8b54ad39bb03eb1cfd86fbbc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05061997-MAT.pdf&anio=1997&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/05061997-MAT-p0023.png",
+    "rendered_sha256": "e65b9495ecb844f0ee041c27d07993be003a633f381ef5eea32bc3b790a0690a",
+    "input_sha256": "e65b9495ecb844f0ee041c27d07993be003a633f381ef5eea32bc3b790a0690a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "133552942f2662e7743f70fa51709cfb08b3dab2636f74822ab5a6ee25e54932",
+    "output_sha256": "873b0866c07a253aa7dd52d9c2862300f4ebd9782e92a9c41dd809d3da480ce1",
+    "finish_reason": "stop",
+    "tokens": 2489,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 2
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            336,
+            337,
+            336,
+            337
+          ],
+          "spark": [
+            "9.60"
+          ],
+          "alternative": [
+            "9.80"
+          ],
+          "before": [
+            "NE",
+            "CON",
+            "UNA",
+            "DISTANCIA",
+            "DE"
+          ],
+          "after": [
+            "Mts",
+            ".",
+            "CON",
+            "LOTE",
+            "8"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1190,
+            1191,
+            1190,
+            1191
+          ],
+          "spark": [
+            "205.99"
+          ],
+          "alternative": [
+            "205.89"
+          ],
+          "before": [
+            "01",
+            "LOTE",
+            "51",
+            ",",
+            "SUPERFICIE"
+          ],
+          "after": [
+            "Mts",
+            ".",
+            "2",
+            ",",
+            "AL"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

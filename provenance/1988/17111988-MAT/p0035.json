@@ -1,0 +1,1039 @@
+{
+  "source": {
+    "edition_id": "17111988-MAT",
+    "year": 1988,
+    "page": 35,
+    "path": "1988/11/17111988-MAT.pdf",
+    "pdf_sha256": "28344fa04c17fd4ade9c9ae3ca38f29031afde084fefd650d6c7012ec38285f7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17111988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/17111988-MAT-p0035.png",
+    "rendered_sha256": "76d69e096ab35c91ad19a381e3b7d3b2a3673f7cdf312f10dcae45fc057ca94c",
+    "input_sha256": "76d69e096ab35c91ad19a381e3b7d3b2a3673f7cdf312f10dcae45fc057ca94c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c4696794123d8558739305ae52ac592aa7ac5045618ae039445b1625fb76e8bf",
+    "output_sha256": "aeeb3b02de6c2ff2e617c497e875392a619f55a81d8cad044eab271074b561d5",
+    "finish_reason": "stop",
+    "tokens": 729,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 4,
+      "number": 4,
+      "text": 22,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          10
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              12,
+              8
+            ]
+          ],
+          [
+            [
+              9,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "072",
+          [
+            [
+              1,
+              "P R O D U C T O S",
+              "CONCEPTO DE PAGO"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "090",
+          [
+            [
+              1,
+              "P A G O S",
+              "CONCEPTO DE PAGO"
+            ]
+          ],
+          [
+            [
+              1,
+              "PRODUCTOS",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "382",
+          [
+            [
+              1,
+              "",
+              "CANTIDAD TOTAL A PAGAR"
+            ]
+          ],
+          [
+            [
+              1,
+              "RECARGOS",
+              "PERIODO QUE SE PAGA MES [___] AÑO [___]"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "700",
+          [
+            [
+              1,
+              "",
+              "DESCRIPCION DE OPERACIONES"
+            ]
+          ],
+          [
+            [
+              1,
+              "RECARGOS",
+              "CANTIDAD TOTAL A PAGAR"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            8,
+            0,
+            0
+          ],
+          "spark": [
+            "Jueves",
+            "17",
+            "de",
+            "noviembre",
+            "de",
+            "1988",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "HACIENDA",
+            "S",
+            ".",
+            "H",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            66,
+            68,
+            58,
+            58
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "SE",
+            "PAGA",
+            "MES",
+            "[",
+            "]"
+          ],
+          "after": [
+            "AÑO",
+            "[",
+            "]",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            71,
+            73,
+            61,
+            61
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "[",
+            "]",
+            "AÑO",
+            "[",
+            "]"
+          ],
+          "after": [
+            "CONCEPTO",
+            "DE",
+            "PAGO",
+            "CANTIDAD",
+            "TOTAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            84,
+            85,
+            72,
+            73
+          ],
+          "spark": [
+            "P"
+          ],
+          "alternative": [
+            "PRODUCTOS"
+          ],
+          "before": [
+            "PAGAR",
+            "DESCRIPCION",
+            "DE",
+            "OPERACIONES",
+            "IMPORTE"
+          ],
+          "after": [
+            "A",
+            "G",
+            "O",
+            "S",
+            "AGUAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            89,
+            73,
+            73
+          ],
+          "spark": [
+            "A",
+            "G",
+            "O",
+            "S"
+          ],
+          "alternative": [],
+          "before": [
+            "DESCRIPCION",
+            "DE",
+            "OPERACIONES",
+            "IMPORTE",
+            "P"
+          ],
+          "after": [
+            "AGUAS",
+            "ENVASADAS",
+            "Y",
+            "REFRESCOS",
+            "090"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            95,
+            95,
+            79,
+            81
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "ENVASADAS",
+            "Y",
+            "REFRESCOS",
+            "090",
+            "$"
+          ],
+          "after": [
+            "CONTRIBUCIONES",
+            "A",
+            "PAGAR",
+            "$",
+            "CERVEZA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            99,
+            99,
+            85,
+            87
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "$",
+            "CONTRIBUCIONES",
+            "A",
+            "PAGAR",
+            "$"
+          ],
+          "after": [
+            "CERVEZA",
+            "060",
+            "$",
+            "BEBIDAS",
+            "ALCOHOLICAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            102,
+            90,
+            92
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "PAGAR",
+            "$",
+            "CERVEZA",
+            "060",
+            "$"
+          ],
+          "after": [
+            "BEBIDAS",
+            "ALCOHOLICAS",
+            "062",
+            "$",
+            "TABACOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            106,
+            106,
+            96,
+            98
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "$",
+            "BEBIDAS",
+            "ALCOHOLICAS",
+            "062",
+            "$"
+          ],
+          "after": [
+            "TABACOS",
+            "LARRADOS",
+            "066",
+            "$",
+            "P"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            112,
+            102,
+            104
+          ],
+          "spark": [
+            "P",
+            "R"
+          ],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "$",
+            "TABACOS",
+            "LARRADOS",
+            "066",
+            "$"
+          ],
+          "after": [
+            "O",
+            "D",
+            "U",
+            "C",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            112,
+            119,
+            104,
+            104
+          ],
+          "spark": [
+            "O",
+            "D",
+            "U",
+            "C",
+            "T",
+            "O",
+            "S"
+          ],
+          "alternative": [],
+          "before": [
+            "LARRADOS",
+            "066",
+            "$",
+            "P",
+            "R"
+          ],
+          "after": [
+            "GASOLINA",
+            "Y",
+            "DIESEL",
+            "072",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            124,
+            124,
+            109,
+            111
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "GASOLINA",
+            "Y",
+            "DIESEL",
+            "072",
+            "$"
+          ],
+          "after": [
+            "788",
+            "CANTIDAD",
+            "A",
+            "COMPENSAR",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            124,
+            125,
+            111,
+            112
+          ],
+          "spark": [
+            "788"
+          ],
+          "alternative": [
+            "782"
+          ],
+          "before": [
+            "GASOLINA",
+            "Y",
+            "DIESEL",
+            "072",
+            "$"
+          ],
+          "after": [
+            "CANTIDAD",
+            "A",
+            "COMPENSAR",
+            "$",
+            "SEGUROS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            129,
+            129,
+            116,
+            118
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "788",
+            "CANTIDAD",
+            "A",
+            "COMPENSAR",
+            "$"
+          ],
+          "after": [
+            "SEGUROS",
+            "074",
+            "$",
+            "PAGOS",
+            "VIRTUALES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            132,
+            132,
+            121,
+            123
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "COMPENSAR",
+            "$",
+            "SEGUROS",
+            "074",
+            "$"
+          ],
+          "after": [
+            "PAGOS",
+            "VIRTUALES",
+            "$",
+            "TELEFONOS",
+            "073"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            135,
+            135,
+            126,
+            128
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "074",
+            "$",
+            "PAGOS",
+            "VIRTUALES",
+            "$"
+          ],
+          "after": [
+            "TELEFONOS",
+            "073",
+            "$",
+            "RECARGOS",
+            "382"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            136,
+            137,
+            129,
+            130
+          ],
+          "spark": [
+            "073"
+          ],
+          "alternative": [
+            "079"
+          ],
+          "before": [
+            "$",
+            "PAGOS",
+            "VIRTUALES",
+            "$",
+            "TELEFONOS"
+          ],
+          "after": [
+            "$",
+            "RECARGOS",
+            "382",
+            "$",
+            "700"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            138,
+            131,
+            133
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "VIRTUALES",
+            "$",
+            "TELEFONOS",
+            "073",
+            "$"
+          ],
+          "after": [
+            "RECARGOS",
+            "382",
+            "$",
+            "700",
+            "SALDO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            141,
+            141,
+            136,
+            138
+          ],
+          "spark": [],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "073",
+            "$",
+            "RECARGOS",
+            "382",
+            "$"
+          ],
+          "after": [
+            "700",
+            "SALDO",
+            "A",
+            "PAGAR",
+            "EFFECTIVO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            152,
+            154,
+            149,
+            151
+          ],
+          "spark": [
+            "ESTOS",
+            "DATOS"
+          ],
+          "alternative": [
+            "[",
+            "]"
+          ],
+          "before": [
+            "]",
+            "CHEQUE",
+            "[",
+            "]",
+            "$"
+          ],
+          "after": [
+            "SE",
+            "DECLARAN",
+            "BAJO",
+            "PROTESTA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            154,
+            161,
+            151,
+            151
+          ],
+          "spark": [
+            "SE",
+            "DECLARAN",
+            "BAJO",
+            "PROTESTA",
+            "DE",
+            "DECIR",
+            "VERDAD"
+          ],
+          "alternative": [],
+          "before": [
+            "[",
+            "]",
+            "$",
+            "ESTOS",
+            "DATOS"
+          ],
+          "after": [
+            "FIRMA",
+            "DEL",
+            "CONTRIBUYENTE",
+            "O",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            165,
+            166,
+            155,
+            156
+          ],
+          "spark": [
+            "NOMBRE"
+          ],
+          "alternative": [
+            "HOMBRE"
+          ],
+          "before": [
+            "VERDAD",
+            "FIRMA",
+            "DEL",
+            "CONTRIBUYENTE",
+            "O"
+          ],
+          "after": [
+            "COMPLETO",
+            "Y",
+            "FIRMA",
+            "DE",
+            "SU"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            173,
+            173,
+            163,
+            172
+          ],
+          "spark": [],
+          "alternative": [
+            "ESTOS",
+            "DATOS",
+            "SE",
+            "DECLARAN",
+            "BAJO",
+            "PROTESTA",
+            "DE",
+            "DECIR",
+            "VERDAD"
+          ],
+          "before": [
+            "FIRMA",
+            "DE",
+            "SU",
+            "REPRESENTANTE",
+            "LEGAL"
+          ],
+          "after": [
+            "ESTE",
+            "FORMULARIO",
+            "DEBE",
+            "SER",
+            "PRESENTADO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            177,
+            178,
+            176,
+            177
+          ],
+          "spark": [
+            "PRESENTADO"
+          ],
+          "alternative": [
+            "PRESENTARSE"
+          ],
+          "before": [
+            "LEGAL",
+            "ESTE",
+            "FORMULARIO",
+            "DEBE",
+            "SER"
+          ],
+          "after": [
+            "POR",
+            "CUALQUIER",
+            "35"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            179,
+            179,
+            178,
+            187
+          ],
+          "spark": [],
+          "alternative": [
+            "CUPLADO",
+            "Jueves",
+            "17",
+            "de",
+            "noviembre",
+            "de",
+            "1988",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [
+            "FORMULARIO",
+            "DEBE",
+            "SER",
+            "PRESENTADO",
+            "POR"
+          ],
+          "after": [
+            "CUALQUIER",
+            "35"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            179,
+            180,
+            187,
+            188
+          ],
+          "spark": [
+            "CUALQUIER"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "FORMULARIO",
+            "DEBE",
+            "SER",
+            "PRESENTADO",
+            "POR"
+          ],
+          "after": [
+            "35"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "HACIENDA",
+            "S",
+            ".",
+            "H",
+            ".",
+            "C",
+            ".",
+            "P"
+          ],
+          8,
+          0
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

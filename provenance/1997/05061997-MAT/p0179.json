@@ -1,0 +1,55 @@
+{
+  "source": {
+    "edition_id": "05061997-MAT",
+    "year": 1997,
+    "page": 179,
+    "path": "1997/06/05061997-MAT.pdf",
+    "pdf_sha256": "b9a9dbc8a87e142095f0651d8afebfbfddd87f0c8b54ad39bb03eb1cfd86fbbc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05061997-MAT.pdf&anio=1997&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/05061997-MAT-p0179-cw90.png",
+    "rendered_sha256": "e376b1dde195a9fa78883008d56b91f7744f4f1c6e7c6f1659841e6ea56dcda3",
+    "input_sha256": "6cd631c01509a98506b492c5a3a30cc76e69fe51128ec4d2de71643e46ab30e2",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d0f7ccc816ef0e4af96abb03834745a71a2275b7f760164c0ef8aec5d8f9dc4a",
+    "output_sha256": "dc0b5264760cc0bfb781db729ff378529ca53e8e1acb1fb35ca6de9e6f8fe3a8",
+    "finish_reason": "stop",
+    "tokens": 636,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "unverified",
+    "level": "unchecked",
+    "priority": 0,
+    "flags": [],
+    "reasons": [],
+    "counts": {},
+    "findings": [],
+    "retry": false
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

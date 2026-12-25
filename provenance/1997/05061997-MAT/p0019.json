@@ -1,0 +1,255 @@
+{
+  "source": {
+    "edition_id": "05061997-MAT",
+    "year": 1997,
+    "page": 19,
+    "path": "1997/06/05061997-MAT.pdf",
+    "pdf_sha256": "b9a9dbc8a87e142095f0651d8afebfbfddd87f0c8b54ad39bb03eb1cfd86fbbc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05061997-MAT.pdf&anio=1997&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/05061997-MAT-p0019.png",
+    "rendered_sha256": "077a3f24948ec1ae60fdb800b5a15da34caab9936d37a3460f1653fedc79a947",
+    "input_sha256": "077a3f24948ec1ae60fdb800b5a15da34caab9936d37a3460f1653fedc79a947",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "293df980e011346d29cb49967944781712801ad3b3b92d6bf6db3dfa7855c57e",
+    "output_sha256": "0a6f32bd68f0bd4818ca647add254aac605cfc6b1aa60958feb057634a316338",
+    "finish_reason": "stop",
+    "tokens": 2544,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 5,
+      "text": 1
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            160,
+            161,
+            160,
+            161
+          ],
+          "spark": [
+            "15.46"
+          ],
+          "alternative": [
+            "15.48"
+          ],
+          "before": [
+            "SW",
+            "CON",
+            "UNA",
+            "DISTANCIA",
+            "DE"
+          ],
+          "after": [
+            "Mts",
+            ".",
+            "CON",
+            "LOTE",
+            "4"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            399,
+            400,
+            399,
+            400
+          ],
+          "spark": [
+            "18.06"
+          ],
+          "alternative": [
+            "18.08"
+          ],
+          "before": [
+            "SE",
+            "CON",
+            "UNA",
+            "DISTANCIA",
+            "DE"
+          ],
+          "after": [
+            "Mts",
+            ".",
+            "CON",
+            "POLIGONAL",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            710,
+            711,
+            710,
+            711
+          ],
+          "spark": [
+            "09"
+          ],
+          "alternative": [
+            "08"
+          ],
+          "before": [
+            "LOTE",
+            "8",
+            "MANZANA",
+            "04",
+            "LOTE"
+          ],
+          "after": [
+            ",",
+            "SUPERFICIE",
+            "52.20",
+            "Mts",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            803,
+            804,
+            803,
+            804
+          ],
+          "spark": [
+            "46.29"
+          ],
+          "alternative": [
+            "48.29"
+          ],
+          "before": [
+            "04",
+            "LOTE",
+            "10",
+            ",",
+            "SUPERFICIE"
+          ],
+          "after": [
+            "Mts",
+            ".",
+            "2",
+            ",",
+            "AL"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1013,
+            1014,
+            1013,
+            1014
+          ],
+          "spark": [
+            "26"
+          ],
+          "alternative": [
+            "28"
+          ],
+          "before": [
+            "8.02",
+            "Mts",
+            ".",
+            "CON",
+            "LOTE"
+          ],
+          "after": [
+            ",",
+            "AL",
+            "NW",
+            "CON",
+            "UNA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1142,
+            1143,
+            1142,
+            1143
+          ],
+          "spark": [
+            "XOCOCILI"
+          ],
+          "alternative": [
+            "XOCOCLI"
+          ],
+          "before": [
+            "15.72",
+            "Mts",
+            ".",
+            "CON",
+            "CALLE"
+          ],
+          "after": [
+            "MANZANA",
+            "04",
+            "LOTE",
+            "13",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

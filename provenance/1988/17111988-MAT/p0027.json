@@ -1,0 +1,3519 @@
+{
+  "source": {
+    "edition_id": "17111988-MAT",
+    "year": 1988,
+    "page": 27,
+    "path": "1988/11/17111988-MAT.pdf",
+    "pdf_sha256": "28344fa04c17fd4ade9c9ae3ca38f29031afde084fefd650d6c7012ec38285f7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17111988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/17111988-MAT-p0027.png",
+    "rendered_sha256": "e06effbc6998bd4f1511a5c354bfedaa7a29ff95f3ae8778948483584c5a47c2",
+    "input_sha256": "e06effbc6998bd4f1511a5c354bfedaa7a29ff95f3ae8778948483584c5a47c2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "424cfd013684a8516057a8fdabba1ada1042736820e1e851b3e3f642f36d6945",
+    "output_sha256": "9567bd1274f3c7c44f29dcd0329b513f19b40aa7deb7dcb3a19d1b43e78c1b71",
+    "finish_reason": "stop",
+    "tokens": 2900,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 84,
+      "text": 47,
+      "number": 4
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              13,
+              5
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              21,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              17,
+              5
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              12,
+              6
+            ],
+            [
+              26,
+              4
+            ],
+            [
+              16,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "001",
+          [
+            [
+              1,
+              "PAGO PROVISIONAL TITULO II",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "PAGO PROVISIONAL TITULO II",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "003",
+          [
+            [
+              1,
+              "PAGO PROVISIONAL TITULO VII",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "PAGO PROVISIONAL TITULO VII",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "026",
+          [
+            [
+              1,
+              "RETENCIONES SALARIOS",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "RETENCIONES SALARIOS",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "031",
+          [
+            [
+              1,
+              "RETENCIONES PAGOS AL EXTRANJERO",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "RETENCIONES PAGOS AL EXTRANJERO",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "061",
+          [
+            [
+              1,
+              "OTRAS RETENCIONES ISR",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "OTRAS RETENCIONES ISR",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              3,
+              "INGRESOS PROPIOS DE LA ACTIVIDAD",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "INGRESOS PROPIOS DE LA ACTIVIDAD",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10",
+          [
+            [
+              3,
+              "OTROS INGRESOS",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "OTROS INGRESOS",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11",
+          [
+            [
+              3,
+              "INGRESOS ACUMULABLES SUMA",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "INGRESOS ACUMULABLES SUMA",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12",
+          [
+            [
+              3,
+              "INGRESOS ACUMULABLES SUMA",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "INGRESOS ACUMULABLES SUMA",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "13",
+          [
+            [
+              3,
+              "DIVIDENDOS O UTILIDADES PAGADOS",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "DIVIDENDOS O UTILIDADES PAGADOS",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "130",
+          [
+            [
+              1,
+              "AJUSTE TITULO II",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "AJUSTE TITULO II",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "134",
+          [
+            [
+              1,
+              "AJUSTE TITULO VII",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "AJUSTE TITULO VII",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "14",
+          [
+            [
+              3,
+              "DIVIDENDOS O UTILIDADES PAGADOS",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "DIVIDENDOS O UTILIDADES PAGADOS",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "142",
+          [
+            [
+              1,
+              "1% SOBRE EROGACIONES",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "1% SOBRE EROGACIONES",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "144",
+          [
+            [
+              1,
+              "INFONAVIT",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "INFONAVIT",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "146",
+          [
+            [
+              1,
+              "RECARGOS INFONAVIT",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "RECARGOS INFONAVIT",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "15",
+          [
+            [
+              3,
+              "INGRESOS PARA LA DETERMINACION DE LA UTILIDAD FISCAL PARA EL PAGO PROVISIONAL",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "INGRESOS PARA LA DETERMINACION DE LA UTILIDAD FISCAL PARA EL PAGO PROVISIONAL",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16",
+          [
+            [
+              3,
+              "INGRESOS PARA LA DETERMINACION DE LA UTILIDAD FISCAL PARA EL PAGO PROVISIONAL",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "INGRESOS PARA LA DETERMINACION DE LA UTILIDAD FISCAL PARA EL PAGO PROVISIONAL",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "17",
+          [
+            [
+              3,
+              "COEFICIENTE DE UTILIDAD",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "COEFICIENTE DE UTILIDAD",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "18",
+          [
+            [
+              3,
+              "COEFICIENTE DE UTILIDAD",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "COEFICIENTE DE UTILIDAD",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "19",
+          [
+            [
+              3,
+              "RESULTADO (15 + 17 - 16 x 18)",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "RESULTADO 15 x 17 16 x 18",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              3,
+              "INGRESOS PROPIOS DE LA ACTIVIDAD",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "INGRESOS PROPIOS DE LA ACTIVIDAD",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "20",
+          [
+            [
+              3,
+              "RESULTADO (15 + 17 - 16 x 18)",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "RESULTADO 15 x 17 16 x 18",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "21",
+          [
+            [
+              3,
+              "DIFERENCIA ENTRE LOS DIVIDENDOS PERC. Y PAG",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "DIFERENCIA ENTRE LOS DIVIDENDOS PERC. Y PAG",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "22",
+          [
+            [
+              3,
+              "DIFERENCIA ENTRE LOS DIVIDENDOS PERC. Y PAG",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "DIFERENCIA ENTRE LOS DIVIDENDOS PERC. Y PAG",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "23",
+          [
+            [
+              3,
+              "DEDUCCION INMEDIATA",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "DEDUCCION INMEDIATA",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "24",
+          [
+            [
+              3,
+              "DEDUCCION INMEDIATA",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "DEDUCCION INMEDIATA",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "25",
+          [
+            [
+              3,
+              "PERDIDA FISCAL DE EJER. ANTERIORES",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "PERDIDA FISCAL DE EJER ANTERIORES",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "26",
+          [
+            [
+              3,
+              "PERDIDA FISCAL DE EJER. ANTERIORES",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "PERDIDA FISCAL DE EJER ANTERIORES",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "27",
+          [
+            [
+              3,
+              "UTIL FISCAL PARA EL PAG. PROV",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "UTIL FISCAL PARA EL PAG PROV",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "28",
+          [
+            [
+              3,
+              "UTIL FISCAL PARA EL PAG. PROV",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "UTIL FISCAL PARA EL PAG PROV",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "29",
+          [
+            [
+              3,
+              "TASA ISR TITULO II 35%",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "TASA ISR TITULO II 35%",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              3,
+              "DIVIDENDOS PERCIBIDOS",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "DIVIDENDOS PERCIBIDOS",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "30",
+          [
+            [
+              3,
+              "TASA ISR TITULO II 35%",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "TASA ISR TITULO II 35%",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "31",
+          [
+            [
+              3,
+              "TASA ISR TITULO VII 42%",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "TASA ISR TITULO VII 42%",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "32",
+          [
+            [
+              3,
+              "TASA ISR TITULO VII 42%",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "TASA ISR TITULO VII 42%",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "33",
+          [
+            [
+              3,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "34",
+          [
+            [
+              3,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "35",
+          [
+            [
+              3,
+              "PAGOS PROVISIONALES A CREDITO DEL EJER",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "PAGOS PROVISIONALES ACRED DEL EJER",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "36",
+          [
+            [
+              3,
+              "PAGOS PROVISIONALES A CREDITO DEL EJER",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "PAGOS PROVISIONALES ACRED DEL EJER",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "362",
+          [
+            [
+              1,
+              "RECARGOS ISR Y 1%",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "RECARGOS ISR y 1%",
+              "CONCEPTO DE PAGO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "37",
+          [
+            [
+              3,
+              "MONTO DEL PAG. PROV DEL MES 33, 35 Y 36, 38",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "MONTO DEL PAG PROV DEL MES 33 35 Y 36 38",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "38",
+          [
+            [
+              3,
+              "MONTO DEL PAG. PROV DEL MES 33, 35 Y 36, 38",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "MONTO DEL PAG PROV DEL MES 33 35 Y 36 38",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4",
+          [
+            [
+              3,
+              "DIVIDENDOS PERCIBIDOS",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "DIVIDENDOS PERCIBIDOS",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "41",
+          [
+            [
+              5,
+              "TOTAL DE INGRESO DEL PERIODO",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "TOTAL DE INGRESO DEL PERIODO",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "42",
+          [
+            [
+              5,
+              "TOTAL DE INGRESO DEL PERIODO",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "TOTAL DE INGRESO DEL PERIODO",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "43",
+          [
+            [
+              5,
+              "DIVIDENDOS EN ACCIONES O REINVERTIDOS",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "DIVIDENDOS EN ACCIONES O REINVERTIDOS",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "44",
+          [
+            [
+              5,
+              "DIVIDENDOS EN ACCIONES O REINVERTIDOS",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "DIVIDENDOS EN ACCIONES O REINVERTIDOS",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "45",
+          [
+            [
+              5,
+              "OTROS INGRESOS NO ACUMULABLES (ESPECIFIQUE)",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "OTROS INGRESOS NO ACUMULABLES (ESPECIFIQUE)",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "46",
+          [
+            [
+              5,
+              "OTROS INGRESOS NO ACUMULABLES (ESPECIFIQUE)",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "OTROS INGRESOS NO ACUMULABLES (ESPECIFIQUE)",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "47",
+          [
+            [
+              5,
+              "",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "48",
+          [
+            [
+              5,
+              "",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "49",
+          [
+            [
+              5,
+              "",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5",
+          [
+            [
+              3,
+              "INTERESES (INCLUYE LA UTILIDAD CAMB)",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "INTERESES (INCLUYE LA UTILIDAD CAMB)",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "50",
+          [
+            [
+              5,
+              "",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "51",
+          [
+            [
+              5,
+              "TOTAL INGRESOS NETOS ACUMULABLES",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "TOTAL INGRESOS NETOS ACUMULABLES",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "52",
+          [
+            [
+              5,
+              "TOTAL INGRESOS NETOS ACUMULABLES",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "TOTAL INGRESOS NETOS ACUMULABLES",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "53",
+          [
+            [
+              5,
+              "DEDUCCION AUTORIZADA DEL PERIODO",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "DEDUCCION AUTORIZADA DEL PERIODO",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "54",
+          [
+            [
+              5,
+              "DEDUCCION AUTORIZADA DEL PERIODO",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "DEDUCCION AUTORIZADA DEL PERIODO",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "55",
+          [
+            [
+              5,
+              "PERDIDA FISCAL (AJUSTADA) DE EJERCICIOS ANTERIORES PENDIENTES DE APLICAR",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "PERDIDA FISCAL (AJUSTADA) DE EJERCICIOS ANTERIORES PENDIENTES DE APLICAR",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "56",
+          [
+            [
+              5,
+              "PERDIDA FISCAL (AJUSTADA) DE EJERCICIOS ANTERIORES PENDIENTES DE APLICAR",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "PERDIDA FISCAL (AJUSTADA) DE EJERCICIOS ANTERIORES PENDIENTES DE APLICAR",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "57",
+          [
+            [
+              5,
+              "UTILIDAD DEL PERIODO",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "UTILIDAD DEL PERIODO",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "58",
+          [
+            [
+              5,
+              "UTILIDAD DEL PERIODO",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "UTILIDAD DEL PERIODO",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "59",
+          [
+            [
+              5,
+              "TASA ISR TITULO II 35%",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "TASA ISR TITULO II 35%",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6",
+          [
+            [
+              3,
+              "INTERESES (INCLUYE LA UTILIDAD CAMB)",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "INTERESES (INCLUYE LA UTILIDAD CAMB)",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "60",
+          [
+            [
+              5,
+              "TASA ISR TITULO II 35%",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "TASA ISR TITULO II 35%",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "61",
+          [
+            [
+              5,
+              "TASA ISR TITULO VII 42%",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "TASA ISR TITULO VII 42%",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "62",
+          [
+            [
+              5,
+              "TASA ISR TITULO VII 42%",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "TASA ISR TITULO VII 42%",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "63",
+          [
+            [
+              5,
+              "PAGOS PROVISIONALES EFECTUADOS",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "PAGOS PROVISIONALES EFECTUADOS",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "64",
+          [
+            [
+              5,
+              "PAGOS PROVISIONALES EFECTUADOS",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "PAGOS PROVISIONALES EFECTUADOS",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "65",
+          [
+            [
+              5,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "66",
+          [
+            [
+              5,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "IMPUESTO DEL PERIODO PROPORCIONAL",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "67",
+          [
+            [
+              5,
+              "MONTO DEL PRIMER AJUSTE",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "MONTO DEL PRIMER AJUSTE",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "68",
+          [
+            [
+              5,
+              "MONTO DEL PRIMER AJUSTE",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "MONTO DEL PRIMER AJUSTE",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "69",
+          [
+            [
+              5,
+              "MONTO DEL SEGUNDO AJUSTE",
+              "AJUSTE TITULO II"
+            ]
+          ],
+          [
+            [
+              3,
+              "MONTO DEL SEGUNDO AJUSTE",
+              "AJUSTE TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "7",
+          [
+            [
+              3,
+              "GANANCIA INFLACIONARIA",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "GANANCIA INFLACIONARIA",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "70",
+          [
+            [
+              5,
+              "MONTO DEL SEGUNDO AJUSTE",
+              "AJUSTE TITULO VII"
+            ]
+          ],
+          [
+            [
+              3,
+              "MONTO DEL SEGUNDO AJUSTE",
+              "AJUSTE TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "71",
+          [
+            [
+              4,
+              "MONTO DEL PAGO PROV DEL MES 37 Y 38",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "MONTO DEL PAGO PROV DEL MES 37 Y 38",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "72",
+          [
+            [
+              4,
+              "MONTO DEL PAGO PROV DEL MES 37 Y 38",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "MONTO DEL PAGO PROV DEL MES 37 Y 38",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "73",
+          [
+            [
+              4,
+              "MONTO A FAVOR POR AJUSTES (ACREDITABLE)",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "MONTO A FAVOR POR AJUSTES (ACREDITABLE)",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "74",
+          [
+            [
+              4,
+              "MONTO A FAVOR POR AJUSTES (ACREDITABLE)",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "MONTO A FAVOR POR AJUSTES (ACREDITABLE)",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "75",
+          [
+            [
+              4,
+              "CANTIDAD A PAGAR (MONTO DEL PAGO PROV)",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "CANTIDAD A PAGAR (MONTO DEL PAGO PROV)",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "76",
+          [
+            [
+              4,
+              "CANTIDAD A PAGAR (MONTO DEL PAGO PROV)",
+              "TITULO VII"
+            ]
+          ],
+          [
+            [
+              2,
+              "CANTIDAD A PAGAR (MONTO DEL PAGO PROV)",
+              "TITULO VII"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "9",
+          [
+            [
+              3,
+              "OTROS INGRESOS",
+              "TITULO II"
+            ]
+          ],
+          [
+            [
+              2,
+              "OTROS INGRESOS",
+              "TITULO II"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            9,
+            9,
+            10
+          ],
+          "spark": [],
+          "alternative": [
+            "HACIENDA"
+          ],
+          "before": [
+            "de",
+            "1988",
+            "DIARIO",
+            "OFICIAL",
+            "27"
+          ],
+          "after": [
+            "!",
+            "[",
+            "logo",
+            ":",
+            "Hacienda"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            20,
+            20,
+            21,
+            24
+          ],
+          "spark": [],
+          "alternative": [
+            "HFP",
+            "-",
+            "1"
+          ],
+          "before": [
+            "FORMULARIO",
+            "DE",
+            "PAGO",
+            "DE",
+            "CONTRIBUCIONES"
+          ],
+          "after": [
+            "SOCIEDADES",
+            "MERCANTILES",
+            "HFP",
+            "-",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            22,
+            25,
+            26,
+            29
+          ],
+          "spark": [
+            "HFP",
+            "-",
+            "1"
+          ],
+          "alternative": [
+            "O",
+            "F",
+            "H"
+          ],
+          "before": [
+            "PAGO",
+            "DE",
+            "CONTRIBUCIONES",
+            "SOCIEDADES",
+            "MERCANTILES"
+          ],
+          "after": [
+            "DENOMINACION",
+            "O",
+            "RAZON",
+            "SOCIAL",
+            ":"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            49,
+            49,
+            53,
+            63
+          ],
+          "spark": [],
+          "alternative": [
+            "MES",
+            "[",
+            "]",
+            "[",
+            "]",
+            "AÑO",
+            "[",
+            "]",
+            "[",
+            "]"
+          ],
+          "before": [
+            "REVERSO",
+            "PERIODO",
+            "QUE",
+            "SE",
+            "PAGA"
+          ],
+          "after": [
+            "CONCEPTO",
+            "DE",
+            "PAGO",
+            "CANTIDAD",
+            "TOTAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            67,
+            77,
+            81,
+            81
+          ],
+          "spark": [
+            "MES",
+            "[",
+            "]",
+            "[",
+            "]",
+            "AÑO",
+            "[",
+            "]",
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            ")",
+            "DESCRIPCION",
+            "DE",
+            "OPERACIONES",
+            "IMPORTE"
+          ],
+          "after": [
+            "PAGO",
+            "PROVISIONAL",
+            "TITULO",
+            "II",
+            "001"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            105,
+            106,
+            109,
+            109
+          ],
+          "spark": [
+            "$"
+          ],
+          "alternative": [],
+          "before": [
+            "VII",
+            "003",
+            "$",
+            "PAGOS",
+            "VIRTUALES"
+          ],
+          "after": [
+            "AJUSTE",
+            "TITULO",
+            "VII",
+            "134",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            111,
+            111,
+            114,
+            115
+          ],
+          "spark": [],
+          "alternative": [
+            "$"
+          ],
+          "before": [
+            "AJUSTE",
+            "TITULO",
+            "VII",
+            "134",
+            "$"
+          ],
+          "after": [
+            "RETENCIONES",
+            "SALARIOS",
+            "026",
+            "$",
+            "700"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            119,
+            119,
+            123,
+            129
+          ],
+          "spark": [],
+          "alternative": [
+            "RETENCIONES",
+            "PAGOS",
+            "AL",
+            "EXTRANJERO",
+            "031",
+            "$"
+          ],
+          "before": [
+            "$",
+            "700",
+            "SALDO",
+            "A",
+            "PAGAR"
+          ],
+          "after": [
+            "EFFECTIVO",
+            "[",
+            "]",
+            "CHEQUE",
+            "["
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            126,
+            132,
+            136,
+            136
+          ],
+          "spark": [
+            "RETENCIONES",
+            "PAGOS",
+            "AL",
+            "EXTRANJERO",
+            "031",
+            "$"
+          ],
+          "alternative": [],
+          "before": [
+            "]",
+            "CHEQUE",
+            "[",
+            "]",
+            "$"
+          ],
+          "after": [
+            "OTRAS",
+            "RETENCIONES",
+            "ISR",
+            "061",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            163,
+            164,
+            167,
+            168
+          ],
+          "spark": [
+            "Y"
+          ],
+          "alternative": [
+            "y"
+          ],
+          "before": [
+            "DE",
+            "DECIR",
+            "VERDAD",
+            "RECARGOS",
+            "ISR"
+          ],
+          "after": [
+            "1",
+            "%",
+            "362",
+            "$",
+            "INFONAVIT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            168,
+            168,
+            172,
+            179
+          ],
+          "spark": [],
+          "alternative": [
+            "NOMBRE",
+            "COMPLETO",
+            "Y",
+            "FIRMA",
+            "DEL",
+            "REPRESENTANTE",
+            "LEGAL"
+          ],
+          "before": [
+            "Y",
+            "1",
+            "%",
+            "362",
+            "$"
+          ],
+          "after": [
+            "INFONAVIT",
+            "144",
+            "$",
+            "RECARGOS",
+            "INFONAVIT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            175,
+            182,
+            186,
+            186
+          ],
+          "spark": [
+            "NOMBRE",
+            "COMPLETO",
+            "Y",
+            "FIRMA",
+            "DEL",
+            "REPRESENTANTE",
+            "LEGAL"
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "RECARGOS",
+            "INFONAVIT",
+            "146",
+            "$"
+          ],
+          "after": [
+            "12",
+            "1992",
+            "HFP",
+            "-",
+            "1"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            242,
+            246,
+            246,
+            246
+          ],
+          "spark": [
+            "TITULO",
+            "II",
+            "TITULO",
+            "VII"
+          ],
+          "alternative": [],
+          "before": [
+            "DETERMINACION",
+            "DE",
+            "LOS",
+            "PAGOS",
+            "PROVISIONALES"
+          ],
+          "after": [
+            "COEFICIENTE",
+            "DE",
+            "UTILIDAD",
+            "EJER",
+            "ANT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            252,
+            252,
+            252,
+            256
+          ],
+          "spark": [],
+          "alternative": [
+            "TITULO",
+            "II",
+            "TITULO",
+            "VII"
+          ],
+          "before": [
+            "DE",
+            "UTILIDAD",
+            "EJER",
+            "ANT",
+            "AÑO"
+          ],
+          "after": [
+            "INGRESOS",
+            "PROPIOS",
+            "DE",
+            "LA",
+            "ACTIVIDAD"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            310,
+            311,
+            314,
+            314
+          ],
+          "spark": [
+            "("
+          ],
+          "alternative": [],
+          "before": [
+            "DE",
+            "UTILIDAD",
+            "17",
+            "18",
+            "RESULTADO"
+          ],
+          "after": [
+            "15",
+            "+",
+            "17",
+            "-",
+            "16"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            312,
+            313,
+            315,
+            316
+          ],
+          "spark": [
+            "+"
+          ],
+          "alternative": [
+            "x"
+          ],
+          "before": [
+            "17",
+            "18",
+            "RESULTADO",
+            "(",
+            "15"
+          ],
+          "after": [
+            "17",
+            "-",
+            "16",
+            "x",
+            "18"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            314,
+            315,
+            317,
+            317
+          ],
+          "spark": [
+            "-"
+          ],
+          "alternative": [],
+          "before": [
+            "RESULTADO",
+            "(",
+            "15",
+            "+",
+            "17"
+          ],
+          "after": [
+            "16",
+            "x",
+            "18",
+            ")",
+            "19"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            318,
+            319,
+            320,
+            320
+          ],
+          "spark": [
+            ")"
+          ],
+          "alternative": [],
+          "before": [
+            "17",
+            "-",
+            "16",
+            "x",
+            "18"
+          ],
+          "after": [
+            "19",
+            "20",
+            "DIFERENCIA",
+            "ENTRE",
+            "LOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            339,
+            340,
+            340,
+            340
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "24",
+            "PERDIDA",
+            "FISCAL",
+            "DE",
+            "EJER"
+          ],
+          "after": [
+            "ANTERIORES",
+            "25",
+            "26",
+            "UTIL",
+            "FISCAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            348,
+            349,
+            348,
+            348
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "UTIL",
+            "FISCAL",
+            "PARA",
+            "EL",
+            "PAG"
+          ],
+          "after": [
+            "PROV",
+            "27",
+            "28",
+            "TASA",
+            "ISR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            376,
+            377,
+            375,
+            376
+          ],
+          "spark": [
+            "A"
+          ],
+          "alternative": [
+            "ACRED"
+          ],
+          "before": [
+            "PROPORCIONAL",
+            "33",
+            "34",
+            "PAGOS",
+            "PROVISIONALES"
+          ],
+          "after": [
+            "CREDITO",
+            "DEL",
+            "EJER",
+            "35",
+            "36"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            377,
+            378,
+            376,
+            376
+          ],
+          "spark": [
+            "CREDITO"
+          ],
+          "alternative": [],
+          "before": [
+            "33",
+            "34",
+            "PAGOS",
+            "PROVISIONALES",
+            "A"
+          ],
+          "after": [
+            "DEL",
+            "EJER",
+            "35",
+            "36",
+            "MONTO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            385,
+            386,
+            383,
+            383
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "35",
+            "36",
+            "MONTO",
+            "DEL",
+            "PAG"
+          ],
+          "after": [
+            "PROV",
+            "DEL",
+            "MES",
+            "33",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            390,
+            391,
+            387,
+            387
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "PROV",
+            "DEL",
+            "MES",
+            "33"
+          ],
+          "after": [
+            "35",
+            "Y",
+            "36",
+            ",",
+            "38"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            394,
+            395,
+            390,
+            390
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "33",
+            ",",
+            "35",
+            "Y",
+            "36"
+          ],
+          "after": [
+            "38",
+            "37",
+            "38",
+            "DETERMINACION",
+            "DEL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            481,
+            481,
+            476,
+            477
+          ],
+          "spark": [],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "X",
+            "SI",
+            "ES",
+            "PRIMER",
+            "AJUSTE"
+          ],
+          "after": [
+            "[",
+            "]",
+            "SEGUNDO",
+            "AJUSTE",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            482,
+            482,
+            478,
+            479
+          ],
+          "spark": [],
+          "alternative": [
+            "unchecked"
+          ],
+          "before": [
+            "SI",
+            "ES",
+            "PRIMER",
+            "AJUSTE",
+            "["
+          ],
+          "after": [
+            "]",
+            "SEGUNDO",
+            "AJUSTE",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            485,
+            485,
+            482,
+            483
+          ],
+          "spark": [],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "AJUSTE",
+            "[",
+            "]",
+            "SEGUNDO",
+            "AJUSTE"
+          ],
+          "after": [
+            "[",
+            "]",
+            "EL",
+            "AJUSTE",
+            "ES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            486,
+            486,
+            484,
+            485
+          ],
+          "spark": [],
+          "alternative": [
+            "unchecked"
+          ],
+          "before": [
+            "[",
+            "]",
+            "SEGUNDO",
+            "AJUSTE",
+            "["
+          ],
+          "after": [
+            "]",
+            "EL",
+            "AJUSTE",
+            "ES",
+            "ESTIMADO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            491,
+            491,
+            490,
+            491
+          ],
+          "spark": [],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "]",
+            "EL",
+            "AJUSTE",
+            "ES",
+            "ESTIMADO"
+          ],
+          "after": [
+            "SI",
+            "[",
+            "]",
+            "NO",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            492,
+            492,
+            492,
+            493
+          ],
+          "spark": [],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "EL",
+            "AJUSTE",
+            "ES",
+            "ESTIMADO",
+            "SI"
+          ],
+          "after": [
+            "[",
+            "]",
+            "NO",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            493,
+            493,
+            494,
+            495
+          ],
+          "spark": [],
+          "alternative": [
+            "unchecked"
+          ],
+          "before": [
+            "AJUSTE",
+            "ES",
+            "ESTIMADO",
+            "SI",
+            "["
+          ],
+          "after": [
+            "]",
+            "NO",
+            "[",
+            "]",
+            "39"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            495,
+            495,
+            497,
+            498
+          ],
+          "spark": [],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "ESTIMADO",
+            "SI",
+            "[",
+            "]",
+            "NO"
+          ],
+          "after": [
+            "[",
+            "]",
+            "39",
+            "1",
+            "2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            496,
+            496,
+            499,
+            500
+          ],
+          "spark": [],
+          "alternative": [
+            "unchecked"
+          ],
+          "before": [
+            "SI",
+            "[",
+            "]",
+            "NO",
+            "["
+          ],
+          "after": [
+            "]",
+            "39",
+            "1",
+            "2",
+            "40"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            498,
+            498,
+            502,
+            505
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "]",
+            "NO",
+            "[",
+            "]",
+            "39"
+          ],
+          "after": [
+            "1",
+            "2",
+            "40",
+            "1",
+            "2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            499,
+            499,
+            506,
+            509
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "NO",
+            "[",
+            "]",
+            "39",
+            "1"
+          ],
+          "after": [
+            "2",
+            "40",
+            "1",
+            "2",
+            "AJUSTE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            500,
+            500,
+            510,
+            513
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "[",
+            "]",
+            "39",
+            "1",
+            "2"
+          ],
+          "after": [
+            "40",
+            "1",
+            "2",
+            "AJUSTE",
+            "TITULO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            501,
+            501,
+            514,
+            517
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "]",
+            "39",
+            "1",
+            "2",
+            "40"
+          ],
+          "after": [
+            "1",
+            "2",
+            "AJUSTE",
+            "TITULO",
+            "II"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            502,
+            502,
+            518,
+            521
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "39",
+            "1",
+            "2",
+            "40",
+            "1"
+          ],
+          "after": [
+            "2",
+            "AJUSTE",
+            "TITULO",
+            "II",
+            "AJUSTE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            503,
+            503,
+            522,
+            525
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "1",
+            "2",
+            "40",
+            "1",
+            "2"
+          ],
+          "after": [
+            "AJUSTE",
+            "TITULO",
+            "II",
+            "AJUSTE",
+            "TITULO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            630,
+            632,
+            652,
+            654
+          ],
+          "spark": [
+            ".",
+            "M"
+          ],
+          "alternative": [
+            "H",
+            "y"
+          ],
+          "before": [
+            "INFLACIONARIA",
+            "FACTOR",
+            "QUE",
+            "PUBLICA",
+            "S"
+          ],
+          "after": [
+            ".",
+            "V",
+            ".",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            632,
+            635,
+            654,
+            654
+          ],
+          "spark": [
+            ".",
+            "V",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "QUE",
+            "PUBLICA",
+            "S",
+            ".",
+            "M"
+          ],
+          "after": [
+            "C",
+            ".",
+            "P",
+            "PARA",
+            "EMP"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            636,
+            637,
+            655,
+            655
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "M",
+            ".",
+            "V",
+            ".",
+            "C"
+          ],
+          "after": [
+            "P",
+            "PARA",
+            "EMP",
+            ".",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            640,
+            641,
+            658,
+            658
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "C",
+            ".",
+            "P",
+            "PARA",
+            "EMP"
+          ],
+          "after": [
+            "DE",
+            "MED",
+            ".",
+            "CAP",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            643,
+            643,
+            660,
+            661
+          ],
+          "spark": [],
+          "alternative": [
+            "CAP"
+          ],
+          "before": [
+            "PARA",
+            "EMP",
+            ".",
+            "DE",
+            "MED"
+          ],
+          "after": [
+            ".",
+            "CAP",
+            ".",
+            "ADMIVA",
+            "ARTICULO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            643,
+            647,
+            661,
+            665
+          ],
+          "spark": [
+            ".",
+            "CAP",
+            ".",
+            "ADMIVA"
+          ],
+          "alternative": [
+            "ADMIVA",
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "PARA",
+            "EMP",
+            ".",
+            "DE",
+            "MED"
+          ],
+          "after": [
+            "ARTICULO",
+            "7",
+            "B",
+            "FACTOR",
+            "AJUSTE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            650,
+            650,
+            668,
+            671
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            ".",
+            "ADMIVA",
+            "ARTICULO",
+            "7",
+            "B"
+          ],
+          "after": [
+            "FACTOR",
+            "AJUSTE",
+            "MES",
+            "INMEDIATO",
+            "ANTERIOR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            655,
+            655,
+            676,
+            679
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "FACTOR",
+            "AJUSTE",
+            "MES",
+            "INMEDIATO",
+            "ANTERIOR"
+          ],
+          "after": [
+            "77",
+            "78",
+            "79",
+            "LOS",
+            "DATOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            656,
+            656,
+            680,
+            683
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "AJUSTE",
+            "MES",
+            "INMEDIATO",
+            "ANTERIOR",
+            "77"
+          ],
+          "after": [
+            "78",
+            "79",
+            "LOS",
+            "DATOS",
+            "CONTENIDOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            657,
+            657,
+            684,
+            687
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "MES",
+            "INMEDIATO",
+            "ANTERIOR",
+            "77",
+            "78"
+          ],
+          "after": [
+            "79",
+            "LOS",
+            "DATOS",
+            "CONTENIDOS",
+            "EN"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            658,
+            658,
+            688,
+            691
+          ],
+          "spark": [],
+          "alternative": [
+            ":",
+            "[",
+            "]"
+          ],
+          "before": [
+            "INMEDIATO",
+            "ANTERIOR",
+            "77",
+            "78",
+            "79"
+          ],
+          "after": [
+            "LOS",
+            "DATOS",
+            "CONTENIDOS",
+            "EN",
+            "LA"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

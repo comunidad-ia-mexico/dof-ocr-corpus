@@ -1,0 +1,1207 @@
+{
+  "source": {
+    "edition_id": "09011961-MAT",
+    "year": 1961,
+    "page": 4,
+    "path": "1961/01/09011961-MAT.pdf",
+    "pdf_sha256": "d6367d089dc3de0598714e992ff032d16aa5a42ff1f6260a54a4405c37c8e8e6",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09011961-MAT.pdf&anio=1961&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/09011961-MAT-p0004.png",
+    "rendered_sha256": "6eab5f86964f5dd7533b8e285425857548041f41f160f3bc764955a88f5a6834",
+    "input_sha256": "6eab5f86964f5dd7533b8e285425857548041f41f160f3bc764955a88f5a6834",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "abf205ced5c068e5aeaa9cd5db0addfef7a4d59630fdc5ff861d484c02f95db1",
+    "output_sha256": "cb5b86252d79d8862146e72a7dd9cfbb26ef9294a67eb573db02af0f690519c7",
+    "finish_reason": "stop",
+    "tokens": 2986,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 1,
+      "placement": 3,
+      "number": 30,
+      "text": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.000,000.00",
+          "1.012,000.00",
+          "1.650,000.00",
+          "1.850,000.00",
+          "2.846,500.00"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.000,000.00",
+          "1.012,000.00",
+          "1.175,000.00",
+          "1.300,000.00",
+          "1.400,000.00"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              56,
+              4
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          [
+            [
+              58,
+              3
+            ],
+            [
+              13,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "100,000.00",
+          [
+            [
+              1,
+              "30530480",
+              "Ampliación"
+            ]
+          ],
+          [
+            [
+              1,
+              "30520821",
+              "Ampliación"
+            ],
+            [
+              1,
+              "30211780",
+              "Ampliación"
+            ],
+            [
+              1,
+              "30340380",
+              "Ampliación"
+            ],
+            [
+              1,
+              "30530480",
+              "Ampliación"
+            ],
+            [
+              1,
+              "30211599",
+              "Ampliación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "200,000.00",
+          [
+            [
+              1,
+              "",
+              "Ampliación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Ampliación"
+            ],
+            [
+              2,
+              "30530415",
+              "Adición"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "300,000.00",
+          [
+            [
+              1,
+              "30230783",
+              "Ampliación"
+            ]
+          ],
+          [
+            [
+              1,
+              "30230783",
+              "Ampliación"
+            ],
+            [
+              1,
+              "30340699",
+              "Ampliación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            22,
+            23,
+            22,
+            23
+          ],
+          "spark": [
+            "1.300.000.00"
+          ],
+          "alternative": [
+            "1.300,000.00"
+          ],
+          "before": [
+            "30210721",
+            "Material",
+            "de",
+            "botiquín",
+            "$"
+          ],
+          "after": [
+            "30212321",
+            "Servicio",
+            "de",
+            "comedores",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            28,
+            30,
+            28,
+            30
+          ],
+          "spark": [
+            "víveres",
+            "250.000.00"
+          ],
+          "alternative": [
+            "viveres",
+            "250,000.00"
+          ],
+          "before": [
+            "30212321",
+            "Servicio",
+            "de",
+            "comedores",
+            "y"
+          ],
+          "after": [
+            "30520621",
+            "Instrumentos",
+            ",",
+            "aparatos",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            36,
+            37,
+            36,
+            37
+          ],
+          "spark": [
+            "500.000.00"
+          ],
+          "alternative": [
+            "500,000.00"
+          ],
+          "before": [
+            "Instrumentos",
+            ",",
+            "aparatos",
+            "y",
+            "maquinaria"
+          ],
+          "after": [
+            "30520821",
+            "Refacciones",
+            "100.000.00",
+            "30110122",
+            "Compensaciones"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            39,
+            40,
+            39,
+            40
+          ],
+          "spark": [
+            "100.000.00"
+          ],
+          "alternative": [
+            "100,000.00"
+          ],
+          "before": [
+            "y",
+            "maquinaria",
+            "500.000.00",
+            "30520821",
+            "Refacciones"
+          ],
+          "after": [
+            "30110122",
+            "Compensaciones",
+            "a",
+            "supernumerarios",
+            "465.000.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            44,
+            45,
+            44,
+            45
+          ],
+          "spark": [
+            "465.000.00"
+          ],
+          "alternative": [
+            "465,000.00"
+          ],
+          "before": [
+            "100.000.00",
+            "30110122",
+            "Compensaciones",
+            "a",
+            "supernumerarios"
+          ],
+          "after": [
+            "30351622",
+            "Gastos",
+            "menores",
+            "3,600.00",
+            "30110180"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            152,
+            153,
+            152,
+            153
+          ],
+          "spark": [
+            "100.000.00"
+          ],
+          "alternative": [
+            "100,000.00"
+          ],
+          "before": [
+            "oficinas",
+            "750,000.00",
+            "30211780",
+            "Material",
+            "sanitario"
+          ],
+          "after": [
+            "30230780",
+            "Muebles",
+            "600.000.00",
+            "30310180",
+            "Alquileres"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            155,
+            156,
+            155,
+            156
+          ],
+          "spark": [
+            "600.000.00"
+          ],
+          "alternative": [
+            "600,000.00"
+          ],
+          "before": [
+            "Material",
+            "sanitario",
+            "100.000.00",
+            "30230780",
+            "Muebles"
+          ],
+          "after": [
+            "30310180",
+            "Alquileres",
+            "de",
+            "bienes",
+            "muebles"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            169,
+            170,
+            169,
+            170
+          ],
+          "spark": [
+            "100.000.00"
+          ],
+          "alternative": [
+            "100,000.00"
+          ],
+          "before": [
+            "85,000.00",
+            "30340380",
+            "Edictos",
+            "y",
+            "publicaciones"
+          ],
+          "after": [
+            "30530480",
+            "Reparaciones",
+            "100,000.00",
+            "30820480",
+            "Imprevistas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            202,
+            203,
+            202,
+            203
+          ],
+          "spark": [
+            "1.400.000.00"
+          ],
+          "alternative": [
+            "1.400,000.00"
+          ],
+          "before": [
+            "2.846,500.00",
+            "30120681",
+            "Compensación",
+            "de",
+            "servicios"
+          ],
+          "after": [
+            "30210681",
+            "Forrajes",
+            "130.000.00",
+            "30210781",
+            "Material"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            205,
+            206,
+            205,
+            206
+          ],
+          "spark": [
+            "130.000.00"
+          ],
+          "alternative": [
+            "130,000.00"
+          ],
+          "before": [
+            "de",
+            "servicios",
+            "1.400.000.00",
+            "30210681",
+            "Forrajes"
+          ],
+          "after": [
+            "30210781",
+            "Material",
+            "de",
+            "botiquín",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            215,
+            216,
+            215,
+            216
+          ],
+          "spark": [
+            "8.000.00"
+          ],
+          "alternative": [
+            "8,000.00"
+          ],
+          "before": [
+            ":",
+            "3",
+            ".",
+            "—",
+            "Diversos"
+          ],
+          "after": [
+            "30212381",
+            "Servicio",
+            "de",
+            "comedores",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            221,
+            222,
+            221,
+            222
+          ],
+          "spark": [
+            "víveres"
+          ],
+          "alternative": [
+            "viveres"
+          ],
+          "before": [
+            "30212381",
+            "Servicio",
+            "de",
+            "comedores",
+            "y"
+          ],
+          "after": [
+            ":",
+            "2",
+            ".",
+            "—",
+            "Escuela"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            234,
+            235,
+            234,
+            235
+          ],
+          "spark": [
+            "25.000.00"
+          ],
+          "alternative": [
+            "25,000.00"
+          ],
+          "before": [
+            "200,000.00",
+            "30110183",
+            "Compensaciones",
+            "a",
+            "supernumerarios"
+          ],
+          "after": [
+            "30230783",
+            "Muebles",
+            "300,000.00",
+            "30351683",
+            "Gastos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            255,
+            256,
+            255,
+            256
+          ],
+          "spark": [
+            "1.000.00"
+          ],
+          "alternative": [
+            "1,000.00"
+          ],
+          "before": [
+            ":",
+            "2",
+            ".",
+            "—",
+            "Diversos"
+          ],
+          "after": [
+            "30110184",
+            "Compensaciones",
+            "a",
+            "supernumerarios",
+            "135.000.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            260,
+            261,
+            260,
+            261
+          ],
+          "spark": [
+            "135.000.00"
+          ],
+          "alternative": [
+            "135,000.00"
+          ],
+          "before": [
+            "1.000.00",
+            "30110184",
+            "Compensaciones",
+            "a",
+            "supernumerarios"
+          ],
+          "after": [
+            "30120884",
+            "Compensación",
+            "por",
+            "horas",
+            "extraordinarias"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            266,
+            268,
+            266,
+            268
+          ],
+          "spark": [
+            "25.000.00",
+            "30211184"
+          ],
+          "alternative": [
+            "25,000.00",
+            "30211484"
+          ],
+          "before": [
+            "30120884",
+            "Compensación",
+            "por",
+            "horas",
+            "extraordinarias"
+          ],
+          "after": [
+            "Material",
+            "para",
+            "laboratorios",
+            "13.218.60",
+            "30230784"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            271,
+            272,
+            271,
+            272
+          ],
+          "spark": [
+            "13.218.60"
+          ],
+          "alternative": [
+            "13,218.60"
+          ],
+          "before": [
+            "25.000.00",
+            "30211184",
+            "Material",
+            "para",
+            "laboratorios"
+          ],
+          "after": [
+            "30230784",
+            "Muebles",
+            "1.175.000.00",
+            "30120899",
+            "Compensación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            274,
+            275,
+            274,
+            275
+          ],
+          "spark": [
+            "1.175.000.00"
+          ],
+          "alternative": [
+            "1.175,000.00"
+          ],
+          "before": [
+            "para",
+            "laboratorios",
+            "13.218.60",
+            "30230784",
+            "Muebles"
+          ],
+          "after": [
+            "30120899",
+            "Compensación",
+            "por",
+            "horas",
+            "extraordinarias"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            280,
+            281,
+            280,
+            281
+          ],
+          "spark": [
+            "1.500.000.00"
+          ],
+          "alternative": [
+            "1.500,000.00"
+          ],
+          "before": [
+            "30120899",
+            "Compensación",
+            "por",
+            "horas",
+            "extraordinarias"
+          ],
+          "after": [
+            "30122499",
+            "Compensaciones",
+            "adicionales",
+            "por",
+            "servicios"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            292,
+            293,
+            292,
+            293
+          ],
+          "spark": [
+            "600.000.00"
+          ],
+          "alternative": [
+            "600,000.00"
+          ],
+          "before": [
+            ":",
+            "2",
+            ".",
+            "—",
+            "Diversos"
+          ],
+          "after": [
+            "30210999",
+            "Material",
+            "de",
+            "fotografía",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            299,
+            300,
+            299,
+            300
+          ],
+          "spark": [
+            "10.000.00"
+          ],
+          "alternative": [
+            "10,000.00"
+          ],
+          "before": [
+            "Material",
+            "de",
+            "fotografía",
+            "y",
+            "cinematografía"
+          ],
+          "after": [
+            "30211599",
+            "Material",
+            "para",
+            "talleres",
+            "100.000.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            304,
+            305,
+            304,
+            305
+          ],
+          "spark": [
+            "100.000.00"
+          ],
+          "alternative": [
+            "100,000.00"
+          ],
+          "before": [
+            "10.000.00",
+            "30211599",
+            "Material",
+            "para",
+            "talleres"
+          ],
+          "after": [
+            "30220299",
+            "Gasolina",
+            "5.000.000.00",
+            "30230799",
+            "Muebles"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            307,
+            308,
+            307,
+            308
+          ],
+          "spark": [
+            "5.000.000.00"
+          ],
+          "alternative": [
+            "5.000,000.00"
+          ],
+          "before": [
+            "para",
+            "talleres",
+            "100.000.00",
+            "30220299",
+            "Gasolina"
+          ],
+          "after": [
+            "30230799",
+            "Muebles",
+            "400.000.00",
+            "30340699",
+            "Gastos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            310,
+            311,
+            310,
+            311
+          ],
+          "spark": [
+            "400.000.00"
+          ],
+          "alternative": [
+            "400,000.00"
+          ],
+          "before": [
+            "30220299",
+            "Gasolina",
+            "5.000.000.00",
+            "30230799",
+            "Muebles"
+          ],
+          "after": [
+            "30340699",
+            "Gastos",
+            "de",
+            "propaganda",
+            "300.000.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            315,
+            316,
+            315,
+            316
+          ],
+          "spark": [
+            "300.000.00"
+          ],
+          "alternative": [
+            "300,000.00"
+          ],
+          "before": [
+            "400.000.00",
+            "30340699",
+            "Gastos",
+            "de",
+            "propaganda"
+          ],
+          "after": [
+            "30352199",
+            "Legalizaciones",
+            ",",
+            "gastos",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            324,
+            325,
+            324,
+            325
+          ],
+          "spark": [
+            "60.000.00"
+          ],
+          "alternative": [
+            "60,000.00"
+          ],
+          "before": [
+            "gastos",
+            "de",
+            "escritura",
+            "y",
+            "exhortos"
+          ],
+          "after": [
+            "30520999",
+            "Vehículos",
+            "4.400.000.00",
+            "Suman",
+            "las"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            327,
+            328,
+            327,
+            328
+          ],
+          "spark": [
+            "4.400.000.00"
+          ],
+          "alternative": [
+            "4.400,000.00"
+          ],
+          "before": [
+            "y",
+            "exhortos",
+            "60.000.00",
+            "30520999",
+            "Vehículos"
+          ],
+          "after": [
+            "Suman",
+            "las",
+            "ampliaciones",
+            "$",
+            "389.472.223.60"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            377,
+            378,
+            377,
+            378
+          ],
+          "spark": [
+            "200.000.00"
+          ],
+          "alternative": [
+            "200,000.00"
+          ],
+          "before": [
+            "cada",
+            "uno",
+            "17.100.00",
+            "30530415",
+            "Reparaciones"
+          ],
+          "after": [
+            "30110121",
+            "Compensaciones",
+            "a",
+            "supernumerarios",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            413,
+            414,
+            413,
+            414
+          ],
+          "spark": [
+            "6.000.00"
+          ],
+          "alternative": [
+            "6,000.00"
+          ],
+          "before": [
+            "Gustavo",
+            "A",
+            ".",
+            "Madero",
+            "$"
+          ],
+          "after": [
+            "5",
+            ".",
+            "—",
+            "Hospital",
+            "Infantil"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            421,
+            423,
+            421,
+            423
+          ],
+          "spark": [
+            "6.000.00",
+            "12.000.00"
+          ],
+          "alternative": [
+            "6,000.00",
+            "12,000.00"
+          ],
+          "before": [
+            "—",
+            "Hospital",
+            "Infantil",
+            "de",
+            "Ixtapalapa"
+          ],
+          "after": [
+            "30122480",
+            "Compensaciones",
+            "adicionales",
+            "por",
+            "servicios"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            429,
+            430,
+            429,
+            430
+          ],
+          "spark": [
+            "4.900.000.00"
+          ],
+          "alternative": [
+            "4.900,000.00"
+          ],
+          "before": [
+            "Compensaciones",
+            "adicionales",
+            "por",
+            "servicios",
+            "especiales"
+          ],
+          "after": [
+            "30110181",
+            "Compensaciones",
+            "a",
+            "supernumerarios",
+            "136,000.00"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

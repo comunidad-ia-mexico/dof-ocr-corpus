@@ -1,0 +1,498 @@
+{
+  "source": {
+    "edition_id": "17111988-MAT",
+    "year": 1988,
+    "page": 59,
+    "path": "1988/11/17111988-MAT.pdf",
+    "pdf_sha256": "28344fa04c17fd4ade9c9ae3ca38f29031afde084fefd650d6c7012ec38285f7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17111988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/17111988-MAT-p0059.png",
+    "rendered_sha256": "c993d2f35c1e0edb19cffda31b80453667872d86f93e0f19030bb8e8b64da7d8",
+    "input_sha256": "c993d2f35c1e0edb19cffda31b80453667872d86f93e0f19030bb8e8b64da7d8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e8ddb34b475ac72bb1788cca63d1a51e602fc968868df2e2f5e07f842fb5d772",
+    "output_sha256": "be428e16e6235901ccdb03ec135d296e00f260acd833d022ecb495254f8f124a",
+    "finish_reason": "stop",
+    "tokens": 843,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 16,
+      "text": 1,
+      "number": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          7
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1'000,000",
+          [
+            [
+              1,
+              "MOBILIARIO Y EQUIPO",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "MOBILIARIO Y EQUIPO",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 146,411",
+          [
+            [
+              1,
+              "BANCOS",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "BANCOS",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 3'746,146",
+          [
+            [
+              1,
+              "MOBILIARIO Y EQUIPO",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "MOBILIARIO Y EQUIPO",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 424,841",
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 5'124,071",
+          [
+            [
+              1,
+              "BANCOS",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "BANCOS",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 6'271,461",
+          [
+            [
+              1,
+              "SUMA EL ACTIVO",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "SUMA EL ACTIVO",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$(1'962,934)",
+          [
+            [
+              1,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$5'846,620",
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$6'271,461",
+          [
+            [
+              1,
+              "SUMA EL ACTIVO",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "SUMA EL ACTIVO",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$8'234,395",
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "( 124,627)",
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "(3'321,305)",
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "(3'838,297)",
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1'000,000",
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3'110,324",
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              "P A S I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5'700,209",
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "CUENTAS POR COBRAR",
+              "A C T I V O"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            155,
+            157,
+            155,
+            155
+          ],
+          "spark": [
+            "Ing",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "=",
+            "!",
+            "[",
+            "signature",
+            ":"
+          ],
+          "after": [
+            "Carlos",
+            "M",
+            ".",
+            "Gutiérrez",
+            "Arango"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            196,
+            199,
+            194,
+            194
+          ],
+          "spark": [
+            "|",
+            "59",
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "noviembre",
+            "de",
+            "1988",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "(",
+            "R",
+            ".",
+            "—",
+            "4352"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            205,
+            205,
+            200,
+            202
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "59"
+          ],
+          "before": [
+            "R",
+            ".",
+            "—",
+            "4352",
+            ")"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

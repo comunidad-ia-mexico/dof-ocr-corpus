@@ -1,0 +1,88 @@
+{
+  "source": {
+    "edition_id": "27021957-MAT",
+    "year": 1957,
+    "page": 5,
+    "path": "1957/02/27021957-MAT.pdf",
+    "pdf_sha256": "e290ebee9835886d4849a4fc64843b3dd8d28a789cffebce560ac68158ffc453",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27021957-MAT.pdf&anio=1957&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/27021957-MAT-p0005.png",
+    "rendered_sha256": "f1c0c3d6b3a8887832702fb2266bf25e31e948d03c4f2bf558dbcae398a5e105",
+    "input_sha256": "f1c0c3d6b3a8887832702fb2266bf25e31e948d03c4f2bf558dbcae398a5e105",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d48cb0e3a8ae89a19d8f3b28fdcd7a802236e4061eebf787afb15c079a8859ff",
+    "output_sha256": "74a6d6cd73f58efe61292d0312c80561c0d63467249c8f008fa23cdae35f45ea",
+    "finish_reason": "stop",
+    "tokens": 6330,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              25,
+              9
+            ],
+            [
+              42,
+              9
+            ]
+          ],
+          [
+            [
+              26,
+              9
+            ],
+            [
+              43,
+              9
+            ]
+          ]
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

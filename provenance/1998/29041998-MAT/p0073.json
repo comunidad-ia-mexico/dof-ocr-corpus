@@ -1,0 +1,156 @@
+{
+  "source": {
+    "edition_id": "29041998-MAT",
+    "year": 1998,
+    "page": 73,
+    "path": "1998/04/29041998-MAT.pdf",
+    "pdf_sha256": "81b953b797823f07bc0bf4151b114ab7aa29207655813e036d7dfab2d5c5d593",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29041998-MAT.pdf&anio=1998&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b1/images/29041998-MAT-p0073-cw90.png",
+    "rendered_sha256": "13113b7f95a8df39fbb815541af895f9045e88fdf0e78da58f049a8e53bc822d",
+    "input_sha256": "5ee18e526336bc6ee97f6f20921ee129ac04e4d9a346c67764ff1bb71c61dbb4",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "82055e8c1c55bbb0f0a6e26d208ad90649f01ec4c01f43efa9748be6cc3dfbf5",
+    "output_sha256": "9da5839717b3f59064a5640bf7267ccfe13c96a4c11a1c6cf8f8ae39c56f5cec",
+    "finish_reason": "stop",
+    "tokens": 1851,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 3
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            171,
+            172,
+            171,
+            171
+          ],
+          "spark": [
+            ":"
+          ],
+          "alternative": [],
+          "before": [
+            "las",
+            "decisiones",
+            "de",
+            "los",
+            "accionistas"
+          ],
+          "after": [
+            "Traspaso",
+            "de",
+            "la",
+            "utilidad",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            348,
+            349,
+            347,
+            348
+          ],
+          "spark": [
+            "Contraloría"
+          ],
+          "alternative": [
+            "Contraloria"
+          ],
+          "before": [
+            "Carlos",
+            "González",
+            "Orozco",
+            "Director",
+            "de"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "C",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            361,
+            362,
+            360,
+            361
+          ],
+          "spark": [
+            "Microscopios"
+          ],
+          "alternative": [
+            "Miércoles"
+          ],
+          "before": [
+            "Babatz",
+            "García",
+            "Comisario",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "29",
+            "de",
+            "abril",
+            "de",
+            "1998"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b1",
+  "plan_sha256": "14686241025d61603e313925049a2b52328a316e3e71842fd00a9d4cd7750fa8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
