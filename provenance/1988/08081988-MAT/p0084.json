@@ -1,0 +1,239 @@
+{
+  "source": {
+    "edition_id": "08081988-MAT",
+    "year": 1988,
+    "page": 84,
+    "path": "1988/08/08081988-MAT.pdf",
+    "pdf_sha256": "2c3b999890d1a696c1463a8516b38612f4457b6464eba47a1518d31fee03c641",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08081988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/08081988-MAT-p0084.png",
+    "rendered_sha256": "0b3b275d76bd34d5d5d90e573054a7ba241d05d0d0b7100b182ec4c175cd3ec0",
+    "input_sha256": "0b3b275d76bd34d5d5d90e573054a7ba241d05d0d0b7100b182ec4c175cd3ec0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2e3d409f8f75e20998567a044ac880ccba8034ea4c1a5bc73c93af6577162440",
+    "output_sha256": "1a78e16a989e870b596000983f7705a6e5bf6396610777b41d5c246497d52d63",
+    "finish_reason": "stop",
+    "tokens": 7701,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "number": 5
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              68,
+              4
+            ]
+          ],
+          [
+            [
+              68,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            50,
+            50,
+            50,
+            51
+          ],
+          "spark": [],
+          "alternative": [
+            "3"
+          ],
+          "before": [
+            "TIPO",
+            "DE",
+            "VEHICULO",
+            ":",
+            "TAXI"
+          ],
+          "after": [
+            "NM",
+            "/",
+            "PROG",
+            ".",
+            "PLACAS"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            195,
+            196,
+            196,
+            197
+          ],
+          "spark": [
+            "036129"
+          ],
+          "alternative": [
+            "036120"
+          ],
+          "before": [
+            "001377",
+            "036063",
+            "001378",
+            "036103",
+            "001379"
+          ],
+          "after": [
+            "001380",
+            "036122",
+            "001381",
+            "036128",
+            "001382"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            275,
+            276,
+            276,
+            277
+          ],
+          "spark": [
+            "036910"
+          ],
+          "alternative": [
+            "036916"
+          ],
+          "before": [
+            "001417",
+            "036887",
+            "001418",
+            "036893",
+            "001419"
+          ],
+          "after": [
+            "001420",
+            "036970",
+            "001421",
+            "036977",
+            "001422"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            395,
+            396,
+            396,
+            397
+          ],
+          "spark": [
+            "038157"
+          ],
+          "alternative": [
+            "038153"
+          ],
+          "before": [
+            "001477",
+            "038138",
+            "001478",
+            "038140",
+            "001479"
+          ],
+          "after": [
+            "001480",
+            "038171",
+            "001481",
+            "038182",
+            "001482"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            561,
+            562,
+            562,
+            563
+          ],
+          "spark": [
+            "040455"
+          ],
+          "alternative": [
+            "040465"
+          ],
+          "before": [
+            "001560",
+            "040436",
+            "001561",
+            "040446",
+            "001562"
+          ],
+          "after": [
+            "001563",
+            "040474",
+            "001564",
+            "040475",
+            "001565"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,5060 @@
+{
+  "source": {
+    "edition_id": "18021986-MAT",
+    "year": 1986,
+    "page": 21,
+    "path": "1986/02/18021986-MAT.pdf",
+    "pdf_sha256": "16224827907c525a2e9abb34f6b75dfe44e85697d925f29f509f8c2bbbc9d86d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=18021986-MAT.pdf&anio=1986&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/18021986-MAT-p0021.png",
+    "rendered_sha256": "50001338f7c66789517d836ccd79fbf16bf14905e2329eb1378885be65b449d3",
+    "input_sha256": "50001338f7c66789517d836ccd79fbf16bf14905e2329eb1378885be65b449d3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "28fbbb3e2e34df67a97f340776cba5815cabedb554c88c0146281b94519058e2",
+    "output_sha256": "303afb1a3f85e876498da56aa294f975a480516489ef9a079f7679692acbb94f",
+    "finish_reason": "stop",
+    "tokens": 4799,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "placement": 66,
+      "text": 76,
+      "number": 26
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.200,000.00",
+          "10.000,000.00"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.200,000.00",
+          "10.000,000.00"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              32,
+              12
+            ]
+          ],
+          [
+            [
+              32,
+              11
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "0045 Kgs",
+          [
+            [
+              1,
+              "447",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "447",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "037 FEKLISTOV",
+          [
+            [
+              1,
+              "583",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "563",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 126 Kgs",
+          [
+            [
+              1,
+              "442",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "462",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 BULTO",
+          [
+            [
+              1,
+              "189",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "497",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "199",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "492",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 CAJA",
+          [
+            [
+              1,
+              "101",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "23",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "447",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "484",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "445",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "503",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "580",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "643",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "698",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "101",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "23",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "163",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "447",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "484",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "465",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "503",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "560",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "643",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "698",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 CARTON",
+          [
+            [
+              1,
+              "1",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "604",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "1",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "604",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 PALETA",
+          [
+            [
+              1,
+              "331",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "437",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 PIEZA",
+          [
+            [
+              1,
+              "558",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "598",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10 Kgs",
+          [
+            [
+              1,
+              "445",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "465",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10 TAMBORES",
+          [
+            [
+              1,
+              "623",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "623",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "100 Kgs",
+          [
+            [
+              1,
+              "558",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "598",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "110 TAMBORES",
+          [
+            [
+              1,
+              "605",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "605",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12 BREMEN",
+          [
+            [
+              1,
+              "41",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "41",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "13 B AIRES",
+          [
+            [
+              1,
+              "643",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "643",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "13 CARTONES",
+          [
+            [
+              1,
+              "334",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "334",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "14 Kgs",
+          [
+            [
+              1,
+              "1",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "1",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1525 FEKLISTOV",
+          [
+            [
+              1,
+              "503",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "503",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "160 Kgs",
+          [
+            [
+              1,
+              "583",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "563",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1971",
+          [
+            [
+              1,
+              "1",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "1",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1974",
+          [
+            [
+              1,
+              "41",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "66",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "41",
+              "ANO"
+            ],
+            [
+              1,
+              "66",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1978",
+          [
+            [
+              1,
+              "101",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "101",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "198",
+          [
+            [
+              1,
+              "162",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "163",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1980",
+          [
+            [
+              1,
+              "189",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "199",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1981",
+          [
+            [
+              1,
+              "23",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "442",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "23",
+              "ANO"
+            ],
+            [
+              1,
+              "462",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1982",
+          [
+            [
+              1,
+              "815",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "558",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "815",
+              "ANO"
+            ],
+            [
+              1,
+              "598",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1985",
+          [
+            [
+              1,
+              "331",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "334",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "484",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "445",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "477",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "497",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "503",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "549",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "557",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "580",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "583",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "604",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "605",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "617",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "623",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "643",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "657",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "698",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "812",
+              "REGISTRO AÑO"
+            ],
+            [
+              1,
+              "822",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "437",
+              "ANO"
+            ],
+            [
+              1,
+              "334",
+              "ANO"
+            ],
+            [
+              1,
+              "484",
+              "ANO"
+            ],
+            [
+              1,
+              "465",
+              "ANO"
+            ],
+            [
+              1,
+              "477",
+              "ANO"
+            ],
+            [
+              1,
+              "492",
+              "ANO"
+            ],
+            [
+              1,
+              "503",
+              "ANO"
+            ],
+            [
+              1,
+              "545",
+              "ANO"
+            ],
+            [
+              1,
+              "557",
+              "ANO"
+            ],
+            [
+              1,
+              "560",
+              "ANO"
+            ],
+            [
+              1,
+              "563",
+              "ANO"
+            ],
+            [
+              1,
+              "604",
+              "ANO"
+            ],
+            [
+              1,
+              "605",
+              "ANO"
+            ],
+            [
+              1,
+              "607",
+              "ANO"
+            ],
+            [
+              1,
+              "623",
+              "ANO"
+            ],
+            [
+              1,
+              "643",
+              "ANO"
+            ],
+            [
+              1,
+              "657",
+              "ANO"
+            ],
+            [
+              1,
+              "698",
+              "ANO"
+            ],
+            [
+              1,
+              "812",
+              "ANO"
+            ],
+            [
+              1,
+              "822",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1995",
+          [
+            [
+              1,
+              "447",
+              "REGISTRO AÑO"
+            ]
+          ],
+          [
+            [
+              1,
+              "447",
+              "ANO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2 CAJAS",
+          [
+            [
+              1,
+              "812",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "812",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2 Kgs",
+          [
+            [
+              1,
+              "66",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "66",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2 ROLLOS",
+          [
+            [
+              1,
+              "657",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "657",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "20 Kgs",
+          [
+            [
+              1,
+              "162",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "163",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "20 SACOS",
+          [
+            [
+              1,
+              "549",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "545",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "218 Kgs",
+          [
+            [
+              1,
+              "23",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "23",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "25 Kgs",
+          [
+            [
+              1,
+              "484",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "484",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2500 Kgs",
+          [
+            [
+              1,
+              "623",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "623",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3 CAJAS",
+          [
+            [
+              1,
+              "617",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "607",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3 CARTONES",
+          [
+            [
+              1,
+              "66",
+              "CONTENIDO"
+            ],
+            [
+              1,
+              "557",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "66",
+              "CANTIDAD Y CLASE"
+            ],
+            [
+              1,
+              "557",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "304 Kgs",
+          [
+            [
+              1,
+              "334",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "334",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "31 FEKLISTOV",
+          [
+            [
+              1,
+              "334",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "334",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "33 Kgs",
+          [
+            [
+              1,
+              "497",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "492",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "38 Kgs",
+          [
+            [
+              1,
+              "557",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "557",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "389 Kgs",
+          [
+            [
+              1,
+              "698",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "698",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4 FARDOS",
+          [
+            [
+              1,
+              "822",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "822",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "40 Kgs",
+          [
+            [
+              1,
+              "477",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "477",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4500 Kgs",
+          [
+            [
+              1,
+              "189",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "199",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "475 Kgs",
+          [
+            [
+              1,
+              "41",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "41",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "480 Kgs",
+          [
+            [
+              1,
+              "643",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "643",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5 CARTONES",
+          [
+            [
+              1,
+              "477",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "477",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "502 GENOVA",
+          [
+            [
+              1,
+              "657",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "657",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "520 Kgs",
+          [
+            [
+              1,
+              "815",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "815",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5600 Kgs",
+          [
+            [
+              1,
+              "617",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "607",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6 HAMBURGO",
+          [
+            [
+              1,
+              "484",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "484",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "60 Kgs",
+          [
+            [
+              1,
+              "331",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "437",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "7 HAMBURGO",
+          [
+            [
+              1,
+              "698",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "698",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "708 Kgs",
+          [
+            [
+              1,
+              "503",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "503",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "8 CARTONES",
+          [
+            [
+              1,
+              "583",
+              "CONTENIDO"
+            ]
+          ],
+          [
+            [
+              1,
+              "563",
+              "CANTIDAD Y CLASE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "850 Kgs",
+          [
+            [
+              1,
+              "580",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "560",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "924 Kgs",
+          [
+            [
+              1,
+              "657",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "657",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "980 Kgs",
+          [
+            [
+              1,
+              "549",
+              "AGENCIA CONSIGNATARIA DEL BUQUE"
+            ]
+          ],
+          [
+            [
+              1,
+              "545",
+              "PESO TOTAL"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "ANYLA 07 ROTTERDAM",
+          [
+            [
+              1,
+              "477",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "477",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "B 1 2D 2415",
+          [
+            [
+              1,
+              "822",
+              "CANTIDAD Y CLASE"
+            ]
+          ],
+          [
+            [
+              1,
+              "822",
+              "MARCAS Y NUMEROS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "CAJA CON 2 RELOJES",
+          [
+            [
+              1,
+              "477",
+              "PESO TOTAL"
+            ]
+          ],
+          [
+            [
+              1,
+              "477",
+              "CONTENIDO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "LVYCA 004 FEKLISTOV",
+          [
+            [
+              1,
+              "812",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "812",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "MEMO 2 HAMBURGO",
+          [
+            [
+              1,
+              "1",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "1",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "R & M 94053",
+          [
+            [
+              1,
+              "23",
+              "CANTIDAD Y CLASE"
+            ]
+          ],
+          [
+            [
+              1,
+              "23",
+              "MARCAS Y NUMEROS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "ROYCA 7 ROTTERDAM",
+          [
+            [
+              1,
+              "447",
+              "MARCAS Y NUMEROS"
+            ]
+          ],
+          [
+            [
+              1,
+              "447",
+              "NUMERO CTO Y PTO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            107,
+            108,
+            107,
+            108
+          ],
+          "spark": [
+            "Larrondobuno"
+          ],
+          "alternative": [
+            "Larrndobuno"
+          ],
+          "before": [
+            "y",
+            "además",
+            "don",
+            "Santiago",
+            "Pereda"
+          ],
+          "after": [
+            "aceptó",
+            "el",
+            "cargo",
+            "de",
+            "albacea"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            296,
+            296,
+            296,
+            297
+          ],
+          "spark": [],
+          "alternative": [
+            "'"
+          ],
+          "before": [
+            "MERCANCIAS",
+            "EDICTO",
+            "No",
+            "3",
+            "/"
+          ],
+          "after": [
+            "\"",
+            "85",
+            "\"",
+            "DE",
+            "CONFORMIDAD"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            296,
+            297,
+            297,
+            298
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            "'"
+          ],
+          "before": [
+            "MERCANCIAS",
+            "EDICTO",
+            "No",
+            "3",
+            "/"
+          ],
+          "after": [
+            "85",
+            "\"",
+            "DE",
+            "CONFORMIDAD",
+            "CON"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            298,
+            298,
+            299,
+            300
+          ],
+          "spark": [],
+          "alternative": [
+            "'"
+          ],
+          "before": [
+            "No",
+            "3",
+            "/",
+            "\"",
+            "85"
+          ],
+          "after": [
+            "\"",
+            "DE",
+            "CONFORMIDAD",
+            "CON",
+            "LO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            298,
+            299,
+            300,
+            301
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            "'"
+          ],
+          "before": [
+            "No",
+            "3",
+            "/",
+            "\"",
+            "85"
+          ],
+          "after": [
+            "DE",
+            "CONFORMIDAD",
+            "CON",
+            "LO",
+            "ORDENADO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            327,
+            328,
+            329,
+            330
+          ],
+          "spark": [
+            "DE"
+          ],
+          "alternative": [
+            "/"
+          ],
+          "before": [
+            "DE",
+            "FECHA",
+            "20",
+            "DE",
+            "SEPTIEMBRE"
+          ],
+          "after": [
+            "84",
+            "Y",
+            "EN",
+            "LOS",
+            "TERMINOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            361,
+            362,
+            363,
+            363
+          ],
+          "spark": [
+            "DE"
+          ],
+          "alternative": [],
+          "before": [
+            "EL",
+            "ARTICULO",
+            "DE",
+            "LA",
+            "LEY"
+          ],
+          "after": [
+            "ADUANERA",
+            "EN",
+            "VIGOR",
+            "POR",
+            "DESCONOCERSE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            372,
+            372,
+            373,
+            374
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "EL",
+            "DOMICILIO",
+            "DE",
+            "LOS",
+            "INTERESADOS"
+          ],
+          "after": [
+            "MEDIANTE",
+            "EL",
+            "PRESENTE",
+            "EDICTO",
+            "SE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            436,
+            437,
+            438,
+            439
+          ],
+          "spark": [
+            "RESTRICIONES"
+          ],
+          "alternative": [
+            "RESTRICCIONES"
+          ],
+          "before": [
+            "LAS",
+            "OBLIGACIONES",
+            "EN",
+            "MATERIA",
+            "DE"
+          ],
+          "after": [
+            "Y",
+            "REQUISITOS",
+            "ESPECIALES",
+            "QUE",
+            "LA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            454,
+            454,
+            456,
+            457
+          ],
+          "spark": [],
+          "alternative": [
+            "ANO"
+          ],
+          "before": [
+            "LOS",
+            "CREDITOS",
+            "FISCALES",
+            "CAUSADOS",
+            "PARTE"
+          ],
+          "after": [
+            "REGISTRO",
+            "AÑO",
+            "ENTRADA",
+            "VAPOR",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            455,
+            456,
+            458,
+            458
+          ],
+          "spark": [
+            "AÑO"
+          ],
+          "alternative": [],
+          "before": [
+            "CREDITOS",
+            "FISCALES",
+            "CAUSADOS",
+            "PARTE",
+            "REGISTRO"
+          ],
+          "after": [
+            "ENTRADA",
+            "VAPOR",
+            "NOMBRE",
+            "DEL",
+            "INTERESADO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            483,
+            484,
+            485,
+            486
+          ],
+          "spark": [
+            "SF"
+          ],
+          "alternative": [
+            "SE"
+          ],
+          "before": [
+            "1",
+            "1971",
+            "454",
+            "71",
+            "MONTERREY"
+          ],
+          "after": [
+            "DESCONOCE",
+            "MEMO",
+            "2",
+            "HAMBURGO",
+            "JALAPA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            505,
+            506,
+            507,
+            508
+          ],
+          "spark": [
+            "MONTMORTI"
+          ],
+          "alternative": [
+            "MONTHOURTI"
+          ],
+          "before": [
+            "41",
+            "1974",
+            "675",
+            "74",
+            "MONTHOVELO"
+          ],
+          "after": [
+            "SE",
+            "DESCONOCE",
+            "12",
+            "BREMEN",
+            "JAM"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            510,
+            510,
+            512,
+            514
+          ],
+          "spark": [],
+          "alternative": [
+            "J",
+            "A"
+          ],
+          "before": [
+            "MONTMORTI",
+            "SE",
+            "DESCONOCE",
+            "12",
+            "BREMEN"
+          ],
+          "after": [
+            "JAM",
+            "59",
+            "SALOS",
+            "CAMBION",
+            "475"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            510,
+            511,
+            514,
+            515
+          ],
+          "spark": [
+            "JAM"
+          ],
+          "alternative": [
+            "M"
+          ],
+          "before": [
+            "MONTMORTI",
+            "SE",
+            "DESCONOCE",
+            "12",
+            "BREMEN"
+          ],
+          "after": [
+            "59",
+            "SALOS",
+            "CAMBION",
+            "475",
+            "Kgs"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            512,
+            514,
+            516,
+            518
+          ],
+          "spark": [
+            "SALOS",
+            "CAMBION"
+          ],
+          "alternative": [
+            "SACOS",
+            "CARBON"
+          ],
+          "before": [
+            "DESCONOCE",
+            "12",
+            "BREMEN",
+            "JAM",
+            "59"
+          ],
+          "after": [
+            "475",
+            "Kgs",
+            "IGNORADA",
+            "66",
+            "1974"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            527,
+            528,
+            531,
+            532
+          ],
+          "spark": [
+            "INGATASA"
+          ],
+          "alternative": [
+            "INCATASA"
+          ],
+          "before": [
+            "MEXICANO",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "3",
+            "CARTONES",
+            "IGNORADO",
+            "2",
+            "Kgs"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            556,
+            557,
+            560,
+            561
+          ],
+          "spark": [
+            "189"
+          ],
+          "alternative": [
+            "199"
+          ],
+          "before": [
+            "IGNORADO",
+            "IGNORADO",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1980",
+            "724",
+            "80",
+            "BUKAVI",
+            "SE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            560,
+            561,
+            564,
+            565
+          ],
+          "spark": [
+            "BUKAVI"
+          ],
+          "alternative": [
+            "BUKAVU"
+          ],
+          "before": [
+            "MEXICANA",
+            "189",
+            "1980",
+            "724",
+            "80"
+          ],
+          "after": [
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            567,
+            568,
+            571,
+            572
+          ],
+          "spark": [
+            "RECOMPUESTOS"
+          ],
+          "alternative": [
+            "RELOJPUESTOS"
+          ],
+          "before": [
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "E",
+            "S"
+          ],
+          "after": [
+            "1",
+            "BULTO",
+            "ABRAZADERAS",
+            "4500",
+            "Kgs"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            580,
+            582,
+            584,
+            586
+          ],
+          "spark": [
+            "FINNHAVY",
+            "SF"
+          ],
+          "alternative": [
+            "FINNHAWY",
+            "SE"
+          ],
+          "before": [
+            "MEXICANA",
+            "23",
+            "1981",
+            "531",
+            "81"
+          ],
+          "after": [
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "R",
+            "&"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            594,
+            594,
+            598,
+            599
+          ],
+          "spark": [],
+          "alternative": [
+            "DE"
+          ],
+          "before": [
+            "1",
+            "CAJA",
+            "ROLLOS",
+            "TELA",
+            "DE"
+          ],
+          "after": [
+            "ALAMBRE",
+            "218",
+            "Kgs",
+            "LOPEZ",
+            "HERMANOS"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            600,
+            601,
+            605,
+            606
+          ],
+          "spark": [
+            "162"
+          ],
+          "alternative": [
+            "163"
+          ],
+          "before": [
+            "218",
+            "Kgs",
+            "LOPEZ",
+            "HERMANOS",
+            "S"
+          ],
+          "after": [
+            "198",
+            "258",
+            "81",
+            "TOKIOTIS",
+            "SE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            602,
+            603,
+            607,
+            608
+          ],
+          "spark": [
+            "258"
+          ],
+          "alternative": [
+            "298"
+          ],
+          "before": [
+            "LOPEZ",
+            "HERMANOS",
+            "S",
+            "162",
+            "198"
+          ],
+          "after": [
+            "81",
+            "TOKIOTIS",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            604,
+            605,
+            609,
+            610
+          ],
+          "spark": [
+            "TOKIOTIS"
+          ],
+          "alternative": [
+            "TOKIUS"
+          ],
+          "before": [
+            "S",
+            "162",
+            "198",
+            "258",
+            "81"
+          ],
+          "after": [
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "AUGROMAC"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            609,
+            610,
+            614,
+            615
+          ],
+          "spark": [
+            "AUGROMAC"
+          ],
+          "alternative": [
+            "AURORAMACUM"
+          ],
+          "before": [
+            "TOKIOTIS",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "UMK",
+            "1348",
+            "11",
+            "CAJA",
+            "REFACC"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            610,
+            611,
+            615,
+            615
+          ],
+          "spark": [
+            "UMK"
+          ],
+          "alternative": [],
+          "before": [
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "AUGROMAC"
+          ],
+          "after": [
+            "1348",
+            "11",
+            "CAJA",
+            "REFACC",
+            "P"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            612,
+            613,
+            616,
+            617
+          ],
+          "spark": [
+            "11"
+          ],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            "MERCANCIA",
+            "SOBRANTE",
+            "AUGROMAC",
+            "UMK",
+            "1348"
+          ],
+          "after": [
+            "CAJA",
+            "REFACC",
+            "P",
+            "TRACCION",
+            "20"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            616,
+            617,
+            620,
+            621
+          ],
+          "spark": [
+            "TRACCION"
+          ],
+          "alternative": [
+            "TRACTOR"
+          ],
+          "before": [
+            "1348",
+            "11",
+            "CAJA",
+            "REFACC",
+            "P"
+          ],
+          "after": [
+            "20",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            622,
+            623,
+            626,
+            627
+          ],
+          "spark": [
+            "442"
+          ],
+          "alternative": [
+            "462"
+          ],
+          "before": [
+            "20",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1981",
+            "889",
+            "81",
+            "LUDWIGSHAFEN",
+            "EXPRESS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            628,
+            629,
+            632,
+            633
+          ],
+          "spark": [
+            "SF"
+          ],
+          "alternative": [
+            "SE"
+          ],
+          "before": [
+            "1981",
+            "889",
+            "81",
+            "LUDWIGSHAFEN",
+            "EXPRESS"
+          ],
+          "after": [
+            "DESCONOCE",
+            "SOT",
+            "LE",
+            "HAVRE",
+            "C"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            630,
+            631,
+            634,
+            635
+          ],
+          "spark": [
+            "SOT"
+          ],
+          "alternative": [
+            "501"
+          ],
+          "before": [
+            "81",
+            "LUDWIGSHAFEN",
+            "EXPRESS",
+            "SF",
+            "DESCONOCE"
+          ],
+          "after": [
+            "LE",
+            "HAVRE",
+            "C",
+            "D",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            634,
+            635,
+            638,
+            639
+          ],
+          "spark": [
+            "D"
+          ],
+          "alternative": [
+            "DE"
+          ],
+          "before": [
+            "DESCONOCE",
+            "SOT",
+            "LE",
+            "HAVRE",
+            "C"
+          ],
+          "after": [
+            "E",
+            "498",
+            "67",
+            "CARTONES",
+            "VINOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            635,
+            636,
+            639,
+            639
+          ],
+          "spark": [
+            "E"
+          ],
+          "alternative": [],
+          "before": [
+            "SOT",
+            "LE",
+            "HAVRE",
+            "C",
+            "D"
+          ],
+          "after": [
+            "498",
+            "67",
+            "CARTONES",
+            "VINOS",
+            "1"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            637,
+            638,
+            640,
+            641
+          ],
+          "spark": [
+            "67"
+          ],
+          "alternative": [
+            "47"
+          ],
+          "before": [
+            "HAVRE",
+            "C",
+            "D",
+            "E",
+            "498"
+          ],
+          "after": [
+            "CARTONES",
+            "VINOS",
+            "1",
+            "126",
+            "Kgs"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            657,
+            659,
+            660,
+            662
+          ],
+          "spark": [
+            "BOLLO",
+            "VUTE"
+          ],
+          "alternative": [
+            "ROLLO",
+            "YUTE"
+          ],
+          "before": [
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "KANDRIA",
+            "1"
+          ],
+          "after": [
+            "520",
+            "Kgs",
+            "REP",
+            "MARITIMA",
+            "MEXICANA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            664,
+            665,
+            667,
+            668
+          ],
+          "spark": [
+            "558"
+          ],
+          "alternative": [
+            "598"
+          ],
+          "before": [
+            "520",
+            "Kgs",
+            "REP",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1982",
+            "662",
+            "79",
+            "MARIA",
+            "DA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            674,
+            675,
+            677,
+            678
+          ],
+          "spark": [
+            "SENTOS"
+          ],
+          "alternative": [
+            "SANTOS"
+          ],
+          "before": [
+            "DA",
+            "PENHA",
+            "SE",
+            "DESCONOCE",
+            "82"
+          ],
+          "after": [
+            "S",
+            "M",
+            "1",
+            "PIEZA",
+            "MESA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            682,
+            682,
+            685,
+            688
+          ],
+          "spark": [],
+          "alternative": [
+            "OXID",
+            "Y",
+            "ROTA"
+          ],
+          "before": [
+            "1",
+            "PIEZA",
+            "MESA",
+            "P",
+            "SIERRA"
+          ],
+          "after": [
+            "100",
+            "Kgs",
+            "REP",
+            "MARITIMA",
+            "MEXICANA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            687,
+            688,
+            693,
+            694
+          ],
+          "spark": [
+            "331"
+          ],
+          "alternative": [
+            "437"
+          ],
+          "before": [
+            "100",
+            "Kgs",
+            "REP",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1985",
+            "70",
+            "85",
+            "INCONTRANS",
+            "SPIRIT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            693,
+            694,
+            699,
+            700
+          ],
+          "spark": [
+            "SUNOX"
+          ],
+          "alternative": [
+            "SONOX"
+          ],
+          "before": [
+            "1985",
+            "70",
+            "85",
+            "INCONTRANS",
+            "SPIRIT"
+          ],
+          "after": [
+            "S",
+            "A",
+            "3",
+            "ROTTERDAM",
+            "SUNOX"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            696,
+            697,
+            702,
+            702
+          ],
+          "spark": [
+            "3"
+          ],
+          "alternative": [],
+          "before": [
+            "INCONTRANS",
+            "SPIRIT",
+            "SUNOX",
+            "S",
+            "A"
+          ],
+          "after": [
+            "ROTTERDAM",
+            "SUNOX",
+            "TRAFINTER",
+            "1",
+            "PALETA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            698,
+            699,
+            703,
+            704
+          ],
+          "spark": [
+            "SUNOX"
+          ],
+          "alternative": [
+            "SONOX"
+          ],
+          "before": [
+            "SUNOX",
+            "S",
+            "A",
+            "3",
+            "ROTTERDAM"
+          ],
+          "after": [
+            "TRAFINTER",
+            "1",
+            "PALETA",
+            "OXID",
+            "Y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            702,
+            705,
+            707,
+            707
+          ],
+          "spark": [
+            "OXID",
+            "Y",
+            "ROTA"
+          ],
+          "alternative": [],
+          "before": [
+            "ROTTERDAM",
+            "SUNOX",
+            "TRAFINTER",
+            "1",
+            "PALETA"
+          ],
+          "after": [
+            "PELICULA",
+            "PLAST",
+            "60",
+            "Kgs",
+            "AG"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            719,
+            719,
+            721,
+            722
+          ],
+          "spark": [],
+          "alternative": [
+            "INTERAMERICANA"
+          ],
+          "before": [
+            "70",
+            "85",
+            "INCONTRANS",
+            "SPIRIT",
+            "EDIT"
+          ],
+          "after": [
+            "31",
+            "FEKLISTOV",
+            "N",
+            "EDITORIAL",
+            "INT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            737,
+            738,
+            740,
+            741
+          ],
+          "spark": [
+            "VOYAGER"
+          ],
+          "alternative": [
+            "VOYAGUER"
+          ],
+          "before": [
+            "447",
+            "1995",
+            "111",
+            "85",
+            "LEDAR"
+          ],
+          "after": [
+            "INTERAMERICANA",
+            "SE",
+            "DESCONOCE",
+            "ROYCA",
+            "7"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            738,
+            739,
+            741,
+            741
+          ],
+          "spark": [
+            "INTERAMERICANA"
+          ],
+          "alternative": [],
+          "before": [
+            "1995",
+            "111",
+            "85",
+            "LEDAR",
+            "VOYAGER"
+          ],
+          "after": [
+            "SE",
+            "DESCONOCE",
+            "ROYCA",
+            "7",
+            "ROTTERDAM"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            744,
+            745,
+            746,
+            747
+          ],
+          "spark": [
+            "JAWA"
+          ],
+          "alternative": [
+            "JAVA"
+          ],
+          "before": [
+            "SE",
+            "DESCONOCE",
+            "ROYCA",
+            "7",
+            "ROTTERDAM"
+          ],
+          "after": [
+            "INTERNATIONAL",
+            "F",
+            "4",
+            "HC",
+            "1"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            771,
+            772,
+            773,
+            774
+          ],
+          "spark": [
+            "PORELANA"
+          ],
+          "alternative": [
+            "PORCELANA"
+          ],
+          "before": [
+            "MARIA",
+            "ELENA",
+            "CANTU",
+            "1",
+            "CAJA"
+          ],
+          "after": [
+            "25",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            777,
+            778,
+            779,
+            780
+          ],
+          "spark": [
+            "445"
+          ],
+          "alternative": [
+            "465"
+          ],
+          "before": [
+            "25",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1985",
+            "104",
+            "85",
+            "TOLUCA",
+            "LIC"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            784,
+            784,
+            786,
+            787
+          ],
+          "spark": [],
+          "alternative": [
+            "ZARACHO"
+          ],
+          "before": [
+            "104",
+            "85",
+            "TOLUCA",
+            "LIC",
+            "A"
+          ],
+          "after": [
+            "ZARALHO",
+            "SU",
+            "7",
+            "HAMBURGO",
+            "SERPOVER"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            784,
+            786,
+            787,
+            789
+          ],
+          "spark": [
+            "ZARALHO",
+            "SU"
+          ],
+          "alternative": [
+            "ZAPATA",
+            "SG"
+          ],
+          "before": [
+            "104",
+            "85",
+            "TOLUCA",
+            "LIC",
+            "A"
+          ],
+          "after": [
+            "7",
+            "HAMBURGO",
+            "SERPOVER",
+            "1",
+            "CAJA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            806,
+            807,
+            809,
+            810
+          ],
+          "spark": [
+            "ACUÑA"
+          ],
+          "alternative": [
+            "ACUNA"
+          ],
+          "before": [
+            "85",
+            "P",
+            "ANETA",
+            "LIC",
+            "ALBERTO"
+          ],
+          "after": [
+            "ANYLA",
+            "07",
+            "ROTTERDAM",
+            "LIC",
+            "ALBERTO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            810,
+            811,
+            813,
+            814
+          ],
+          "spark": [
+            "LIC"
+          ],
+          "alternative": [
+            "LIL"
+          ],
+          "before": [
+            "ALBERTO",
+            "ACUÑA",
+            "ANYLA",
+            "07",
+            "ROTTERDAM"
+          ],
+          "after": [
+            "ALBERTO",
+            "A",
+            "CONSTRUCC",
+            "METALICAS",
+            "5"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            826,
+            827,
+            829,
+            830
+          ],
+          "spark": [
+            "497"
+          ],
+          "alternative": [
+            "492"
+          ],
+          "before": [
+            "40",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1985",
+            "153",
+            "85",
+            "GALEONA",
+            "SE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            836,
+            837,
+            839,
+            840
+          ],
+          "spark": [
+            "NUL"
+          ],
+          "alternative": [
+            "NUS"
+          ],
+          "before": [
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "C"
+          ],
+          "after": [
+            "S",
+            "A",
+            "RAMON",
+            "y",
+            "CAJAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            840,
+            841,
+            843,
+            844
+          ],
+          "spark": [
+            "y"
+          ],
+          "alternative": [
+            "Y"
+          ],
+          "before": [
+            "C",
+            "NUL",
+            "S",
+            "A",
+            "RAMON"
+          ],
+          "after": [
+            "CAJAL",
+            "1",
+            "BULTO",
+            "IGNORADO",
+            "33"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            866,
+            867,
+            869,
+            870
+          ],
+          "spark": [
+            "("
+          ],
+          "alternative": [
+            "ISOBRANTE"
+          ],
+          "before": [
+            "1",
+            "CAJA",
+            "PARTES",
+            "P",
+            "AUTO"
+          ],
+          "after": [
+            "SOBRANTE",
+            ")",
+            "708",
+            "Kgs",
+            "AG"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            867,
+            869,
+            870,
+            870
+          ],
+          "spark": [
+            "SOBRANTE",
+            ")"
+          ],
+          "alternative": [],
+          "before": [
+            "CAJA",
+            "PARTES",
+            "P",
+            "AUTO",
+            "("
+          ],
+          "after": [
+            "708",
+            "Kgs",
+            "AG",
+            "LOPEZ",
+            "HERMANOS"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            874,
+            875,
+            875,
+            876
+          ],
+          "spark": [
+            "549"
+          ],
+          "alternative": [
+            "545"
+          ],
+          "before": [
+            "708",
+            "Kgs",
+            "AG",
+            "LOPEZ",
+            "HERMANOS"
+          ],
+          "after": [
+            "1985",
+            "155",
+            "85",
+            "HEICON",
+            "SF"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            879,
+            880,
+            880,
+            881
+          ],
+          "spark": [
+            "SF"
+          ],
+          "alternative": [
+            "SE"
+          ],
+          "before": [
+            "549",
+            "1985",
+            "155",
+            "85",
+            "HEICON"
+          ],
+          "after": [
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "PME",
+            "1948"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            883,
+            885,
+            884,
+            886
+          ],
+          "spark": [
+            "PME",
+            "1948"
+          ],
+          "alternative": [
+            "RMC",
+            "1848"
+          ],
+          "before": [
+            "HEICON",
+            "SF",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "GIFT",
+            "20",
+            "SACOS",
+            "ENSENANZA",
+            "ESPECIES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            886,
+            886,
+            887,
+            889
+          ],
+          "spark": [],
+          "alternative": [
+            "BARIONCHA",
+            "ORIO"
+          ],
+          "before": [
+            "MERCANCIA",
+            "SOBRANTE",
+            "PME",
+            "1948",
+            "GIFT"
+          ],
+          "after": [
+            "20",
+            "SACOS",
+            "ENSENANZA",
+            "ESPECIES",
+            "980"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            888,
+            889,
+            891,
+            891
+          ],
+          "spark": [
+            "ENSENANZA"
+          ],
+          "alternative": [],
+          "before": [
+            "PME",
+            "1948",
+            "GIFT",
+            "20",
+            "SACOS"
+          ],
+          "after": [
+            "ESPECIES",
+            "980",
+            "Kgs",
+            "NAVEMAR",
+            "557"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            903,
+            905,
+            905,
+            905
+          ],
+          "spark": [
+            "BARIONCHA",
+            "ORRO"
+          ],
+          "alternative": [],
+          "before": [
+            "SCHULTE",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "S",
+            "M",
+            "S",
+            "N",
+            "3"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            917,
+            918,
+            917,
+            918
+          ],
+          "spark": [
+            "580"
+          ],
+          "alternative": [
+            "560"
+          ],
+          "before": [
+            "38",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1985",
+            "152",
+            "85",
+            "SKOGSBORG",
+            "SE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            938,
+            939,
+            938,
+            939
+          ],
+          "spark": [
+            "583"
+          ],
+          "alternative": [
+            "563"
+          ],
+          "before": [
+            "850",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1985",
+            "187",
+            "85",
+            "INCONTRANS",
+            "SPEED"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            940,
+            941,
+            940,
+            941
+          ],
+          "spark": [
+            "187"
+          ],
+          "alternative": [
+            "167"
+          ],
+          "before": [
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "583",
+            "1985"
+          ],
+          "after": [
+            "85",
+            "INCONTRANS",
+            "SPEED",
+            "NUEVA",
+            "EDIT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            956,
+            956,
+            956,
+            957
+          ],
+          "spark": [],
+          "alternative": [
+            "ENSEÑANZA"
+          ],
+          "before": [
+            "8",
+            "CARTONES",
+            "LIBROS",
+            "P",
+            "LA"
+          ],
+          "after": [
+            "160",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            963,
+            964,
+            964,
+            965
+          ],
+          "spark": [
+            "186"
+          ],
+          "alternative": [
+            "166"
+          ],
+          "before": [
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "604",
+            "1985"
+          ],
+          "after": [
+            "85",
+            "MONTERREY",
+            "INTERAMERICANA",
+            "SE",
+            "DESCONOCE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            971,
+            972,
+            972,
+            973
+          ],
+          "spark": [
+            "FFENTHOL"
+          ],
+          "alternative": [
+            "FFNTHOL"
+          ],
+          "before": [
+            "INTERAMERICANA",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "VDO",
+            "84789",
+            "1",
+            "CARTON",
+            "ENSENANZA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            976,
+            977,
+            977,
+            977
+          ],
+          "spark": [
+            "ENSENANZA"
+          ],
+          "alternative": [],
+          "before": [
+            "FFENTHOL",
+            "VDO",
+            "84789",
+            "1",
+            "CARTON"
+          ],
+          "after": [
+            "REFACCIONES",
+            "150",
+            "Kgs",
+            "AG",
+            "MARITIMA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            979,
+            980,
+            979,
+            980
+          ],
+          "spark": [
+            "Kgs"
+          ],
+          "alternative": [
+            "Ygs"
+          ],
+          "before": [
+            "1",
+            "CARTON",
+            "ENSENANZA",
+            "REFACCIONES",
+            "150"
+          ],
+          "after": [
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "605",
+            "1985"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            992,
+            992,
+            992,
+            993
+          ],
+          "spark": [],
+          "alternative": [
+            "POLD"
+          ],
+          "before": [
+            "MONTERREY",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "POCD",
+            "7771",
+            "100",
+            "110",
+            "TAMBORES"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            992,
+            994,
+            993,
+            995
+          ],
+          "spark": [
+            "POCD",
+            "7771"
+          ],
+          "alternative": [
+            "777",
+            "1"
+          ],
+          "before": [
+            "MONTERREY",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "100",
+            "110",
+            "TAMBORES",
+            "LIANURO",
+            "2815"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            998,
+            999,
+            999,
+            1000
+          ],
+          "spark": [
+            "2815"
+          ],
+          "alternative": [
+            "2915"
+          ],
+          "before": [
+            "7771",
+            "100",
+            "110",
+            "TAMBORES",
+            "LIANURO"
+          ],
+          "after": [
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "617"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1003,
+            1004,
+            1004,
+            1005
+          ],
+          "spark": [
+            "617"
+          ],
+          "alternative": [
+            "607"
+          ],
+          "before": [
+            "2815",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ],
+          "after": [
+            "1985",
+            "176",
+            "85",
+            "MONTERREY",
+            "SE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1005,
+            1006,
+            1006,
+            1007
+          ],
+          "spark": [
+            "176"
+          ],
+          "alternative": [
+            "166"
+          ],
+          "before": [
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "617",
+            "1985"
+          ],
+          "after": [
+            "85",
+            "MONTERREY",
+            "SE",
+            "DESCONOCE",
+            "MERCANCIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1017,
+            1017,
+            1018,
+            1020
+          ],
+          "spark": [],
+          "alternative": [
+            "VIA",
+            "COAT"
+          ],
+          "before": [
+            "N",
+            "Y",
+            "A",
+            "MEXICO",
+            "4320"
+          ],
+          "after": [
+            "3",
+            "CAJAS",
+            "PARTES",
+            "5600",
+            "Kgs"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1029,
+            1031,
+            1032,
+            1034
+          ],
+          "spark": [
+            "NEU",
+            "LLM"
+          ],
+          "alternative": [
+            "NÉUULM",
+            "SE"
+          ],
+          "before": [
+            "MEXICANA",
+            "623",
+            "1985",
+            "185",
+            "85"
+          ],
+          "after": [
+            "SF",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "VIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1031,
+            1032,
+            1034,
+            1034
+          ],
+          "spark": [
+            "SF"
+          ],
+          "alternative": [],
+          "before": [
+            "1985",
+            "185",
+            "85",
+            "NEU",
+            "LLM"
+          ],
+          "after": [
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE",
+            "VIA",
+            "COAT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1035,
+            1037,
+            1037,
+            1037
+          ],
+          "spark": [
+            "VIA",
+            "COAT"
+          ],
+          "alternative": [],
+          "before": [
+            "LLM",
+            "SF",
+            "DESCONOCE",
+            "MERCANCIA",
+            "SOBRANTE"
+          ],
+          "after": [
+            "HOESHSF",
+            "AZIL",
+            "50",
+            "10",
+            "TAMBORES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1042,
+            1043,
+            1042,
+            1042
+          ],
+          "spark": [
+            "PARTES"
+          ],
+          "alternative": [],
+          "before": [
+            "HOESHSF",
+            "AZIL",
+            "50",
+            "10",
+            "TAMBORES"
+          ],
+          "after": [
+            "P",
+            "QUIMICOS",
+            "2500",
+            "Kgs",
+            "AG"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1052,
+            1053,
+            1051,
+            1052
+          ],
+          "spark": [
+            "182"
+          ],
+          "alternative": [
+            "187"
+          ],
+          "before": [
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "643",
+            "1985"
+          ],
+          "after": [
+            "85",
+            "FORMOSA",
+            "S",
+            "M",
+            "ROMERO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1055,
+            1057,
+            1054,
+            1056
+          ],
+          "spark": [
+            "S",
+            "M"
+          ],
+          "alternative": [
+            "SRI",
+            "H"
+          ],
+          "before": [
+            "643",
+            "1985",
+            "182",
+            "85",
+            "FORMOSA"
+          ],
+          "after": [
+            "ROMERO",
+            "13",
+            "B",
+            "AIRES",
+            "ECHANT"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1061,
+            1062,
+            1060,
+            1061
+          ],
+          "spark": [
+            "ECHANT"
+          ],
+          "alternative": [
+            "ECHART"
+          ],
+          "before": [
+            "M",
+            "ROMERO",
+            "13",
+            "B",
+            "AIRES"
+          ],
+          "after": [
+            "1",
+            "CAJA",
+            "VINOS",
+            "FINOS",
+            "480"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1080,
+            1081,
+            1079,
+            1080
+          ],
+          "spark": [
+            "CURMEL"
+          ],
+          "alternative": [
+            "CURRIEL"
+          ],
+          "before": [
+            "NEW",
+            "FORTUNE",
+            "BACCALONI",
+            "C",
+            "B"
+          ],
+          "after": [
+            "S",
+            "A",
+            "502",
+            "GENOVA",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1087,
+            1088,
+            1086,
+            1087
+          ],
+          "spark": [
+            "CURMEL"
+          ],
+          "alternative": [
+            "CURRIEL"
+          ],
+          "before": [
+            "A",
+            "502",
+            "GENOVA",
+            "C",
+            "B"
+          ],
+          "after": [
+            "BNS",
+            "SANCHO",
+            "2",
+            "ROLLOS",
+            "MUSTR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1089,
+            1090,
+            1088,
+            1089
+          ],
+          "spark": [
+            "SANCHO"
+          ],
+          "alternative": [
+            "SANCHE"
+          ],
+          "before": [
+            "GENOVA",
+            "C",
+            "B",
+            "CURMEL",
+            "BNS"
+          ],
+          "after": [
+            "2",
+            "ROLLOS",
+            "MUSTR",
+            "S",
+            "VALOR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1095,
+            1096,
+            1094,
+            1095
+          ],
+          "spark": [
+            "MARGUERAS"
+          ],
+          "alternative": [
+            "MANGUERAS"
+          ],
+          "before": [
+            "2",
+            "ROLLOS",
+            "MUSTR",
+            "S",
+            "VALOR"
+          ],
+          "after": [
+            "DE",
+            "HULE",
+            "924",
+            "Kgs",
+            "AG"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1121,
+            1121,
+            1120,
+            1121
+          ],
+          "spark": [],
+          "alternative": [
+            "SEMIDETERMINADOS"
+          ],
+          "before": [
+            "V",
+            "NS",
+            "1",
+            "CAJA",
+            "DIDOS"
+          ],
+          "after": [
+            "389",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "TRANSOCAN"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1141,
+            1142,
+            1141,
+            1141
+          ],
+          "spark": [
+            "SEMIDETERMINADOS"
+          ],
+          "alternative": [],
+          "before": [
+            "FEKLISTOV",
+            "SAN",
+            "CLARA",
+            "2",
+            "CAJAS"
+          ],
+          "after": [
+            "PRODUCTOS",
+            "DE",
+            "238",
+            "Kgs",
+            "AG"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1144,
+            1144,
+            1143,
+            1144
+          ],
+          "spark": [],
+          "alternative": [
+            "REFRACTARIOS"
+          ],
+          "before": [
+            "2",
+            "CAJAS",
+            "SEMIDETERMINADOS",
+            "PRODUCTOS",
+            "DE"
+          ],
+          "after": [
+            "238",
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1144,
+            1145,
+            1144,
+            1145
+          ],
+          "spark": [
+            "238"
+          ],
+          "alternative": [
+            "239"
+          ],
+          "before": [
+            "2",
+            "CAJAS",
+            "SEMIDETERMINADOS",
+            "PRODUCTOS",
+            "DE"
+          ],
+          "after": [
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "822"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1166,
+            1167,
+            1166,
+            1166
+          ],
+          "spark": [
+            "REFRACTARIOS"
+          ],
+          "alternative": [],
+          "before": [
+            "2",
+            "D",
+            "2415",
+            "4",
+            "FARDOS"
+          ],
+          "after": [
+            "CORCHO",
+            "2800",
+            "Kgs",
+            "AG",
+            "MARITIMA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1168,
+            1169,
+            1167,
+            1168
+          ],
+          "spark": [
+            "2800"
+          ],
+          "alternative": [
+            "2600"
+          ],
+          "before": [
+            "2415",
+            "4",
+            "FARDOS",
+            "REFRACTARIOS",
+            "CORCHO"
+          ],
+          "after": [
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "NOTA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1174,
+            1175,
+            1173,
+            1173
+          ],
+          "spark": [
+            ":"
+          ],
+          "alternative": [],
+          "before": [
+            "Kgs",
+            "AG",
+            "MARITIMA",
+            "MEXICANA",
+            "NOTA"
+          ],
+          "after": [
+            "LA",
+            "NOTIFICACION",
+            "CORRESPONDIENTE",
+            "AL",
+            "PARTE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1180,
+            1181,
+            1178,
+            1179
+          ],
+          "spark": [
+            "468"
+          ],
+          "alternative": [
+            "465"
+          ],
+          "before": [
+            "LA",
+            "NOTIFICACION",
+            "CORRESPONDIENTE",
+            "AL",
+            "PARTE"
+          ],
+          "after": [
+            "85",
+            "REG",
+            "ENT",
+            "104",
+            "85"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1187,
+            1188,
+            1185,
+            1186
+          ],
+          "spark": [
+            "TOLUCA"
+          ],
+          "alternative": [
+            "TOLUCACTO"
+          ],
+          "before": [
+            "REG",
+            "ENT",
+            "104",
+            "85",
+            "VAPOR"
+          ],
+          "after": [
+            "CTO",
+            "EMBARQUE",
+            "SG",
+            "7",
+            "HAMBURGO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1188,
+            1189,
+            1186,
+            1186
+          ],
+          "spark": [
+            "CTO"
+          ],
+          "alternative": [],
+          "before": [
+            "ENT",
+            "104",
+            "85",
+            "VAPOR",
+            "TOLUCA"
+          ],
+          "after": [
+            "EMBARQUE",
+            "SG",
+            "7",
+            "HAMBURGO",
+            "UNA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1231,
+            1238,
+            1228,
+            1228
+          ],
+          "spark": [
+            "!",
+            "[",
+            "logo",
+            ":",
+            "HACIENDA",
+            "SHCP",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "V",
+            "A",
+            "FRANCISCO",
+            "KING",
+            "HERNANDEZ"
+          ],
+          "after": [
+            "17",
+            ",",
+            "18",
+            "y",
+            "19"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1251,
+            1251,
+            1241,
+            1248
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "!",
+            "[",
+            "logo",
+            ":",
+            "Hacienda",
+            "]"
+          ],
+          "before": [
+            "R",
+            ".",
+            "—",
+            "0411",
+            ")"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

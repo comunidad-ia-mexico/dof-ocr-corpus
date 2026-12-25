@@ -1,0 +1,113 @@
+{
+  "source": {
+    "edition_id": "21101999-MAT",
+    "year": 1999,
+    "page": 216,
+    "path": "1999/10/21101999-MAT.pdf",
+    "pdf_sha256": "b3d6c0c3cf5ce32a095d74f6c20b6330201321809db6c7910eab6c3687c8cba3",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=21101999-MAT.pdf&anio=1999&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/21101999-MAT-p0216.png",
+    "rendered_sha256": "9938c76b2c8fae4b643edf35c13795b2aa3d5f7a03898751fbb9ab097124ed55",
+    "input_sha256": "9938c76b2c8fae4b643edf35c13795b2aa3d5f7a03898751fbb9ab097124ed55",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "fb261a43e9124b9d8098a98d3341159616c7fed6b03ee753a0bf9bfac20483fb",
+    "output_sha256": "617a7e58ee0b473fd200b03c5e131b819c53e25dfedc3fe5f6ef00f6df5a9057",
+    "finish_reason": "stop",
+    "tokens": 1033,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            117,
+            116,
+            117
+          ],
+          "spark": [
+            "signados"
+          ],
+          "alternative": [
+            "firmados"
+          ],
+          "before": [
+            "comercio",
+            "que",
+            "nuestro",
+            "país",
+            "tiene"
+          ],
+          "after": [
+            ",",
+            "para",
+            "el",
+            "suministro",
+            "de"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

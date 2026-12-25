@@ -1,0 +1,615 @@
+{
+  "source": {
+    "edition_id": "20061962-MAT",
+    "year": 1962,
+    "page": 1,
+    "path": "1962/06/20061962-MAT.pdf",
+    "pdf_sha256": "75128a62155ab63876ec9b90a830f97a314cdfe0da7c33feedb743d775460395",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20061962-MAT.pdf&anio=1962&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/20061962-MAT-p0001.png",
+    "rendered_sha256": "cbef351dc40679e475eba8fe5c8acffb5284a7a738590ddcbbd2c6a003416bff",
+    "input_sha256": "cbef351dc40679e475eba8fe5c8acffb5284a7a738590ddcbbd2c6a003416bff",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "bf4daa577f0b0a001e79424bc6bec819b249a21afeb42330eb5aab9ce73a2720",
+    "output_sha256": "a7eb6ffce4828ccf07452dcc470dd76e74c5c899d9081daced0d375d9f33fa06",
+    "finish_reason": "stop",
+    "tokens": 1351,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 3,
+      "block": 5,
+      "number": 1,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              10,
+              4
+            ]
+          ],
+          []
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            4,
+            5,
+            4,
+            5
+          ],
+          "spark": [
+            "seal"
+          ],
+          "alternative": [
+            "logo"
+          ],
+          "before": [
+            "DIARIO",
+            "OFICIAL",
+            "!",
+            "["
+          ],
+          "after": [
+            ":",
+            "Escudo",
+            "de",
+            "los",
+            "Estados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            54,
+            60,
+            54,
+            54
+          ],
+          "spark": [
+            "DEPARTAMENTO",
+            "DE",
+            "ASUNTOS",
+            "AGRARIOS",
+            "Y",
+            "COLONIZACION"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "1961",
+            "SUMARIO",
+            "PODER",
+            "LEGISLATIVO"
+          ],
+          "after": [
+            "CONGRESO",
+            "DE",
+            "LA",
+            "UNION",
+            "Declaratoria"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            64,
+            82,
+            58,
+            58
+          ],
+          "spark": [
+            "Declaratoria",
+            "de",
+            "propiedad",
+            "nacional",
+            "del",
+            "terreno",
+            "ubicado",
+            "en",
+            "la",
+            "Delegación",
+            "de",
+            "Isla",
+            "Mujeres",
+            ",",
+            "Q",
+            ".",
+            "Roo",
+            "5"
+          ],
+          "alternative": [],
+          "before": [
+            "COLONIZACION",
+            "CONGRESO",
+            "DE",
+            "LA",
+            "UNION"
+          ],
+          "after": [
+            "Acta",
+            "de",
+            "la",
+            "sesión",
+            "de"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            108,
+            135,
+            84,
+            84
+          ],
+          "spark": [
+            "Solicitud",
+            "de",
+            "vecinos",
+            "radicados",
+            "en",
+            "Xihuicalco",
+            ",",
+            "en",
+            "Chicon",
+            "-",
+            "tepec",
+            ",",
+            "Ver",
+            ".",
+            ",",
+            "para",
+            "la",
+            "creación",
+            "de",
+            "un",
+            "centro",
+            "de",
+            "pobla",
+            "-",
+            "ción",
+            "agrícola",
+            "5"
+          ],
+          "alternative": [],
+          "before": [
+            "novecientos",
+            "sesenta",
+            "y",
+            "uno",
+            "1"
+          ],
+          "after": [
+            "PODER",
+            "EJECUTIVO",
+            "Solicitud",
+            "de",
+            "vecinos"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            137,
+            169,
+            86,
+            86
+          ],
+          "spark": [
+            "Solicitud",
+            "de",
+            "vecinos",
+            "radicados",
+            "en",
+            "el",
+            "poblado",
+            "de",
+            "Mandinga",
+            "Cardón",
+            ",",
+            "en",
+            "Alvarado",
+            ",",
+            "Ver",
+            ".",
+            ",",
+            "para",
+            "la",
+            "creación",
+            "de",
+            "un",
+            "centro",
+            "de",
+            "población",
+            "agrícola",
+            "que",
+            "se",
+            "denominará",
+            "Ursulo",
+            "Galván",
+            "6"
+          ],
+          "alternative": [],
+          "before": [
+            "ción",
+            "agrícola",
+            "5",
+            "PODER",
+            "EJECUTIVO"
+          ],
+          "after": [
+            "SECRETARIA",
+            "DE",
+            "RELACIONES",
+            "EXTERIORES",
+            "DEPARTAMENTO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            173,
+            177,
+            90,
+            90
+          ],
+          "spark": [
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "alternative": [],
+          "before": [
+            "6",
+            "SECRETARIA",
+            "DE",
+            "RELACIONES",
+            "EXTERIORES"
+          ],
+          "after": [
+            "Autorización",
+            "Provisional",
+            "número",
+            "31",
+            "en"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            206,
+            236,
+            119,
+            119
+          ],
+          "spark": [
+            "Convocatoria",
+            "a",
+            "los",
+            "Aspirantes",
+            "al",
+            "Ejercicio",
+            "del",
+            "Notariado",
+            ",",
+            "con",
+            "Patente",
+            "registrada",
+            ",",
+            "para",
+            "sustentar",
+            "examen",
+            "y",
+            "obtener",
+            "el",
+            "nombramiento",
+            "de",
+            "Notario",
+            "número",
+            "24",
+            "del",
+            "D",
+            ".",
+            "F",
+            ".",
+            "6"
+          ],
+          "alternative": [],
+          "before": [
+            "Veracruz",
+            ",",
+            "Ver",
+            ".",
+            "2"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "Exequátur",
+            "número",
+            "8"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            288,
+            295,
+            171,
+            171
+          ],
+          "spark": [
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales",
+            "7",
+            "a",
+            "16"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Juárez",
+            ",",
+            "Chihuahua",
+            "2"
+          ],
+          "after": [
+            "SECRETARIA",
+            "DE",
+            "HACIENDA",
+            "Y",
+            "CREDITO"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            329,
+            329,
+            205,
+            327
+          ],
+          "spark": [],
+          "alternative": [
+            "DEPARTAMENTO",
+            "DE",
+            "ASUNTOS",
+            "AGRARIOS",
+            "Y",
+            "COLONIZACION",
+            "Declaratoria",
+            "de",
+            "propiedad",
+            "nacional",
+            "del",
+            "terreno",
+            "ubicado",
+            "en",
+            "la",
+            "Delegación",
+            "de",
+            "Isla",
+            "Mujeres",
+            ",",
+            "Q",
+            ".",
+            "Roo",
+            "5",
+            "Solicitud",
+            "de",
+            "vecinos",
+            "radicados",
+            "en",
+            "Xihuicalco",
+            ",",
+            "en",
+            "Chicon",
+            "-",
+            "tepec",
+            ",",
+            "Ver",
+            ".",
+            ",",
+            "para",
+            "la",
+            "creación",
+            "de",
+            "un",
+            "centro",
+            "de",
+            "población",
+            "agrícola",
+            "5",
+            "Solicitud",
+            "de",
+            "vecinos",
+            "radicados",
+            "en",
+            "el",
+            "poblado",
+            "de",
+            "Mandinga",
+            "Cardón",
+            ",",
+            "en",
+            "Alvarado",
+            ",",
+            "Ver",
+            ".",
+            ",",
+            "para",
+            "la",
+            "creación",
+            "de",
+            "un",
+            "centro",
+            "de",
+            "población",
+            "agrícola",
+            "que",
+            "se",
+            "denominará",
+            "Ursulo",
+            "Galván",
+            "6",
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL",
+            "Convocatoria",
+            "a",
+            "los",
+            "Aspirantes",
+            "al",
+            "Ejercicio",
+            "del",
+            "Notariado",
+            ",",
+            "con",
+            "Patente",
+            "registrada",
+            ",",
+            "para",
+            "sustentar",
+            "examen",
+            "y",
+            "obtener",
+            "el",
+            "nombramiento",
+            "de",
+            "Notario",
+            "número",
+            "24",
+            "del",
+            "D",
+            ".",
+            "F",
+            ".",
+            "6",
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales",
+            "7",
+            "a",
+            "16"
+          ],
+          "before": [
+            "y",
+            "de",
+            "Ingresos",
+            "Mercantiles",
+            "2"
+          ],
+          "after": [
+            "PODER",
+            "LEGISLATIVO",
+            "CONGRESO",
+            "DE",
+            "LA"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "Acta",
+            "de",
+            "la",
+            "sesión",
+            "de",
+            "apertura",
+            "del",
+            "XLV"
+          ],
+          82,
+          58
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

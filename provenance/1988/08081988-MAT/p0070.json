@@ -1,0 +1,489 @@
+{
+  "source": {
+    "edition_id": "08081988-MAT",
+    "year": 1988,
+    "page": 70,
+    "path": "1988/08/08081988-MAT.pdf",
+    "pdf_sha256": "2c3b999890d1a696c1463a8516b38612f4457b6464eba47a1518d31fee03c641",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08081988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/08081988-MAT-p0070.png",
+    "rendered_sha256": "3fca6e3dc4d77cf30192706fe03ac29f83031ef131506f18ded71d90e573cdfd",
+    "input_sha256": "3fca6e3dc4d77cf30192706fe03ac29f83031ef131506f18ded71d90e573cdfd",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3ef10f3157fc416f54ab206c331f78a18ddd13eb90500350aff73e07ced2a115",
+    "output_sha256": "47524e9ee16ec1a488d8eb46c0e09bfd50ae63c62444e8e5f7892dee1202647b",
+    "finish_reason": "stop",
+    "tokens": 3422,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 2,
+      "number": 12
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "206454",
+          [
+            [
+              1,
+              "000752",
+              "NM/PROG. PLACAS"
+            ]
+          ],
+          [
+            [
+              1,
+              "000757",
+              "NM/PROG. PLACAS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "206459",
+          [
+            [
+              1,
+              "000752",
+              "NM/PROG. PLACAS"
+            ]
+          ],
+          [
+            [
+              1,
+              "000757",
+              "NM/PROG. PLACAS"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            80,
+            81,
+            80,
+            81
+          ],
+          "spark": [
+            "206193"
+          ],
+          "alternative": [
+            "206198"
+          ],
+          "before": [
+            "000721",
+            "206139",
+            "000722",
+            "206157",
+            "000725"
+          ],
+          "after": [
+            "000726",
+            "206201",
+            "000729",
+            "206229",
+            "000730"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            94,
+            95,
+            94,
+            95
+          ],
+          "spark": [
+            "206323"
+          ],
+          "alternative": [
+            "206328"
+          ],
+          "before": [
+            "000734",
+            "206303",
+            "000737",
+            "206321",
+            "000738"
+          ],
+          "after": [
+            "000741",
+            "206335",
+            "000742",
+            "206337",
+            "000745"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            111,
+            112,
+            111,
+            112
+          ],
+          "spark": [
+            "000752"
+          ],
+          "alternative": [
+            "000757"
+          ],
+          "before": [
+            "206398",
+            "000753",
+            "206410",
+            "000754",
+            "206421"
+          ],
+          "after": [
+            "206454",
+            "000753",
+            "206459",
+            "000761",
+            "206496"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            113,
+            114,
+            113,
+            114
+          ],
+          "spark": [
+            "000753"
+          ],
+          "alternative": [
+            "000758"
+          ],
+          "before": [
+            "206410",
+            "000754",
+            "206421",
+            "000752",
+            "206454"
+          ],
+          "after": [
+            "206459",
+            "000761",
+            "206496",
+            "000762",
+            "206519"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            118,
+            119,
+            118,
+            119
+          ],
+          "spark": [
+            "206519"
+          ],
+          "alternative": [
+            "206535"
+          ],
+          "before": [
+            "000753",
+            "206459",
+            "000761",
+            "206496",
+            "000762"
+          ],
+          "after": [
+            "000765",
+            "206503",
+            "000766",
+            "206522",
+            "000769"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            120,
+            121,
+            120,
+            121
+          ],
+          "spark": [
+            "206503"
+          ],
+          "alternative": [
+            "206508"
+          ],
+          "before": [
+            "000761",
+            "206496",
+            "000762",
+            "206519",
+            "000765"
+          ],
+          "after": [
+            "000766",
+            "206522",
+            "000769",
+            "206533",
+            "000770"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            124,
+            125,
+            124,
+            125
+          ],
+          "spark": [
+            "206533"
+          ],
+          "alternative": [
+            "206538"
+          ],
+          "before": [
+            "000765",
+            "206503",
+            "000766",
+            "206522",
+            "000769"
+          ],
+          "after": [
+            "000770",
+            "206551",
+            "000773",
+            "206565",
+            "000774"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            137,
+            138,
+            137,
+            138
+          ],
+          "spark": [
+            "000732"
+          ],
+          "alternative": [
+            "000782"
+          ],
+          "before": [
+            "206617",
+            "000778",
+            "206613",
+            "000781",
+            "206603"
+          ],
+          "after": [
+            "206693",
+            "000785",
+            "206716",
+            "000786",
+            "206725"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            142,
+            143,
+            142,
+            143
+          ],
+          "spark": [
+            "206725"
+          ],
+          "alternative": [
+            "206726"
+          ],
+          "before": [
+            "000732",
+            "206693",
+            "000785",
+            "206716",
+            "000786"
+          ],
+          "after": [
+            "000789",
+            "206745",
+            "000790",
+            "206759",
+            "000793"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            237,
+            238,
+            237,
+            238
+          ],
+          "spark": [
+            "000832"
+          ],
+          "alternative": [
+            "000882"
+          ],
+          "before": [
+            "207634",
+            "000878",
+            "207636",
+            "000881",
+            "207661"
+          ],
+          "after": [
+            "207671",
+            "000885",
+            "207699",
+            "000886",
+            "207703"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            308,
+            309,
+            308,
+            309
+          ],
+          "spark": [
+            "208803"
+          ],
+          "alternative": [
+            "208808"
+          ],
+          "before": [
+            "000949",
+            "208701",
+            "000950",
+            "208702",
+            "000953"
+          ],
+          "after": [
+            "000954",
+            "208835",
+            "000957",
+            "208846",
+            "000956"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            324,
+            325,
+            324,
+            325
+          ],
+          "spark": [
+            "208890"
+          ],
+          "alternative": [
+            "208895"
+          ],
+          "before": [
+            "000965",
+            "208885",
+            "000966",
+            "208888",
+            "000969"
+          ],
+          "after": [
+            "000970",
+            "208913",
+            "000973",
+            "208951",
+            "000974"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

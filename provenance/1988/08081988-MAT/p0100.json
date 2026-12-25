@@ -1,0 +1,288 @@
+{
+  "source": {
+    "edition_id": "08081988-MAT",
+    "year": 1988,
+    "page": 100,
+    "path": "1988/08/08081988-MAT.pdf",
+    "pdf_sha256": "2c3b999890d1a696c1463a8516b38612f4457b6464eba47a1518d31fee03c641",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08081988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/08081988-MAT-p0100.png",
+    "rendered_sha256": "4631fd6ff67315be76f761c0fb79accd98404ad68787cc2c85f2ba24646a18c2",
+    "input_sha256": "4631fd6ff67315be76f761c0fb79accd98404ad68787cc2c85f2ba24646a18c2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "bf5f518a3119f5f7c9beb441af0c9b24c18d6c7a80c4bc92466130b1f681dc35",
+    "output_sha256": "5b960437d920829102bbb35c9936a4d9eeeca8cf4bcee330b19a49fb54a1515a",
+    "finish_reason": "stop",
+    "tokens": 3415,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 2,
+      "number": 5
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            49,
+            50,
+            49,
+            50
+          ],
+          "spark": [
+            "T"
+          ],
+          "alternative": [
+            "TAXIS"
+          ],
+          "before": [
+            ".",
+            "TIPO",
+            "DE",
+            "VEHICULO",
+            "."
+          ],
+          "after": [
+            "A",
+            "X",
+            "I",
+            "S",
+            "NM"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            54,
+            50,
+            50
+          ],
+          "spark": [
+            "A",
+            "X",
+            "I",
+            "S"
+          ],
+          "alternative": [],
+          "before": [
+            "TIPO",
+            "DE",
+            "VEHICULO",
+            ".",
+            "T"
+          ],
+          "after": [
+            "NM",
+            "/",
+            "PROG",
+            ".",
+            "PLACAS"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            213,
+            214,
+            209,
+            210
+          ],
+          "spark": [
+            "104939"
+          ],
+          "alternative": [
+            "104949"
+          ],
+          "before": [
+            "005722",
+            "104919",
+            "005725",
+            "104938",
+            "005726"
+          ],
+          "after": [
+            "005729",
+            "104962",
+            "005730",
+            "104967",
+            "005733"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            219,
+            220,
+            215,
+            216
+          ],
+          "spark": [
+            "104905"
+          ],
+          "alternative": [
+            "104965"
+          ],
+          "before": [
+            "005729",
+            "104962",
+            "005730",
+            "104967",
+            "005733"
+          ],
+          "after": [
+            "005734",
+            "104988",
+            "005737",
+            "105006",
+            "005738"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            259,
+            260,
+            255,
+            256
+          ],
+          "spark": [
+            "105205"
+          ],
+          "alternative": [
+            "105265"
+          ],
+          "before": [
+            "005769",
+            "105257",
+            "005770",
+            "105259",
+            "005773"
+          ],
+          "after": [
+            "005774",
+            "105287",
+            "005777",
+            "105297",
+            "005778"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            297,
+            298,
+            293,
+            294
+          ],
+          "spark": [
+            "105553"
+          ],
+          "alternative": [
+            "105551"
+          ],
+          "before": [
+            "005806",
+            "105529",
+            "005809",
+            "105550",
+            "005810"
+          ],
+          "after": [
+            "005813",
+            "105576",
+            "005814",
+            "105535",
+            "005817"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            301,
+            302,
+            297,
+            298
+          ],
+          "spark": [
+            "105535"
+          ],
+          "alternative": [
+            "105584"
+          ],
+          "before": [
+            "005810",
+            "105553",
+            "005813",
+            "105576",
+            "005814"
+          ],
+          "after": [
+            "005817",
+            "105597",
+            "005818",
+            "105604",
+            "005821"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

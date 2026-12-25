@@ -1,0 +1,1626 @@
+{
+  "source": {
+    "edition_id": "20041948-MAT",
+    "year": 1948,
+    "page": 15,
+    "path": "1948/04/20041948-MAT.pdf",
+    "pdf_sha256": "b91dd689d1e1d981d80f8479a82fcc5e20089578933634223f7ca12ed53eabea",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20041948-MAT.pdf&anio=1948&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/20041948-MAT-p0015.png",
+    "rendered_sha256": "d62984d3d1b004b2c000c53aa79b028e05303e66821eb6ea452a8b9aafbd9df4",
+    "input_sha256": "d62984d3d1b004b2c000c53aa79b028e05303e66821eb6ea452a8b9aafbd9df4",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "fd0058ecbfd33cc6f296e064b71337919e6d5b4c6212686b9282ab5e2ed1c2ed",
+    "output_sha256": "b79cf4627c89ebe0ad56539444691d3263124b93d19c4afaaf93753b96a44327",
+    "finish_reason": "stop",
+    "tokens": 1793,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "table"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "placement": 25,
+      "text": 11,
+      "number": 15,
+      "block": 2
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.000,000.00",
+          "1.222,237.81",
+          "1.417,881.92",
+          "1.500,000.00",
+          "16.822,272.04"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          4
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.000,000.00",
+          "1.222,237.81",
+          "1.417,831.92",
+          "1.500,000.00",
+          "16.822,272.04"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              4,
+              2
+            ],
+            [
+              17,
+              6
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              21,
+              4
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1.222,237.81",
+          [
+            [
+              2,
+              "Menos: Rva. para Flucts. en Va- lores",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1.500,000.00",
+          [
+            [
+              2,
+              "Menos: Rva. para Cuentas Malas",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              2,
+              "Bienes Raíces",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 126,902.59",
+          [
+            [
+              2,
+              "Cuentas y Documentos por Co- brar",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              2,
+              "Cuentas y Documentos por Cobrar",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.419,463.36",
+          [
+            [
+              2,
+              "Suma el Activo",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ],
+            [
+              2,
+              "Suma el Activo",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Suma el Activo",
+              "A C T I V O :"
+            ],
+            [
+              2,
+              "Suma el Activo",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 263,336.18",
+          [
+            [
+              2,
+              "Menos: Rva. para Flucts. en Va- lores",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1.000,000.00",
+          [
+            [
+              2,
+              "Mobiliario y Equipo",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Bancos del País",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "135,000.00",
+          [
+            [
+              2,
+              "Gastos Pagados por Anticipado ..",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "14,066.42",
+          [
+            [
+              2,
+              "Bancos del País",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "159,998.18",
+          [
+            [
+              2,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Cuentas y Documentos por Cobrar",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16,050.58",
+          [
+            [
+              2,
+              "Gastos Pagados por Anticipado ..",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "195,594.11",
+          [
+            [
+              2,
+              "Menos: Rva. para Flucts. en Va- lores",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              2,
+              "Menos: Rva. para Flucts. en Valores",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2,934.16",
+          [
+            [
+              2,
+              "Otras Inversiones",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Préstamos Prendarios",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "211,428.63",
+          [
+            [
+              2,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Mobiliario y Equipo",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "225,226.51",
+          [
+            [
+              2,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Menos: Rva. para Cuentas Malas",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "239,555.90",
+          [
+            [
+              2,
+              "Otras Inversiones",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "278,120.27",
+          [
+            [
+              2,
+              "Bienes Raíces",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "32,528.45",
+          [
+            [
+              2,
+              "Menos: Rva. para Depreciación",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "320,662.90",
+          [
+            [
+              2,
+              "Bienes Raíces",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4,976.62",
+          [
+            [
+              2,
+              "Menos: Rva. para Flucts. en Va- lores",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              2,
+              "Menos: Rva. para Flucts. en Valores",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "43,128.44",
+          [
+            [
+              2,
+              "Cuentas y Documentos por Co- brar",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "488,954.44",
+          [
+            [
+              2,
+              "Préstamos Prendarios",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "49,369.52",
+          [
+            [
+              2,
+              "Bancos del País",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "Otras Inversiones",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "50,921.47",
+          [
+            [
+              2,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "500,000.00",
+          [
+            [
+              2,
+              "Mobiliario y Equipo",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "85,406.86",
+          [
+            [
+              2,
+              "Menos: Rva. para Cuentas Malas",
+              "RESERVAS, PASIVO Y CAPITAL:"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            142,
+            143,
+            142,
+            142
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [],
+          "before": [
+            "abril",
+            ".",
+            "(",
+            "R",
+            "."
+          ],
+          "after": [
+            "1084",
+            ")",
+            "FIANZAS",
+            "ATLAS",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            180,
+            181,
+            179,
+            180
+          ],
+          "spark": [
+            "1.417,881.92"
+          ],
+          "alternative": [
+            "1.417,831.92"
+          ],
+          "before": [
+            ",",
+            "Bonos",
+            "y",
+            "Valores",
+            "$"
+          ],
+          "after": [
+            "Reserva",
+            "Técnica",
+            "de",
+            "Riesgos",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            197,
+            198,
+            196,
+            197
+          ],
+          "spark": [
+            "Va"
+          ],
+          "alternative": [
+            "Valores"
+          ],
+          "before": [
+            ".",
+            "para",
+            "Flucts",
+            ".",
+            "en"
+          ],
+          "after": [
+            "-",
+            "lores",
+            "195,594.11",
+            "$",
+            "1.222,237.81"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            198,
+            200,
+            197,
+            197
+          ],
+          "spark": [
+            "-",
+            "lores"
+          ],
+          "alternative": [],
+          "before": [
+            "para",
+            "Flucts",
+            ".",
+            "en",
+            "Va"
+          ],
+          "after": [
+            "195,594.11",
+            "$",
+            "1.222,237.81",
+            "Rva",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            201,
+            203,
+            198,
+            198
+          ],
+          "spark": [
+            "$",
+            "1.222,237.81"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "Va",
+            "-",
+            "lores",
+            "195,594.11"
+          ],
+          "after": [
+            "Rva",
+            ".",
+            "en",
+            "Compañías",
+            "Reafianzadoras"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            210,
+            210,
+            205,
+            207
+          ],
+          "spark": [],
+          "alternative": [
+            "1.222,237.81",
+            "$"
+          ],
+          "before": [
+            "en",
+            "Compañías",
+            "Reafianzadoras",
+            "4,976.62",
+            "$"
+          ],
+          "after": [
+            "263,336.18",
+            "Préstamos",
+            "Prendarios",
+            "488,954.44",
+            "Otras"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            213,
+            217,
+            210,
+            210
+          ],
+          "spark": [
+            "488,954.44",
+            "Otras",
+            "Inversiones",
+            "239,555.90"
+          ],
+          "alternative": [],
+          "before": [
+            "4,976.62",
+            "$",
+            "263,336.18",
+            "Préstamos",
+            "Prendarios"
+          ],
+          "after": [
+            "Rva",
+            ".",
+            "para",
+            "Oblig",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            220,
+            221,
+            213,
+            214
+          ],
+          "spark": [
+            "Oblig"
+          ],
+          "alternative": [
+            "Obligs"
+          ],
+          "before": [
+            "Inversiones",
+            "239,555.90",
+            "Rva",
+            ".",
+            "para"
+          ],
+          "after": [
+            ".",
+            "Pends",
+            ".",
+            "de",
+            "Cum"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            225,
+            226,
+            218,
+            219
+          ],
+          "spark": [
+            "Cum"
+          ],
+          "alternative": [
+            "Cumplir"
+          ],
+          "before": [
+            "Oblig",
+            ".",
+            "Pends",
+            ".",
+            "de"
+          ],
+          "after": [
+            "-",
+            "plir",
+            "2,934.16",
+            "Bienes",
+            "Raíces"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            226,
+            228,
+            219,
+            219
+          ],
+          "spark": [
+            "-",
+            "plir"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Pends",
+            ".",
+            "de",
+            "Cum"
+          ],
+          "after": [
+            "2,934.16",
+            "Bienes",
+            "Raíces",
+            "320,662.90",
+            "Reserva"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            230,
+            220,
+            221
+          ],
+          "spark": [
+            "Bienes"
+          ],
+          "alternative": [
+            "488,954.44"
+          ],
+          "before": [
+            "de",
+            "Cum",
+            "-",
+            "plir",
+            "2,934.16"
+          ],
+          "after": [
+            "Raíces",
+            "320,662.90",
+            "Reserva",
+            "de",
+            "Previsión"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            230,
+            232,
+            221,
+            221
+          ],
+          "spark": [
+            "Raíces",
+            "320,662.90"
+          ],
+          "alternative": [],
+          "before": [
+            "Cum",
+            "-",
+            "plir",
+            "2,934.16",
+            "Bienes"
+          ],
+          "after": [
+            "Reserva",
+            "de",
+            "Previsión",
+            "278,120.27",
+            "Bancos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            236,
+            238,
+            225,
+            227
+          ],
+          "spark": [
+            "Bancos",
+            "del"
+          ],
+          "alternative": [
+            "Otras",
+            "Inversiones"
+          ],
+          "before": [
+            "320,662.90",
+            "Reserva",
+            "de",
+            "Previsión",
+            "278,120.27"
+          ],
+          "after": [
+            "País",
+            "14,066.42",
+            "Cuentas",
+            "y",
+            "Documentos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            238,
+            240,
+            227,
+            227
+          ],
+          "spark": [
+            "País",
+            "14,066.42"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "Previsión",
+            "278,120.27",
+            "Bancos",
+            "del"
+          ],
+          "after": [
+            "Cuentas",
+            "y",
+            "Documentos",
+            "por",
+            "Pagar"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            246,
+            247,
+            233,
+            234
+          ],
+          "spark": [
+            "Cuentas"
+          ],
+          "alternative": [
+            "239,555.90"
+          ],
+          "before": [
+            "y",
+            "Documentos",
+            "por",
+            "Pagar",
+            "49,369.52"
+          ],
+          "after": [
+            "y",
+            "Documentos",
+            "por",
+            "Co",
+            "-"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            247,
+            255,
+            234,
+            234
+          ],
+          "spark": [
+            "y",
+            "Documentos",
+            "por",
+            "Co",
+            "-",
+            "brar",
+            "$",
+            "126,902.59"
+          ],
+          "alternative": [],
+          "before": [
+            "Documentos",
+            "por",
+            "Pagar",
+            "49,369.52",
+            "Cuentas"
+          ],
+          "after": [
+            "Reserva",
+            "para",
+            "Impuesto",
+            "sobre",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            262,
+            264,
+            241,
+            243
+          ],
+          "spark": [
+            "Menos",
+            ":"
+          ],
+          "alternative": [
+            "Bienes",
+            "Raíces"
+          ],
+          "before": [
+            "Impuesto",
+            "sobre",
+            "la",
+            "Renta",
+            "43,128.44"
+          ],
+          "after": [
+            "Rva",
+            ".",
+            "para",
+            "Cuentas",
+            "Malas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            264,
+            271,
+            243,
+            243
+          ],
+          "spark": [
+            "Rva",
+            ".",
+            "para",
+            "Cuentas",
+            "Malas",
+            "41,495.73",
+            "85,406.86"
+          ],
+          "alternative": [],
+          "before": [
+            "la",
+            "Renta",
+            "43,128.44",
+            "Menos",
+            ":"
+          ],
+          "after": [
+            "Capital",
+            "Social",
+            "$",
+            "1.500,000.00",
+            "Mobiliario"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            275,
+            276,
+            247,
+            248
+          ],
+          "spark": [
+            "Mobiliario"
+          ],
+          "alternative": [
+            "320,662.90"
+          ],
+          "before": [
+            "85,406.86",
+            "Capital",
+            "Social",
+            "$",
+            "1.500,000.00"
+          ],
+          "after": [
+            "y",
+            "Equipo",
+            "$",
+            "70,604.60",
+            "Capital"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            276,
+            280,
+            248,
+            248
+          ],
+          "spark": [
+            "y",
+            "Equipo",
+            "$",
+            "70,604.60"
+          ],
+          "alternative": [],
+          "before": [
+            "Capital",
+            "Social",
+            "$",
+            "1.500,000.00",
+            "Mobiliario"
+          ],
+          "after": [
+            "Capital",
+            "no",
+            "Suscrito",
+            "500,000.00",
+            "1.000,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            284,
+            284,
+            252,
+            255
+          ],
+          "spark": [],
+          "alternative": [
+            "Bancos",
+            "del",
+            "País"
+          ],
+          "before": [
+            "70,604.60",
+            "Capital",
+            "no",
+            "Suscrito",
+            "500,000.00"
+          ],
+          "after": [
+            "1.000,000.00",
+            "Menos",
+            ":",
+            "Rva",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            285,
+            286,
+            256,
+            257
+          ],
+          "spark": [
+            "Menos"
+          ],
+          "alternative": [
+            "14,066.42"
+          ],
+          "before": [
+            "Capital",
+            "no",
+            "Suscrito",
+            "500,000.00",
+            "1.000,000.00"
+          ],
+          "after": [
+            ":",
+            "Rva",
+            ".",
+            "para",
+            "Depreciación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            286,
+            287,
+            257,
+            257
+          ],
+          "spark": [
+            ":"
+          ],
+          "alternative": [],
+          "before": [
+            "no",
+            "Suscrito",
+            "500,000.00",
+            "1.000,000.00",
+            "Menos"
+          ],
+          "after": [
+            "Rva",
+            ".",
+            "para",
+            "Depreciación",
+            "38,076.15"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            289,
+            313,
+            259,
+            283
+          ],
+          "spark": [
+            "para",
+            "Depreciación",
+            "38,076.15",
+            "32,528.45",
+            "Gastos",
+            "Pagados",
+            "por",
+            "Anticipado",
+            ".",
+            ".",
+            "16,050.58",
+            "Rva",
+            ".",
+            "Especial",
+            "de",
+            "Primas",
+            "sobre",
+            "Ac",
+            "-",
+            "ciones",
+            "135,000.00",
+            "Reserva",
+            "Ordinaria",
+            "159,998.18"
+          ],
+          "alternative": [
+            "Especial",
+            "de",
+            "Primas",
+            "sobre",
+            "Acciones",
+            "135,000.00",
+            "Cuentas",
+            "y",
+            "Documentos",
+            "por",
+            "Cobrar",
+            "$",
+            "126,902.59",
+            "Reserva",
+            "Ordinaria",
+            "159,998.18",
+            "Menos",
+            ":",
+            "Rva",
+            ".",
+            "para",
+            "Cuentas",
+            "Malas",
+            "41,495.73"
+          ],
+          "before": [
+            "1.000,000.00",
+            "Menos",
+            ":",
+            "Rva",
+            "."
+          ],
+          "after": [
+            "Superávit",
+            "225,226.51",
+            "Sobrante",
+            "de",
+            "Años"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            315,
+            315,
+            285,
+            286
+          ],
+          "spark": [],
+          "alternative": [
+            "85,406.86"
+          ],
+          "before": [
+            "Reserva",
+            "Ordinaria",
+            "159,998.18",
+            "Superávit",
+            "225,226.51"
+          ],
+          "after": [
+            "Sobrante",
+            "de",
+            "Años",
+            "Anteriores",
+            "50,921.47"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            320,
+            320,
+            291,
+            296
+          ],
+          "spark": [],
+          "alternative": [
+            "Mobiliario",
+            "y",
+            "Equipo",
+            "$",
+            "70,604.60"
+          ],
+          "before": [
+            "Sobrante",
+            "de",
+            "Años",
+            "Anteriores",
+            "50,921.47"
+          ],
+          "after": [
+            "Utilidad",
+            "del",
+            "Ejercicio",
+            "211,428.63",
+            "Suma"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            324,
+            324,
+            300,
+            315
+          ],
+          "spark": [],
+          "alternative": [
+            "Menos",
+            ":",
+            "Rva",
+            ".",
+            "para",
+            "Depreciación",
+            "38,076.15",
+            "32,528.45",
+            "Gastos",
+            "Pagados",
+            "por",
+            "Anticipado",
+            ".",
+            ".",
+            "16,050.58"
+          ],
+          "before": [
+            "50,921.47",
+            "Utilidad",
+            "del",
+            "Ejercicio",
+            "211,428.63"
+          ],
+          "after": [
+            "Suma",
+            "el",
+            "Activo",
+            "$",
+            "2.419,463.36"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            437,
+            438,
+            428,
+            428
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [],
+          "before": [
+            "abril",
+            ".",
+            "(",
+            "R",
+            "."
+          ],
+          "after": [
+            "1087",
+            ")",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

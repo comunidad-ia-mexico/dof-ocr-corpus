@@ -1,0 +1,1436 @@
+{
+  "source": {
+    "edition_id": "08081988-MAT",
+    "year": 1988,
+    "page": 125,
+    "path": "1988/08/08081988-MAT.pdf",
+    "pdf_sha256": "2c3b999890d1a696c1463a8516b38612f4457b6464eba47a1518d31fee03c641",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08081988-MAT.pdf&anio=1988&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/08081988-MAT-p0125.png",
+    "rendered_sha256": "d3bf012ae0779b01400e1bc6e21100cb3c5ab12e6d802cb42fb58e9ea42a2bd3",
+    "input_sha256": "d3bf012ae0779b01400e1bc6e21100cb3c5ab12e6d802cb42fb58e9ea42a2bd3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6dbe86465e27e33584f238ac48bd45b5071b417605016ca6640340ebe7eb3fd7",
+    "output_sha256": "c43d8639a2faf28b71d4a6813aa1471ca86c1b89e2ca0985dadb9d7a8b74dd17",
+    "finish_reason": "stop",
+    "tokens": 1733,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 4,
+      "text": 28,
+      "number": 11
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10 100 000",
+          [
+            [
+              1,
+              "Saldos al 31 de diciembre de 1986",
+              "Capital no cotizado"
+            ],
+            [
+              1,
+              "SALDOS AL 31 DE DICIEMBRE DE 1987",
+              "Capital no cotizado"
+            ]
+          ],
+          [
+            [
+              1,
+              "Saldos al 31 de diciembre de 1986",
+              "Capital no emitido"
+            ],
+            [
+              1,
+              "SALDOS AL 31 DE DICIEMBRE DE 1987",
+              "Capital no emitido"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12 205 051",
+          [
+            [
+              1,
+              "Registro del Superavit por revaluacion de la Cartera Accionaria de acuerdo a las cotizaciones establecidas por la Comision Nacional Bancaria y de Seguros",
+              "Acciones de empresas de servicios complementarios"
+            ]
+          ],
+          [
+            [
+              1,
+              "Registro del Supravit por revaluacion de la Cartera Accionaria de acuerdo a las cotizaciones establecidas por la Comision Nacional Bancaria y de Seguros",
+              "Acciones de empresas de servicios complementarios"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "309 349,303",
+          [
+            [
+              1,
+              "Utilidad del ejercicio segun Estado de Resultados",
+              "column 13"
+            ],
+            [
+              1,
+              "SALDOS AL 31 DE DICIEMBRE DE 1987",
+              "column 13"
+            ]
+          ],
+          [
+            [
+              1,
+              "SALDOS AL 31 DE DICIEMBRE DE 1987",
+              "column 13"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "75 244 777",
+          [
+            [
+              1,
+              "Prima en la colocacion de 1 411 385 Certificados de Apertura Patrimonial Serie \"F\"",
+              "Legal"
+            ]
+          ],
+          [
+            [
+              1,
+              "Prima en la colocacion de 1 411 365 Certificados de Aportacion Patrimonial Serie \"B\"",
+              "Legal"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            8,
+            9,
+            8,
+            9
+          ],
+          "spark": [
+            "BANCOYER"
+          ],
+          "alternative": [
+            "HARLOVER"
+          ],
+          "before": [
+            "agosto",
+            "de",
+            "1988",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "S",
+            "A",
+            "C",
+            "Institucion",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            18,
+            17,
+            17
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Institucion",
+            "de",
+            "Banca",
+            "Multiple",
+            "Av"
+          ],
+          "after": [
+            "Universidad",
+            "No",
+            ".",
+            "1200",
+            "Mexico"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            20,
+            21,
+            19,
+            19
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Multiple",
+            "Av",
+            ".",
+            "Universidad",
+            "No"
+          ],
+          "after": [
+            "1200",
+            "Mexico",
+            "03339",
+            "D",
+            "F"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            57,
+            58,
+            55,
+            56
+          ],
+          "spark": [
+            "SUPERAVIT"
+          ],
+          "alternative": [
+            "SUPRAVIT"
+          ],
+          "before": [
+            "E",
+            "R",
+            "V",
+            "A",
+            "S"
+          ],
+          "after": [
+            "POR",
+            "REVALUACION",
+            "DE",
+            "Capital",
+            "Autorizado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            65,
+            66,
+            63,
+            64
+          ],
+          "spark": [
+            "cotizado"
+          ],
+          "alternative": [
+            "emitido"
+          ],
+          "before": [
+            "DE",
+            "Capital",
+            "Autorizado",
+            "Capital",
+            "no"
+          ],
+          "after": [
+            "Prima",
+            "sobre",
+            "acciones",
+            "Legal",
+            "De"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            116,
+            118,
+            114,
+            116
+          ],
+          "spark": [
+            "36",
+            "367"
+          ],
+          "alternative": [
+            "38",
+            "567"
+          ],
+          "before": [
+            "064",
+            "363",
+            "2",
+            "112",
+            "416"
+          ],
+          "after": [
+            "923",
+            "19",
+            "899",
+            "919",
+            "95"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            122,
+            124,
+            120,
+            122
+          ],
+          "spark": [
+            "95",
+            "317"
+          ],
+          "alternative": [
+            "85",
+            "517"
+          ],
+          "before": [
+            "367",
+            "923",
+            "19",
+            "899",
+            "919"
+          ],
+          "after": [
+            "825",
+            "18",
+            "335",
+            "920",
+            "107"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            126,
+            127,
+            124,
+            125
+          ],
+          "spark": [
+            "335"
+          ],
+          "alternative": [
+            "535"
+          ],
+          "before": [
+            "919",
+            "95",
+            "317",
+            "825",
+            "18"
+          ],
+          "after": [
+            "920",
+            "107",
+            "116",
+            "763",
+            "Emitucion"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            131,
+            132,
+            129,
+            130
+          ],
+          "spark": [
+            "Emitucion"
+          ],
+          "alternative": [
+            "Emision"
+          ],
+          "before": [
+            "335",
+            "920",
+            "107",
+            "116",
+            "763"
+          ],
+          "after": [
+            "de",
+            "1",
+            "411",
+            "385",
+            "Certificados"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            135,
+            136,
+            133,
+            134
+          ],
+          "spark": [
+            "385"
+          ],
+          "alternative": [
+            "365"
+          ],
+          "before": [
+            "763",
+            "Emitucion",
+            "de",
+            "1",
+            "411"
+          ],
+          "after": [
+            "Certificados",
+            "de",
+            "Apertura",
+            "Patrimonial",
+            "Serie"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            139,
+            136,
+            137
+          ],
+          "spark": [
+            "Apertura"
+          ],
+          "alternative": [
+            "Aportacion"
+          ],
+          "before": [
+            "1",
+            "411",
+            "385",
+            "Certificados",
+            "de"
+          ],
+          "after": [
+            "Patrimonial",
+            "Serie",
+            "\"",
+            "F",
+            "\""
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            142,
+            143,
+            140,
+            141
+          ],
+          "spark": [
+            "F"
+          ],
+          "alternative": [
+            "B"
+          ],
+          "before": [
+            "de",
+            "Apertura",
+            "Patrimonial",
+            "Serie",
+            "\""
+          ],
+          "after": [
+            "\"",
+            "acordado",
+            "en",
+            "Juntas",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            165,
+            166,
+            163,
+            164
+          ],
+          "spark": [
+            "385"
+          ],
+          "alternative": [
+            "365"
+          ],
+          "before": [
+            "enero",
+            "de",
+            "1987",
+            "1",
+            "411"
+          ],
+          "after": [
+            "Prima",
+            "en",
+            "la",
+            "colocacion",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            173,
+            174,
+            171,
+            172
+          ],
+          "spark": [
+            "385"
+          ],
+          "alternative": [
+            "365"
+          ],
+          "before": [
+            "la",
+            "colocacion",
+            "de",
+            "1",
+            "411"
+          ],
+          "after": [
+            "Certificados",
+            "de",
+            "Apertura",
+            "Patrimonial",
+            "Serie"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            176,
+            177,
+            174,
+            175
+          ],
+          "spark": [
+            "Apertura"
+          ],
+          "alternative": [
+            "Aportacion"
+          ],
+          "before": [
+            "1",
+            "411",
+            "385",
+            "Certificados",
+            "de"
+          ],
+          "after": [
+            "Patrimonial",
+            "Serie",
+            "\"",
+            "F",
+            "\""
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            180,
+            181,
+            178,
+            179
+          ],
+          "spark": [
+            "F"
+          ],
+          "alternative": [
+            "B"
+          ],
+          "before": [
+            "de",
+            "Apertura",
+            "Patrimonial",
+            "Serie",
+            "\""
+          ],
+          "after": [
+            "\"",
+            "75",
+            "244",
+            "777",
+            "Registro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            239,
+            236,
+            237
+          ],
+          "spark": [
+            "Sucursales"
+          ],
+          "alternative": [
+            "Sucurales"
+          ],
+          "before": [
+            "inmuebles",
+            "destinados",
+            "a",
+            "Oficinas",
+            "de"
+          ],
+          "after": [
+            "del",
+            "Extranjero",
+            "14",
+            "823",
+            "300"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            243,
+            244,
+            241,
+            242
+          ],
+          "spark": [
+            "300"
+          ],
+          "alternative": [
+            "500"
+          ],
+          "before": [
+            "Sucursales",
+            "del",
+            "Extranjero",
+            "14",
+            "823"
+          ],
+          "after": [
+            "Registro",
+            "del",
+            "Superavit",
+            "por",
+            "revaluacion"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            246,
+            247,
+            244,
+            245
+          ],
+          "spark": [
+            "Superavit"
+          ],
+          "alternative": [
+            "Supravit"
+          ],
+          "before": [
+            "14",
+            "823",
+            "300",
+            "Registro",
+            "del"
+          ],
+          "after": [
+            "por",
+            "revaluacion",
+            "de",
+            "la",
+            "Cartera"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            271,
+            273,
+            269,
+            271
+          ],
+          "spark": [
+            "325",
+            "248"
+          ],
+          "alternative": [
+            "525",
+            "243"
+          ],
+          "before": [
+            "Seguros",
+            "12",
+            "205",
+            "051",
+            "153"
+          ],
+          "after": [
+            "Registro",
+            "del",
+            "Superavit",
+            "por",
+            "revaluacion"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            275,
+            276,
+            273,
+            274
+          ],
+          "spark": [
+            "Superavit"
+          ],
+          "alternative": [
+            "Supravit"
+          ],
+          "before": [
+            "153",
+            "325",
+            "248",
+            "Registro",
+            "del"
+          ],
+          "after": [
+            "por",
+            "revaluacion",
+            "de",
+            "inmuebles",
+            "destinados"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            294,
+            295,
+            292,
+            293
+          ],
+          "spark": [
+            "230"
+          ],
+          "alternative": [
+            "250"
+          ],
+          "before": [
+            "Bancaria",
+            "y",
+            "de",
+            "Seguros",
+            "34"
+          ],
+          "after": [
+            "105",
+            "Traslapo",
+            "contable",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            327,
+            328,
+            325,
+            326
+          ],
+          "spark": [
+            "309"
+          ],
+          "alternative": [
+            "309,349,303"
+          ],
+          "before": [
+            "ejercicio",
+            "segun",
+            "Estado",
+            "de",
+            "Resultados"
+          ],
+          "after": [
+            "349,303",
+            "SALDOS",
+            "AL",
+            "31",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            328,
+            329,
+            326,
+            326
+          ],
+          "spark": [
+            "349,303"
+          ],
+          "alternative": [],
+          "before": [
+            "segun",
+            "Estado",
+            "de",
+            "Resultados",
+            "309"
+          ],
+          "after": [
+            "SALDOS",
+            "AL",
+            "31",
+            "DE",
+            "DICIEMBRE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            380,
+            381,
+            377,
+            378
+          ],
+          "spark": [
+            "M"
+          ],
+          "alternative": [
+            "Muntal"
+          ],
+          "before": [
+            ":",
+            "E",
+            ".",
+            "Y",
+            "."
+          ],
+          "after": [
+            ".",
+            "Alvarez",
+            "]",
+            "INVESTIDO",
+            "POR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            381,
+            383,
+            378,
+            378
+          ],
+          "spark": [
+            ".",
+            "Alvarez"
+          ],
+          "alternative": [],
+          "before": [
+            "E",
+            ".",
+            "Y",
+            ".",
+            "M"
+          ],
+          "after": [
+            "]",
+            "INVESTIDO",
+            "POR",
+            "ABR",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            385,
+            387,
+            380,
+            382
+          ],
+          "spark": [
+            "POR",
+            "ABR"
+          ],
+          "alternative": [
+            "PEREZ",
+            "MUNTAL"
+          ],
+          "before": [
+            "M",
+            ".",
+            "Alvarez",
+            "]",
+            "INVESTIDO"
+          ],
+          "after": [
+            ".",
+            "MURILIO",
+            "Director",
+            "General",
+            "!"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            387,
+            389,
+            382,
+            382
+          ],
+          "spark": [
+            ".",
+            "MURILIO"
+          ],
+          "alternative": [],
+          "before": [
+            "Alvarez",
+            "]",
+            "INVESTIDO",
+            "POR",
+            "ABR"
+          ],
+          "after": [
+            "Director",
+            "General",
+            "!",
+            "[",
+            "signature"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            396,
+            397,
+            389,
+            390
+          ],
+          "spark": [
+            "Mutilar"
+          ],
+          "alternative": [
+            "Villar"
+          ],
+          "before": [
+            "!",
+            "[",
+            "signature",
+            ":",
+            "Carlos"
+          ],
+          "after": [
+            "Villalobos",
+            "]",
+            "C",
+            "P",
+            "CARLOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            402,
+            403,
+            395,
+            396
+          ],
+          "spark": [
+            "MUTILAR"
+          ],
+          "alternative": [
+            "VILLAR"
+          ],
+          "before": [
+            "Villalobos",
+            "]",
+            "C",
+            "P",
+            "CARLOS"
+          ],
+          "after": [
+            "VILLALOBOS",
+            "Director",
+            "Grupo",
+            "Financiero",
+            "!"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            406,
+            407,
+            399,
+            400
+          ],
+          "spark": [
+            "Financiero"
+          ],
+          "alternative": [
+            "Financias"
+          ],
+          "before": [
+            "CARLOS",
+            "MUTILAR",
+            "VILLALOBOS",
+            "Director",
+            "Grupo"
+          ],
+          "after": [
+            "!",
+            "[",
+            "signature",
+            ":",
+            "Hector"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            412,
+            413,
+            405,
+            406
+          ],
+          "spark": [
+            "G"
+          ],
+          "alternative": [
+            "C"
+          ],
+          "before": [
+            "!",
+            "[",
+            "signature",
+            ":",
+            "Hector"
+          ],
+          "after": [
+            ".",
+            "Paime",
+            "Preciado",
+            "]",
+            "HECTOR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            414,
+            416,
+            407,
+            409
+          ],
+          "spark": [
+            "Paime",
+            "Preciado"
+          ],
+          "alternative": [
+            "Paire",
+            "Freixas"
+          ],
+          "before": [
+            "signature",
+            ":",
+            "Hector",
+            "G",
+            "."
+          ],
+          "after": [
+            "]",
+            "HECTOR",
+            "G",
+            ".",
+            "PAIME"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            418,
+            421,
+            411,
+            414
+          ],
+          "spark": [
+            "G",
+            ".",
+            "PAIME"
+          ],
+          "alternative": [
+            "C",
+            "PAIRE",
+            "FREIXAS"
+          ],
+          "before": [
+            ".",
+            "Paime",
+            "Preciado",
+            "]",
+            "HECTOR"
+          ],
+          "after": [
+            "PRECIADO",
+            "Subdirector",
+            "General",
+            "Grupo",
+            "Judicial"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            421,
+            422,
+            414,
+            414
+          ],
+          "spark": [
+            "PRECIADO"
+          ],
+          "alternative": [],
+          "before": [
+            "]",
+            "HECTOR",
+            "G",
+            ".",
+            "PAIME"
+          ],
+          "after": [
+            "Subdirector",
+            "General",
+            "Grupo",
+            "Judicial",
+            "!"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            425,
+            426,
+            417,
+            418
+          ],
+          "spark": [
+            "Judicial"
+          ],
+          "alternative": [
+            "Auditoria"
+          ],
+          "before": [
+            "PAIME",
+            "PRECIADO",
+            "Subdirector",
+            "General",
+            "Grupo"
+          ],
+          "after": [
+            "!",
+            "[",
+            "signature",
+            ":",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            435,
+            427,
+            429
+          ],
+          "spark": [],
+          "alternative": [
+            "Vargas",
+            "-"
+          ],
+          "before": [
+            "C",
+            ".",
+            "P",
+            ".",
+            "Vicente"
+          ],
+          "after": [
+            "Nicasio",
+            "]",
+            "C",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            436,
+            429,
+            430
+          ],
+          "spark": [
+            "Nicasio"
+          ],
+          "alternative": [
+            "Gonzalo"
+          ],
+          "before": [
+            "C",
+            ".",
+            "P",
+            ".",
+            "Vicente"
+          ],
+          "after": [
+            "]",
+            "C",
+            ".",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            442,
+            446,
+            436,
+            440
+          ],
+          "spark": [
+            "NICASIO",
+            "Subdirector",
+            "General",
+            "Contaduria"
+          ],
+          "alternative": [
+            "VARGAS",
+            "-",
+            "GONZALO",
+            "Contador"
+          ],
+          "before": [
+            "C",
+            ".",
+            "P",
+            ".",
+            "VICENTE"
+          ],
+          "after": [
+            "General",
+            "125"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,252 @@
+{
+  "source": {
+    "edition_id": "27091930-MAT",
+    "year": 1930,
+    "page": 21,
+    "path": "1930/09/27091930-MAT.pdf",
+    "pdf_sha256": "a73c3bd6d98d24c39f8493a9fef4fbbaf8c84166fe6ce680868b26d444ef094a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/27091930-MAT-p0021.png",
+    "rendered_sha256": "13922e4a3b49cfa0234583d34a71d9e54c6ff705b232f84aeb79a2e160d49dcf",
+    "input_sha256": "13922e4a3b49cfa0234583d34a71d9e54c6ff705b232f84aeb79a2e160d49dcf",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "93a21a3cbbc76ec7692a7664b0fd2761bfce76831841a35ab254654726b29dce",
+    "output_sha256": "ce3bae23297157d98ee158ec4bad42c400c259ffc505c01476937e1d86c7fcae",
+    "finish_reason": "stop",
+    "tokens": 2160,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 6
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            153,
+            154,
+            153,
+            154
+          ],
+          "spark": [
+            "apercibaseles"
+          ],
+          "alternative": [
+            "apercíbaseles"
+          ],
+          "before": [
+            "de",
+            "los",
+            "edictos",
+            ",",
+            "y"
+          ],
+          "after": [
+            "que",
+            "si",
+            "transcurrido",
+            "el",
+            "plazo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            343,
+            344,
+            343,
+            344
+          ],
+          "spark": [
+            "provejó"
+          ],
+          "alternative": [
+            "proveyó"
+          ],
+          "before": [
+            "—",
+            "Notifíquese",
+            ".",
+            "—",
+            "Lo"
+          ],
+          "after": [
+            "y",
+            "firmó",
+            "el",
+            "ciudadano",
+            "licenciado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            427,
+            428,
+            427,
+            428
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "nombramiento",
+            "que",
+            "con",
+            "su",
+            "copia"
+          ],
+          "after": [
+            ",",
+            "para",
+            "que",
+            "cotejada",
+            "ésta"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1208,
+            1209,
+            1208,
+            1209
+          ],
+          "spark": [
+            "Segui"
+          ],
+          "alternative": [
+            "Seguí"
+          ],
+          "before": [
+            ",",
+            "el",
+            "licenciado",
+            "Claudio",
+            "Limón"
+          ],
+          "after": [
+            "vende",
+            "a",
+            "Trinidad",
+            "Pérez",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1425,
+            1426,
+            1425,
+            1426
+          ],
+          "spark": [
+            "-"
+          ],
+          "alternative": [
+            "perpetuam"
+          ],
+          "before": [
+            "las",
+            "diligencias",
+            "de",
+            "información",
+            "ad"
+          ],
+          "after": [
+            "pertpetuam",
+            ",",
+            "promovidas",
+            "por",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1426,
+            1427,
+            1426,
+            1426
+          ],
+          "spark": [
+            "pertpetuam"
+          ],
+          "alternative": [],
+          "before": [
+            "diligencias",
+            "de",
+            "información",
+            "ad",
+            "-"
+          ],
+          "after": [
+            ",",
+            "promovidas",
+            "por",
+            "la",
+            "monja"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

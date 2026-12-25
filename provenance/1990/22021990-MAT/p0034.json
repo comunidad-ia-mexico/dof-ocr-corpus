@@ -1,0 +1,1139 @@
+{
+  "source": {
+    "edition_id": "22021990-MAT",
+    "year": 1990,
+    "page": 34,
+    "path": "1990/02/22021990-MAT.pdf",
+    "pdf_sha256": "08c09dc903a56d0aa98c451ed3fcfbafd5106b8a694be6ced786fa192aa95363",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22021990-MAT.pdf&anio=1990&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/22021990-MAT-p0034.png",
+    "rendered_sha256": "eb38ce353675649f311f222af35b76e9f2234503d985a09614fdd9ea02d87926",
+    "input_sha256": "eb38ce353675649f311f222af35b76e9f2234503d985a09614fdd9ea02d87926",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f747a8658e4c6f7c39e48e83238815782a3200315179ceaee4e928ff840db297",
+    "output_sha256": "02ea1bc768d4f9c9ce0a05bd827254893cde6be3dd2e765de147566b505d6250",
+    "finish_reason": "stop",
+    "tokens": 1216,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 8,
+      "text": 10,
+      "number": 15,
+      "block": 1,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              18,
+              6
+            ]
+          ],
+          [
+            [
+              17,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ (77,022)",
+          [
+            [
+              1,
+              "EDIFICIO, CONSTRUCCIONES E I.N.S.T.",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "TERRENOS",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1'000,000",
+          [
+            [
+              1,
+              "TERRENOS",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "FIJO",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 23'853,113",
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "IMPUESTO AL ACTIVO",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 71'256,037",
+          [
+            [
+              1,
+              "IMPUESTO AL ACTIVO",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "I.V.A. POR ACREDITAR",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5'285,727",
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "EDIFICIO, CONSTRUCCIONES E INST.",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5'362,749",
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "EDIFICIO, CONSTRUCCIONES E INST.",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6'285,727",
+          [
+            [
+              1,
+              "EQUIPO DE TRANSPORTE",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "DEPRECIACION ACUMULADA",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6'568,426",
+          [
+            [
+              1,
+              "I.V.A. POR ACREITAR",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "I.V.A. POR ACREDITAR",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            121,
+            121,
+            121,
+            122
+          ],
+          "spark": [],
+          "alternative": [
+            "CIRCULANTE"
+          ],
+          "before": [
+            "S",
+            "I",
+            "V",
+            "O",
+            "CIRCULANTE"
+          ],
+          "after": [
+            "BANCOS",
+            "$",
+            "274,833",
+            "ACREEDORES",
+            "DIVERSOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            142,
+            143,
+            143,
+            144
+          ],
+          "spark": [
+            "REFERUTIDO"
+          ],
+          "alternative": [
+            "REPERCUTIDO"
+          ],
+          "before": [
+            ".",
+            "V",
+            ".",
+            "A",
+            "."
+          ],
+          "after": [
+            "2",
+            "'",
+            "262,300",
+            "I",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            153,
+            154,
+            154,
+            155
+          ],
+          "spark": [
+            "ACREITAR"
+          ],
+          "alternative": [
+            "ACREDITAR"
+          ],
+          "before": [
+            "V",
+            ".",
+            "A",
+            ".",
+            "POR"
+          ],
+          "after": [
+            "$",
+            "4",
+            "'",
+            "438,774",
+            "CREDITO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            157,
+            158,
+            158,
+            159
+          ],
+          "spark": [
+            "438,774"
+          ],
+          "alternative": [
+            "488,774"
+          ],
+          "before": [
+            "POR",
+            "ACREITAR",
+            "$",
+            "4",
+            "'"
+          ],
+          "after": [
+            "CREDITO",
+            "HI",
+            ".",
+            "OTECARIO",
+            "6"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            159,
+            159,
+            160,
+            162
+          ],
+          "spark": [],
+          "alternative": [
+            "HIPOTECARIO",
+            "6"
+          ],
+          "before": [
+            "$",
+            "4",
+            "'",
+            "438,774",
+            "CREDITO"
+          ],
+          "after": [
+            "HI",
+            ".",
+            "OTECARIO",
+            "6",
+            "'"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            159,
+            163,
+            162,
+            166
+          ],
+          "spark": [
+            "HI",
+            ".",
+            "OTECARIO",
+            "6"
+          ],
+          "alternative": [
+            "'",
+            "568,426",
+            "$",
+            "71"
+          ],
+          "before": [
+            "$",
+            "4",
+            "'",
+            "438,774",
+            "CREDITO"
+          ],
+          "after": [
+            "'",
+            "568,426",
+            "IMPUESTO",
+            "AL",
+            "ACTIVO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            164,
+            165,
+            167,
+            168
+          ],
+          "spark": [
+            "568,426"
+          ],
+          "alternative": [
+            "256,037"
+          ],
+          "before": [
+            "HI",
+            ".",
+            "OTECARIO",
+            "6",
+            "'"
+          ],
+          "after": [
+            "IMPUESTO",
+            "AL",
+            "ACTIVO",
+            "5",
+            "'"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            175,
+            179,
+            178,
+            178
+          ],
+          "spark": [
+            "71",
+            "'",
+            "256,037",
+            "$"
+          ],
+          "alternative": [],
+          "before": [
+            "482,701",
+            "9",
+            "'",
+            "971,475",
+            "$"
+          ],
+          "after": [
+            "23",
+            "'",
+            "853,113",
+            "C",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            192,
+            193,
+            191,
+            192
+          ],
+          "spark": [
+            "M"
+          ],
+          "alternative": [
+            "N"
+          ],
+          "before": [
+            "A",
+            "L",
+            "-",
+            "C",
+            "O"
+          ],
+          "after": [
+            "T",
+            "A",
+            "B",
+            "L",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            199,
+            199,
+            198,
+            199
+          ],
+          "spark": [],
+          "alternative": [
+            "CAPITAL"
+          ],
+          "before": [
+            "A",
+            "B",
+            "L",
+            "E",
+            "FIJO"
+          ],
+          "after": [
+            "TERRENOS",
+            "$",
+            "1",
+            "'",
+            "200,000"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            199,
+            200,
+            199,
+            200
+          ],
+          "spark": [
+            "TERRENOS"
+          ],
+          "alternative": [
+            "SOCIAL"
+          ],
+          "before": [
+            "A",
+            "B",
+            "L",
+            "E",
+            "FIJO"
+          ],
+          "after": [
+            "$",
+            "1",
+            "'",
+            "200,000",
+            "CAPITAL"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            203,
+            205,
+            203,
+            205
+          ],
+          "spark": [
+            "200,000",
+            "CAPITAL"
+          ],
+          "alternative": [
+            "000,000",
+            "TERRENOS"
+          ],
+          "before": [
+            "FIJO",
+            "TERRENOS",
+            "$",
+            "1",
+            "'"
+          ],
+          "after": [
+            "SOCIAL",
+            "$",
+            "1",
+            "'",
+            "000,000"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            205,
+            206,
+            205,
+            205
+          ],
+          "spark": [
+            "SOCIAL"
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "1",
+            "'",
+            "200,000",
+            "CAPITAL"
+          ],
+          "after": [
+            "$",
+            "1",
+            "'",
+            "000,000",
+            "EDIFICIO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            209,
+            209,
+            208,
+            210
+          ],
+          "spark": [],
+          "alternative": [
+            "200,000",
+            "RESULTADO"
+          ],
+          "before": [
+            "CAPITAL",
+            "SOCIAL",
+            "$",
+            "1",
+            "'"
+          ],
+          "after": [
+            "000,000",
+            "EDIFICIO",
+            ",",
+            "CONSTRUCCIONES",
+            "E"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            209,
+            221,
+            210,
+            222
+          ],
+          "spark": [
+            "000,000",
+            "EDIFICIO",
+            ",",
+            "CONSTRUCCIONES",
+            "E",
+            "I",
+            ".",
+            "N",
+            ".",
+            "S",
+            ".",
+            "T"
+          ],
+          "alternative": [
+            "DE",
+            "EJERCICIOS",
+            "ANTERIORES",
+            "$",
+            "(",
+            "77,022",
+            ")",
+            "EDIFICIO",
+            ",",
+            "CONSTRUCCIONES",
+            "E",
+            "INST"
+          ],
+          "before": [
+            "CAPITAL",
+            "SOCIAL",
+            "$",
+            "1",
+            "'"
+          ],
+          "after": [
+            ".",
+            "$",
+            "39",
+            "'",
+            "499,840"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            227,
+            228,
+            229
+          ],
+          "spark": [],
+          "alternative": [
+            "DEL"
+          ],
+          "before": [
+            "$",
+            "39",
+            "'",
+            "499,840",
+            "RESULTADO"
+          ],
+          "after": [
+            "DE",
+            "EJERCICIOS",
+            "ANTERIORES",
+            "$",
+            "("
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            227,
+            234,
+            229,
+            236
+          ],
+          "spark": [
+            "DE",
+            "EJERCICIOS",
+            "ANTERIORES",
+            "$",
+            "(",
+            "77,022",
+            ")"
+          ],
+          "alternative": [
+            "EJERCICIO",
+            "5",
+            "'",
+            "362,749",
+            "5",
+            "'",
+            "285,727"
+          ],
+          "before": [
+            "$",
+            "39",
+            "'",
+            "499,840",
+            "RESULTADO"
+          ],
+          "after": [
+            "DEPRECIACION",
+            "ACUMULADA",
+            "8",
+            "'",
+            "437,968"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            242,
+            243,
+            244,
+            245
+          ],
+          "spark": [
+            "RESULTADO"
+          ],
+          "alternative": [
+            "6"
+          ],
+          "before": [
+            "'",
+            "437,968",
+            "31",
+            "'",
+            "061,872"
+          ],
+          "after": [
+            "DEL",
+            "EJERCICIO",
+            "5",
+            "'",
+            "362,749"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            243,
+            246,
+            245,
+            245
+          ],
+          "spark": [
+            "DEL",
+            "EJERCICIO",
+            "5"
+          ],
+          "alternative": [],
+          "before": [
+            "437,968",
+            "31",
+            "'",
+            "061,872",
+            "RESULTADO"
+          ],
+          "after": [
+            "'",
+            "362,749",
+            "5",
+            "'",
+            "285,727"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            247,
+            250,
+            246,
+            246
+          ],
+          "spark": [
+            "362,749",
+            "5",
+            "'"
+          ],
+          "alternative": [],
+          "before": [
+            "RESULTADO",
+            "DEL",
+            "EJERCICIO",
+            "5",
+            "'"
+          ],
+          "after": [
+            "285,727",
+            "EQUIPO",
+            "DE",
+            "TRANSPORTE",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            257,
+            258,
+            253,
+            254
+          ],
+          "spark": [
+            "849,986"
+          ],
+          "alternative": [
+            "849,086"
+          ],
+          "before": [
+            "DE",
+            "TRANSPORTE",
+            "$",
+            "23",
+            "'"
+          ],
+          "after": [
+            "6",
+            "'",
+            "285,727",
+            "DEPRECIACION",
+            "ACUMULADA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            258,
+            261,
+            254,
+            254
+          ],
+          "spark": [
+            "6",
+            "'",
+            "285,727"
+          ],
+          "alternative": [],
+          "before": [
+            "TRANSPORTE",
+            "$",
+            "23",
+            "'",
+            "849,986"
+          ],
+          "after": [
+            "DEPRECIACION",
+            "ACUMULADA",
+            "2",
+            "'",
+            "437,257"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            268,
+            269,
+            261,
+            262
+          ],
+          "spark": [
+            "411,829"
+          ],
+          "alternative": [
+            "411,329"
+          ],
+          "before": [
+            "2",
+            "'",
+            "437,257",
+            "21",
+            "'"
+          ],
+          "after": [
+            "53",
+            "'",
+            "673,701",
+            "DIFERIDO",
+            "GASTOS"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            271,
+            273,
+            264,
+            266
+          ],
+          "spark": [
+            "673,701",
+            "DIFERIDO"
+          ],
+          "alternative": [
+            "673,201",
+            "DIFFERIDO"
+          ],
+          "before": [
+            "21",
+            "'",
+            "411,829",
+            "53",
+            "'"
+          ],
+          "after": [
+            "GASTOS",
+            "DE",
+            "ORGANIZACION",
+            "$",
+            "23,000"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            329,
+            331,
+            322,
+            322
+          ],
+          "spark": [
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [
+            "EMILIO",
+            "BENAVIDES",
+            "MARTINEZ",
+            "TESORERO",
+            "."
+          ],
+          "after": [
+            "Jueves",
+            "22",
+            "de",
+            "febrero",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            337,
+            337,
+            328,
+            330
+          ],
+          "spark": [],
+          "alternative": [
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [
+            "22",
+            "de",
+            "febrero",
+            "de",
+            "1990"
+          ],
+          "after": []
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "RESULTADO",
+            "DEL",
+            "EJERCICIO",
+            "5",
+            "'",
+            "362,749",
+            "5",
+            "'"
+          ],
+          242,
+          227
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

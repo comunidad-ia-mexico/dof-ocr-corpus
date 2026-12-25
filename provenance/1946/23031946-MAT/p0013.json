@@ -1,0 +1,1161 @@
+{
+  "source": {
+    "edition_id": "23031946-MAT",
+    "year": 1946,
+    "page": 13,
+    "path": "1946/03/23031946-MAT.pdf",
+    "pdf_sha256": "d1cb5f7859ca68197949ceff349bad1ab62f5001d042b3a77ca6759d7cb64570",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23031946-MAT.pdf&anio=1946&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-overnight-20261225-b2/images/23031946-MAT-p0013.png",
+    "rendered_sha256": "4c3517d3e7f6b9e641b3706144a1be28d517682d16f3c81170519bdf55d34641",
+    "input_sha256": "4c3517d3e7f6b9e641b3706144a1be28d517682d16f3c81170519bdf55d34641",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "84ff3193361b8f45ab9ed8e3becc80bb82feac8d5fc24f91d7183389ac6b8a3d",
+    "output_sha256": "234f52d5a81aa5f913cac3da207b5d2283d96a23d82af75834410e0e4dd8f412",
+    "finish_reason": "stop",
+    "tokens": 1827,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "repeat",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "repeat",
+      "table"
+    ],
+    "counts": {
+      "repeat": 2,
+      "number-format": 2,
+      "table": 3,
+      "placement": 3,
+      "text": 11,
+      "block": 1,
+      "number": 17
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "number-format",
+        "spark",
+        [
+          "1.479,927.90",
+          "1.500,000.00",
+          "12.869,307.11",
+          "20.617,600.00",
+          "3.500,000.00"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          7
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          7
+        ]
+      ],
+      [
+        "repeat",
+        "full",
+        "Repeated 64-word passage"
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.479,927.80",
+          "12.669,307.11",
+          "20.617,800.00",
+          "3.500,000.00",
+          "33.413,007.11"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              16,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              16,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 9,896,029.68",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "151,566.70",
+          [
+            [
+              2,
+              "Otras Reservas",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              2,
+              "Otras Reservas",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "69,536.85",
+          [
+            [
+              2,
+              "Reserva Legal",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              2,
+              "Reserva Legal",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            24,
+            25,
+            24,
+            25
+          ],
+          "spark": [
+            "URBANO"
+          ],
+          "alternative": [
+            "URRANO"
+          ],
+          "before": [
+            "101",
+            ".",
+            "BANCO",
+            "DE",
+            "FOMENTO"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            36,
+            36,
+            36,
+            52
+          ],
+          "spark": [],
+          "alternative": [
+            "México",
+            ",",
+            "D",
+            ".",
+            "F",
+            ".",
+            "18",
+            "-",
+            "60",
+            "-",
+            "11",
+            "12",
+            "-",
+            "77",
+            "-",
+            "43"
+          ],
+          "before": [
+            "Institución",
+            "de",
+            "Crédito",
+            "Hipotecario",
+            ")"
+          ],
+          "after": [
+            "Tel",
+            ".",
+            "10",
+            "-",
+            "01"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            45,
+            46,
+            61,
+            62
+          ],
+          "spark": [
+            "75"
+          ],
+          "alternative": [
+            "73"
+          ],
+          "before": [
+            "01",
+            "-",
+            "53",
+            "L",
+            "-"
+          ],
+          "after": [
+            "-",
+            "63",
+            "MÉXICO",
+            ",",
+            "D"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            48,
+            54,
+            64,
+            64
+          ],
+          "spark": [
+            "MÉXICO",
+            ",",
+            "D",
+            ".",
+            "F",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "L",
+            "-",
+            "75",
+            "-",
+            "63"
+          ],
+          "after": [
+            "BALANCE",
+            "GENERAL",
+            "CONSOLIDADO",
+            "AL",
+            "31"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            63,
+            64,
+            73,
+            74
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "31",
+            "DE",
+            "DICIEMBRE",
+            "DE",
+            "1945"
+          ],
+          "after": [
+            "HECHA",
+            "LA",
+            "APLICACIÓN",
+            "DE",
+            "UTILIDADES"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            124,
+            125,
+            134,
+            134
+          ],
+          "spark": [
+            "6,325.00"
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Reserva",
+            "para",
+            "Castigos",
+            "18,175.00"
+          ],
+          "after": [
+            "Recursos",
+            "Afectos",
+            "en",
+            "Garantía",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            131,
+            132,
+            140,
+            141
+          ],
+          "spark": [
+            "1,037,456.00"
+          ],
+          "alternative": [
+            "1,087,456.00"
+          ],
+          "before": [
+            "Afectos",
+            "en",
+            "Garantía",
+            "de",
+            "Obligaciones"
+          ],
+          "after": [
+            "Muebles",
+            "$",
+            "75,521.28",
+            "Menos",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            141,
+            142,
+            150,
+            150
+          ],
+          "spark": [
+            "67,391.26"
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Reserva",
+            "para",
+            "Depreciación",
+            "18,130.02"
+          ],
+          "after": [
+            "Cargos",
+            "Diferidos",
+            "$",
+            "63,381.77",
+            "Menos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            145,
+            146,
+            153,
+            154
+          ],
+          "spark": [
+            "63,381.77"
+          ],
+          "alternative": [
+            "63,281.77"
+          ],
+          "before": [
+            "18,130.02",
+            "67,391.26",
+            "Cargos",
+            "Diferidos",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Reserva",
+            "para",
+            "Castigos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            152,
+            153,
+            160,
+            160
+          ],
+          "spark": [
+            "55,329.96"
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Reserva",
+            "para",
+            "Castigos",
+            "8,051.81"
+          ],
+          "after": [
+            "$",
+            "9,896,029.68",
+            "P",
+            "A",
+            "S"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            167,
+            168,
+            174,
+            175
+          ],
+          "spark": [
+            "1.479,927.90"
+          ],
+          "alternative": [
+            "1.479,927.80"
+          ],
+          "before": [
+            "Obligaciones",
+            "á",
+            "la",
+            "Vista",
+            "$"
+          ],
+          "after": [
+            "Obligaciones",
+            "a",
+            "Plazo",
+            "137,222.69",
+            "Bonos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            185,
+            186,
+            192,
+            193
+          ],
+          "spark": [
+            "295.33"
+          ],
+          "alternative": [
+            "295.23"
+          ],
+          "before": [
+            "de",
+            "Personal",
+            "17,478.31",
+            "Créditos",
+            "Diferidos"
+          ],
+          "after": [
+            "Capital",
+            "Social",
+            "$",
+            "5.000,000.00",
+            "Menos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            196,
+            197,
+            203,
+            203
+          ],
+          "spark": [
+            "1.500,000.00"
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Capital",
+            "No",
+            "Exhibido",
+            "3.500,000.00"
+          ],
+          "after": [
+            "Reserva",
+            "Legal",
+            "69,536.85",
+            "Otras",
+            "Reservas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            206,
+            209,
+            212
+          ],
+          "spark": [
+            "C",
+            "U",
+            "E"
+          ],
+          "alternative": [
+            "CUENTAS",
+            "DE",
+            "ORDEN"
+          ],
+          "before": [
+            "Legal",
+            "69,536.85",
+            "Otras",
+            "Reservas",
+            "151,566.70"
+          ],
+          "after": [
+            "N",
+            "T",
+            "A",
+            "S",
+            "D"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            206,
+            217,
+            212,
+            212
+          ],
+          "spark": [
+            "N",
+            "T",
+            "A",
+            "S",
+            "D",
+            "E",
+            "O",
+            "R",
+            "D",
+            "E",
+            "N"
+          ],
+          "alternative": [],
+          "before": [
+            "Reservas",
+            "151,566.70",
+            "C",
+            "U",
+            "E"
+          ],
+          "after": [
+            ":",
+            "Cuentas",
+            "Contingentes",
+            "$",
+            "20.617,600.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            221,
+            222,
+            216,
+            217
+          ],
+          "spark": [
+            "20.617,600.00"
+          ],
+          "alternative": [
+            "20.617,800.00"
+          ],
+          "before": [
+            "N",
+            ":",
+            "Cuentas",
+            "Contingentes",
+            "$"
+          ],
+          "after": [
+            "Valores",
+            "en",
+            "Depósito",
+            "125,900.00",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            230,
+            224,
+            225
+          ],
+          "spark": [
+            "12.869,307.11"
+          ],
+          "alternative": [
+            "12.669,307.11"
+          ],
+          "before": [
+            "Depósito",
+            "125,900.00",
+            "Cuentas",
+            "de",
+            "Registro"
+          ],
+          "after": [
+            "$",
+            "33.413,007.11",
+            "Gerente",
+            ",",
+            "Ldo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            239,
+            240,
+            234,
+            235
+          ],
+          "spark": [
+            "Mojo"
+          ],
+          "alternative": [
+            "Rojo"
+          ],
+          "before": [
+            "Ldo",
+            ".",
+            "Manuel",
+            "S",
+            "."
+          ],
+          "after": [
+            ".",
+            "Auditor",
+            ",",
+            "Julio",
+            "Freysteinler"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            244,
+            245,
+            239,
+            240
+          ],
+          "spark": [
+            "Freysteinler"
+          ],
+          "alternative": [
+            "Freycinier"
+          ],
+          "before": [
+            "Mojo",
+            ".",
+            "Auditor",
+            ",",
+            "Julio"
+          ],
+          "after": [
+            "Morin",
+            ",",
+            "C",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            266,
+            267,
+            261,
+            262
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [
+            "740"
+          ],
+          "before": [
+            "marzo",
+            ".",
+            "(",
+            "R",
+            "."
+          ],
+          "after": [
+            "746",
+            ")",
+            "TESORERIA",
+            "DE",
+            "LA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            267,
+            268,
+            262,
+            262
+          ],
+          "spark": [
+            "746"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "TESORERIA",
+            "DE",
+            "LA",
+            "FEDERACION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            331,
+            332,
+            325,
+            326
+          ],
+          "spark": [
+            "veintisiete"
+          ],
+          "alternative": [
+            "veintiséis"
+          ],
+          "before": [
+            "de",
+            "$",
+            "227.00",
+            "(",
+            "doscientos"
+          ],
+          "after": [
+            "pesos",
+            ",",
+            "00",
+            "/",
+            "100"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            443,
+            444,
+            437,
+            438
+          ],
+          "spark": [
+            "Narro"
+          ],
+          "alternative": [
+            "Nartó"
+          ],
+          "before": [
+            ",",
+            "el",
+            "Subtesorero",
+            ":",
+            "Mariano"
+          ],
+          "after": [
+            ".",
+            "21",
+            ",",
+            "22",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            455,
+            456,
+            449,
+            450
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [
+            "602"
+          ],
+          "before": [
+            "mar",
+            ".",
+            "(",
+            "R",
+            "."
+          ],
+          "after": [
+            "603",
+            ")",
+            "TESORERIA",
+            "DE",
+            "LA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            456,
+            457,
+            450,
+            450
+          ],
+          "spark": [
+            "603"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "TESORERIA",
+            "DE",
+            "LA",
+            "FEDERACION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            630,
+            631,
+            623,
+            624
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "la",
+            "Federación",
+            ",",
+            "el",
+            "Subtesorero"
+          ],
+          "after": [
+            "Mariano",
+            "Narro",
+            ".",
+            "21",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            632,
+            633,
+            625,
+            626
+          ],
+          "spark": [
+            "Narro"
+          ],
+          "alternative": [
+            "Nartó"
+          ],
+          "before": [
+            ",",
+            "el",
+            "Subtesorero",
+            ",",
+            "Mariano"
+          ],
+          "after": [
+            ".",
+            "21",
+            ",",
+            "22",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            644,
+            645,
+            637,
+            638
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [
+            "691"
+          ],
+          "before": [
+            "mar",
+            ".",
+            "(",
+            "R",
+            "."
+          ],
+          "after": [
+            "651",
+            ")",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            645,
+            646,
+            638,
+            638
+          ],
+          "spark": [
+            "651"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-overnight-20261225-b2",
+  "plan_sha256": "fcb647463001a7bfd762ab270cad2ec6cf3d05a18c5c4bea4649ac00776bb2cc",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
