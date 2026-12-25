@@ -1,0 +1,120 @@
+{
+  "source": {
+    "edition_id": "25031997-MAT",
+    "year": 1997,
+    "page": 126,
+    "path": "1997/03/25031997-MAT.pdf",
+    "pdf_sha256": "c3680dd29e2326e1c10b9c7a8d7dcf842ad85962b32ac0bc4f4bda83bd987ebc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25031997-MAT.pdf&anio=1997&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/25031997-MAT-p0126-cw90.png",
+    "rendered_sha256": "d6b6fd898c237c109c65e395b903699d785a1ca90e33467dcb57a5d2030e2748",
+    "input_sha256": "97be2fc07ed982ad173e587e9e40756beb7c9af35a6bddfa53d0ec4ac5d3c607",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7c754a0cb83919e9478df93b9a1f1590747c55110dc302437a56526d1a1579c0",
+    "output_sha256": "bef92d85d1a5655b03744815473a67fd8c6a52692092b00d0e535dd0d1fdc218",
+    "finish_reason": "stop",
+    "tokens": 1615,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              20,
+              5
+            ]
+          ],
+          [
+            [
+              19,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            512,
+            513,
+            512,
+            512
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "JAVIER",
+            "ENRIQUE",
+            "PEÑUELAS",
+            "COTA",
+            "RUBRICA"
+          ],
+          "after": [
+            "(",
+            "R",
+            ".",
+            "-",
+            "76054"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

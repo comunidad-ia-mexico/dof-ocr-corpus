@@ -1,0 +1,793 @@
+{
+  "source": {
+    "edition_id": "27041951-MAT",
+    "year": 1951,
+    "page": 15,
+    "path": "1951/04/27041951-MAT.pdf",
+    "pdf_sha256": "373f5543e73dd05527ba30aea548551cb9ca0f192035e129b949b99e08c9649c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27041951-MAT.pdf&anio=1951&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/27041951-MAT-p0015.png",
+    "rendered_sha256": "593d591ca714ee6fe9b3a04f38777570248e40e2fa0ec011a0edc5a4aaab01fe",
+    "input_sha256": "593d591ca714ee6fe9b3a04f38777570248e40e2fa0ec011a0edc5a4aaab01fe",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b35379982e98c41074fe059817388c77be7cdfac183b57771b0ed7d1eec63f0b",
+    "output_sha256": "acec2cd794d269186329d59c69241eb6040f25b9a7927a7e272c54b7349e3c85",
+    "finish_reason": "stop",
+    "tokens": 2077,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number-format": 1,
+      "placement": 5,
+      "number": 18,
+      "text": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "full",
+        [
+          "1.100,894.22",
+          "1.485,100.19",
+          "1.673,190.57",
+          "14.377,085.09",
+          "19.379,055.02"
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 417.60",
+          [
+            [
+              1,
+              "Máquina Timbradora",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "Máquina Timbradora",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "32,062.50",
+          [
+            [
+              1,
+              "Anticipos Impuestos sobre la Renta",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "Anticipos Impuestos sobre la Renta",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "34,405.36",
+          [
+            [
+              1,
+              "Seguros Adelantados",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "Seguros Adelantados",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "66,885.46",
+          [
+            [
+              1,
+              "Anticipos Impuestos sobre la Renta",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "Anticipos Impuestos sobre la Renta",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "771,617.69",
+          [
+            [
+              1,
+              "Material Diversos y Combustible",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              1,
+              "Materiales Diversos y Combustible",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            54,
+            55
+          ],
+          "spark": [
+            "3,395,750.67"
+          ],
+          "alternative": [
+            "3.395,750.67"
+          ],
+          "before": [
+            ":",
+            "Algodón",
+            "y",
+            "Telas",
+            "$"
+          ],
+          "after": [
+            "Drogas",
+            "y",
+            "Colores",
+            "782,906.16",
+            "Material"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            58,
+            60,
+            58,
+            60
+          ],
+          "spark": [
+            "782,906.16",
+            "Material"
+          ],
+          "alternative": [
+            "782,306.16",
+            "Materiales"
+          ],
+          "before": [
+            "$",
+            "3,395,750.67",
+            "Drogas",
+            "y",
+            "Colores"
+          ],
+          "after": [
+            "Diversos",
+            "y",
+            "Combustible",
+            "771,617.69",
+            "Consumidores"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            103,
+            104,
+            103,
+            104
+          ],
+          "spark": [
+            "14,750,318.89"
+          ],
+          "alternative": [
+            "14,750,318.80"
+          ],
+          "before": [
+            "para",
+            "Deudores",
+            "Dudosos",
+            "94,681.66",
+            "80,944.29"
+          ],
+          "after": [
+            "Fijo",
+            ":",
+            "Maquinaria",
+            "$",
+            "4,487,136.20"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            108,
+            109,
+            108,
+            109
+          ],
+          "spark": [
+            "4,487,136.20"
+          ],
+          "alternative": [
+            "4.487,136.20"
+          ],
+          "before": [
+            "14,750,318.89",
+            "Fijo",
+            ":",
+            "Maquinaria",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Reserva",
+            "Depreciación",
+            "1,673,190.57"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            113,
+            114,
+            113,
+            114
+          ],
+          "spark": [
+            "1,673,190.57"
+          ],
+          "alternative": [
+            "1.673,190.57"
+          ],
+          "before": [
+            "4,487,136.20",
+            "Menos",
+            ":",
+            "Reserva",
+            "Depreciación"
+          ],
+          "after": [
+            "$",
+            "2,813,945.63",
+            "Inmuebles",
+            "Industriales",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            115,
+            116,
+            115,
+            116
+          ],
+          "spark": [
+            "2,813,945.63"
+          ],
+          "alternative": [
+            "2.813,945.63"
+          ],
+          "before": [
+            ":",
+            "Reserva",
+            "Depreciación",
+            "1,673,190.57",
+            "$"
+          ],
+          "after": [
+            "Inmuebles",
+            "Industriales",
+            "$",
+            "1,485,100.19",
+            "Menos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            119,
+            120,
+            119,
+            120
+          ],
+          "spark": [
+            "1,485,100.19"
+          ],
+          "alternative": [
+            "1.485,100.19"
+          ],
+          "before": [
+            "$",
+            "2,813,945.63",
+            "Inmuebles",
+            "Industriales",
+            "$"
+          ],
+          "after": [
+            "Menos",
+            ":",
+            "Reserva",
+            "Amortización",
+            "384,205.97"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            125,
+            126,
+            125,
+            126
+          ],
+          "spark": [
+            "1,100,894.22"
+          ],
+          "alternative": [
+            "1.100,894.22"
+          ],
+          "before": [
+            "Menos",
+            ":",
+            "Reserva",
+            "Amortización",
+            "384,205.97"
+          ],
+          "after": [
+            "Terrenos",
+            "$",
+            "95,828.75",
+            "Menos",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            155,
+            156,
+            155,
+            156
+          ],
+          "spark": [
+            "4,227,645.58"
+          ],
+          "alternative": [
+            "4.227,645.58"
+          ],
+          "before": [
+            ":",
+            "Reserva",
+            "Depreciación",
+            "95,405.55",
+            "112,150.59"
+          ],
+          "after": [
+            "Diferido",
+            ":",
+            "Máquina",
+            "Timbradora",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            176,
+            177,
+            176,
+            177
+          ],
+          "spark": [
+            "19,379,055.02"
+          ],
+          "alternative": [
+            "19.379,055.02"
+          ],
+          "before": [
+            "66,885.46",
+            "Suma",
+            "el",
+            "Activo",
+            "$"
+          ],
+          "after": [
+            "CUENTAS",
+            "DE",
+            "ORDEN",
+            ":",
+            "Derechos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            184,
+            185,
+            184,
+            185
+          ],
+          "spark": [
+            "Flanzas"
+          ],
+          "alternative": [
+            "Fíanzas"
+          ],
+          "before": [
+            "ORDEN",
+            ":",
+            "Derechos",
+            "contingentes",
+            "por"
+          ],
+          "after": [
+            "Otorgadas",
+            "$",
+            "3,800,000.00",
+            "P",
+            "A"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            187,
+            188,
+            187,
+            188
+          ],
+          "spark": [
+            "3,800,000.00"
+          ],
+          "alternative": [
+            "3.800,000.00"
+          ],
+          "before": [
+            "contingentes",
+            "por",
+            "Flanzas",
+            "Otorgadas",
+            "$"
+          ],
+          "after": [
+            "P",
+            "A",
+            "S",
+            "I",
+            "V"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            202,
+            203,
+            202,
+            203
+          ],
+          "spark": [
+            "2,990,426.08"
+          ],
+          "alternative": [
+            "2.990,426.08"
+          ],
+          "before": [
+            "de",
+            "Bancos",
+            "$",
+            "92,070.60",
+            "Proveedores"
+          ],
+          "after": [
+            "Anticipos",
+            "de",
+            "Consumidores",
+            "140,065.88",
+            "Documentos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            206,
+            207,
+            206,
+            207
+          ],
+          "spark": [
+            "140,065.88"
+          ],
+          "alternative": [
+            "140,065.86"
+          ],
+          "before": [
+            "Proveedores",
+            "2,990,426.08",
+            "Anticipos",
+            "de",
+            "Consumidores"
+          ],
+          "after": [
+            "Documentos",
+            "por",
+            "pagar",
+            "2,401,448.82",
+            "Pagos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            210,
+            211,
+            210,
+            211
+          ],
+          "spark": [
+            "2,401,448.82"
+          ],
+          "alternative": [
+            "2.401,448.82"
+          ],
+          "before": [
+            "Consumidores",
+            "140,065.88",
+            "Documentos",
+            "por",
+            "pagar"
+          ],
+          "after": [
+            "Pagos",
+            "Pendientes",
+            "de",
+            "1950",
+            "847,987.81"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            215,
+            216,
+            215,
+            216
+          ],
+          "spark": [
+            "847,987.81"
+          ],
+          "alternative": [
+            "847,997.61"
+          ],
+          "before": [
+            "2,401,448.82",
+            "Pagos",
+            "Pendientes",
+            "de",
+            "1950"
+          ],
+          "after": [
+            "$",
+            "5,372,008.42",
+            "Fijo",
+            "o",
+            "Consolidado"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            217,
+            218,
+            217,
+            218
+          ],
+          "spark": [
+            "5,372,008.42"
+          ],
+          "alternative": [
+            "5.372,008.42"
+          ],
+          "before": [
+            "Pendientes",
+            "de",
+            "1950",
+            "847,987.81",
+            "$"
+          ],
+          "after": [
+            "Fijo",
+            "o",
+            "Consolidado",
+            ":",
+            "Obligaciones"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            227,
+            229,
+            227,
+            229
+          ],
+          "spark": [
+            "8,605,676.67",
+            "9,005,676.67"
+          ],
+          "alternative": [
+            "8.605,676.67",
+            "9.005,076.67"
+          ],
+          "before": [
+            "Obligaciones",
+            "$",
+            "400,000.00",
+            "Acreedores",
+            "Diversos"
+          ],
+          "after": [
+            "Suma",
+            "el",
+            "Pasivo",
+            "$",
+            "14,377,085.09"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            233,
+            234,
+            233,
+            234
+          ],
+          "spark": [
+            "14,377,085.09"
+          ],
+          "alternative": [
+            "14.377,085.09"
+          ],
+          "before": [
+            "9,005,676.67",
+            "Suma",
+            "el",
+            "Pasivo",
+            "$"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

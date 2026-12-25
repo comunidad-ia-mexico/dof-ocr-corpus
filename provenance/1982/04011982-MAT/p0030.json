@@ -1,0 +1,70 @@
+{
+  "source": {
+    "edition_id": "04011982-MAT",
+    "year": 1982,
+    "page": 30,
+    "path": "1982/01/04011982-MAT.pdf",
+    "pdf_sha256": "fe1e209fa4052d024e4c1d04e2fdc0952fed63736c3375785ff095f41d892a7c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04011982-MAT.pdf&anio=1982&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/04011982-MAT-p0030.png",
+    "rendered_sha256": "0c6384d194ea2c6c1fbf3d22b183b8e348deeb6ce988484aba4d68ef65bf9966",
+    "input_sha256": "0c6384d194ea2c6c1fbf3d22b183b8e348deeb6ce988484aba4d68ef65bf9966",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d43a2f2de4229779bd8290eea4de95fd5bb8cd1d3d91221fee9a2ee176e618d7",
+    "output_sha256": "51469f32448f048a2e963de95bd4b7d6ce2065811f35bd1690ac31b813d136e3",
+    "finish_reason": "stop",
+    "tokens": 1090,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format"
+    ],
+    "reasons": [
+      "number-format"
+    ],
+    "counts": {
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "10.000,000.00",
+          "5.000,000.00"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

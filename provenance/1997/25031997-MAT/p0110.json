@@ -1,0 +1,177 @@
+{
+  "source": {
+    "edition_id": "25031997-MAT",
+    "year": 1997,
+    "page": 110,
+    "path": "1997/03/25031997-MAT.pdf",
+    "pdf_sha256": "c3680dd29e2326e1c10b9c7a8d7dcf842ad85962b32ac0bc4f4bda83bd987ebc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25031997-MAT.pdf&anio=1997&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/25031997-MAT-p0110-cw90.png",
+    "rendered_sha256": "e8602b6a40884c371a32f1f8bebdc2a0e62e42923327e92857b65380f8483ba2",
+    "input_sha256": "439919dd0a57ddb50266e71fc2f8bade66614078ec7154b7eaa7baf98b49cca3",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "71c6d4f1db8dc43c009f81a118a9e229dd67a68f8fd56b2bcab33611468760de",
+    "output_sha256": "23b8ec90ed79cbef3208bf6bf8a1d5f28ed243e7e32dcc987c695b8fdce2aa9d",
+    "finish_reason": "stop",
+    "tokens": 1022,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 2,
+      "text": 1,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "100,000",
+          [
+            [
+              1,
+              "CSCT-17- CC-07.97- EJ-03-13",
+              "Terminación de la obra"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-17- CC-07.97- EJ-03-13",
+              "Capital contable mínimo requerido ($)"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "30 Nov. '97",
+          [
+            [
+              1,
+              "CSCT-17- CC-07.97- EJ-03-13",
+              "Capital contable mínimo requerido ($)"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-17- CC-07.97- EJ-03-13",
+              "Terminación de la obra"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            188,
+            189,
+            188,
+            188
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "00",
+            "Hrs",
+            ".",
+            "7",
+            "May"
+          ],
+          "after": [
+            "'",
+            "97",
+            "11",
+            ":",
+            "30"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            537,
+            539,
+            536,
+            536
+          ],
+          "spark": [
+            "|",
+            "14"
+          ],
+          "alternative": [],
+          "before": [
+            "Sección",
+            ")",
+            "|",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "|",
+            "Martes",
+            "25",
+            "de",
+            "marzo"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

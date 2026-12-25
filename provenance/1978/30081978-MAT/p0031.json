@@ -1,0 +1,263 @@
+{
+  "source": {
+    "edition_id": "30081978-MAT",
+    "year": 1978,
+    "page": 31,
+    "path": "1978/08/30081978-MAT.pdf",
+    "pdf_sha256": "2bd3077ef9caef77af8fcf38ef9ae44e1353320076c288c2314ecf26bb0a6bbe",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30081978-MAT.pdf&anio=1978&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/30081978-MAT-p0031.png",
+    "rendered_sha256": "7cf058d7be6c9a45813f9db319534504cca3c375bccbf76e38cb8057f60393b8",
+    "input_sha256": "7cf058d7be6c9a45813f9db319534504cca3c375bccbf76e38cb8057f60393b8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f263b11f386b6532898099c352c56c6b7e4bb3a4c6a9ee793dfddb4e5f3b76ce",
+    "output_sha256": "5ceb39a16c89155219e46cdc77ba17bb7ad80a3152e42d0bd3f5f8a7906331bd",
+    "finish_reason": "stop",
+    "tokens": 5498,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 3,
+      "number": 3,
+      "text": 1
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "018902",
+          [
+            [
+              1,
+              "01888",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "018884",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "018905",
+          [
+            [
+              1,
+              "01888",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "018884",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "018907",
+          [
+            [
+              1,
+              "01888",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "018884",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            9,
+            15,
+            9,
+            15
+          ],
+          "spark": [
+            "01888",
+            "01889",
+            "0188",
+            "e",
+            "01889",
+            "e"
+          ],
+          "alternative": [
+            "018884",
+            "018885",
+            "018886",
+            "018890",
+            "018895",
+            "018901"
+          ],
+          "before": [
+            "de",
+            "1978",
+            "DIARIO",
+            "OFICIAL",
+            "31"
+          ],
+          "after": [
+            "01889",
+            "s",
+            "01890",
+            "018902",
+            "018905"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            15,
+            18,
+            15,
+            15
+          ],
+          "spark": [
+            "01889",
+            "s",
+            "01890"
+          ],
+          "alternative": [],
+          "before": [
+            "01889",
+            "0188",
+            "e",
+            "01889",
+            "e"
+          ],
+          "after": [
+            "018902",
+            "018905",
+            "018907",
+            "018908",
+            "018915"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            201,
+            202,
+            198,
+            199
+          ],
+          "spark": [
+            "03008"
+          ],
+          "alternative": [
+            "030085"
+          ],
+          "before": [
+            ":",
+            "030004",
+            "030010",
+            "030023",
+            "030033"
+          ],
+          "after": [
+            "s",
+            "030090",
+            "030092",
+            "030098",
+            "030112"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            202,
+            203,
+            199,
+            199
+          ],
+          "spark": [
+            "s"
+          ],
+          "alternative": [],
+          "before": [
+            "030004",
+            "030010",
+            "030023",
+            "030033",
+            "03008"
+          ],
+          "after": [
+            "030090",
+            "030092",
+            "030098",
+            "030112",
+            "030114"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

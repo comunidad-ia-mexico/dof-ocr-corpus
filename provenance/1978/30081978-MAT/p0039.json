@@ -1,0 +1,308 @@
+{
+  "source": {
+    "edition_id": "30081978-MAT",
+    "year": 1978,
+    "page": 39,
+    "path": "1978/08/30081978-MAT.pdf",
+    "pdf_sha256": "2bd3077ef9caef77af8fcf38ef9ae44e1353320076c288c2314ecf26bb0a6bbe",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30081978-MAT.pdf&anio=1978&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/30081978-MAT-p0039.png",
+    "rendered_sha256": "1925ef773e3427691e667923baa5348d0fe1d2e20a851de0add26b2e6c824ca9",
+    "input_sha256": "1925ef773e3427691e667923baa5348d0fe1d2e20a851de0add26b2e6c824ca9",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ff75ea8e49abf573ab3fb132ef6e033b2ffe2a99bb50ff42409df88fb98a9f71",
+    "output_sha256": "ebb88fd6905eabf9714425503cb72c13c3ad8853a29ed4aeb87c67207f4a7899",
+    "finish_reason": "stop",
+    "tokens": 2410,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "text": 6,
+      "number": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "100.000,000.00",
+          "37.500,000.00",
+          "625.000,000.00",
+          "75.000,000.00"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "100.000,000.00",
+          "37.500,000.00",
+          "625.000,000.00",
+          "75.000,000.00"
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            153,
+            154,
+            153,
+            153
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "75.000,000.00",
+            "BANAMEX",
+            "-",
+            "21",
+            "80"
+          ],
+          "after": [
+            "$",
+            "1,000.00",
+            "1",
+            "Del",
+            "No"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            231,
+            232,
+            230,
+            230
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "75.000,000.00",
+            "BANAMEX",
+            "-",
+            "22",
+            "70"
+          ],
+          "after": [
+            "$",
+            "1,000.00",
+            "1",
+            "Del",
+            "No"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            250,
+            251,
+            248,
+            249
+          ],
+          "spark": [
+            "2.202,401"
+          ],
+          "alternative": [
+            "2.208,401"
+          ],
+          "before": [
+            "5,000.00",
+            "5",
+            "Del",
+            "No",
+            "."
+          ],
+          "after": [
+            "al",
+            "No",
+            ".",
+            "2.202,500",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            461,
+            462,
+            459,
+            460
+          ],
+          "spark": [
+            "SECCION"
+          ],
+          "alternative": [
+            "SECCIÓN"
+          ],
+          "before": [
+            "CENTRO",
+            "DE",
+            "PROCESO",
+            "DE",
+            "VALORES"
+          ],
+          "after": [
+            "BONOS",
+            "Leobardo",
+            "J",
+            ".",
+            "Díaz"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            468,
+            468,
+            466,
+            470
+          ],
+          "spark": [],
+          "alternative": [
+            "Sub",
+            "-",
+            "Gerente",
+            "."
+          ],
+          "before": [
+            "Leobardo",
+            "J",
+            ".",
+            "Díaz",
+            "Becerra"
+          ],
+          "after": [
+            "Héctor",
+            "Cárdenas",
+            "Moreno",
+            ",",
+            "Sub"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            474,
+            478,
+            476,
+            476
+          ],
+          "spark": [
+            "Gerente",
+            ".",
+            "Sub",
+            "-"
+          ],
+          "alternative": [],
+          "before": [
+            "Cárdenas",
+            "Moreno",
+            ",",
+            "Sub",
+            "-"
+          ],
+          "after": [
+            "Jefe",
+            ".",
+            "Sr",
+            ".",
+            "Guillermo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            483,
+            484,
+            481,
+            482
+          ],
+          "spark": [
+            "Viesca"
+          ],
+          "alternative": [
+            "Vlesca"
+          ],
+          "before": [
+            "Jefe",
+            ".",
+            "Sr",
+            ".",
+            "Guillermo"
+          ],
+          "after": [
+            "Santoyo",
+            ",",
+            "Inspector",
+            "de",
+            "la"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

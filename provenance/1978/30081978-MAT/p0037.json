@@ -1,0 +1,312 @@
+{
+  "source": {
+    "edition_id": "30081978-MAT",
+    "year": 1978,
+    "page": 37,
+    "path": "1978/08/30081978-MAT.pdf",
+    "pdf_sha256": "2bd3077ef9caef77af8fcf38ef9ae44e1353320076c288c2314ecf26bb0a6bbe",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30081978-MAT.pdf&anio=1978&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/30081978-MAT-p0037.png",
+    "rendered_sha256": "525b735fc7100e988f170fe97142a75b6439d662cc35c25d369e380cbdb3e8bd",
+    "input_sha256": "525b735fc7100e988f170fe97142a75b6439d662cc35c25d369e380cbdb3e8bd",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f361c3d177e54aeffe2bc2468aadf94699c596600ff37ce68ffe53d5edbed922",
+    "output_sha256": "fdeb26ce333094575895902b73f46a8a78c97461eb5871013b8693a31b06c497",
+    "finish_reason": "stop",
+    "tokens": 2759,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 4,
+      "number": 1,
+      "text": 4
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "10",
+          [
+            [
+              2,
+              "”",
+              "Bns. que amparan C/U"
+            ]
+          ],
+          [
+            [
+              2,
+              "\"",
+              "Bns. que amparan C/U"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10,000.00",
+          [
+            [
+              2,
+              "”",
+              "V. N. de cada título"
+            ]
+          ],
+          [
+            [
+              2,
+              "\"",
+              "V. N. de cada título"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5",
+          [
+            [
+              2,
+              "”",
+              "Bns. que amparan C/U"
+            ]
+          ],
+          [
+            [
+              2,
+              "\"",
+              "Bns. que amparan C/U"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5,000.00",
+          [
+            [
+              2,
+              "”",
+              "V. N. de cada título"
+            ]
+          ],
+          [
+            [
+              2,
+              "\"",
+              "V. N. de cada título"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            38,
+            39,
+            38,
+            39
+          ],
+          "spark": [
+            "090213"
+          ],
+          "alternative": [
+            "090215"
+          ],
+          "before": [
+            "090121",
+            "090133",
+            "090139",
+            "090192",
+            "090200"
+          ],
+          "after": [
+            "090233",
+            "090243",
+            "090268",
+            "090297",
+            "090305"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            325,
+            326,
+            325,
+            326
+          ],
+          "spark": [
+            "“"
+          ],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "R",
+            ".",
+            "—",
+            "10452",
+            ")"
+          ],
+          "after": [
+            "BANCO",
+            "NACIONAL",
+            "DE",
+            "MEXICO",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            330,
+            331,
+            330,
+            331
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "“",
+            "BANCO",
+            "NACIONAL",
+            "DE",
+            "MEXICO"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            415,
+            417,
+            415,
+            417
+          ],
+          "spark": [
+            "”",
+            "”"
+          ],
+          "alternative": [
+            "\"",
+            "\""
+          ],
+          "before": [
+            "703,001",
+            "al",
+            "No",
+            ".",
+            "704,500"
+          ],
+          "after": [
+            "5,000.00",
+            "5",
+            "Del",
+            "No",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            427,
+            429,
+            427,
+            429
+          ],
+          "spark": [
+            "”",
+            "”"
+          ],
+          "alternative": [
+            "\"",
+            "\""
+          ],
+          "before": [
+            "731,501",
+            "al",
+            "No",
+            ".",
+            "732,250"
+          ],
+          "after": [
+            "10,000.00",
+            "10",
+            "Del",
+            "No",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

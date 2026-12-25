@@ -1,0 +1,404 @@
+{
+  "source": {
+    "edition_id": "25031997-MAT",
+    "year": 1997,
+    "page": 104,
+    "path": "1997/03/25031997-MAT.pdf",
+    "pdf_sha256": "c3680dd29e2326e1c10b9c7a8d7dcf842ad85962b32ac0bc4f4bda83bd987ebc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25031997-MAT.pdf&anio=1997&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/25031997-MAT-p0104-cw90.png",
+    "rendered_sha256": "2d6e1f528ce630d9519c42571eb3a2e64a20fcc21441e38e3502bec94fe98360",
+    "input_sha256": "2855f1870bbc1a49251eebf7f1cd30409267549df25b294841203188d57a3061",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f89f0904a70a43c635a1272527fc2078aa99d46e3a29c26d9b7af5b678b23cbd",
+    "output_sha256": "8b16dbb0a6cfcf8a1026021a7974b4253aa55aa8c51c0caaf3c40abab98d3b39",
+    "finish_reason": "stop",
+    "tokens": 758,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 8,
+      "text": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "0+000 - 18+000",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Ubicación (carretera, tramo y km a km)"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Ubicación (carretera, tramo y km a km)"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10:00 Hrs.",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Visita a la obra"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Visita a la obra"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12:00 Hrs.",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Apertura de ofertas"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Apertura de ofertas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "15 May. 97",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Inicio de la obra"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Inicioción de la obra"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "31 Dic. 97",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Capital contable mínimo requerido ($)"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Capital contable mínimo requerido ($)"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5'000,000",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Terminación de la obra"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Terminación de la obra"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6 Abr. 97",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Límite entrega de bases"
+            ],
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Visita a la obra"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Límite entrega de bases"
+            ],
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Visita a la obra"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6 May. 97",
+          [
+            [
+              1,
+              "CSCT-27-CC-04.97-EJ-03-18",
+              "Apertura de ofertas"
+            ]
+          ],
+          [
+            [
+              1,
+              "CSCT-27-CC- 04.97-EJ-03-18",
+              "Apertura de ofertas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            238,
+            238,
+            239
+          ],
+          "spark": [],
+          "alternative": [
+            "ción"
+          ],
+          "before": [
+            "obra",
+            "Apertura",
+            "de",
+            "ofertas",
+            "Inicio"
+          ],
+          "after": [
+            "de",
+            "la",
+            "obra",
+            "Terminación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            332,
+            332,
+            333,
+            334
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "97",
+            "5",
+            "'",
+            "000,000",
+            "8"
+          ],
+          "after": [
+            "(",
+            "Segunda",
+            "Sección",
+            ")",
+            "DIARIO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            336,
+            336,
+            338,
+            339
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "8",
+            "(",
+            "Segunda",
+            "Sección",
+            ")"
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Martes",
+            "25",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            338,
+            338,
+            341,
+            342
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "Segunda",
+            "Sección",
+            ")",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Martes",
+            "25",
+            "de",
+            "marzo",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            344,
+            344,
+            348,
+            349
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "25",
+            "de",
+            "marzo",
+            "de",
+            "1997"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

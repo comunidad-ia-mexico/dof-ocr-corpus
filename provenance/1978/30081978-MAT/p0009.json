@@ -1,0 +1,216 @@
+{
+  "source": {
+    "edition_id": "30081978-MAT",
+    "year": 1978,
+    "page": 9,
+    "path": "1978/08/30081978-MAT.pdf",
+    "pdf_sha256": "2bd3077ef9caef77af8fcf38ef9ae44e1353320076c288c2314ecf26bb0a6bbe",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30081978-MAT.pdf&anio=1978&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/30081978-MAT-p0009.png",
+    "rendered_sha256": "73e27d12f95d875cda85d8d26008da6fca81db2cd3fbad47229c6c9c86e209b6",
+    "input_sha256": "73e27d12f95d875cda85d8d26008da6fca81db2cd3fbad47229c6c9c86e209b6",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "5fb92c5543bfb8b3f441132039883c1683fd0598d2078d7c6ba2af2c72d88f77",
+    "output_sha256": "1e5c5f2069fd00e2318ee002246829a272a2255844fd96107b4412acbe51dcf6",
+    "finish_reason": "stop",
+    "tokens": 3011,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 5
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            842,
+            843,
+            842,
+            843
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "a",
+            "2",
+            "°",
+            "00",
+            "'"
+          ],
+          "after": [
+            "Delta",
+            "igual",
+            "a",
+            "17",
+            "°"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1015,
+            1016,
+            1015,
+            1015
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "T",
+            ".",
+            "E",
+            ".",
+            "Km"
+          ],
+          "after": [
+            "53",
+            "más",
+            "929.56",
+            ";",
+            "sigue"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1053,
+            1053,
+            1052,
+            1053
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "°",
+            "24",
+            "'",
+            ",",
+            "R"
+          ],
+          "after": [
+            "igual",
+            "a",
+            "104.17",
+            "M",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1320,
+            1321,
+            1320,
+            1321
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "a",
+            "4",
+            "°",
+            "15",
+            "'"
+          ],
+          "after": [
+            "L",
+            ".",
+            "e",
+            ".",
+            "igual"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2105,
+            2106,
+            2105,
+            2105
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "los",
+            "Estados",
+            "Unidos",
+            "Mexicanos"
+          ],
+          "after": [
+            "en",
+            "ejercicio",
+            "de",
+            "la",
+            "facultad"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

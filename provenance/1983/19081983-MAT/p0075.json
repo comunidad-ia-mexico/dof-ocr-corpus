@@ -1,0 +1,71 @@
+{
+  "source": {
+    "edition_id": "19081983-MAT",
+    "year": 1983,
+    "page": 75,
+    "path": "1983/08/19081983-MAT.pdf",
+    "pdf_sha256": "0ee159b07167689b8eb99086469def4de980091bab3bb26f17b08a85e83d2c1b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19081983-MAT.pdf&anio=1983&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-pipelined-1000-v2/images/19081983-MAT-p0075.png",
+    "rendered_sha256": "4fcd50ff8bb63b0d35ff5ac6b1ef72555d9bb06f73ebca3575d358e95c91d3b4",
+    "input_sha256": "4fcd50ff8bb63b0d35ff5ac6b1ef72555d9bb06f73ebca3575d358e95c91d3b4",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8022e2f5d05876c2aa5faae749da3722ae76113bb6794abd7077b5bebe13b454",
+    "output_sha256": "a053ad79e791404efe921c89d06fdb51c91cff011b8127c86f1b377647f5e5c3",
+    "finish_reason": "stop",
+    "tokens": 1605,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format"
+    ],
+    "reasons": [
+      "number-format"
+    ],
+    "counts": {
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "2.809,528.86",
+          "4.190,471.14",
+          "7.000,000.00"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "pipeline-pipelined-1000-v2",
+  "plan_sha256": "fc5ad7b2118aa5b0a1b8d4201e0e9875ef02d9efb244a91215b0003349ff5173",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
