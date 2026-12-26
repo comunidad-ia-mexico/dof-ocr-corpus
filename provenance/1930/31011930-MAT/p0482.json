@@ -1,0 +1,1733 @@
+{
+  "source": {
+    "edition_id": "31011930-MAT",
+    "year": 1930,
+    "page": 482,
+    "path": "1930/01/31011930-MAT.pdf",
+    "pdf_sha256": "923242108365eda5c5817cf81c61b77dad4f5cc57d9d30168c30d464ebd43138",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=31011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n1/images/31011930-MAT-p0482.png",
+    "rendered_sha256": "f84925ae4d4877ec28df9c17a351e836a1a7457960c578e763089765fff68145",
+    "input_sha256": "f84925ae4d4877ec28df9c17a351e836a1a7457960c578e763089765fff68145",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "77bbae194bffa28878eb324accca73be104b056cb33dbf3bcf37832af53f32dd",
+    "output_sha256": "e0e49486899bac6c0f36765547e99880c75483c4ee88495da2f9057d981c7ca0",
+    "finish_reason": "stop",
+    "tokens": 2664,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "repeat",
+      "dense"
+    ],
+    "reasons": [
+      "repeat",
+      "dense"
+    ],
+    "counts": {
+      "repeat": 2,
+      "number": 2,
+      "text": 32,
+      "block": 4
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "repeat",
+        "full",
+        "Repeated 64-word passage"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "194"
+          ],
+          "alternative": [
+            "104"
+          ],
+          "before": [],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Viernes",
+            "31",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            26,
+            27,
+            26,
+            27
+          ],
+          "spark": [
+            "disconci"
+          ],
+          "alternative": [
+            "discusiones"
+          ],
+          "before": [
+            "evitar",
+            "en",
+            "lo",
+            "futuro",
+            "nuevas"
+          ],
+          "after": [
+            "-",
+            "siones",
+            "y",
+            "a",
+            "fin"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            27,
+            29,
+            27,
+            27
+          ],
+          "spark": [
+            "-",
+            "siones"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "lo",
+            "futuro",
+            "nuevas",
+            "disconci"
+          ],
+          "after": [
+            "y",
+            "a",
+            "fin",
+            "de",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            48,
+            49,
+            46,
+            47
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "la",
+            "Piedra",
+            "Larga",
+            "empieza",
+            "el"
+          ],
+          "after": [
+            "con",
+            "Coajomulco",
+            "y",
+            "termina",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            152,
+            153,
+            150,
+            151
+          ],
+          "spark": [
+            "re"
+          ],
+          "alternative": [
+            "reconocido"
+          ],
+          "before": [
+            "entre",
+            "el",
+            "punto",
+            "denominado",
+            "y"
+          ],
+          "after": [
+            "-",
+            "conocido",
+            "por",
+            "Coajomulco",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            153,
+            155,
+            151,
+            151
+          ],
+          "spark": [
+            "-",
+            "conocido"
+          ],
+          "alternative": [],
+          "before": [
+            "el",
+            "punto",
+            "denominado",
+            "y",
+            "re"
+          ],
+          "after": [
+            "por",
+            "Coajomulco",
+            ",",
+            "por",
+            "\""
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            161,
+            162,
+            157,
+            158
+          ],
+          "spark": [
+            "Izote"
+          ],
+          "alternative": [
+            "Iztac"
+          ],
+          "before": [
+            "Coajomulco",
+            ",",
+            "por",
+            "\"",
+            "El"
+          ],
+          "after": [
+            "\"",
+            "y",
+            "el",
+            "punto",
+            "llama"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            166,
+            167,
+            162,
+            163
+          ],
+          "spark": [
+            "llama"
+          ],
+          "alternative": [
+            "llamado"
+          ],
+          "before": [
+            "Izote",
+            "\"",
+            "y",
+            "el",
+            "punto"
+          ],
+          "after": [
+            "-",
+            "do",
+            "y",
+            "reconocido",
+            "por"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            167,
+            169,
+            163,
+            163
+          ],
+          "spark": [
+            "-",
+            "do"
+          ],
+          "alternative": [],
+          "before": [
+            "\"",
+            "y",
+            "el",
+            "punto",
+            "llama"
+          ],
+          "after": [
+            "y",
+            "reconocido",
+            "por",
+            "Santa",
+            "Catarina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            174,
+            175,
+            168,
+            168
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "reconocido",
+            "por",
+            "Santa",
+            "Catarina"
+          ],
+          "after": [
+            "con",
+            "el",
+            "mismo",
+            "nombre",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            228,
+            220,
+            221
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "de",
+            "La",
+            "Paz",
+            "continuará",
+            "el"
+          ],
+          "after": [
+            ",",
+            "respetando",
+            "lo",
+            "acordado",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            284,
+            285,
+            277,
+            278
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "se",
+            "deja",
+            "libre",
+            "todo",
+            "el"
+          ],
+          "after": [
+            "Norte",
+            "a",
+            "reserva",
+            "de",
+            "fijarlo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            303,
+            304,
+            296,
+            297
+          ],
+          "spark": [
+            "este"
+          ],
+          "alternative": [
+            "ese"
+          ],
+          "before": [
+            "solucione",
+            "la",
+            "dificultad",
+            "existente",
+            "entre"
+          ],
+          "after": [
+            "Municipio",
+            "y",
+            "el",
+            "de",
+            "Milpa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            344,
+            345,
+            337,
+            338
+          ],
+          "spark": [
+            "Cihuacuriotl"
+          ],
+          "alternative": [
+            "Cihuacuriolotl"
+          ],
+          "before": [
+            "-",
+            "Otlayuca",
+            ",",
+            "Zoanquilo",
+            "o"
+          ],
+          "after": [
+            ",",
+            "del",
+            "cual",
+            "seguirá",
+            "una"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            364,
+            365,
+            357,
+            358
+          ],
+          "spark": [
+            "Sonculotepec"
+          ],
+          "alternative": [
+            "Soncuilotepec"
+          ],
+          "before": [
+            "y",
+            "de",
+            "éste",
+            "otra",
+            "a"
+          ],
+          "after": [
+            ",",
+            "prolongándose",
+            "esta",
+            "línea",
+            "hasta"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            374,
+            375,
+            367,
+            368
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "hasta",
+            "su",
+            "intersección",
+            "con",
+            "el"
+          ],
+          "after": [
+            "del",
+            "ejido",
+            "definitivo",
+            "de",
+            "Tlayacapan"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            424,
+            425,
+            417,
+            418
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "punto",
+            "desde",
+            "el",
+            "cual",
+            "el"
+          ],
+          "after": [
+            "se",
+            "sujetará",
+            "a",
+            "lo",
+            "acordado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            491,
+            492,
+            484,
+            485
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "una",
+            "recta",
+            "que",
+            "sirviera",
+            "de"
+          ],
+          "after": [
+            "hasta",
+            "Ma",
+            "-",
+            "quixtla",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            493,
+            494,
+            486,
+            487
+          ],
+          "spark": [
+            "Ma"
+          ],
+          "alternative": [
+            "Maquixtla"
+          ],
+          "before": [
+            "que",
+            "sirviera",
+            "de",
+            "lindero",
+            "hasta"
+          ],
+          "after": [
+            "-",
+            "quixtla",
+            ",",
+            "quedando",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            494,
+            496,
+            487,
+            487
+          ],
+          "spark": [
+            "-",
+            "quixtla"
+          ],
+          "alternative": [],
+          "before": [
+            "sirviera",
+            "de",
+            "lindero",
+            "hasta",
+            "Ma"
+          ],
+          "after": [
+            ",",
+            "quedando",
+            "el",
+            "terreno",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            559,
+            560,
+            550,
+            551
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "aquí",
+            "en",
+            "adelante",
+            "sigue",
+            "el"
+          ],
+          "after": [
+            "con",
+            "la",
+            "hacienda",
+            "de",
+            "Oacalco"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            594,
+            595,
+            585,
+            586
+          ],
+          "spark": [
+            "22,840"
+          ],
+          "alternative": [
+            "22,830"
+          ],
+          "before": [
+            "dentro",
+            "de",
+            "los",
+            "linderos",
+            "descritos"
+          ],
+          "after": [
+            "hectáreas",
+            ",",
+            "exceptuadas",
+            "las",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            855,
+            856,
+            846,
+            847
+          ],
+          "spark": [
+            "Tarriga"
+          ],
+          "alternative": [
+            "Rarriga"
+          ],
+          "before": [
+            ":",
+            "partiendo",
+            "del",
+            "cerro",
+            "\""
+          ],
+          "after": [
+            "de",
+            "Plata",
+            ",",
+            "\"",
+            "hacia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            949,
+            950,
+            940,
+            941
+          ],
+          "spark": [
+            "pastales"
+          ],
+          "alternative": [
+            "pastados"
+          ],
+          "before": [
+            "Sur",
+            "de",
+            "él",
+            "existen",
+            "terrenos"
+          ],
+          "after": [
+            "de",
+            "Tejalpa",
+            ",",
+            "Municipio",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            955,
+            956,
+            946,
+            947
+          ],
+          "spark": [
+            "Jutepec"
+          ],
+          "alternative": [
+            "Jiutepec"
+          ],
+          "before": [
+            "de",
+            "Tejalpa",
+            ",",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            ".",
+            "De",
+            "este",
+            "lugar",
+            "seguirá"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            991,
+            992,
+            982,
+            983
+          ],
+          "spark": [
+            "Zacatepec"
+          ],
+          "alternative": [
+            "Zocatepec"
+          ],
+          "before": [
+            "entre",
+            "Ahuatepec",
+            "y",
+            "Santa",
+            "Catarina"
+          ],
+          "after": [
+            "trazada",
+            "de",
+            "acuerdo",
+            "con",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1007,
+            1008,
+            998,
+            999
+          ],
+          "spark": [
+            "G"
+          ],
+          "alternative": [
+            "C"
+          ],
+          "before": [
+            "Primera",
+            "Instancia",
+            ",",
+            "licenciado",
+            "José"
+          ],
+          "after": [
+            ".",
+            "Párrés",
+            ",",
+            "en",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1009,
+            1010,
+            1000,
+            1001
+          ],
+          "spark": [
+            "Párrés"
+          ],
+          "alternative": [
+            "Parrés"
+          ],
+          "before": [
+            ",",
+            "licenciado",
+            "José",
+            "G",
+            "."
+          ],
+          "after": [
+            ",",
+            "en",
+            "la",
+            "época",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1015,
+            1016,
+            1006,
+            1007
+          ],
+          "spark": [
+            "n"
+          ],
+          "alternative": [
+            "un"
+          ],
+          "before": [
+            ",",
+            "en",
+            "la",
+            "época",
+            "de"
+          ],
+          "after": [
+            "gobierno",
+            ",",
+            "la",
+            "cual",
+            "divide"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1094,
+            1095,
+            1085,
+            1086
+          ],
+          "spark": [
+            "recoral"
+          ],
+          "alternative": [
+            "recorrido"
+          ],
+          "before": [
+            "recta",
+            ",",
+            "aproximadamente",
+            "por",
+            "un"
+          ],
+          "after": [
+            "existente",
+            "en",
+            "ese",
+            "lugar",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1121,
+            1122,
+            1112,
+            1113
+          ],
+          "spark": [
+            "Chichihuiteca"
+          ],
+          "alternative": [
+            "Chichihuetea"
+          ],
+          "before": [
+            "\"",
+            "Tlalpatlaco",
+            "\"",
+            "y",
+            "\""
+          ],
+          "after": [
+            ",",
+            "\"",
+            "punto",
+            "del",
+            "cual"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1129,
+            1130,
+            1120,
+            1121
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "punto",
+            "del",
+            "cual",
+            "seguirá",
+            "el"
+          ],
+          "after": [
+            "hasta",
+            "la",
+            "Piedra",
+            "Larga",
+            "o"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1162,
+            1163,
+            1153,
+            1154
+          ],
+          "spark": [
+            "disconci"
+          ],
+          "alternative": [
+            "discusiones"
+          ],
+          "before": [
+            "evitar",
+            "en",
+            "lo",
+            "futuro",
+            "nuevas"
+          ],
+          "after": [
+            "-",
+            "CONSIDERANDO",
+            "SEGUNDO",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            1163,
+            1182,
+            1154,
+            1154
+          ],
+          "spark": [
+            "-",
+            "CONSIDERANDO",
+            "SEGUNDO",
+            ".",
+            "—",
+            "Que",
+            "existen",
+            "arreglos",
+            "celebrados",
+            "entre",
+            "Tepoztlán",
+            "y",
+            "algunos",
+            "de",
+            "sus",
+            "colindantes",
+            "en",
+            "diversas",
+            "épocas"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "lo",
+            "futuro",
+            "nuevas",
+            "disconci"
+          ],
+          "after": [
+            ",",
+            "arreglos",
+            "de",
+            "los",
+            "cuales"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            1183,
+            1405,
+            1155,
+            1155
+          ],
+          "spark": [
+            "arreglos",
+            "de",
+            "los",
+            "cuales",
+            "existen",
+            "constancias",
+            "firmadas",
+            "por",
+            "ambas",
+            "partes",
+            ".",
+            "CONSIDERANDO",
+            "TERCERO",
+            ".",
+            "—",
+            "Que",
+            "en",
+            "lo",
+            "referente",
+            "a",
+            "la",
+            "restitución",
+            "que",
+            "solicita",
+            "el",
+            "vecindario",
+            "del",
+            "Municipio",
+            "de",
+            "Tepoztlán",
+            ",",
+            "no",
+            "hubo",
+            "necesidad",
+            "de",
+            "aportar",
+            "las",
+            "pruebas",
+            "del",
+            "despojo",
+            "exigidas",
+            "por",
+            "la",
+            "Ley",
+            "Agraria",
+            "vigente",
+            ",",
+            "puesto",
+            "que",
+            "los",
+            "dueños",
+            "de",
+            "la",
+            "hacienda",
+            "de",
+            "Oacalco",
+            "manifestaron",
+            "estar",
+            "de",
+            "acuerdo",
+            "en",
+            "reconocer",
+            "a",
+            "Tepoztlán",
+            "la",
+            "propiedad",
+            "de",
+            "los",
+            "terrenos",
+            "que",
+            "éste",
+            "reclama",
+            ";",
+            "en",
+            "virtud",
+            "de",
+            "lo",
+            "cual",
+            "no",
+            "queda",
+            "otro",
+            "problema",
+            "que",
+            "señalarle",
+            "los",
+            "linderos",
+            "que",
+            "lo",
+            "separan",
+            "de",
+            "los",
+            "pueblos",
+            "que",
+            "lo",
+            "rodean",
+            ".",
+            "CONSIDERANDO",
+            "CUARTO",
+            ".",
+            "—",
+            "Que",
+            "tanto",
+            "los",
+            "terrenos",
+            "poseídos",
+            "por",
+            "el",
+            "Municipio",
+            "de",
+            "Tepoztlán",
+            ",",
+            "así",
+            "como",
+            "los",
+            "que",
+            "deben",
+            "restituirse",
+            "de",
+            "la",
+            "hacienda",
+            "de",
+            "Oacalco",
+            ",",
+            "quedan",
+            "comprendidos",
+            "dentro",
+            "de",
+            "los",
+            "siguientes",
+            "linderos",
+            ":",
+            "partiendo",
+            "del",
+            "cerro",
+            "\"",
+            "Tarriga",
+            "de",
+            "Plata",
+            ",",
+            "\"",
+            "hacia",
+            "el",
+            "Sureste",
+            ",",
+            "en",
+            "línea",
+            "recta",
+            "hasta",
+            "llegar",
+            "a",
+            "la",
+            "mojonera",
+            "colocada",
+            "en",
+            "el",
+            "extremo",
+            "Sur",
+            "de",
+            "la",
+            "Joya",
+            "de",
+            "Acolapa",
+            "o",
+            "Acolalpa",
+            ",",
+            "mojonera",
+            "que",
+            "está",
+            "cerca",
+            "del",
+            "camino",
+            "carretero",
+            "que",
+            "va",
+            "de",
+            "Cuernavaca",
+            "a",
+            "Yautepec",
+            ".",
+            "De",
+            "esta",
+            "mojonera",
+            "partirá",
+            "otra",
+            "recta",
+            "a",
+            "un",
+            "punto",
+            "situado",
+            "en",
+            "el",
+            "extremo",
+            "Sur",
+            "del",
+            "paraje",
+            "llamado",
+            "\"",
+            "Milpillas",
+            ",",
+            "\"",
+            "punto",
+            "donde",
+            "está",
+            "un",
+            "mogote",
+            "antiguo",
+            "debajo",
+            "de",
+            "un",
+            "árbol",
+            "grande",
+            ".",
+            "En",
+            "este",
+            "paraje",
+            "hay",
+            "siembras",
+            "de",
+            "los",
+            "de",
+            "Santa",
+            "Catarina"
+          ],
+          "alternative": [],
+          "before": [
+            "colindantes",
+            "en",
+            "diversas",
+            "épocas",
+            ","
+          ],
+          "after": [
+            "y",
+            "al",
+            "Sur",
+            "de",
+            "él"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            1406,
+            1437,
+            1156,
+            1156
+          ],
+          "spark": [
+            "al",
+            "Sur",
+            "de",
+            "él",
+            "existen",
+            "terrenos",
+            "pastales",
+            "de",
+            "Tejalpa",
+            ",",
+            "Municipio",
+            "de",
+            "Jutepec",
+            ".",
+            "De",
+            "este",
+            "lugar",
+            "seguirá",
+            "la",
+            "línea",
+            "en",
+            "dirección",
+            "al",
+            "pie",
+            "de",
+            "la",
+            "Herradura",
+            ",",
+            "pero",
+            "sin",
+            "llegar"
+          ],
+          "alternative": [],
+          "before": [
+            "los",
+            "de",
+            "Santa",
+            "Catarina",
+            "y"
+          ],
+          "after": [
+            "a",
+            "este",
+            "cerro",
+            ",",
+            "sino"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            1438,
+            1630,
+            1157,
+            1157
+          ],
+          "spark": [
+            "este",
+            "cerro",
+            ",",
+            "sino",
+            "hasta",
+            "donde",
+            "principia",
+            "la",
+            "línea",
+            "de",
+            "transacción",
+            "entre",
+            "Ahuatepec",
+            "y",
+            "Santa",
+            "Catarina",
+            "Zacatepec",
+            "trazada",
+            "de",
+            "acuerdo",
+            "con",
+            "la",
+            "resolución",
+            "del",
+            "ciudadano",
+            "Juez",
+            "de",
+            "Primera",
+            "Instancia",
+            ",",
+            "licenciado",
+            "José",
+            "G",
+            ".",
+            "Párrés",
+            ",",
+            "en",
+            "la",
+            "época",
+            "de",
+            "n",
+            "gobierno",
+            ",",
+            "la",
+            "cual",
+            "divide",
+            "por",
+            "mitad",
+            "los",
+            "terrenos",
+            "disputados",
+            "entre",
+            "Santa",
+            "Catarina",
+            ",",
+            "del",
+            "Municipio",
+            "de",
+            "Tepoztlán",
+            ",",
+            "por",
+            "una",
+            "parte",
+            "y",
+            "Ahuatepec",
+            ",",
+            "del",
+            "Municipio",
+            "de",
+            "Cuernavaca",
+            ",",
+            "por",
+            "la",
+            "otra",
+            ",",
+            "estableciendo",
+            "una",
+            "línea",
+            "divisoria",
+            "dirigida",
+            "casi",
+            "de",
+            "Sur",
+            "a",
+            "Norte",
+            "y",
+            "que",
+            "parte",
+            "del",
+            "punto",
+            "situado",
+            "a",
+            "la",
+            "mitad",
+            "de",
+            "la",
+            "distancia",
+            "que",
+            "existe",
+            "entre",
+            "las",
+            "antiguas",
+            "mojoneras",
+            "llamadas",
+            "\"",
+            "Tlactecohuitl",
+            "\"",
+            "y",
+            "\"",
+            "La",
+            "Puerta",
+            ",",
+            "\"",
+            "siguiendo",
+            "recta",
+            ",",
+            "aproximadamente",
+            "por",
+            "un",
+            "recoral",
+            "existente",
+            "en",
+            "ese",
+            "lugar",
+            "y",
+            "que",
+            "tiene",
+            "casi",
+            "la",
+            "misma",
+            "dirección",
+            ",",
+            "hasta",
+            "llegar",
+            "al",
+            "punto",
+            "medio",
+            "entre",
+            "las",
+            "mojoneras",
+            "denominadas",
+            "\"",
+            "Tlalpatlaco",
+            "\"",
+            "y",
+            "\"",
+            "Chichihuiteca",
+            ",",
+            "\"",
+            "punto",
+            "del",
+            "cual",
+            "seguirá",
+            "el",
+            "lindero",
+            "hasta",
+            "la",
+            "Piedra",
+            "Larga",
+            "o",
+            "Tehueyacán",
+            ".",
+            "En",
+            "los",
+            "extremos",
+            "de",
+            "la",
+            "línea",
+            "de",
+            "transacción",
+            "antes",
+            "descrita",
+            ",",
+            "deberán",
+            "colocarse",
+            "mojoneras",
+            "nuevas",
+            ",",
+            "destruyéndose",
+            "las",
+            "antiguas",
+            "para",
+            "evitar",
+            "en",
+            "lo",
+            "futuro",
+            "nuevas",
+            "disconci",
+            "-",
+            "ciones",
+            "y",
+            "a"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "pero",
+            "sin",
+            "llegar",
+            "a"
+          ],
+          "after": [
+            "fin",
+            "de",
+            "que",
+            "subsistan",
+            "únicamente"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1647,
+            1648,
+            1174,
+            1175
+          ],
+          "spark": [
+            "lindero"
+          ],
+          "alternative": [
+            "linderio"
+          ],
+          "before": [
+            "la",
+            "Piedra",
+            "Larga",
+            "empieza",
+            "el"
+          ],
+          "after": [
+            "con",
+            "Coajomulco",
+            "y",
+            "termina",
+            "en"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n1",
+  "plan_sha256": "98b9e67896daf9b4a44818a45f3b3b699d77d53413f0d7532bc745a351143d96",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

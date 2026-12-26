@@ -1,0 +1,655 @@
+{
+  "source": {
+    "edition_id": "01021930-MAT",
+    "year": 1930,
+    "page": 28,
+    "path": "1930/02/01021930-MAT.pdf",
+    "pdf_sha256": "e12cc855367732cedd9ae31a67be84a3147a3ffe7dd3333b1ffaa6a99fe8285a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01021930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n1/images/01021930-MAT-p0028.png",
+    "rendered_sha256": "e8adc1889a61d7626de79b92ddebb37d385502f4f3299574c99fac99f4f711b8",
+    "input_sha256": "e8adc1889a61d7626de79b92ddebb37d385502f4f3299574c99fac99f4f711b8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8f3d6c867c23c0c50c157b73f463a122e91835c595e295ec8e11fd067ca5ce52",
+    "output_sha256": "28438f3c5277cc337bea7658c71984f37f77ab7086edbd712391b46260582f3b",
+    "finish_reason": "stop",
+    "tokens": 2115,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "legal": 1,
+      "text": 14,
+      "number": 3
+    },
+    "findings": [
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 27",
+            "artículo 11",
+            "artículo 1",
+            "artículo 19",
+            "fracción IV",
+            "artículo 26",
+            "artículo 539",
+            "artículo 27",
+            "fracción II",
+            "artículo 17",
+            "fracción II",
+            "artículo 27",
+            "artículo 16",
+            "artículos 10",
+            "fracción II",
+            "artículo 24",
+            "artículo 832",
+            "fracción VII",
+            "artículo 27",
+            "artículo 27",
+            "artículos 188"
+          ],
+          [
+            "artículo 27",
+            "artículo 11",
+            "artículo I",
+            "artículo 19",
+            "fracción IV",
+            "artículo 26",
+            "artículo 589",
+            "artículo 27",
+            "fracción II",
+            "artículo 17",
+            "fracción II",
+            "artículo 27",
+            "artículo 16",
+            "artículos 10.",
+            "fracción II",
+            "artículo 24",
+            "artículo 832",
+            "fracción VII",
+            "artículo 27",
+            "artículo 27",
+            "artículos 188"
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            5,
+            5,
+            5,
+            6
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "12",
+            "DIARIO",
+            "OFICIAL",
+            "Sábado",
+            "10"
+          ],
+          "after": [
+            "de",
+            "febrero",
+            "de",
+            "1930",
+            "VII"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            112,
+            113,
+            113,
+            114
+          ],
+          "spark": [
+            "Cerente"
+          ],
+          "alternative": [
+            "Gerente"
+          ],
+          "before": [
+            ",",
+            "en",
+            "representación",
+            ",",
+            "como"
+          ],
+          "after": [
+            "y",
+            "Apoderado",
+            "amplísimo",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            151,
+            152,
+            152,
+            153
+          ],
+          "spark": [
+            "ejercita"
+          ],
+          "alternative": [
+            "ejerce"
+          ],
+          "before": [
+            ",",
+            "sobre",
+            "la",
+            "cual",
+            "se"
+          ],
+          "after": [
+            "la",
+            "acción",
+            "de",
+            "nacionalización",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            691,
+            692,
+            692,
+            693
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "I"
+          ],
+          "before": [
+            "Federal",
+            ",",
+            "en",
+            "su",
+            "artículo"
+          ],
+          "after": [
+            "dispone",
+            ":",
+            "\"",
+            "Que",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            739,
+            740,
+            740,
+            741
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "II"
+          ],
+          "before": [
+            "II",
+            ".",
+            "Competencia",
+            "de",
+            "ese"
+          ],
+          "after": [
+            ".",
+            "Juzgado",
+            ".",
+            "—",
+            "Ese"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            740,
+            741,
+            741,
+            741
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Competencia",
+            "de",
+            "ese",
+            "H"
+          ],
+          "after": [
+            "Juzgado",
+            ".",
+            "—",
+            "Ese",
+            "Juzgado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            758,
+            759,
+            758,
+            759
+          ],
+          "spark": [
+            "inició"
+          ],
+          "alternative": [
+            "mueve"
+          ],
+          "before": [
+            "del",
+            "juicio",
+            "de",
+            "nacionalización",
+            "que"
+          ],
+          "after": [
+            ",",
+            "de",
+            "acuerdo",
+            "con",
+            "lo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            802,
+            803,
+            802,
+            803
+          ],
+          "spark": [
+            "ejercita"
+          ],
+          "alternative": [
+            "ejerce"
+          ],
+          "before": [
+            "respecto",
+            "a",
+            "los",
+            "cuales",
+            "se"
+          ],
+          "after": [
+            "la",
+            "acción",
+            "real",
+            "de",
+            "nacionalización"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            821,
+            822,
+            821,
+            822
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "II"
+          ],
+          "before": [
+            ".",
+            "Igualmente",
+            "es",
+            "competente",
+            "ese"
+          ],
+          "after": [
+            ".",
+            "Juzgado",
+            "para",
+            "conocer",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            949,
+            950,
+            949,
+            950
+          ],
+          "spark": [
+            "539"
+          ],
+          "alternative": [
+            "589"
+          ],
+          "before": [
+            "lo",
+            "que",
+            "dispone",
+            "el",
+            "artículo"
+          ],
+          "after": [
+            "del",
+            "propio",
+            "Código",
+            "Federal",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1162,
+            1163,
+            1162,
+            1163
+          ],
+          "spark": [
+            "demandan"
+          ],
+          "alternative": [
+            "demandando"
+          ],
+          "before": [
+            ",",
+            "los",
+            "bienes",
+            "cuya",
+            "nacionalización"
+          ],
+          "after": [
+            "deben",
+            "entrar",
+            "desde",
+            "luego",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1401,
+            1402,
+            1401,
+            1402
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "que",
+            "disponen",
+            "los",
+            "artículos",
+            "10"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Ley",
+            "de",
+            "12"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1506,
+            1507,
+            1506,
+            1507
+          ],
+          "spark": [
+            "61"
+          ],
+          "alternative": [
+            "él"
+          ],
+          "before": [
+            "pleno",
+            "derecho",
+            ",",
+            "y",
+            "a"
+          ],
+          "after": [
+            ",",
+            "considerársele",
+            "poseedor",
+            "de",
+            "mala"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1585,
+            1586,
+            1585,
+            1586
+          ],
+          "spark": [
+            "inició"
+          ],
+          "alternative": [
+            "inicio"
+          ],
+          "before": [
+            "del",
+            "juicio",
+            "de",
+            "nacionalización",
+            "que"
+          ],
+          "after": [
+            ".",
+            "Por",
+            "lo",
+            "expuesto",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1621,
+            1621,
+            1621,
+            1623
+          ],
+          "spark": [],
+          "alternative": [
+            "clauda",
+            "-"
+          ],
+          "before": [
+            "Civiles",
+            ",",
+            "a",
+            "usted",
+            ","
+          ],
+          "after": [
+            "ciudadano",
+            "Juez",
+            ",",
+            "atentamente",
+            "pide"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1621,
+            1622,
+            1623,
+            1624
+          ],
+          "spark": [
+            "ciudadano"
+          ],
+          "alternative": [
+            "dano"
+          ],
+          "before": [
+            "Civiles",
+            ",",
+            "a",
+            "usted",
+            ","
+          ],
+          "after": [
+            "Juez",
+            ",",
+            "atentamente",
+            "pide",
+            ":"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1633,
+            1634,
+            1635,
+            1636
+          ],
+          "spark": [
+            "presente"
+          ],
+          "alternative": [
+            "presenta"
+          ],
+          "before": [
+            ".",
+            "Se",
+            "me",
+            "tenga",
+            "por"
+          ],
+          "after": [
+            "-",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n1",
+  "plan_sha256": "98b9e67896daf9b4a44818a45f3b3b699d77d53413f0d7532bc745a351143d96",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
