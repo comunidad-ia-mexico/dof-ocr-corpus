@@ -1,0 +1,282 @@
+{
+  "source": {
+    "edition_id": "24031930-MAT",
+    "year": 1930,
+    "page": 32,
+    "path": "1930/03/24031930-MAT.pdf",
+    "pdf_sha256": "311b22eaa26b0f1d64437bfd2c032ebcbfeca59d8352cb92112de837dbd04402",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/24031930-MAT-p0032.png",
+    "rendered_sha256": "4fa1cb09bbb391271072fcf35c6cca767c8e253dff7267b1d7bafe8ef8b37567",
+    "input_sha256": "4fa1cb09bbb391271072fcf35c6cca767c8e253dff7267b1d7bafe8ef8b37567",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "92db3813c7bc322ec40618258f766c62eb574f457b1ce5c9dfcae87ec04d6e40",
+    "output_sha256": "2a50bab8ffa61ffb8eb095b10da5efca1a8b799bb4f125754a2a8a3552af8e5d",
+    "finish_reason": "stop",
+    "tokens": 2480,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 2,
+      "number": 1,
+      "text": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Agosto de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Agosto de 1929"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              39,
+              6
+            ]
+          ],
+          [
+            [
+              38,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 3.00",
+          [
+            [
+              1,
+              "55326",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55378",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55550",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "55378",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55550",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 8.00",
+          [
+            [
+              1,
+              "55296",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55304",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55338",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55344",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55349",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55363",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55374",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "55296",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55304",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55326",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55338",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55344",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55349",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55363",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "55374",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            207,
+            208,
+            207,
+            208
+          ],
+          "spark": [
+            "3.00"
+          ],
+          "alternative": [
+            "8.00"
+          ],
+          "before": [
+            "número",
+            "6",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "55335"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            682,
+            683,
+            682,
+            683
+          ],
+          "spark": [
+            "Ortega"
+          ],
+          "alternative": [
+            "Orlega"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "55550",
+            "José"
+          ],
+          "after": [
+            ".",
+            "Camelia",
+            "número",
+            "50",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,81 @@
+{
+  "source": {
+    "edition_id": "05041930-MAT",
+    "year": 1930,
+    "page": 13,
+    "path": "1930/04/05041930-MAT.pdf",
+    "pdf_sha256": "cf22ffc8a8f10d3180a1f4ac83e77e7f6a0ea29e3dfefa048f74649eed319fbd",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/05041930-MAT-p0013.png",
+    "rendered_sha256": "1f78d5de7748baffd55c0452562626a8a40cc9846faaf94c88ca011802076d36",
+    "input_sha256": "1f78d5de7748baffd55c0452562626a8a40cc9846faaf94c88ca011802076d36",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "65a2f8db51262fef66635e09da37df54ed91822e382e0b619df73201adb65246",
+    "output_sha256": "9823943a272c8ce582515b27f9e1c0825c52600e04f3d88911395cafb6b350a1",
+    "finish_reason": "stop",
+    "tokens": 2988,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format",
+      "repeat"
+    ],
+    "reasons": [
+      "number-format",
+      "repeat"
+    ],
+    "counts": {
+      "repeat": 1,
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "number-format",
+        "spark",
+        [
+          "1.078,009.51",
+          "1.250,791.06",
+          "1.324,942.29",
+          "1.424,506.10",
+          "1.567,671.77"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,370 @@
+{
+  "source": {
+    "edition_id": "08041930-MAT",
+    "year": 1930,
+    "page": 35,
+    "path": "1930/04/08041930-MAT.pdf",
+    "pdf_sha256": "a3bb2a9e4de5553852eef3cf44704b1d4c6c72483a36e607a05bf57c1c4fcd5c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/08041930-MAT-p0035.png",
+    "rendered_sha256": "a35094bcb082af64fb799c40bb93a7dfe0377a20fc1373b6e8464da74a819041",
+    "input_sha256": "a35094bcb082af64fb799c40bb93a7dfe0377a20fc1373b6e8464da74a819041",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "70c1cf26c03ffc0792b490fe9b1f8af5b66bde7c95afaa93b6d7870829793f58",
+    "output_sha256": "9881ba8fc7feee7c663339bb33c4e4ee912d85e0adc403d5e48f07a2ecc43bfd",
+    "finish_reason": "stop",
+    "tokens": 2893,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "text": 6,
+      "number": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "Martes"
+          ],
+          "alternative": [
+            "Marzo"
+          ],
+          "before": [],
+          "after": [
+            "8",
+            "de",
+            "abril",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            239,
+            240,
+            238,
+            239
+          ],
+          "spark": [
+            "63"
+          ],
+          "alternative": [
+            "68"
+          ],
+          "before": [
+            ".",
+            "República",
+            "del",
+            "Salvador",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "30,000.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            325,
+            326,
+            324,
+            325
+          ],
+          "spark": [
+            "8,000.00"
+          ],
+          "alternative": [
+            "2,000.00"
+          ],
+          "before": [
+            "número",
+            "39",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            418,
+            419,
+            417,
+            418
+          ],
+          "spark": [
+            "Nakasonc"
+          ],
+          "alternative": [
+            "Nakasone"
+          ],
+          "before": [
+            ",",
+            "1929",
+            ".",
+            "3520",
+            "Shimon"
+          ],
+          "after": [
+            ".",
+            "San",
+            "Juan",
+            "de",
+            "Letrán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            629,
+            630,
+            628,
+            629
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "4420"
+          ],
+          "after": [
+            "Luisa",
+            "V",
+            ".",
+            "de",
+            "Gutiérrez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            752,
+            753,
+            751,
+            752
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "4944"
+          ],
+          "after": [
+            "Romero",
+            ".",
+            "Victoria",
+            "número",
+            "9"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            833,
+            837,
+            832,
+            832
+          ],
+          "spark": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "5205",
+            "Andrés",
+            "Villasante",
+            ".",
+            "Aranda"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            896,
+            896,
+            891,
+            897
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "3",
+            "-",
+            "16",
+            "|"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            "1930",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

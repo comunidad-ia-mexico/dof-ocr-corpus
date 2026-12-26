@@ -1,0 +1,195 @@
+{
+  "source": {
+    "edition_id": "09041930-MAT",
+    "year": 1930,
+    "page": 43,
+    "path": "1930/04/09041930-MAT.pdf",
+    "pdf_sha256": "bd47547936cee90216c34264aa37ee45196dbc664087504af795f298e9529439",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/09041930-MAT-p0043.png",
+    "rendered_sha256": "a4c52690a7a254b6af874297ec1b482187462bd2c622ac2e346a700b89cfd7ca",
+    "input_sha256": "a4c52690a7a254b6af874297ec1b482187462bd2c622ac2e346a700b89cfd7ca",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4aabbb6d9dae3673c86326c0cc2d42687e9b6301aba5ade2d332436efa3d5fe1",
+    "output_sha256": "1e6118c8029507dab648d8d220119f01841ce325d0bc0ae6692344e96c003316",
+    "finish_reason": "stop",
+    "tokens": 2774,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "number": 2,
+      "text": 1,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "spark": [
+            "Miércoles",
+            "9",
+            "de",
+            "abril",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            13,
+            14,
+            4,
+            4
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de",
+            "cuenta"
+          ],
+          "after": [
+            "NOMBRE",
+            "UBICACION",
+            "CAPITAL",
+            "O",
+            "CUOTA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            842,
+            842,
+            832,
+            841
+          ],
+          "spark": [],
+          "alternative": [
+            "Miércoles",
+            "9",
+            "de",
+            "abril",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "NOMBRE",
+            "UBICACION",
+            "CAPITAL",
+            "O",
+            "CUOTA",
+            "VIGENCIA",
+            "50379",
+            "Cesáreo"
+          ],
+          14,
+          4
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

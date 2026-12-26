@@ -1,0 +1,280 @@
+{
+  "source": {
+    "edition_id": "10041930-MAT",
+    "year": 1930,
+    "page": 39,
+    "path": "1930/04/10041930-MAT.pdf",
+    "pdf_sha256": "9178f7bf8c2fb42bf7c614b371f2e5d10232a61b8a3d33a7bc23bd0e4f815c02",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/10041930-MAT-p0039.png",
+    "rendered_sha256": "95fb9985231602ee29fc1fa77da279e35a6905677a37004804aa987c70bf1af0",
+    "input_sha256": "95fb9985231602ee29fc1fa77da279e35a6905677a37004804aa987c70bf1af0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "375c254441aa882e98db09303251dc9411020d5058f3df6fe24ffc7b05d0e264",
+    "output_sha256": "46f98b7bf042f9b2062c79a27b701b79782806a45a2b968090197c7e6985b196",
+    "finish_reason": "stop",
+    "tokens": 2603,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 6,
+      "placement": 1,
+      "text": 2,
+      "number": 2,
+      "legal": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 De Junio 1928"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Octubre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 De Junio 1928"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Septiembre ,, 1929.",
+          [
+            [
+              1,
+              "72942",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "72941",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            86,
+            84,
+            85
+          ],
+          "spark": [
+            "Carpió"
+          ],
+          "alternative": [
+            "Carpio"
+          ],
+          "before": [
+            "Juan",
+            "Victorio",
+            ".",
+            "Chopo",
+            "y"
+          ],
+          "after": [
+            "número",
+            "187",
+            ".",
+            "Cap",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            757,
+            757,
+            756,
+            761
+          ],
+          "spark": [],
+          "alternative": [
+            "Septiembre",
+            ",",
+            ",",
+            "1929",
+            "."
+          ],
+          "before": [
+            "Fr",
+            ".",
+            ",",
+            ",",
+            "5.00"
+          ],
+          "after": [
+            "72942",
+            "Antonio",
+            "Pérez",
+            ".",
+            "1"
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            773,
+            775,
+            777,
+            779
+          ],
+          "spark": [
+            "Septiembre",
+            ","
+          ],
+          "alternative": [
+            "No",
+            "altera"
+          ],
+          "before": [
+            "Fr",
+            ".",
+            ",",
+            ",",
+            "2.00"
+          ],
+          "after": [
+            ",",
+            "1929",
+            ".",
+            "La",
+            "imagen"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            775,
+            777,
+            779,
+            779
+          ],
+          "spark": [
+            ",",
+            "1929"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            "2.00",
+            "Septiembre",
+            ","
+          ],
+          "after": [
+            ".",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,169 @@
+{
+  "source": {
+    "edition_id": "21031930-MAT",
+    "year": 1930,
+    "page": 21,
+    "path": "1930/03/21031930-MAT.pdf",
+    "pdf_sha256": "7529667ba1003f6cec1e7ca3b3dae16bb1cd9e84ef0dc01758f782ad2a0951d0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=21031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/21031930-MAT-p0021.png",
+    "rendered_sha256": "eba82a9199536a8bdba8f4085d920e6db9ffe894362777e3a418c40709ef0d04",
+    "input_sha256": "eba82a9199536a8bdba8f4085d920e6db9ffe894362777e3a418c40709ef0d04",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "5eafefbbc71c5ef88f937861a62b2318028a8f6d33a519d47ec8ae751e9443f7",
+    "output_sha256": "992ed6345e193033757342e34dfbaf56bd47b0c4ac2f236283b2024025bef2bd",
+    "finish_reason": "stop",
+    "tokens": 2619,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 2,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Octubre de 1929"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            326,
+            327,
+            326,
+            327
+          ],
+          "spark": [
+            "Cuauhtemotzín"
+          ],
+          "alternative": [
+            "Cuauhtemotzin"
+          ],
+          "before": [
+            ".",
+            "21066",
+            "Ismael",
+            "Castañeda",
+            "."
+          ],
+          "after": [
+            "número",
+            "405",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            559,
+            560,
+            559,
+            560
+          ],
+          "spark": [
+            "Cuauhtemotzín"
+          ],
+          "alternative": [
+            "Cuauhtemotzin"
+          ],
+          "before": [
+            ".",
+            "24125",
+            "Rafael",
+            "Guerrero",
+            "."
+          ],
+          "after": [
+            "número",
+            "152",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            886,
+            886,
+            886,
+            892
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "Copia",
+            "DOF",
+            "5",
+            "-",
+            "16"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

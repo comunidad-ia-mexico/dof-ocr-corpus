@@ -1,0 +1,69 @@
+{
+  "source": {
+    "edition_id": "29031930-MAT",
+    "year": 1930,
+    "page": 21,
+    "path": "1930/03/29031930-MAT.pdf",
+    "pdf_sha256": "8edf3c29c4ac7dca56bd6b433f49224206852d81f8c7d952e6d2524d0045dd37",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/29031930-MAT-p0021.png",
+    "rendered_sha256": "0beb43cb5af12b453955ef64344a89f6df81d3adab52d72c3e59698998818cf8",
+    "input_sha256": "0beb43cb5af12b453955ef64344a89f6df81d3adab52d72c3e59698998818cf8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "a91f0fac074fcbd70f9eda505091c4fef6397de2e5621643b2852f435b171921",
+    "output_sha256": "79fc4151e2a8a132a9116d8a27bb57d58e1360f423ffc0a872fd2992cd532ac5",
+    "finish_reason": "stop",
+    "tokens": 2019,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format"
+    ],
+    "reasons": [
+      "number-format"
+    ],
+    "counts": {
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "100.000,000.00"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

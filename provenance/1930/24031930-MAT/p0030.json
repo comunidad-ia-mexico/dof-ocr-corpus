@@ -1,0 +1,126 @@
+{
+  "source": {
+    "edition_id": "24031930-MAT",
+    "year": 1930,
+    "page": 30,
+    "path": "1930/03/24031930-MAT.pdf",
+    "pdf_sha256": "311b22eaa26b0f1d64437bfd2c032ebcbfeca59d8352cb92112de837dbd04402",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/24031930-MAT-p0030.png",
+    "rendered_sha256": "cb7284728fdedfac483fb78e99169f8364baf1769d3ffeb9c0e23d2e9bf61e65",
+    "input_sha256": "cb7284728fdedfac483fb78e99169f8364baf1769d3ffeb9c0e23d2e9bf61e65",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "000396c8a6e67fe6193c1b0f4735deb835b1e8d44325abd48e1a3b33abda6b29",
+    "output_sha256": "8c297acc0f7eebd410a779ea26e186c08e53517c2c63279a5de24dd7d4203e1e",
+    "finish_reason": "stop",
+    "tokens": 2235,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Junio de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Junio de 1929"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              35,
+              6
+            ]
+          ],
+          [
+            [
+              35,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            108,
+            109,
+            108,
+            109
+          ],
+          "spark": [
+            "Oscoy"
+          ],
+          "alternative": [
+            "Ocoy"
+          ],
+          "before": [
+            ",",
+            ",",
+            "55097",
+            "Luis",
+            "Felipe"
+          ],
+          "after": [
+            ".",
+            "Comonfort",
+            "número",
+            "80",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

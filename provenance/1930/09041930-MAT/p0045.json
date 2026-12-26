@@ -1,0 +1,246 @@
+{
+  "source": {
+    "edition_id": "09041930-MAT",
+    "year": 1930,
+    "page": 45,
+    "path": "1930/04/09041930-MAT.pdf",
+    "pdf_sha256": "bd47547936cee90216c34264aa37ee45196dbc664087504af795f298e9529439",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/09041930-MAT-p0045.png",
+    "rendered_sha256": "372bee133fd236f2840454312884c0a8396c7a33b71d7e9fd169dc0f1ce1abbc",
+    "input_sha256": "372bee133fd236f2840454312884c0a8396c7a33b71d7e9fd169dc0f1ce1abbc",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9a1611a1be52ca0f8508290cad7b4c603718fb04cf4a205ac13edd030cd06a3d",
+    "output_sha256": "cd458f8c57860178e10d32c546e5928dade53c5367ff2137c08466cbd84a3113",
+    "finish_reason": "stop",
+    "tokens": 2570,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 4,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "50 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "50 Enero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              44,
+              5
+            ]
+          ],
+          [
+            [
+              44,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "Marzo"
+          ],
+          "alternative": [
+            "Miércoles"
+          ],
+          "before": [],
+          "after": [
+            "9",
+            "de",
+            "abril",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "abril",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            337,
+            337,
+            336,
+            340
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "38",
+            ".",
+            ",",
+            ",",
+            "8.00"
+          ],
+          "after": [
+            "55114",
+            "Elena",
+            "Unda",
+            ".",
+            "Héroes"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            428,
+            429,
+            431,
+            432
+          ],
+          "spark": [
+            "7"
+          ],
+          "alternative": [
+            "72"
+          ],
+          "before": [
+            "Sánchez",
+            "G",
+            ".",
+            "Comonfort",
+            "número"
+          ],
+          "after": [
+            "z",
+            ".",
+            ",",
+            ",",
+            "2.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            429,
+            430,
+            432,
+            432
+          ],
+          "spark": [
+            "z"
+          ],
+          "alternative": [],
+          "before": [
+            "G",
+            ".",
+            "Comonfort",
+            "número",
+            "7"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "2.00",
+            "Septiembre"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,444 @@
+{
+  "source": {
+    "edition_id": "08041930-MAT",
+    "year": 1930,
+    "page": 37,
+    "path": "1930/04/08041930-MAT.pdf",
+    "pdf_sha256": "a3bb2a9e4de5553852eef3cf44704b1d4c6c72483a36e607a05bf57c1c4fcd5c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/08041930-MAT-p0037.png",
+    "rendered_sha256": "af039ecbaaee6742905dfcc30295559df1f5e3278d584d776c7bd6814f780c01",
+    "input_sha256": "af039ecbaaee6742905dfcc30295559df1f5e3278d584d776c7bd6814f780c01",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4a6fcc249b3656c5c7b88c359059cff90780002524900424cce852f40346344b",
+    "output_sha256": "cdc37c67d694dd44cea99b22c2435731e4e216255acc3e5dc694ad9666faa025",
+    "finish_reason": "stop",
+    "tokens": 2432,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 1,
+      "text": 10,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Avenida Uruguay número 53.",
+          [
+            [
+              1,
+              "6924",
+              "UBICACION"
+            ]
+          ],
+          [
+            [
+              1,
+              "6924",
+              "UBICACION"
+            ],
+            [
+              1,
+              "7248",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "Martes"
+          ],
+          "alternative": [
+            "Marzo"
+          ],
+          "before": [],
+          "after": [
+            "8",
+            "de",
+            "abril",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "abril",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            25,
+            25,
+            24,
+            26
+          ],
+          "spark": [],
+          "alternative": [
+            "Agui",
+            "-"
+          ],
+          "before": [
+            "6878",
+            "María",
+            "de",
+            "los",
+            "Angeles"
+          ],
+          "after": [
+            "Aguilar",
+            ".",
+            "San",
+            "Miguel",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            25,
+            26,
+            26,
+            27
+          ],
+          "spark": [
+            "Aguilar"
+          ],
+          "alternative": [
+            "lar"
+          ],
+          "before": [
+            "6878",
+            "María",
+            "de",
+            "los",
+            "Angeles"
+          ],
+          "after": [
+            ".",
+            "San",
+            "Miguel",
+            "número",
+            "32"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            305,
+            306,
+            306,
+            307
+          ],
+          "spark": [
+            "Frias"
+          ],
+          "alternative": [
+            "Frías"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "6919",
+            "José"
+          ],
+          "after": [
+            ".",
+            "Plaza",
+            "de",
+            "San",
+            "Fernando"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            610,
+            610,
+            611,
+            613
+          ],
+          "spark": [],
+          "alternative": [
+            "Me",
+            "-"
+          ],
+          "before": [
+            "Cía",
+            ".",
+            "Importadora",
+            "Anglo",
+            "-"
+          ],
+          "after": [
+            "Mexicana",
+            ".",
+            "López",
+            "número",
+            "9"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            610,
+            611,
+            613,
+            614
+          ],
+          "spark": [
+            "Mexicana"
+          ],
+          "alternative": [
+            "xicana"
+          ],
+          "before": [
+            "Cía",
+            ".",
+            "Importadora",
+            "Anglo",
+            "-"
+          ],
+          "after": [
+            ".",
+            "López",
+            "número",
+            "9",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            649,
+            649,
+            652,
+            654
+          ],
+          "spark": [],
+          "alternative": [
+            "Pe",
+            "-"
+          ],
+          "before": [
+            ".",
+            "7166",
+            "Compañía",
+            "Mexicana",
+            "de"
+          ],
+          "after": [
+            "Petróleo",
+            "\"",
+            "Anáhuac",
+            ".",
+            "\""
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            649,
+            650,
+            654,
+            655
+          ],
+          "spark": [
+            "Petróleo"
+          ],
+          "alternative": [
+            "tróleo"
+          ],
+          "before": [
+            ".",
+            "7166",
+            "Compañía",
+            "Mexicana",
+            "de"
+          ],
+          "after": [
+            "\"",
+            "Anáhuac",
+            ".",
+            "\"",
+            "Bolívar"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            679,
+            680,
+            684,
+            685
+          ],
+          "spark": [
+            "Motolinia"
+          ],
+          "alternative": [
+            "Motolinía"
+          ],
+          "before": [
+            "Francisco",
+            "B",
+            ".",
+            "Silva",
+            "."
+          ],
+          "after": [
+            "número",
+            "25",
+            ",",
+            "Desp",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            791,
+            792,
+            796,
+            797
+          ],
+          "spark": [
+            "58"
+          ],
+          "alternative": [
+            "53"
+          ],
+          "before": [
+            "Hno",
+            ".",
+            "Avenida",
+            "Uruguay",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

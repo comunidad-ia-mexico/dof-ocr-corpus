@@ -1,0 +1,581 @@
+{
+  "source": {
+    "edition_id": "09041930-MAT",
+    "year": 1930,
+    "page": 44,
+    "path": "1930/04/09041930-MAT.pdf",
+    "pdf_sha256": "bd47547936cee90216c34264aa37ee45196dbc664087504af795f298e9529439",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09041930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/09041930-MAT-p0044.png",
+    "rendered_sha256": "8003c0c371f2aedf98effb9b50b75f647e70445b5ca4d6db17e147be79b36b3d",
+    "input_sha256": "8003c0c371f2aedf98effb9b50b75f647e70445b5ca4d6db17e147be79b36b3d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "55a969aeaa297cac0d9c79abb31992611ec0c76bd4a25457b953ed6fd47e027d",
+    "output_sha256": "6e56429df1c82d749113b09ade2e2536f3f8e5aab5f50cfcde90027fea35953b",
+    "finish_reason": "stop",
+    "tokens": 2437,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 6,
+      "placement": 1,
+      "text": 10,
+      "number": 4
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "89 De abril 1926"
+      ],
+      [
+        "date",
+        "spark",
+        "57 De junio 1927"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "89 De abril 1926"
+      ],
+      [
+        "date",
+        "full",
+        "57 De junio 1927"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Ad. Art. 63",
+          [
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "abril",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            117,
+            118,
+            118,
+            119
+          ],
+          "spark": [
+            "Riveto"
+          ],
+          "alternative": [
+            "Rivas"
+          ],
+          "before": [
+            ".",
+            "Carranza",
+            "número",
+            "68",
+            "y"
+          ],
+          "after": [
+            ".",
+            "FracCIÓN",
+            ",",
+            ",",
+            "25.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            240,
+            239,
+            239
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "18.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Ad",
+            ".",
+            "Art",
+            ".",
+            "63"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            252,
+            254,
+            251,
+            251
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "50.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "1",
+            "hora",
+            "extra",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            265,
+            267,
+            262,
+            262
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "15.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "53115",
+            "Antonio",
+            "García",
+            "Lara",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            363,
+            365,
+            358,
+            358
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "11,000.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "53463",
+            "Josefina",
+            "Miranda",
+            ".",
+            "Plaza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            439,
+            441,
+            432,
+            432
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "10,000.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "53980",
+            "Francisco",
+            "López",
+            ".",
+            "Guerrero"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            479,
+            481,
+            470,
+            470
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "15,000.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "54002",
+            "Amalia",
+            "Méndez",
+            ".",
+            "Gral"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            529,
+            530,
+            518,
+            519
+          ],
+          "spark": [
+            "10.119.57"
+          ],
+          "alternative": [
+            "10,119.57"
+          ],
+          "before": [
+            "y",
+            "Mosqueta",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "De",
+            "junio",
+            "1927",
+            "a",
+            "mayo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            549,
+            550,
+            538,
+            539
+          ],
+          "spark": [
+            "13.180.59"
+          ],
+          "alternative": [
+            "13,180.59"
+          ],
+          "before": [
+            "y",
+            "Mosqueta",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "Desde",
+            "junio",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            609,
+            611,
+            598,
+            598
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "5,000.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "54259",
+            "José",
+            "Alcázar",
+            ".",
+            "Soto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            692,
+            698,
+            679,
+            679
+          ],
+          "spark": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "FracCIÓN",
+            ",",
+            ",",
+            "20.00"
+          ],
+          "after": [
+            "Ad",
+            ".",
+            "Art",
+            ".",
+            "63"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            743,
+            743,
+            724,
+            730
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "12",
+            "-",
+            "16",
+            "|"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            776,
+            778,
+            763,
+            763
+          ],
+          "spark": [
+            "|",
+            "12"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

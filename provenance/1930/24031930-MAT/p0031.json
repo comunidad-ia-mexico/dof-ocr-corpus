@@ -1,0 +1,171 @@
+{
+  "source": {
+    "edition_id": "24031930-MAT",
+    "year": 1930,
+    "page": 31,
+    "path": "1930/03/24031930-MAT.pdf",
+    "pdf_sha256": "311b22eaa26b0f1d64437bfd2c032ebcbfeca59d8352cb92112de837dbd04402",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n4/images/24031930-MAT-p0031.png",
+    "rendered_sha256": "95b736dc0da7c5b40f6e5c12e64ed17d0d51b76f322ecd587ecdb40ca0f43465",
+    "input_sha256": "95b736dc0da7c5b40f6e5c12e64ed17d0d51b76f322ecd587ecdb40ca0f43465",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8253d5b39ab02b82f7a1751f54c87daf6e8357c61e9641c9a2b42057c8bff314",
+    "output_sha256": "d18f75037c1bad7aceca5240d53798a3280037976fd14e7193f54da8e2213a75",
+    "finish_reason": "stop",
+    "tokens": 2583,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Agosto de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Agosto de 1929"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            400,
+            401,
+            400,
+            401
+          ],
+          "spark": [
+            "Felícitas"
+          ],
+          "alternative": [
+            "Felicitas"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "55241"
+          ],
+          "after": [
+            "Andrade",
+            ".",
+            "Misericordia",
+            "número",
+            "4"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            418,
+            419,
+            418,
+            419
+          ],
+          "spark": [
+            "Cervantes"
+          ],
+          "alternative": [
+            "Oervantes"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "55242",
+            "Vicente"
+          ],
+          "after": [
+            ".",
+            "Calzada",
+            "de",
+            "Guadalupe",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            688,
+            689,
+            688,
+            689
+          ],
+          "spark": [
+            "María"
+          ],
+          "alternative": [
+            "Maria"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "55277"
+          ],
+          "after": [
+            "Lezama",
+            ".",
+            "1",
+            "a",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n4",
+  "plan_sha256": "5ca144c85df1b8e64455a392d09b11a3afa90fdc7d86dd5778cc2ce11b37e9f6",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
