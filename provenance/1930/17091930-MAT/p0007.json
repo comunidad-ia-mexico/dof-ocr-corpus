@@ -1,0 +1,192 @@
+{
+  "source": {
+    "edition_id": "17091930-MAT",
+    "year": 1930,
+    "page": 7,
+    "path": "1930/09/17091930-MAT.pdf",
+    "pdf_sha256": "2f63c4e7a884ad1b36d0beb56ffce226eaea5a5487d14e1990a9a25febe2e4b0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/17091930-MAT-p0007.png",
+    "rendered_sha256": "3c8e2c628c25e9317434538e48c7a3ecc591051e088466b1197a797ad82d13f8",
+    "input_sha256": "3c8e2c628c25e9317434538e48c7a3ecc591051e088466b1197a797ad82d13f8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7c3853b84d01de9c5d475e80831339c4e34c0fbdb7a9b136e9ce2b72f87fae49",
+    "output_sha256": "5eacdef9f8fcfa2c4e652cfae876e7a8bcd26e03bd161eb66e0482602062b5f9",
+    "finish_reason": "stop",
+    "tokens": 2665,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "number": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Marzo de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Marzo de 1930"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            186,
+            187,
+            186,
+            187
+          ],
+          "spark": [
+            "243"
+          ],
+          "alternative": [
+            "248"
+          ],
+          "before": [
+            "Insurgentes",
+            "y",
+            "Querétaro",
+            "núm",
+            "."
+          ],
+          "after": [
+            ".",
+            "Fr",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            443,
+            444,
+            443,
+            444
+          ],
+          "spark": [
+            "Tiber"
+          ],
+          "alternative": [
+            "Tíber"
+          ],
+          "before": [
+            "82251",
+            "Sabino",
+            "González",
+            ".",
+            "Privada"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            846,
+            846,
+            846,
+            848
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF"
+          ],
+          "before": [
+            "su",
+            "calidad",
+            "visual",
+            ".",
+            "|"
+          ],
+          "after": [
+            "7"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            847,
+            847,
+            849,
+            851
+          ],
+          "spark": [],
+          "alternative": [
+            "-",
+            "16"
+          ],
+          "before": [
+            "calidad",
+            "visual",
+            ".",
+            "|",
+            "7"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

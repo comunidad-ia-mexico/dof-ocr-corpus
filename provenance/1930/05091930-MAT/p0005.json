@@ -1,0 +1,326 @@
+{
+  "source": {
+    "edition_id": "05091930-MAT",
+    "year": 1930,
+    "page": 5,
+    "path": "1930/09/05091930-MAT.pdf",
+    "pdf_sha256": "de593a1f73f98428fe453cdff8d2ed7248b396b27afba8ee9e4189da7bbd6ebf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/05091930-MAT-p0005.png",
+    "rendered_sha256": "71de9850f9ba03ba71d9558eb0617942cd7aea283a5d287716a86bd5874c230d",
+    "input_sha256": "71de9850f9ba03ba71d9558eb0617942cd7aea283a5d287716a86bd5874c230d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "15e77bcca3fa3bd8e00cb2e618ae2ea6b185ddf68f8ab3754bfbd596b4542079",
+    "output_sha256": "38fe9abab15bfbfbc5b4e88fbfc8f9b932765aae9739487ac83d52a6924961ce",
+    "finish_reason": "stop",
+    "tokens": 2569,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 5,
+      "number": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Julio de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Julio de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            22,
+            22,
+            22,
+            23
+          ],
+          "spark": [],
+          "alternative": [
+            "PRIMER"
+          ],
+          "before": [
+            "HA",
+            "SIDO",
+            "MODIFICADA",
+            ".",
+            "CUARTEL"
+          ],
+          "after": [
+            "PRIMERO",
+            "(",
+            "Continúa",
+            ")",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            22,
+            23,
+            23,
+            24
+          ],
+          "spark": [
+            "PRIMERO"
+          ],
+          "alternative": [
+            "O"
+          ],
+          "before": [
+            "HA",
+            "SIDO",
+            "MODIFICADA",
+            ".",
+            "CUARTEL"
+          ],
+          "after": [
+            "(",
+            "Continúa",
+            ")",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            282,
+            283,
+            283,
+            284
+          ],
+          "spark": [
+            "2.00"
+          ],
+          "alternative": [
+            "1.00"
+          ],
+          "before": [
+            "66",
+            ".",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            409,
+            410,
+            410,
+            411
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8205"
+          ],
+          "after": [
+            "Pichardo",
+            ".",
+            "San",
+            "Miguel",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            620,
+            620,
+            621,
+            622
+          ],
+          "spark": [],
+          "alternative": [
+            "4"
+          ],
+          "before": [
+            "número",
+            "53",
+            ".",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            "4.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            620,
+            621,
+            622,
+            623
+          ],
+          "spark": [
+            "4.00"
+          ],
+          "alternative": [
+            "00"
+          ],
+          "before": [
+            "número",
+            "53",
+            ".",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            639,
+            640,
+            641,
+            641
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "75",
+            ".",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "11.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            677,
+            678,
+            678,
+            679
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8229"
+          ],
+          "after": [
+            "Trinidad",
+            "Martínez",
+            ".",
+            "Capuchinas",
+            "número"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

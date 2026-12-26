@@ -1,0 +1,756 @@
+{
+  "source": {
+    "edition_id": "10091930-MAT",
+    "year": 1930,
+    "page": 7,
+    "path": "1930/09/10091930-MAT.pdf",
+    "pdf_sha256": "e7073571cbf6df178e2454a45b3c75614c3f75a7ad5063562d0fac3e63077c57",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/10091930-MAT-p0007.png",
+    "rendered_sha256": "76b68898db3f9528e37d49f7365ab1a85efb6b7f224ceb00c445447ce72b1aa9",
+    "input_sha256": "76b68898db3f9528e37d49f7365ab1a85efb6b7f224ceb00c445447ce72b1aa9",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6431f7dc43d633bae9620e3124a538e707177c95c532ea8dd1c05d7a49f527ff",
+    "output_sha256": "46130d9b0a0f439980ba6c8f6444530851949f5a49bbfc2a18f502c99fd0c15a",
+    "finish_reason": "stop",
+    "tokens": 2890,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 2,
+      "placement": 12,
+      "number": 3,
+      "text": 6,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Mayo de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          43
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Mayo de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              45,
+              8
+            ]
+          ],
+          [
+            [
+              45,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 63.",
+          [
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "UBICACION"
+            ],
+            [
+              1,
+              "",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "10.00",
+          [
+            [
+              1,
+              "51510",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "51522",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "52184",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "52198",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "51510",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "51522",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "52198",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "13.00 ,, ,,",
+          [
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "51650",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "52318",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "20.84 ,,",
+          [
+            [
+              1,
+              "52294",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52294",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "25.00 ,,",
+          [
+            [
+              1,
+              "52217",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52217",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "29.34 ,,",
+          [
+            [
+              1,
+              "52237",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52237",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "30.00",
+          [
+            [
+              1,
+              "50918",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "50996",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "51052",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "51743",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "50918",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "50996",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "51052",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "37.00 ,,",
+          [
+            [
+              1,
+              "52271",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52271",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "38.00",
+          [
+            [
+              1,
+              "50908",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "51579",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "50908",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "41.67",
+          [
+            [
+              1,
+              "52393",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52393",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "99.17",
+          [
+            [
+              1,
+              "52356",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52356",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Noviembre ,, 1928.",
+          [
+            [
+              1,
+              "52393",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "52393",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "spark": [
+            "10",
+            "de",
+            "septiembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "."
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            482,
+            483,
+            473,
+            474
+          ],
+          "spark": [
+            "63"
+          ],
+          "alternative": [
+            "68"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "13.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            566,
+            568,
+            557,
+            557
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "38",
+            ".",
+            "$",
+            "3,000.00"
+          ],
+          "after": [
+            "25.00",
+            ",",
+            ",",
+            "Adic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            617,
+            619,
+            606,
+            606
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "92",
+            ".",
+            "$",
+            "3,520.00"
+          ],
+          "after": [
+            "29.34",
+            ",",
+            ",",
+            "Adic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            649,
+            651,
+            636,
+            636
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "del",
+            "Ecuador",
+            ".",
+            "$",
+            "4,500.00"
+          ],
+          "after": [
+            "37.00",
+            ",",
+            ",",
+            "Adic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            678,
+            680,
+            663,
+            663
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "Bocanegra",
+            ".",
+            "$",
+            "2,500.00"
+          ],
+          "after": [
+            "20.84",
+            ",",
+            ",",
+            "Adic",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            727,
+            729,
+            710,
+            710
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "66",
+            ".",
+            "$",
+            "17,000.00"
+          ],
+          "after": [
+            "99.17",
+            "Mayo",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            768,
+            770,
+            749,
+            749
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "30",
+            ".",
+            ",",
+            ",",
+            "5,000.00"
+          ],
+          "after": [
+            "41.67",
+            "Noviembre",
+            ",",
+            ",",
+            "1928"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            818,
+            818,
+            797,
+            806
+          ],
+          "spark": [],
+          "alternative": [
+            "Miercoles",
+            "10",
+            "de",
+            "septiembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE",
+            "UBICACION",
+            "CAPITAL",
+            "O"
+          ],
+          9,
+          0
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,74 @@
+{
+  "source": {
+    "edition_id": "10101930-MAT",
+    "year": 1930,
+    "page": 24,
+    "path": "1930/10/10101930-MAT.pdf",
+    "pdf_sha256": "7a65bf53eb518bbddb095eefd0ab57e854fe3559824ba3dd2dd39e30688b545d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10101930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/10101930-MAT-p0024.png",
+    "rendered_sha256": "efaf535be34ab976de69d2f219bf549cf5c45404395762b5c62d989c0de1314a",
+    "input_sha256": "efaf535be34ab976de69d2f219bf549cf5c45404395762b5c62d989c0de1314a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7806af970497b6aa63ed2cabd0deb8511ecb7012044b2c874e890b71d94c7c85",
+    "output_sha256": "e8dc84f4e30c52b7c420c6be88eaec036e78f21129c2cdf7189e082859dafe95",
+    "finish_reason": "stop",
+    "tokens": 2642,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Mayo de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1927"
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

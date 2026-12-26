@@ -1,0 +1,961 @@
+{
+  "source": {
+    "edition_id": "04091930-MAT",
+    "year": 1930,
+    "page": 10,
+    "path": "1930/09/04091930-MAT.pdf",
+    "pdf_sha256": "c58fe24b7a4f1164766c3388adbb924b684ea3c1b9088fb5ff40669c1e52e392",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/04091930-MAT-p0010.png",
+    "rendered_sha256": "844dc03b8c1298a001e1e7dded4381a8da15b360bd214795369fb504ddda23e2",
+    "input_sha256": "844dc03b8c1298a001e1e7dded4381a8da15b360bd214795369fb504ddda23e2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "31c07351cd07960ae060918d467fff685a96f68fcdc1f0b81694af5ee93bb7fa",
+    "output_sha256": "82f2dc96bc207296795c55685411e7ccdc4f938ff9965fc4ec99f26dfb3e14bc",
+    "finish_reason": "stop",
+    "tokens": 2560,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 27,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Junio de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Junio de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              44,
+              5
+            ]
+          ],
+          [
+            [
+              45,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            137,
+            138,
+            137,
+            138
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "15.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8074"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            142,
+            142,
+            142,
+            143
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Julio",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8074",
+            "Jorge",
+            "Rodríguez",
+            ".",
+            "Avenida"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            158,
+            159,
+            159,
+            160
+          ],
+          "spark": [
+            "Junio"
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "2.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8075"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            176,
+            177,
+            177,
+            178
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            "Junio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "25.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8083"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            191,
+            192,
+            192,
+            193
+          ],
+          "spark": [
+            "Junio"
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            "número",
+            "6",
+            ".",
+            "$",
+            "2,500.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8086"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            208,
+            209,
+            209,
+            210
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "Junio"
+          ],
+          "before": [
+            "69",
+            ".",
+            "Cuota",
+            "$",
+            "10.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            213,
+            214,
+            214,
+            214
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8088",
+            "Roberto",
+            "Brigas",
+            ".",
+            "Capuchinas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            513,
+            514,
+            513,
+            514
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "2.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8130"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            518,
+            518,
+            518,
+            519
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Julio",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8130",
+            "Mayer",
+            "Solay",
+            ".",
+            "San"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            532,
+            533,
+            533,
+            534
+          ],
+          "spark": [
+            "Junio"
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "6.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8134"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            550,
+            551,
+            551,
+            552
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            "Junio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "3.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8135"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            567,
+            568,
+            568,
+            569
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            "51",
+            ".",
+            "$",
+            "2,100",
+            "00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            572,
+            573,
+            573,
+            573
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8136",
+            "Juana",
+            "Murguía",
+            ".",
+            "Bucareli"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            586,
+            587,
+            586,
+            587
+          ],
+          "spark": [
+            "Junio"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            "Cuota",
+            "$",
+            "14.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8137"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            591,
+            591,
+            591,
+            592
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Junio",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8137",
+            "Aurora",
+            "López",
+            ".",
+            "Cinco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            604,
+            605,
+            605,
+            606
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            "Junio"
+          ],
+          "before": [
+            "52",
+            ".",
+            "$",
+            "3,000",
+            "00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8141"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            620,
+            621,
+            621,
+            622
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            "18",
+            ".",
+            "Cuota",
+            "$",
+            "5.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            625,
+            626,
+            626,
+            626
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8143",
+            "Rachel",
+            "Hochtein",
+            ".",
+            "Victoria"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            688,
+            689,
+            688,
+            689
+          ],
+          "spark": [
+            "Junio"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "y",
+            "Adic",
+            ".",
+            "$",
+            "50.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8153"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            693,
+            693,
+            693,
+            694
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Junio",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8153",
+            "Herman",
+            "Adler",
+            ".",
+            "Avenida"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            707,
+            708,
+            708,
+            709
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            "Junio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "6.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8154"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            728,
+            729,
+            729,
+            730
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "4.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            733,
+            734,
+            734,
+            734
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8155",
+            "Heraclio",
+            "Díaz",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            844,
+            845,
+            844,
+            845
+          ],
+          "spark": [
+            "Junio"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "50.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8163"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            849,
+            849,
+            849,
+            850
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Junio",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "8163",
+            "Fernando",
+            "Montes",
+            "de",
+            "Oca"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            865,
+            866,
+            866,
+            867
+          ],
+          "spark": [
+            "Julio"
+          ],
+          "alternative": [
+            "Junio"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "10.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "8164"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            881,
+            881,
+            882,
+            887
+          ],
+          "spark": [],
+          "alternative": [
+            "Julio",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Uruguay",
+            "número",
+            "82",
+            ".",
+            "4,000.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            ".",
+            ",",
+            ",",
+            ",",
+            ",",
+            "2.00",
+            "Julio",
+            ","
+          ],
+          507,
+          153
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

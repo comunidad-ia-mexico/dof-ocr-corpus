@@ -1,0 +1,67 @@
+{
+  "source": {
+    "edition_id": "22091930-MAT",
+    "year": 1930,
+    "page": 5,
+    "path": "1930/09/22091930-MAT.pdf",
+    "pdf_sha256": "c7e581c9754610daf6d39b8a2bb5697af91c576f719ade76527f7cc3c0b62d02",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/22091930-MAT-p0005.png",
+    "rendered_sha256": "15131b64cf6169fe23d80a95a1f3602a03776269ecfc754b298dba4b15c98492",
+    "input_sha256": "15131b64cf6169fe23d80a95a1f3602a03776269ecfc754b298dba4b15c98492",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "a0ebcd7206ab59fb2b5d6dd1af4f664b318a01e48a58c4d0084fddadca9db2c8",
+    "output_sha256": "91d19f976f2c9a4628a36b5f7ba1d362b41162b836f5f65a81c14e00990919eb",
+    "finish_reason": "stop",
+    "tokens": 1408,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "repeat"
+    ],
+    "reasons": [
+      "repeat"
+    ],
+    "counts": {
+      "repeat": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

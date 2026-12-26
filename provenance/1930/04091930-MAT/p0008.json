@@ -1,0 +1,74 @@
+{
+  "source": {
+    "edition_id": "04091930-MAT",
+    "year": 1930,
+    "page": 8,
+    "path": "1930/09/04091930-MAT.pdf",
+    "pdf_sha256": "c58fe24b7a4f1164766c3388adbb924b684ea3c1b9088fb5ff40669c1e52e392",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04091930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/04091930-MAT-p0008.png",
+    "rendered_sha256": "abb0abf533c726b8e5ca6a82dcba2b17c45c3992430454b3a201d8bf0e7b969a",
+    "input_sha256": "abb0abf533c726b8e5ca6a82dcba2b17c45c3992430454b3a201d8bf0e7b969a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f021bae57f3c86202fb5e98f5cb3fe1b2bedd72989547ea5879f001573bed2dc",
+    "output_sha256": "21eac0b937342a1b1aa038c9f5de9a17f00b554bec16db7a64e71d0b0ab1cce5",
+    "finish_reason": "stop",
+    "tokens": 2701,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "50 Mayo de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 de agosto de 1929"
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

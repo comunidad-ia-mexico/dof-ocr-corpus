@@ -1,0 +1,241 @@
+{
+  "source": {
+    "edition_id": "09101930-MAT",
+    "year": 1930,
+    "page": 25,
+    "path": "1930/10/09101930-MAT.pdf",
+    "pdf_sha256": "8ad0d264944bb84ca6c4fc2a4e81e4fd7f3c4e9ed70a942a47567bb7383e6a78",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09101930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-152755-219404/images/09101930-MAT-p0025.png",
+    "rendered_sha256": "2061558fc54179417dd9b4d0e8b30d877c473e3ea35e59baf5a357f38ac8ec6b",
+    "input_sha256": "2061558fc54179417dd9b4d0e8b30d877c473e3ea35e59baf5a357f38ac8ec6b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "04d541f9e9f11709b3b429194a9dcec5294ccebb34897c53c05d7013b5636bda",
+    "output_sha256": "5178fe0b848f11c8507b71e64c904170dfe94ea0396c72c63ad3fa6e6abba544",
+    "finish_reason": "stop",
+    "tokens": 3330,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 2,
+      "placement": 3,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Agosto de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Agosto de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          41
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              43,
+              5
+            ]
+          ],
+          [
+            [
+              43,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 20.00",
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "56923",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "56923",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 30.00",
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Adic. Art. 68.",
+          [
+            [
+              1,
+              "",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            264,
+            265,
+            264,
+            265
+          ],
+          "spark": [
+            "Idefonsa"
+          ],
+          "alternative": [
+            "Ildefonsa"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "56904"
+          ],
+          "after": [
+            "Garrido",
+            ".",
+            "Violeta",
+            "número",
+            "51"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            812,
+            813,
+            812,
+            813
+          ],
+          "spark": [
+            "Litmanowicz"
+          ],
+          "alternative": [
+            "Litmanowiez"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "56943",
+            "Israel"
+          ],
+          "after": [
+            ".",
+            "Brasil",
+            "número",
+            "47",
+            "-"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-152755-219404",
+  "plan_sha256": "fe747f7e012841cf7d2b707ad7d88f0c2cf13b9bcfd603c8a1f18036fcfdf3d3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
