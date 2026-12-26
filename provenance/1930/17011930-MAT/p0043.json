@@ -1,0 +1,2430 @@
+{
+  "source": {
+    "edition_id": "17011930-MAT",
+    "year": 1930,
+    "page": 43,
+    "path": "1930/01/17011930-MAT.pdf",
+    "pdf_sha256": "61dc2bab28c5de70cb53a553ed610618c658a49d3a16a1152c4654b5968a9b9d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/17011930-MAT-p0043.png",
+    "rendered_sha256": "b4cf57a28bbc3955776a3f633a8dbbf7e2df6c354389e86889d63572c6538e3c",
+    "input_sha256": "b4cf57a28bbc3955776a3f633a8dbbf7e2df6c354389e86889d63572c6538e3c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2be872f0afe88022f6aaac574a682cda52c67c90415b75c80530c8b122eb765a",
+    "output_sha256": "29adc3bde6cf88c1fdc8618f41f42e1fc35cd2290f2df76e7a6824f29d19c3eb",
+    "finish_reason": "stop",
+    "tokens": 2889,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "number-format": 2,
+      "table": 2,
+      "placement": 46,
+      "number": 15,
+      "text": 23,
+      "block": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Agosto de 1928"
+      ],
+      [
+        "number-format",
+        "spark",
+        [
+          "1.994,000.00"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Agosto de 1928"
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.994,000.00"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              41,
+              8
+            ]
+          ],
+          [
+            [
+              41,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1,200.00",
+          [
+            [
+              1,
+              "30017",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30017",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 20.00",
+          [
+            [
+              1,
+              "30044",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30044",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1,400.00",
+          [
+            [
+              1,
+              "31948",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31948",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 10.00",
+          [
+            [
+              1,
+              "31469",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31469",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 11.00",
+          [
+            [
+              1,
+              "31596",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31596",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 12.00",
+          [
+            [
+              1,
+              "30720",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31477",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30720",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31477",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 14.00",
+          [
+            [
+              1,
+              "31522",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31522",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 2,250.00",
+          [
+            [
+              1,
+              "31764",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31764",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 2.00",
+          [
+            [
+              1,
+              "30868",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31141",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30868",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31141",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 20.00",
+          [
+            [
+              1,
+              "30101",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30101",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 3,000.00",
+          [
+            [
+              1,
+              "23849",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31697",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "23849",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31697",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 3,500.00",
+          [
+            [
+              1,
+              "31582",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31582",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 30,000.00",
+          [
+            [
+              1,
+              "31768",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31768",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 4.00",
+          [
+            [
+              1,
+              "31761",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31946",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31761",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31946",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 5.00",
+          [
+            [
+              1,
+              "31170",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31501",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31170",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31501",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 6.00",
+          [
+            [
+              1,
+              "30308",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "30525",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31081",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30308",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "20525",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31081",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 7.00",
+          [
+            [
+              1,
+              "23782",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "30758",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31221",
+              "CUARTEL TERCERO"
+            ],
+            [
+              1,
+              "31297",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "23782",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "30758",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31221",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "31297",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 8.00",
+          [
+            [
+              1,
+              "31503",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31503",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 9.00",
+          [
+            [
+              1,
+              "31515",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31515",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 90,000.00",
+          [
+            [
+              1,
+              "31641",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31641",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1er. ,, ,, ,,",
+          [
+            [
+              1,
+              "30758",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30758",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2a. de Loreto número 21.",
+          [
+            [
+              1,
+              "31946",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31946",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3er. bimestre ,, ,,",
+          [
+            [
+              1,
+              "30720",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30720",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Allende número 98.",
+          [
+            [
+              1,
+              "31141",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31141",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Bartolomé de las Casas número 26-B.",
+          [
+            [
+              1,
+              "30525",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "20525",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Caridad número 27.",
+          [
+            [
+              1,
+              "31477",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31477",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Cobre número 145.",
+          [
+            [
+              1,
+              "31624",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31624",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Granada número 121.",
+          [
+            [
+              1,
+              "31469",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31469",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "J. Joaquín Herrera número 14.",
+          [
+            [
+              1,
+              "30758",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30758",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Lecumberri número 56.",
+          [
+            [
+              1,
+              "31501",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31501",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Lecumberri número 62.",
+          [
+            [
+              1,
+              "31503",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31503",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Manuel Doblado número 146.",
+          [
+            [
+              1,
+              "30308",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30308",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Peña y Peña número 22.",
+          [
+            [
+              1,
+              "30101",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30101",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Peña y Peña número 36.",
+          [
+            [
+              1,
+              "31221",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31221",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Peñón número 85, accesoría.",
+          [
+            [
+              1,
+              "30769",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30769",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Plaza del Estudiante número 20.",
+          [
+            [
+              1,
+              "31641",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31641",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Plomeros número 28.",
+          [
+            [
+              1,
+              "31522",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31522",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Plomo número 59.",
+          [
+            [
+              1,
+              "30017",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30017",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "República Argentina número 23.",
+          [
+            [
+              1,
+              "30868",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30868",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "República Argentina número 24.",
+          [
+            [
+              1,
+              "31948",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31948",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "República Argentina número 95.",
+          [
+            [
+              1,
+              "31697",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31697",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "República de Guatemala número 70.",
+          [
+            [
+              1,
+              "31761",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31761",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Rivero número 100.",
+          [
+            [
+              1,
+              "31170",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31170",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "San Antonio Tomatlán número 15.",
+          [
+            [
+              1,
+              "31515",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31515",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "San Miguel número 99.",
+          [
+            [
+              1,
+              "30720",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "30720",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Tapicería número 19.",
+          [
+            [
+              1,
+              "31768",
+              "CUARTEL TERCERO"
+            ]
+          ],
+          [
+            [
+              1,
+              "31768",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            41,
+            42,
+            41,
+            42
+          ],
+          "spark": [
+            "6"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "número",
+            "24",
+            ".",
+            "$",
+            "250.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            "bimestre",
+            "de",
+            "1929"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            42,
+            43,
+            42,
+            42
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            "24",
+            ".",
+            "$",
+            "250.00",
+            "6"
+          ],
+          "after": [
+            ".",
+            "bimestre",
+            "de",
+            "1929",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            77,
+            78,
+            76,
+            77
+          ],
+          "spark": [
+            "4"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "60",
+            ".",
+            ",",
+            ",",
+            "7.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            "bimestre",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            78,
+            79,
+            77,
+            77
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "7.00",
+            "4"
+          ],
+          "after": [
+            ".",
+            "bimestre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            100,
+            101,
+            98,
+            99
+          ],
+          "spark": [
+            "6"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "193",
+            ".",
+            ",",
+            ",",
+            "10,000.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            101,
+            102,
+            99,
+            99
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "10,000.00",
+            "6"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            141,
+            142,
+            138,
+            139
+          ],
+          "spark": [
+            "4"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "21",
+            ".",
+            ",",
+            ",",
+            "15.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            142,
+            143,
+            139,
+            139
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "15.00",
+            "4"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            166,
+            167,
+            162,
+            163
+          ],
+          "spark": [
+            "6"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "122",
+            ".",
+            ",",
+            ",",
+            "6,000.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            167,
+            168,
+            163,
+            163
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "6,000.00",
+            "6"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            201,
+            201,
+            196,
+            208
+          ],
+          "spark": [],
+          "alternative": [
+            "C",
+            "U",
+            "A",
+            "R",
+            "T",
+            "E",
+            "L",
+            "T",
+            "E",
+            "R",
+            "C",
+            "E"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "CUARTEL",
+            "TERCERO",
+            "30017",
+            "Lorenzo",
+            "Rodríguez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            201,
+            203,
+            208,
+            210
+          ],
+          "spark": [
+            "CUARTEL",
+            "TERCERO"
+          ],
+          "alternative": [
+            "R",
+            "O"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "30017",
+            "Lorenzo",
+            "Rodríguez",
+            ".",
+            "Plomo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            213,
+            214,
+            220,
+            221
+          ],
+          "spark": [
+            "5"
+          ],
+          "alternative": [
+            "50"
+          ],
+          "before": [
+            "número",
+            "59",
+            ".",
+            "$",
+            "1,200.00"
+          ],
+          "after": [
+            "o",
+            "bimestre",
+            "de",
+            "1929",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            215,
+            221,
+            221
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            "59",
+            ".",
+            "$",
+            "1,200.00",
+            "5"
+          ],
+          "after": [
+            "bimestre",
+            "de",
+            "1929",
+            ".",
+            "30044"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            269,
+            270,
+            275,
+            276
+          ],
+          "spark": [
+            "30525"
+          ],
+          "alternative": [
+            "20525"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Jesús",
+            "Acosta",
+            ".",
+            "Bartolomé",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            366,
+            367,
+            372,
+            373
+          ],
+          "spark": [
+            "Ferrocarrií"
+          ],
+          "alternative": [
+            "Ferrocarril"
+          ],
+          "before": [
+            ".",
+            "31081",
+            "Francisco",
+            "Viñalobos",
+            "."
+          ],
+          "after": [
+            "de",
+            "Cintura",
+            "número",
+            "84",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            378,
+            379,
+            384,
+            385
+          ],
+          "spark": [
+            "6"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "1",
+            ".",
+            ",",
+            ",",
+            "6.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            379,
+            380,
+            385,
+            385
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "6.00",
+            "6"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            415,
+            416,
+            420,
+            421
+          ],
+          "spark": [
+            "5"
+          ],
+          "alternative": [
+            "50"
+          ],
+          "before": [
+            "100",
+            ".",
+            ",",
+            ",",
+            "5.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            416,
+            417,
+            421,
+            421
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "5.00",
+            "5"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            437,
+            438,
+            441,
+            442
+          ],
+          "spark": [
+            "4"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "36",
+            ".",
+            ",",
+            ",",
+            "7.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            438,
+            439,
+            442,
+            442
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "7.00",
+            "4"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            453,
+            453,
+            456,
+            458
+          ],
+          "spark": [],
+          "alternative": [
+            "A",
+            "'"
+          ],
+          "before": [
+            "Delgado",
+            "viuda",
+            "de",
+            "García",
+            "."
+          ],
+          "after": [
+            "Arcón",
+            "y",
+            "Ferrocarrií",
+            "de",
+            "Cintura"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            453,
+            454,
+            458,
+            459
+          ],
+          "spark": [
+            "Arcón"
+          ],
+          "alternative": [
+            "arcón"
+          ],
+          "before": [
+            "Delgado",
+            "viuda",
+            "de",
+            "García",
+            "."
+          ],
+          "after": [
+            "y",
+            "Ferrocarrií",
+            "de",
+            "Cintura",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            455,
+            456,
+            460,
+            461
+          ],
+          "spark": [
+            "Ferrocarrií"
+          ],
+          "alternative": [
+            "Ferrocarril"
+          ],
+          "before": [
+            "de",
+            "García",
+            ".",
+            "Arcón",
+            "y"
+          ],
+          "after": [
+            "de",
+            "Cintura",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            503,
+            504,
+            508,
+            509
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "20"
+          ],
+          "before": [
+            "27",
+            ".",
+            ",",
+            ",",
+            "12.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            "bimestre",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            504,
+            505,
+            509,
+            509
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "12.00",
+            "2"
+          ],
+          "after": [
+            ".",
+            "bimestre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            522,
+            523,
+            526,
+            527
+          ],
+          "spark": [
+            "5"
+          ],
+          "alternative": [
+            "50"
+          ],
+          "before": [
+            "56",
+            ".",
+            ",",
+            ",",
+            "5.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            523,
+            524,
+            527,
+            527
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "5.00",
+            "5"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            586,
+            588,
+            589,
+            589
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "31582",
+            "Rodríguez",
+            "y",
+            "Hnos",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            610,
+            611,
+            611,
+            612
+          ],
+          "spark": [
+            "Toltecás"
+          ],
+          "alternative": [
+            "Toltecas"
+          ],
+          "before": [
+            ",",
+            "31596",
+            "José",
+            "Solís",
+            "."
+          ],
+          "after": [
+            "y",
+            "Constancia",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            617,
+            618,
+            618,
+            619
+          ],
+          "spark": [
+            "4"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "Constancia",
+            ".",
+            ",",
+            ",",
+            "11.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            "bimestre",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            618,
+            619,
+            619,
+            619
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "11.00",
+            "4"
+          ],
+          "after": [
+            ".",
+            "bimestre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            640,
+            641,
+            640,
+            641
+          ],
+          "spark": [
+            "Brockmuller"
+          ],
+          "alternative": [
+            "Brockmüller"
+          ],
+          "before": [
+            "Pendiente",
+            ".",
+            "31641",
+            "Reza",
+            "y"
+          ],
+          "after": [
+            ".",
+            "Plaza",
+            "del",
+            "Estudiante",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            651,
+            652,
+            651,
+            652
+          ],
+          "spark": [
+            "6"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "20",
+            ".",
+            ",",
+            ",",
+            "90,000.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            652,
+            653,
+            652,
+            652
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "90,000.00",
+            "6"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            699,
+            700,
+            698,
+            699
+          ],
+          "spark": [
+            "Aztecás"
+          ],
+          "alternative": [
+            "Aztecas"
+          ],
+          "before": [
+            ",",
+            "31764",
+            "Manuel",
+            "Fernández",
+            "."
+          ],
+          "after": [
+            "número",
+            "61",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            776,
+            777,
+            775,
+            776
+          ],
+          "spark": [
+            "4"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "24",
+            ".",
+            ",",
+            ",",
+            "1,400.00"
+          ],
+          "after": [
+            "o",
+            ".",
+            "bimestre",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            777,
+            778,
+            776,
+            776
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            "1,400.00",
+            "4"
+          ],
+          "after": [
+            ".",
+            "bimestre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

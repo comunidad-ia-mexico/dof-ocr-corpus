@@ -1,0 +1,497 @@
+{
+  "source": {
+    "edition_id": "15011930-MAT",
+    "year": 1930,
+    "page": 13,
+    "path": "1930/01/15011930-MAT.pdf",
+    "pdf_sha256": "f047ac05049e610028c66dfb585c18b9a0aaa018c947eff133ff8b7354efec31",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/15011930-MAT-p0013.png",
+    "rendered_sha256": "20ce7a21471afd788b64bf9777601a3daf189e5361999c34c4327a0dd7b7aef3",
+    "input_sha256": "20ce7a21471afd788b64bf9777601a3daf189e5361999c34c4327a0dd7b7aef3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2353619287c1d108a28328c2bbe81f58ea884fbc840722be4f0b0b38d39698d1",
+    "output_sha256": "bd0268eb91cd0e3635cbbe4925454e782ab6918bff017387c08e191b8c82c1e0",
+    "finish_reason": "stop",
+    "tokens": 2293,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "legal": 1,
+      "number": 3,
+      "text": 9
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "40.000,000.00"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "40.000,000.00"
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 20.",
+            "fracción I",
+            "artículos 16",
+            "artículos 21",
+            "artículos 16",
+            "artículo 301",
+            "Artículo 350",
+            "Artículo 351",
+            "artículos 102",
+            "fracción I",
+            "artículos 373",
+            "artículos 373",
+            "artículo 125",
+            "artículo 2o."
+          ],
+          [
+            "artículo 20.",
+            "fracción I",
+            "artículos 16",
+            "artículos 21",
+            "artículos 16",
+            "artículo 301",
+            "Artículo 350",
+            "Artículo 351",
+            "artículos 102",
+            "fracción I",
+            "artículos 373",
+            "artículos 373",
+            "artículo 125",
+            "artículo 20."
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "spark": [
+            "13"
+          ],
+          "alternative": [
+            "15"
+          ],
+          "before": [
+            "Miércoles"
+          ],
+          "after": [
+            "de",
+            "enero",
+            "de",
+            "1930",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            10,
+            11
+          ],
+          "spark": [
+            "infiidente"
+          ],
+          "alternative": [
+            "infidente"
+          ],
+          "before": [
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "13"
+          ],
+          "after": [
+            "encabezado",
+            "por",
+            "el",
+            "ciudadano",
+            "Adolfo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            28,
+            30,
+            28,
+            30
+          ],
+          "spark": [
+            "en",
+            "cumplimiento"
+          ],
+          "alternative": [
+            "con",
+            "fundamento"
+          ],
+          "before": [
+            "de",
+            "mil",
+            "novecientos",
+            "veintitrés",
+            ","
+          ],
+          "after": [
+            "en",
+            "el",
+            "artículo",
+            "20",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            185,
+            186,
+            185,
+            186
+          ],
+          "spark": [
+            "subsiguientes"
+          ],
+          "alternative": [
+            "subsecuentes"
+          ],
+          "before": [
+            "en",
+            "sentido",
+            "negativo",
+            "y",
+            "las"
+          ],
+          "after": [
+            "notificaciones",
+            "se",
+            "le",
+            "harán",
+            "por"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            243,
+            244,
+            243,
+            244
+          ],
+          "spark": [
+            "registrese"
+          ],
+          "alternative": [
+            "regístrese"
+          ],
+          "before": [
+            "los",
+            "periódicos",
+            "ya",
+            "indicados",
+            ";"
+          ],
+          "after": [
+            "este",
+            "juicio",
+            "en",
+            "el",
+            "Libro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            366,
+            367,
+            366,
+            367
+          ],
+          "spark": [
+            "a"
+          ],
+          "alternative": [
+            "á"
+          ],
+          "before": [
+            "Ministerio",
+            "Público",
+            "Federal",
+            ",",
+            "y"
+          ],
+          "after": [
+            "que",
+            "se",
+            "contrae",
+            "el",
+            "auto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            853,
+            853,
+            853,
+            854
+          ],
+          "spark": [],
+          "alternative": [
+            "y"
+          ],
+          "before": [
+            "gastos",
+            "judiciales",
+            "que",
+            "se",
+            "originan"
+          ],
+          "after": [
+            "en",
+            "consecuencia",
+            ",",
+            "el",
+            "ex"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            853,
+            854,
+            854,
+            855
+          ],
+          "spark": [
+            "en"
+          ],
+          "alternative": [
+            "como"
+          ],
+          "before": [
+            "gastos",
+            "judiciales",
+            "que",
+            "se",
+            "originan"
+          ],
+          "after": [
+            "consecuencia",
+            ",",
+            "el",
+            "ex",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1007,
+            1008,
+            1008,
+            1009
+          ],
+          "spark": [
+            "condenados"
+          ],
+          "alternative": [
+            "condenado"
+          ],
+          "before": [
+            ",",
+            "los",
+            "cuales",
+            "al",
+            "ser"
+          ],
+          "after": [
+            ",",
+            "deberán",
+            "pasar",
+            "a",
+            "favor"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1583,
+            1584,
+            1584,
+            1585
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "20"
+          ],
+          "before": [
+            ",",
+            "en",
+            "cumplimiento",
+            "del",
+            "artículo"
+          ],
+          "after": [
+            "o",
+            ".",
+            "del",
+            "Decreto",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1584,
+            1585,
+            1585,
+            1585
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "cumplimiento",
+            "del",
+            "artículo",
+            "2"
+          ],
+          "after": [
+            ".",
+            "del",
+            "Decreto",
+            "del",
+            "Ejecutivo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1668,
+            1669,
+            1668,
+            1669
+          ],
+          "spark": [
+            "2046"
+          ],
+          "alternative": [
+            "2946"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

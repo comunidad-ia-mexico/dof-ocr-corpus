@@ -1,0 +1,471 @@
+{
+  "source": {
+    "edition_id": "17011930-MAT",
+    "year": 1930,
+    "page": 35,
+    "path": "1930/01/17011930-MAT.pdf",
+    "pdf_sha256": "61dc2bab28c5de70cb53a553ed610618c658a49d3a16a1152c4654b5968a9b9d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/17011930-MAT-p0035.png",
+    "rendered_sha256": "cfa717b2365313d454b293ff9cdcf14965f876426d0612ede9dffa2b658b8e8a",
+    "input_sha256": "cfa717b2365313d454b293ff9cdcf14965f876426d0612ede9dffa2b658b8e8a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "269d224ebda1ba22aff0c8b0e086fc5464fc6a26c29c18a7ca17ee2a2d400dbc",
+    "output_sha256": "e9f9d1efa370aa441ef68933fe6a87ad17315c24afefeeeca3e38e964f10bb84",
+    "finish_reason": "stop",
+    "tokens": 2812,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 11,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              41,
+              7
+            ]
+          ],
+          [
+            [
+              40,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            175,
+            175,
+            175,
+            177
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "9.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3210",
+            "El",
+            "Cáñamo",
+            ",",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            177,
+            178,
+            179,
+            180
+          ],
+          "spark": [
+            "Cáñamo"
+          ],
+          "alternative": [
+            "Cañamo"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "3210",
+            "El"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            216,
+            216,
+            218,
+            220
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "3.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3314",
+            "Avelino",
+            "Monroy",
+            ".",
+            "San"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            234,
+            234,
+            238,
+            240
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "5,000.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3344",
+            "Ernesto",
+            "y",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            272,
+            273,
+            278,
+            279
+          ],
+          "spark": [
+            "Dratelín"
+          ],
+          "alternative": [
+            "Drateln"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "3434"
+          ],
+          "after": [
+            "y",
+            "Holste",
+            ".",
+            "Avenida",
+            "Uruguay"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            374,
+            375,
+            380,
+            381
+          ],
+          "spark": [
+            "22"
+          ],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            "Tamez",
+            ".",
+            "San",
+            "Miguel",
+            "número"
+          ],
+          "after": [
+            ".",
+            "Cuota",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            401,
+            401,
+            407,
+            409
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "3,500.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3763",
+            "Erasmo",
+            "Villamil",
+            ".",
+            "Mesones"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            435,
+            443,
+            445
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "5,600.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3871",
+            "Efrén",
+            "Arenas",
+            ".",
+            "San"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            633,
+            633,
+            643,
+            645
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "16.67",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "4461",
+            "Ralph",
+            "Cabañas",
+            ".",
+            "Capuchinas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            691,
+            691,
+            703,
+            705
+          ],
+          "spark": [],
+          "alternative": [
+            "Contratis",
+            "-"
+          ],
+          "before": [
+            "1929",
+            ".",
+            "4556",
+            "Compañía",
+            "General"
+          ],
+          "after": [
+            "Contristas",
+            ",",
+            "S",
+            ".",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            691,
+            692,
+            705,
+            706
+          ],
+          "spark": [
+            "Contristas"
+          ],
+          "alternative": [
+            "ta"
+          ],
+          "before": [
+            "1929",
+            ".",
+            "4556",
+            "Compañía",
+            "General"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            765,
+            765,
+            779,
+            781
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Cuota",
+            ".",
+            ",",
+            ",",
+            "10.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "4763"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

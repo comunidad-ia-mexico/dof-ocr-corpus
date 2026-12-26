@@ -1,0 +1,188 @@
+{
+  "source": {
+    "edition_id": "11011930-MAT",
+    "year": 1930,
+    "page": 30,
+    "path": "1930/01/11011930-MAT.pdf",
+    "pdf_sha256": "a73534cf9b93ce745a39db3a7962cde254e841b02d099dbc6ee10ceb393912e2",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=11011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/11011930-MAT-p0030.png",
+    "rendered_sha256": "33a53be5e178659d513c39a386f660fd4915d8d9f3ef942061268aa01a0dcfb4",
+    "input_sha256": "33a53be5e178659d513c39a386f660fd4915d8d9f3ef942061268aa01a0dcfb4",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "143976c8cdda744b85f4c9a2ff3e92bb45b682e28264d30a68e1782ebf909b45",
+    "output_sha256": "500f6bfe3db964dd99f989d19aed0cfedc12ffd49bf211b4d3c9247a9ca84796",
+    "finish_reason": "stop",
+    "tokens": 2118,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 4
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            222,
+            222
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ";",
+            "y",
+            "por",
+            "el",
+            "Poniente"
+          ],
+          "after": [
+            "también",
+            "con",
+            "propiedades",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1162,
+            1163,
+            1161,
+            1162
+          ],
+          "spark": [
+            "demandan"
+          ],
+          "alternative": [
+            "demandado"
+          ],
+          "before": [
+            ",",
+            "los",
+            "bienes",
+            "cuya",
+            "nacionalización"
+          ],
+          "after": [
+            "deben",
+            "entrar",
+            "desde",
+            "luego",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1621,
+            1622,
+            1620,
+            1621
+          ],
+          "spark": [
+            "ciudadano"
+          ],
+          "alternative": [
+            "claudadano"
+          ],
+          "before": [
+            "Civiles",
+            ",",
+            "a",
+            "usted",
+            ","
+          ],
+          "after": [
+            "Juez",
+            ",",
+            "atentamente",
+            "pido",
+            ":"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1625,
+            1626,
+            1624,
+            1625
+          ],
+          "spark": [
+            "pido"
+          ],
+          "alternative": [
+            "pide"
+          ],
+          "before": [
+            ",",
+            "ciudadano",
+            "Juez",
+            ",",
+            "atentamente"
+          ],
+          "after": [
+            ":",
+            "I",
+            ".",
+            "Se",
+            "me"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

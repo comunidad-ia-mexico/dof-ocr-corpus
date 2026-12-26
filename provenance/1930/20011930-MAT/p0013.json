@@ -1,0 +1,398 @@
+{
+  "source": {
+    "edition_id": "20011930-MAT",
+    "year": 1930,
+    "page": 13,
+    "path": "1930/01/20011930-MAT.pdf",
+    "pdf_sha256": "0f35ed00430a369c1f55641baa973e85418e8e7740d7328e57ffb9f882e3a364",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/20011930-MAT-p0013.png",
+    "rendered_sha256": "54c725ea567b99e655c446f842fd8f574873ab2fe899cb4408765764a2278e34",
+    "input_sha256": "54c725ea567b99e655c446f842fd8f574873ab2fe899cb4408765764a2278e34",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f473e8b7c997e89b1247f6a52d1897e00e7440ba1e85d982e30dcc02dee0d15a",
+    "output_sha256": "351afd500cb88882b01810e617ba0d8672cbca80eeb9dcefc5f7b84b1fb2e2f5",
+    "finish_reason": "stop",
+    "tokens": 2277,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "text": 9,
+      "number": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "40.000,000.00"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "40.000,000.00"
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            10,
+            11
+          ],
+          "spark": [
+            "bierno"
+          ],
+          "alternative": [
+            "gobierno"
+          ],
+          "before": [
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "13"
+          ],
+          "after": [
+            "del",
+            "Estado",
+            ",",
+            "de",
+            "acuerdo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            28,
+            29,
+            28,
+            28
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [],
+          "before": [
+            "Federal",
+            "de",
+            "Procedimientos",
+            "Civiles",
+            "."
+          ],
+          "after": [
+            "Por",
+            "lo",
+            "expuesto",
+            "y",
+            "con"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            368,
+            369,
+            367,
+            368
+          ],
+          "spark": [
+            "Chavarria"
+          ],
+          "alternative": [
+            "Chavarría"
+          ],
+          "before": [
+            ",",
+            "Lic",
+            ".",
+            "I",
+            "."
+          ],
+          "after": [
+            "Infante",
+            ".",
+            "—",
+            "Rúbrica",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            444,
+            445,
+            443,
+            444
+          ],
+          "spark": [
+            "Chavarria"
+          ],
+          "alternative": [
+            "Chavarría"
+          ],
+          "before": [
+            ",",
+            "Lic",
+            ".",
+            "I",
+            "."
+          ],
+          "after": [
+            "Infante",
+            ".",
+            "—",
+            "Rúbrica",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            870,
+            871,
+            869,
+            870
+          ],
+          "spark": [
+            "corriéndose"
+          ],
+          "alternative": [
+            "corriendo"
+          ],
+          "before": [
+            "vía",
+            "y",
+            "forma",
+            "propuestas",
+            ","
+          ],
+          "after": [
+            "traslado",
+            "de",
+            "la",
+            "misma",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            967,
+            968,
+            966,
+            967
+          ],
+          "spark": [
+            "subsiguientes"
+          ],
+          "alternative": [
+            "subsecuentes"
+          ],
+          "before": [
+            "en",
+            "sentido",
+            "negativo",
+            "y",
+            "las"
+          ],
+          "after": [
+            "notificaciones",
+            "se",
+            "le",
+            "harán",
+            "por"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1002,
+            1003,
+            1001,
+            1002
+          ],
+          "spark": [
+            "entréguese"
+          ],
+          "alternative": [
+            "entréguense"
+          ],
+          "before": [
+            "ocho",
+            "ejemplares",
+            "del",
+            "edicto",
+            "y"
+          ],
+          "after": [
+            "al",
+            "ciudadano",
+            "Agente",
+            "del",
+            "Ministerio"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1068,
+            1069,
+            1067,
+            1068
+          ],
+          "spark": [
+            "530"
+          ],
+          "alternative": [
+            "590"
+          ],
+          "before": [
+            "Procedimientos",
+            "Penales",
+            "y",
+            "123",
+            ","
+          ],
+          "after": [
+            ",",
+            "591",
+            "y",
+            "592",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1094,
+            1095,
+            1093,
+            1094
+          ],
+          "spark": [
+            "Ogarrío"
+          ],
+          "alternative": [
+            "Ogarrio"
+          ],
+          "before": [
+            "firma",
+            "el",
+            "ciudadano",
+            "licenciado",
+            "Fernando"
+          ],
+          "after": [
+            "M",
+            ".",
+            ",",
+            "Juez",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1113,
+            1114,
+            1112,
+            1113
+          ],
+          "spark": [
+            "Ogarrío"
+          ],
+          "alternative": [
+            "Ogarrio"
+          ],
+          "before": [
+            "Doy",
+            "fe",
+            ".",
+            "—",
+            "Fernando"
+          ],
+          "after": [
+            "M",
+            ".",
+            "—",
+            "Gmo",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

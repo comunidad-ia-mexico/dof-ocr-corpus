@@ -1,0 +1,306 @@
+{
+  "source": {
+    "edition_id": "18011930-MAT",
+    "year": 1930,
+    "page": 40,
+    "path": "1930/01/18011930-MAT.pdf",
+    "pdf_sha256": "8caf9579ae0e0bbdf9fa439c879ba451c0ad49853a9b83bab3e88aa3c5e1a65c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=18011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/18011930-MAT-p0040.png",
+    "rendered_sha256": "6845f75dc2292e7a3ff8b1a3fa67f0ec6e7a8bd431637be05a45bcc0c1b2eb1b",
+    "input_sha256": "6845f75dc2292e7a3ff8b1a3fa67f0ec6e7a8bd431637be05a45bcc0c1b2eb1b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c9a7bc43627f994de6e1689cfb653c78dfcbdd10ea316b38cbc5db0503fe9702",
+    "output_sha256": "9be6c3a0898d4dbfe1e4de884e51383d11f4869a957b1b87fa7fd03ddf0d2b13",
+    "finish_reason": "stop",
+    "tokens": 2614,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 1,
+      "text": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Marzo de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Marzo de 1929"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              37,
+              7
+            ]
+          ],
+          [
+            [
+              37,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 5.00",
+          [
+            [
+              1,
+              "52406",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "52406",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "53362",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            139,
+            140,
+            139,
+            140
+          ],
+          "spark": [
+            "Jafif"
+          ],
+          "alternative": [
+            "Jaff"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "52631",
+            "Moisés"
+          ],
+          "after": [
+            ".",
+            "Mercado",
+            "de",
+            "La",
+            "Lagunilla"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            372,
+            373,
+            372,
+            373
+          ],
+          "spark": [
+            "Elias"
+          ],
+          "alternative": [
+            "Elías"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "53240"
+          ],
+          "after": [
+            "Cohen",
+            "y",
+            "Cía",
+            ".",
+            "Comonfort"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            472,
+            472,
+            472,
+            474
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "4,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "53349",
+            "Delfina",
+            "O",
+            ".",
+            "viuda"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            682,
+            683,
+            684,
+            685
+          ],
+          "spark": [
+            "Pernia"
+          ],
+          "alternative": [
+            "Pernía"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "53494",
+            "José"
+          ],
+          "after": [
+            ".",
+            "Panamá",
+            "y",
+            "Comonfort",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            698,
+            699,
+            700,
+            701
+          ],
+          "spark": [
+            "Pernia"
+          ],
+          "alternative": [
+            "Pernía"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "53494",
+            "José"
+          ],
+          "after": [
+            ".",
+            "Panamá",
+            "y",
+            "Comonfort",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            814,
+            814,
+            816,
+            818
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "8"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

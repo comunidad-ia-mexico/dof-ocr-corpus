@@ -1,0 +1,591 @@
+{
+  "source": {
+    "edition_id": "18011930-MAT",
+    "year": 1930,
+    "page": 39,
+    "path": "1930/01/18011930-MAT.pdf",
+    "pdf_sha256": "8caf9579ae0e0bbdf9fa439c879ba451c0ad49853a9b83bab3e88aa3c5e1a65c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=18011930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-01-b1/images/18011930-MAT-p0039.png",
+    "rendered_sha256": "a977b533537edc713c3c79d1647a173be58f5badb3b3f6c117eb15ba34d34941",
+    "input_sha256": "a977b533537edc713c3c79d1647a173be58f5badb3b3f6c117eb15ba34d34941",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "aeba62ac4974c2afaa428198a78957c89b01912f2b205fac64248e061d6ebeaf",
+    "output_sha256": "7d98ea32b2208a5559b355339090ffe5293ee304176f571dee93f1f5c899a96d",
+    "finish_reason": "stop",
+    "tokens": 2370,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "table": 1,
+      "number": 2,
+      "text": 14
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Agosto de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Mayo de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Agosto de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Mayo de 1929"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              37,
+              6
+            ]
+          ],
+          [
+            [
+              37,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            5,
+            6,
+            5,
+            6
+          ],
+          "spark": [
+            "1929"
+          ],
+          "alternative": [
+            "1930"
+          ],
+          "before": [
+            "Sábado",
+            "18",
+            "de",
+            "enero",
+            "de"
+          ],
+          "after": [
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "enero",
+            "de",
+            "1929",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            401,
+            403,
+            400,
+            400
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "accesoria",
+            "2",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "10.00",
+            "Agosto",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            422,
+            424,
+            419,
+            419
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "90",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "28.00",
+            "Julio",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            469,
+            471,
+            464,
+            464
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "52",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "8.33",
+            "Octubre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            492,
+            494,
+            485,
+            485
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "-",
+            "L",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            515,
+            517,
+            506,
+            506
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "62",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "2.00",
+            "No",
+            "altera",
+            ".",
+            "51550"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            534,
+            536,
+            523,
+            523
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "68",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            555,
+            557,
+            542,
+            542
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "25",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            576,
+            578,
+            561,
+            561
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "84",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            604,
+            606,
+            587,
+            587
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "La",
+            "Libertad",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "1.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            626,
+            628,
+            607,
+            607
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "1199",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "5.00",
+            "Abril",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            697,
+            699,
+            676,
+            676
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "169",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "33.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            727,
+            729,
+            704,
+            704
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "Ronda",
+            ")",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            803,
+            803,
+            778,
+            780
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF"
+          ],
+          "before": [
+            "su",
+            "calidad",
+            "visual",
+            ".",
+            "|"
+          ],
+          "after": [
+            "7"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            804,
+            804,
+            781,
+            783
+          ],
+          "spark": [],
+          "alternative": [
+            "-",
+            "16"
+          ],
+          "before": [
+            "calidad",
+            "visual",
+            ".",
+            "|",
+            "7"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-01-b1",
+  "plan_sha256": "fe6a36c89600541af1109218c80327335a0c146cbfcaa1c51ba95dcdb233fdde",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
