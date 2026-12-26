@@ -1,0 +1,352 @@
+{
+  "source": {
+    "edition_id": "03031930-MAT",
+    "year": 1930,
+    "page": 43,
+    "path": "1930/03/03031930-MAT.pdf",
+    "pdf_sha256": "372e8c12c5afafa07a0991546c091faa1dbe1f8e15f2d5ffbd6b71972ad9eef7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=03031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n3/images/03031930-MAT-p0043.png",
+    "rendered_sha256": "f5d99aa7152834fa38715da25f643e55fb9bd6920607fa5ba617fcff348e9183",
+    "input_sha256": "f5d99aa7152834fa38715da25f643e55fb9bd6920607fa5ba617fcff348e9183",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "28aaf173bea828fcbf39f76a40a95187b1683d2130413a8e410fbd4b39af1331",
+    "output_sha256": "fa195a003ddcd46504b38904ccdb1602925650214d6ea399144da7b8a5b80d92",
+    "finish_reason": "stop",
+    "tokens": 2500,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 8
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1929"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              35,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          [
+            [
+              35,
+              6
+            ],
+            [
+              6,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "marzo",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            26,
+            27,
+            27,
+            28
+          ],
+          "spark": [
+            "Nezahualcóyotl"
+          ],
+          "alternative": [
+            "Neẖzahualcóyotl"
+          ],
+          "before": [
+            "Mora",
+            ".",
+            "4",
+            "a",
+            "."
+          ],
+          "after": [
+            ",",
+            "accesoría",
+            "letra",
+            "G",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            88,
+            89,
+            89,
+            90
+          ],
+          "spark": [
+            "Villalba"
+          ],
+          "alternative": [
+            "Villaalba"
+          ],
+          "before": [
+            ",",
+            "42887",
+            "José",
+            "A",
+            "."
+          ],
+          "after": [
+            ".",
+            "Dr",
+            ".",
+            "Lavista",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            431,
+            432,
+            432,
+            433
+          ],
+          "spark": [
+            "García"
+          ],
+          "alternative": [
+            "Garcíadiego"
+          ],
+          "before": [
+            "José",
+            "Mejía",
+            ".",
+            "Dr",
+            "."
+          ],
+          "after": [
+            "Diego",
+            "número",
+            "222",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            432,
+            433,
+            433,
+            433
+          ],
+          "spark": [
+            "Diego"
+          ],
+          "alternative": [],
+          "before": [
+            "Mejía",
+            ".",
+            "Dr",
+            ".",
+            "García"
+          ],
+          "after": [
+            "número",
+            "222",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            451,
+            452,
+            451,
+            452
+          ],
+          "spark": [
+            "García"
+          ],
+          "alternative": [
+            "Garcíadiego"
+          ],
+          "before": [
+            "Juan",
+            "García",
+            ".",
+            "Dr",
+            "."
+          ],
+          "after": [
+            "Diego",
+            "y",
+            "Dr",
+            ".",
+            "Jiménez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            452,
+            453,
+            452,
+            452
+          ],
+          "spark": [
+            "Diego"
+          ],
+          "alternative": [],
+          "before": [
+            "García",
+            ".",
+            "Dr",
+            ".",
+            "García"
+          ],
+          "after": [
+            "y",
+            "Dr",
+            ".",
+            "Jiménez",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            758,
+            759,
+            757,
+            758
+          ],
+          "spark": [
+            "Jaimes"
+          ],
+          "alternative": [
+            "Jaime"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "51506",
+            "David"
+          ],
+          "after": [
+            ".",
+            "Avenida",
+            "Peralvillo",
+            "número",
+            "117"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n3",
+  "plan_sha256": "dd2e5ac06a72103807de44623e6eb315127c6d5adc31b0184f8b0cda925558e8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

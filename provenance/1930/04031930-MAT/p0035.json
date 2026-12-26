@@ -1,0 +1,663 @@
+{
+  "source": {
+    "edition_id": "04031930-MAT",
+    "year": 1930,
+    "page": 35,
+    "path": "1930/03/04031930-MAT.pdf",
+    "pdf_sha256": "6fc03e3273307b46740d400ae478570a1bbe55df1eb9ecbc5dde84e3afb2703d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n3/images/04031930-MAT-p0035-cw90.png",
+    "rendered_sha256": "3ec029709f12a395073ef05fe646fc5484c6ebf096a07c0b6b1faf7bccbfb0c3",
+    "input_sha256": "d9850ff304b6627a8d876d32eccd94ec1a07ed33b3b79dfe403b1e21235eac88",
+    "clockwise": 90,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "02145ba6134693aecc6caecd89fc8e74b8d69dcf60a959f51ee20df7d2ce872c",
+    "output_sha256": "9634c50799e8bc33442c5c200c2d20ba7a3439e3ace55f786943d830e4abd331",
+    "finish_reason": "stop",
+    "tokens": 1503,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 1,
+      "text": 15,
+      "number": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Avenida Chapultepec número 143.",
+          [
+            [
+              1,
+              "60908",
+              "UBICACION"
+            ]
+          ],
+          [
+            [
+              1,
+              "60968",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            10
+          ],
+          "spark": [
+            "PRIMER"
+          ],
+          "alternative": [
+            "PRIMERÓ"
+          ],
+          "before": [
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Se",
+            "confirma",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            58,
+            59,
+            58,
+            59
+          ],
+          "spark": [
+            "Piños"
+          ],
+          "alternative": [
+            "Pinos"
+          ],
+          "before": [
+            "los",
+            "Ortiz",
+            ",",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            ",",
+            "del",
+            "Estado",
+            "de",
+            "Zacatecas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            130,
+            131,
+            130,
+            131
+          ],
+          "spark": [
+            "67"
+          ],
+          "alternative": [
+            "57"
+          ],
+          "before": [
+            "bajo",
+            "laborable",
+            "y",
+            "1,315",
+            "-"
+          ],
+          "after": [
+            "hectáreas",
+            "de",
+            "terrenos",
+            "de",
+            "monte"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            134,
+            135,
+            134,
+            135
+          ],
+          "spark": [
+            "de"
+          ],
+          "alternative": [
+            "cerriles"
+          ],
+          "before": [
+            "-",
+            "67",
+            "hectáreas",
+            "de",
+            "terrenos"
+          ],
+          "after": [
+            "monte",
+            "cerillos",
+            ",",
+            "debiendo",
+            "pasar"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            135,
+            137,
+            135,
+            135
+          ],
+          "spark": [
+            "monte",
+            "cerillos"
+          ],
+          "alternative": [],
+          "before": [
+            "67",
+            "hectáreas",
+            "de",
+            "terrenos",
+            "de"
+          ],
+          "after": [
+            ",",
+            "debiendo",
+            "pasar",
+            "la",
+            "superficie"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            145,
+            142,
+            143
+          ],
+          "spark": [
+            "poblado"
+          ],
+          "alternative": [
+            "pueblo"
+          ],
+          "before": [
+            "pasar",
+            "la",
+            "superficie",
+            "dotada",
+            "al"
+          ],
+          "after": [
+            "beneficiado",
+            ",",
+            "con",
+            "todas",
+            "sus"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            174,
+            175,
+            172,
+            173
+          ],
+          "spark": [
+            "Decretase"
+          ],
+          "alternative": [
+            "Declárase"
+          ],
+          "before": [
+            "Agraria",
+            ".",
+            "TERCERO",
+            ".",
+            "—"
+          ],
+          "after": [
+            ",",
+            "para",
+            "cubrir",
+            "la",
+            "dotación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            220,
+            221
+          ],
+          "spark": [
+            "competentes"
+          ],
+          "alternative": [
+            "correspondientes"
+          ],
+          "before": [
+            "ley",
+            ",",
+            "ante",
+            "las",
+            "autoridades"
+          ],
+          "after": [
+            ".",
+            "CUARTO",
+            ".",
+            "—",
+            "Se"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            249,
+            250,
+            247,
+            248
+          ],
+          "spark": [
+            "propazar"
+          ],
+          "alternative": [
+            "propagar"
+          ],
+          "before": [
+            "a",
+            "conservar",
+            ",",
+            "restaurar",
+            "y"
+          ],
+          "after": [
+            "los",
+            "bosques",
+            "y",
+            "arbolados",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            255,
+            256,
+            253,
+            254
+          ],
+          "spark": [
+            "contienen"
+          ],
+          "alternative": [
+            "contenían"
+          ],
+          "before": [
+            "los",
+            "bosques",
+            "y",
+            "arbolados",
+            "que"
+          ],
+          "after": [
+            "los",
+            "terrenos",
+            "que",
+            "se",
+            "les"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            263,
+            264,
+            261,
+            262
+          ],
+          "spark": [
+            "sujecándose"
+          ],
+          "alternative": [
+            "sujetándose"
+          ],
+          "before": [
+            "que",
+            "se",
+            "les",
+            "dotan",
+            ","
+          ],
+          "after": [
+            "para",
+            "ello",
+            ",",
+            "así",
+            "como"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            320,
+            321,
+            318,
+            319
+          ],
+          "spark": [
+            "Inscríbanse"
+          ],
+          "alternative": [
+            "Inscribanse"
+          ],
+          "before": [
+            "concierne",
+            ".",
+            "SEXTO",
+            ".",
+            "—"
+          ],
+          "after": [
+            "en",
+            "el",
+            "Registro",
+            "Público",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            480,
+            481,
+            478,
+            479
+          ],
+          "spark": [
+            "Publíquese"
+          ],
+          "alternative": [
+            "Púbíquese"
+          ],
+          "before": [
+            "cumplimiento",
+            ".",
+            "DECIMO",
+            ".",
+            "—"
+          ],
+          "after": [
+            "esta",
+            "resolución",
+            "en",
+            "el",
+            "Diario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            512,
+            513,
+            510,
+            510
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "Poder",
+            "Ejecutivo",
+            "de",
+            "la",
+            "Unión"
+          ],
+          "after": [
+            "en",
+            "México",
+            ",",
+            "a",
+            "los"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            524,
+            525,
+            521,
+            522
+          ],
+          "spark": [
+            "del"
+          ],
+          "alternative": [
+            "de"
+          ],
+          "before": [
+            "días",
+            "del",
+            "mes",
+            "de",
+            "noviembre"
+          ],
+          "after": [
+            "mil",
+            "novecientos",
+            "veintinueve",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            737,
+            738,
+            734,
+            735
+          ],
+          "spark": [
+            "60908"
+          ],
+          "alternative": [
+            "60968"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Luis",
+            "López",
+            ".",
+            "Avenida",
+            "Chapultepec"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            785,
+            786,
+            782,
+            783
+          ],
+          "spark": [
+            "origina"
+          ],
+          "alternative": [
+            "originó"
+          ],
+          "before": [
+            "imagen",
+            "que",
+            "se",
+            "muestra",
+            "se"
+          ],
+          "after": [
+            "de",
+            "un",
+            "proceso",
+            "de",
+            "digitalización"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            813,
+            814,
+            810,
+            811
+          ],
+          "spark": [
+            "1101"
+          ],
+          "alternative": [
+            "7101"
+          ],
+          "before": [
+            "su",
+            "calidad",
+            "visual",
+            ".",
+            "|"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n3",
+  "plan_sha256": "dd2e5ac06a72103807de44623e6eb315127c6d5adc31b0184f8b0cda925558e8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

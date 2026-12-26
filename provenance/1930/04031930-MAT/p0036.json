@@ -1,0 +1,328 @@
+{
+  "source": {
+    "edition_id": "04031930-MAT",
+    "year": 1930,
+    "page": 36,
+    "path": "1930/03/04031930-MAT.pdf",
+    "pdf_sha256": "6fc03e3273307b46740d400ae478570a1bbe55df1eb9ecbc5dde84e3afb2703d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04031930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n3/images/04031930-MAT-p0036.png",
+    "rendered_sha256": "bcff81ba17c1ef896bcccb39b81d694466e2a4ebbed81a45546531bdaf602401",
+    "input_sha256": "bcff81ba17c1ef896bcccb39b81d694466e2a4ebbed81a45546531bdaf602401",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b7bcd89db137b6fe9f08ac856c776c78849502d103d99780e2c3443f1f56166a",
+    "output_sha256": "4b51f6f0417355c2dbcc585703e895ff9c1f318a78bb293097ce75c3aabdcb3b",
+    "finish_reason": "stop",
+    "tokens": 2493,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "number-format": 2,
+      "table": 1,
+      "placement": 1,
+      "text": 2,
+      "number": 4
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1929"
+      ],
+      [
+        "number-format",
+        "spark",
+        [
+          "1.000,000.00",
+          "1.698,743.12"
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1929"
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.000,000.00",
+          "1.698,743.12"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              38,
+              6
+            ]
+          ],
+          [
+            [
+              38,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 25.00",
+          [
+            [
+              1,
+              "70457",
+              "CUARTEL SÉPTIMO"
+            ]
+          ],
+          [
+            [
+              1,
+              "70457",
+              "CUARTEL SÉPTIMO"
+            ],
+            [
+              1,
+              "71309",
+              "CUARTEL SÉPTIMO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "DIARIO"
+          ],
+          "alternative": [
+            "Marzo"
+          ],
+          "before": [],
+          "after": [
+            "OFICIAL",
+            "|",
+            "Martes",
+            "4",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1,
+            4,
+            1,
+            1
+          ],
+          "spark": [
+            "OFICIAL",
+            "|",
+            "Martes"
+          ],
+          "alternative": [],
+          "before": [
+            "DIARIO"
+          ],
+          "after": [
+            "4",
+            "de",
+            "marzo",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            6,
+            6,
+            3,
+            4
+          ],
+          "spark": [],
+          "alternative": [
+            "1930"
+          ],
+          "before": [
+            "OFICIAL",
+            "|",
+            "Martes",
+            "4",
+            "de"
+          ],
+          "after": [
+            "marzo",
+            "de",
+            "1930",
+            ".",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            6,
+            10,
+            4,
+            8
+          ],
+          "spark": [
+            "marzo",
+            "de",
+            "1930",
+            "."
+          ],
+          "alternative": [
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [
+            "OFICIAL",
+            "|",
+            "Martes",
+            "4",
+            "de"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            764,
+            765,
+            762,
+            762
+          ],
+          "spark": [
+            "1702"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            798,
+            798,
+            795,
+            797
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "4"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n3",
+  "plan_sha256": "dd2e5ac06a72103807de44623e6eb315127c6d5adc31b0184f8b0cda925558e8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

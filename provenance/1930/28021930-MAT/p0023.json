@@ -1,0 +1,138 @@
+{
+  "source": {
+    "edition_id": "28021930-MAT",
+    "year": 1930,
+    "page": 23,
+    "path": "1930/02/28021930-MAT.pdf",
+    "pdf_sha256": "525d149d9fab8ef5c370dc77384850772fc6764451ae94edd2d866fdc4104cd2",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28021930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n3/images/28021930-MAT-p0023.png",
+    "rendered_sha256": "491f7f440aa92fe6cb220eae6f50efe7efb7f1fcd65db99c0140be12b3fa5ae0",
+    "input_sha256": "491f7f440aa92fe6cb220eae6f50efe7efb7f1fcd65db99c0140be12b3fa5ae0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "889d6118323a15bb84668111144ab994908afcadabe6281dd8439108565276df",
+    "output_sha256": "690f9c15eccfb457053edc050a44b701c273cdd584314c63d6fd0428c3de2218",
+    "finish_reason": "stop",
+    "tokens": 2708,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Agosto de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Agosto de 1929"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            807,
+            808,
+            807,
+            808
+          ],
+          "spark": [
+            "Té"
+          ],
+          "alternative": [
+            "Téllez"
+          ],
+          "before": [
+            "6455",
+            "Carmen",
+            "Gómez",
+            "viuda",
+            "de"
+          ],
+          "after": [
+            "-",
+            "llez",
+            ".",
+            "San",
+            "Juan"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            808,
+            810,
+            808,
+            808
+          ],
+          "spark": [
+            "-",
+            "llez"
+          ],
+          "alternative": [],
+          "before": [
+            "Carmen",
+            "Gómez",
+            "viuda",
+            "de",
+            "Té"
+          ],
+          "after": [
+            ".",
+            "San",
+            "Juan",
+            "de",
+            "Letrán"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n3",
+  "plan_sha256": "dd2e5ac06a72103807de44623e6eb315127c6d5adc31b0184f8b0cda925558e8",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
