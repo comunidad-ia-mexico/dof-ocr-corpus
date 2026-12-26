@@ -1,0 +1,569 @@
+{
+  "source": {
+    "edition_id": "10051930-MAT",
+    "year": 1930,
+    "page": 15,
+    "path": "1930/05/10051930-MAT.pdf",
+    "pdf_sha256": "7d94a1e2bcfa19cca26a7f3c06809ad3732f7c25c0ad3104a451af3b9227a90c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/10051930-MAT-p0015.png",
+    "rendered_sha256": "3a747dee0fc4401ebef6994784db37c6cfcd2841f5c3f702e0e1f56155906921",
+    "input_sha256": "3a747dee0fc4401ebef6994784db37c6cfcd2841f5c3f702e0e1f56155906921",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4eaf0cab18e7d4332843262fe25f42dc875cbcdd101086347f99bf97f6f8d113",
+    "output_sha256": "83f7b9ad9011a48ab607de02a21d3fbdb92ea54958385c3dfe2e76f641ec217c",
+    "finish_reason": "stop",
+    "tokens": 1847,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "legal": 1,
+      "text": 11,
+      "number": 4
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "0 de mayo de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "0 de mayo de 1930"
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 74",
+            "artículo 83",
+            "artículos 84",
+            "Fracción 1",
+            "Artículo 27",
+            "artículo 81"
+          ],
+          [
+            "artículo 74",
+            "artículo 83",
+            "artículos 84",
+            "Fracción I",
+            "Artículo 27",
+            "artículo 81"
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            203,
+            203,
+            204
+          ],
+          "spark": [],
+          "alternative": [
+            ";"
+          ],
+          "before": [
+            "barranca",
+            "de",
+            "\"",
+            "El",
+            "Gachupín"
+          ],
+          "after": [
+            "\"",
+            ";",
+            "al",
+            "Poniente",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            204,
+            205,
+            205,
+            205
+          ],
+          "spark": [
+            ";"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "\"",
+            "El",
+            "Gachupín",
+            "\""
+          ],
+          "after": [
+            "al",
+            "Poniente",
+            ",",
+            "con",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            228,
+            227,
+            228
+          ],
+          "spark": [
+            ";"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "una",
+            "fracción",
+            "de",
+            "Guadalupe",
+            "Cárdenas"
+          ],
+          "after": [
+            "nuevamente",
+            "con",
+            "la",
+            "hacienda",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            241,
+            242,
+            241,
+            242
+          ],
+          "spark": [
+            "Paredón"
+          ],
+          "alternative": [
+            "Faredón"
+          ],
+          "before": [
+            "\"",
+            "mediando",
+            "la",
+            "barranca",
+            "del"
+          ],
+          "after": [
+            "Colorado",
+            ",",
+            "con",
+            "la",
+            "Comunidad"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            273,
+            274,
+            273,
+            274
+          ],
+          "spark": [
+            "Valdivinos"
+          ],
+          "alternative": [
+            "Valdovinos"
+          ],
+          "before": [
+            ",",
+            "con",
+            "terrenos",
+            "de",
+            "León"
+          ],
+          "after": [
+            "y",
+            "de",
+            "Atanquillo",
+            ",",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            393,
+            394,
+            393,
+            394
+          ],
+          "spark": [
+            "1,230.00"
+          ],
+          "alternative": [
+            "1,280.00"
+          ],
+          "before": [
+            "legal",
+            "la",
+            "cantidad",
+            "de",
+            "$"
+          ],
+          "after": [
+            ",",
+            "UN",
+            "MIL",
+            "DOSCIENTOS",
+            "OCHENTA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            574,
+            575,
+            574,
+            575
+          ],
+          "spark": [
+            "veintiuno"
+          ],
+          "alternative": [
+            "veintuno"
+          ],
+          "before": [
+            "la",
+            "misma",
+            ",",
+            "casa",
+            "número"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Avenida",
+            "del",
+            "Cinco"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            613,
+            614,
+            613,
+            614
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "I"
+          ],
+          "before": [
+            "Ley",
+            "Orgánica",
+            "de",
+            "la",
+            "Fracción"
+          ],
+          "after": [
+            "del",
+            "Artículo",
+            "27",
+            "Constitucional",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            972,
+            973,
+            972,
+            973
+          ],
+          "spark": [
+            "SOLDEDAD"
+          ],
+          "alternative": [
+            "SOLLEDAD"
+          ],
+          "before": [
+            "la",
+            "sucesión",
+            "de",
+            "la",
+            "señora"
+          ],
+          "after": [
+            "GUZMAN",
+            "VIUDA",
+            "DE",
+            "REYNAUD",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1011,
+            1012,
+            1011,
+            1012
+          ],
+          "spark": [
+            "21,420.60"
+          ],
+          "alternative": [
+            "21,420.00"
+          ],
+          "before": [
+            ",",
+            "la",
+            "cantidad",
+            "de",
+            "$"
+          ],
+          "after": [
+            ",",
+            "VEINTIUN",
+            "MIL",
+            "CUATROCIENTOS",
+            "VEINTE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1029,
+            1029,
+            1029,
+            1030
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "cincuenta",
+            "de",
+            "la",
+            "Avenida",
+            "Juárez"
+          ],
+          "after": [
+            "la",
+            "suma",
+            "de",
+            "$",
+            "16,932.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1072,
+            1072,
+            1073,
+            1074
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "caso",
+            ".",
+            "Las",
+            "personas",
+            "interesadas"
+          ],
+          "after": [
+            "en",
+            "adquirir",
+            "las",
+            "propiedades",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1149,
+            1150,
+            1151,
+            1152
+          ],
+          "spark": [
+            "84"
+          ],
+          "alternative": [
+            "83"
+          ],
+          "before": [
+            "prevenido",
+            "en",
+            "los",
+            "artículos",
+            "del"
+          ],
+          "after": [
+            "al",
+            "90",
+            "de",
+            "su",
+            "Ley"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1174,
+            1175,
+            1176,
+            1177
+          ],
+          "spark": [
+            "tomadas"
+          ],
+          "alternative": [
+            "tomados"
+          ],
+          "before": [
+            "estos",
+            "requisitos",
+            ",",
+            "no",
+            "serán"
+          ],
+          "after": [
+            "en",
+            "consideración",
+            ".",
+            "Apareciendo",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1206,
+            1207,
+            1208,
+            1209
+          ],
+          "spark": [
+            "la"
+          ],
+          "alternative": [
+            "le"
+          ],
+          "before": [
+            "viuda",
+            "de",
+            "Oralle",
+            ",",
+            "se"
+          ],
+          "after": [
+            "notifica",
+            ",",
+            "por",
+            "medio",
+            "de"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

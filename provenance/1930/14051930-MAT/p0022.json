@@ -1,0 +1,208 @@
+{
+  "source": {
+    "edition_id": "14051930-MAT",
+    "year": 1930,
+    "page": 22,
+    "path": "1930/05/14051930-MAT.pdf",
+    "pdf_sha256": "403f2f9b6599516ad76b0760011d96d1d69ee7bded83edf523ed30e435d72b66",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/14051930-MAT-p0022.png",
+    "rendered_sha256": "284a022a616e99af06581e6207599afb6868b9c47e0528c7e794302c196e2a4c",
+    "input_sha256": "284a022a616e99af06581e6207599afb6868b9c47e0528c7e794302c196e2a4c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9bc3d3826444f652e85b008c9580ec1e99f4a984b62d32a564913160e462db83",
+    "output_sha256": "1b5fee023527b2da8efcf46b30b3944228fd01709d21708f4be3038c1e81701e",
+    "finish_reason": "stop",
+    "tokens": 2461,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "text": 4
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "Miércoles"
+          ],
+          "alternative": [
+            "MIÉRCOLES"
+          ],
+          "before": [],
+          "after": [
+            "14",
+            "de",
+            "mayo",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2,
+            5,
+            2,
+            5
+          ],
+          "spark": [
+            "de",
+            "mayo",
+            "de"
+          ],
+          "alternative": [
+            "DE",
+            "MAYO",
+            "DE"
+          ],
+          "before": [
+            "Miércoles",
+            "14"
+          ],
+          "after": [
+            "1930",
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            41,
+            42,
+            41,
+            42
+          ],
+          "spark": [
+            "Glaíra"
+          ],
+          "alternative": [
+            "Glafiga"
+          ],
+          "before": [
+            "Febrero",
+            "de",
+            "1930",
+            ".",
+            "43346"
+          ],
+          "after": [
+            "Torres",
+            ".",
+            "Calle",
+            "Central",
+            "34"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            164,
+            165,
+            164,
+            165
+          ],
+          "spark": [
+            "Álvarez"
+          ],
+          "alternative": [
+            "Alvarez"
+          ],
+          "before": [
+            ".",
+            "68",
+            ".",
+            "43359",
+            "Aniano"
+          ],
+          "after": [
+            ".",
+            "Drs",
+            ".",
+            "Carmona",
+            "y"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

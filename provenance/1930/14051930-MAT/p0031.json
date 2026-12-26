@@ -1,0 +1,615 @@
+{
+  "source": {
+    "edition_id": "14051930-MAT",
+    "year": 1930,
+    "page": 31,
+    "path": "1930/05/14051930-MAT.pdf",
+    "pdf_sha256": "403f2f9b6599516ad76b0760011d96d1d69ee7bded83edf523ed30e435d72b66",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/14051930-MAT-p0031.png",
+    "rendered_sha256": "df02cc3c0e0b1fa5c4dae5d3194ba7317d508ce4b8eab0dfb6726c6057a5f62b",
+    "input_sha256": "df02cc3c0e0b1fa5c4dae5d3194ba7317d508ce4b8eab0dfb6726c6057a5f62b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2ca1ce0470ea59a27e1b75db4cdf569f89089cb0f708c5b0a2b6ac3474c9706b",
+    "output_sha256": "8f626af011310251bdff808479439c8f75a3a73ffabc7cbdbe4d9c36991ea772",
+    "finish_reason": "stop",
+    "tokens": 2942,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 15,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            13,
+            13,
+            13,
+            14
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de",
+            "cuenta"
+          ],
+          "after": [
+            "NOMBRE",
+            "UBICACION",
+            "CAPITAL",
+            "O",
+            "CUOTA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            29,
+            30,
+            30,
+            31
+          ],
+          "spark": [
+            "Sénora"
+          ],
+          "alternative": [
+            "Senora"
+          ],
+          "before": [
+            "la",
+            "Vega",
+            "de",
+            "Rosas",
+            "."
+          ],
+          "after": [
+            "número",
+            "47",
+            ".",
+            "Fr",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            131,
+            132,
+            132,
+            133
+          ],
+          "spark": [
+            "Merida"
+          ],
+          "alternative": [
+            "Morelia"
+          ],
+          "before": [
+            ",",
+            "80049",
+            "Herminio",
+            "Chávez",
+            "."
+          ],
+          "after": [
+            "número",
+            "222",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            427,
+            428,
+            428,
+            429
+          ],
+          "spark": [
+            "Fróntera"
+          ],
+          "alternative": [
+            "Frontera"
+          ],
+          "before": [
+            ".",
+            "P",
+            ".",
+            "Peña",
+            "."
+          ],
+          "after": [
+            "número",
+            "99",
+            "Bis",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            468,
+            469,
+            469,
+            470
+          ],
+          "spark": [
+            "Dratelín"
+          ],
+          "alternative": [
+            "Drateln"
+          ],
+          "before": [
+            ",",
+            ",",
+            "80229",
+            "Herrmann",
+            "Von"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "en",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            593,
+            593,
+            594,
+            596
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "81294",
+            "María",
+            "de",
+            "los",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            625,
+            626,
+            628,
+            629
+          ],
+          "spark": [
+            "Tlalcala"
+          ],
+          "alternative": [
+            "Tlaxcala"
+          ],
+          "before": [
+            ",",
+            "81338",
+            "Manuel",
+            "Ortega",
+            "."
+          ],
+          "after": [
+            "número",
+            "138",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            725,
+            726,
+            728,
+            729
+          ],
+          "spark": [
+            "Sadí"
+          ],
+          "alternative": [
+            "Salí"
+          ],
+          "before": [
+            "81579",
+            "Juan",
+            "Pérez",
+            "Sánchez",
+            "."
+          ],
+          "after": [
+            "Carnot",
+            "número",
+            "102",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            768,
+            769,
+            771,
+            772
+          ],
+          "spark": [
+            "Satr"
+          ],
+          "alternative": [
+            "San"
+          ],
+          "before": [
+            ".",
+            "81815",
+            "Agapito",
+            "Contreras",
+            "."
+          ],
+          "after": [
+            "Luis",
+            "Potosí",
+            "número",
+            "77",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            794,
+            795,
+            797,
+            798
+          ],
+          "spark": [
+            "Turin"
+          ],
+          "alternative": [
+            "Turín"
+          ],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ],
+          "after": [
+            "número",
+            "7",
+            ".",
+            "Cap",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            823,
+            824,
+            826,
+            826
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Luis",
+            "Lefkovits",
+            ".",
+            "5",
+            "a"
+          ],
+          "after": [
+            "Guanajuato",
+            "número",
+            "130",
+            ".",
+            "Fr"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            871,
+            872,
+            873,
+            874
+          ],
+          "spark": [
+            "Merida"
+          ],
+          "alternative": [
+            "Morelia"
+          ],
+          "before": [
+            ".",
+            "A",
+            ".",
+            "Obregón",
+            "y"
+          ],
+          "after": [
+            "número",
+            "109",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            918,
+            919,
+            920,
+            921
+          ],
+          "spark": [
+            "Cavero"
+          ],
+          "alternative": [
+            "Caveró"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "81957",
+            "Felipe"
+          ],
+          "after": [
+            ".",
+            "Bajío",
+            "número",
+            "44",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            920,
+            921,
+            922,
+            923
+          ],
+          "spark": [
+            "Bajío"
+          ],
+          "alternative": [
+            "Bajo"
+          ],
+          "before": [
+            ",",
+            "81957",
+            "Felipe",
+            "Cavero",
+            "."
+          ],
+          "after": [
+            "número",
+            "44",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            922,
+            923,
+            924,
+            925
+          ],
+          "spark": [
+            "44"
+          ],
+          "alternative": [
+            "47"
+          ],
+          "before": [
+            "Felipe",
+            "Cavero",
+            ".",
+            "Bajío",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            941,
+            942,
+            943,
+            944
+          ],
+          "spark": [
+            "Teralá"
+          ],
+          "alternative": [
+            "Terralá"
+          ],
+          "before": [
+            ",",
+            "81960",
+            "Ernesto",
+            "Cortés",
+            "."
+          ],
+          "after": [
+            "número",
+            "89",
+            "-",
+            "B",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            943,
+            944,
+            945,
+            946
+          ],
+          "spark": [
+            "89"
+          ],
+          "alternative": [
+            "59"
+          ],
+          "before": [
+            "Ernesto",
+            "Cortés",
+            ".",
+            "Teralá",
+            "número"
+          ],
+          "after": [
+            "-",
+            "B",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

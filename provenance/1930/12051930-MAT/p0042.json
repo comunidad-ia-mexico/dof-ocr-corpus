@@ -1,0 +1,226 @@
+{
+  "source": {
+    "edition_id": "12051930-MAT",
+    "year": 1930,
+    "page": 42,
+    "path": "1930/05/12051930-MAT.pdf",
+    "pdf_sha256": "c7900aacea9c743de4178440339749b8b89a46a3e94c214b5bcee15717bd5609",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/12051930-MAT-p0042.png",
+    "rendered_sha256": "24cf2b9b775ecb554415bfcd5e8687b8991c5e24d1c63f59867c801c992b9f5e",
+    "input_sha256": "24cf2b9b775ecb554415bfcd5e8687b8991c5e24d1c63f59867c801c992b9f5e",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "37bc6ab548494d649e95dc24388c07708e2e54de35510caad042463e0d33f286",
+    "output_sha256": "4faf3a0dee23058391ff1a28c201a5f076f542a94e5745b07cb2aa86233b4ec7",
+    "finish_reason": "stop",
+    "tokens": 2545,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              44,
+              5
+            ]
+          ],
+          [
+            [
+              43,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 5.00",
+          [
+            [
+              1,
+              "7399",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7409",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7410",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7418",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7428",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7437",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7438",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7450",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7454",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "7399",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7409",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7410",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7418",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7428",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7437",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7438",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7439",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7450",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "7454",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Palma número 3.",
+          [
+            [
+              1,
+              "",
+              "UBICACION"
+            ]
+          ],
+          [
+            [
+              1,
+              "7439",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

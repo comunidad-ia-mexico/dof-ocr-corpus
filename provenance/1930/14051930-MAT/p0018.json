@@ -1,0 +1,444 @@
+{
+  "source": {
+    "edition_id": "14051930-MAT",
+    "year": 1930,
+    "page": 18,
+    "path": "1930/05/14051930-MAT.pdf",
+    "pdf_sha256": "403f2f9b6599516ad76b0760011d96d1d69ee7bded83edf523ed30e435d72b66",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/14051930-MAT-p0018.png",
+    "rendered_sha256": "2e1a2268fbef2a49763c90825e6a3172b2b19f4370a4dfd80bac224629827f19",
+    "input_sha256": "2e1a2268fbef2a49763c90825e6a3172b2b19f4370a4dfd80bac224629827f19",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e2e54876452abdc5b13785dcd4ba88948a5c6248f74f71b7d0f3425de85bd7f7",
+    "output_sha256": "67200c8a7a49dc3c8563061279d7cd93dac8c5a0cf9d98b5ce2328f9204120aa",
+    "finish_reason": "stop",
+    "tokens": 1978,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 1,
+      "text": 5,
+      "number": 6
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.500.00 y",
+          [
+            [
+              1,
+              "31568",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "32004",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "31568",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            176,
+            177,
+            176,
+            177
+          ],
+          "spark": [
+            "Ierlindo"
+          ],
+          "alternative": [
+            "Herlindo"
+          ],
+          "before": [
+            "10.00",
+            "No",
+            "altera",
+            ".",
+            "31126"
+          ],
+          "after": [
+            "García",
+            ".",
+            "Herreros",
+            "número",
+            "9"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            233,
+            234,
+            233,
+            234
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "Art",
+            ".",
+            "63",
+            ".",
+            "B"
+          ],
+          "after": [
+            "C",
+            ".",
+            ",",
+            ",",
+            "5.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            300,
+            301,
+            300,
+            301
+          ],
+          "spark": [
+            "4.000.00"
+          ],
+          "alternative": [
+            "4,000.00"
+          ],
+          "before": [
+            "y",
+            "Guatemala",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "1",
+            "er",
+            ".",
+            "bimestre",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            354,
+            355,
+            354,
+            355
+          ],
+          "spark": [
+            "Tenoxtitlán"
+          ],
+          "alternative": [
+            "Tenotxitlán"
+          ],
+          "before": [
+            "31976",
+            "Manuel",
+            "Jareda",
+            ".",
+            "Esquina"
+          ],
+          "after": [
+            "y",
+            "Rivero",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            369,
+            370,
+            369,
+            370
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "Art",
+            ".",
+            "63",
+            ".",
+            "B"
+          ],
+          "after": [
+            "C",
+            ".",
+            ",",
+            ",",
+            "5.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            418,
+            419,
+            418,
+            419
+          ],
+          "spark": [
+            "2.500.00"
+          ],
+          "alternative": [
+            "2,500.00"
+          ],
+          "before": [
+            "G",
+            ".",
+            "Obregón",
+            ".",
+            "$"
+          ],
+          "after": [
+            "y",
+            "Adic",
+            ".",
+            "Art",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            428,
+            429,
+            428,
+            429
+          ],
+          "spark": [
+            "40.00"
+          ],
+          "alternative": [
+            "50.00"
+          ],
+          "before": [
+            ".",
+            "63",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "1",
+            "er",
+            ".",
+            "bimestre",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            447,
+            448,
+            447,
+            448
+          ],
+          "spark": [
+            "9.000.00"
+          ],
+          "alternative": [
+            "9,000.00"
+          ],
+          "before": [
+            "Coalcomán",
+            "número",
+            "7",
+            ".",
+            "$"
+          ],
+          "after": [
+            "Febrero",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            518,
+            518,
+            518,
+            519
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            ",",
+            "32203",
+            "María",
+            "Ruiz",
+            "."
+          ],
+          "after": [
+            "ía",
+            ".",
+            "Alarcón",
+            ",",
+            "letra"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            518,
+            519,
+            519,
+            520
+          ],
+          "spark": [
+            "ía"
+          ],
+          "alternative": [
+            "a"
+          ],
+          "before": [
+            ",",
+            "32203",
+            "María",
+            "Ruiz",
+            "."
+          ],
+          "after": [
+            ".",
+            "Alarcón",
+            ",",
+            "letra",
+            "A"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            689,
+            691,
+            690,
+            690
+          ],
+          "spark": [
+            "|",
+            "2"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,283 @@
+{
+  "source": {
+    "edition_id": "10051930-MAT",
+    "year": 1930,
+    "page": 41,
+    "path": "1930/05/10051930-MAT.pdf",
+    "pdf_sha256": "7d94a1e2bcfa19cca26a7f3c06809ad3732f7c25c0ad3104a451af3b9227a90c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/10051930-MAT-p0041.png",
+    "rendered_sha256": "29c819216123d6f4ffdd609b6adbf688a8e1b35c867c061c0831a57918772293",
+    "input_sha256": "29c819216123d6f4ffdd609b6adbf688a8e1b35c867c061c0831a57918772293",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "a02a8e9cb9aa9b6a84cfd549dc08bcbf1bd4bfa1503371327fd313180fced871",
+    "output_sha256": "5715aad288a06b3999474a4c8981920508925a9cd49137713613c14003fa48fc",
+    "finish_reason": "stop",
+    "tokens": 2800,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 4,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Abril de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Abril de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              44,
+              6
+            ]
+          ],
+          [
+            [
+              44,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            133,
+            134,
+            133,
+            134
+          ],
+          "spark": [
+            "Sucra"
+          ],
+          "alternative": [
+            "Sucrs"
+          ],
+          "before": [
+            "Gagna",
+            "y",
+            "Cía",
+            ".",
+            ","
+          ],
+          "after": [
+            ".",
+            "Avenida",
+            "Uruguay",
+            "número",
+            "81"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            157,
+            158,
+            157,
+            158
+          ],
+          "spark": [
+            "Ifigo"
+          ],
+          "alternative": [
+            "Iñigo"
+          ],
+          "before": [
+            ",",
+            ",",
+            "2635",
+            "Bautista",
+            "e"
+          ],
+          "after": [
+            ".",
+            "Mesones",
+            "número",
+            "28",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            164,
+            164,
+            164,
+            165
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Mesones",
+            "número",
+            "28",
+            ".",
+            "Cuota"
+          ],
+          "after": [
+            ",",
+            ",",
+            "51.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            199,
+            200,
+            200,
+            201
+          ],
+          "spark": [
+            "79"
+          ],
+          "alternative": [
+            "70"
+          ],
+          "before": [
+            "Wah",
+            "Fang",
+            ".",
+            "Bolívar",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            252,
+            252,
+            253,
+            254
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Salvador",
+            "número",
+            "115",
+            ".",
+            "Cuota"
+          ],
+          "after": [
+            ",",
+            ",",
+            "15.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            329,
+            330,
+            331,
+            332
+          ],
+          "spark": [
+            "58"
+          ],
+          "alternative": [
+            "50"
+          ],
+          "before": [
+            "Sayrs",
+            ".",
+            "Bolívar",
+            "número",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

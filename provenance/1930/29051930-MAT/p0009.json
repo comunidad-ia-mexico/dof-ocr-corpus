@@ -1,0 +1,73 @@
+{
+  "source": {
+    "edition_id": "29051930-MAT",
+    "year": 1930,
+    "page": 9,
+    "path": "1930/05/29051930-MAT.pdf",
+    "pdf_sha256": "35e07bd12a62c90fb03cdadab78d004147f6badb2600589bd3565976a68549ee",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/29051930-MAT-p0009.png",
+    "rendered_sha256": "88a6a008f086a0a7469691beacdee582782192956992e04977c69d34fa209718",
+    "input_sha256": "88a6a008f086a0a7469691beacdee582782192956992e04977c69d34fa209718",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "416eef78e0275207dbd2e5188c61d7b8ff84a084af897e9c1d218cb4cae5430d",
+    "output_sha256": "97337955dfe1a0b218c9b1ffd7f16dae82271c0096f344d842d5410afb26e049",
+    "finish_reason": "stop",
+    "tokens": 1261,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format"
+    ],
+    "reasons": [
+      "number-format"
+    ],
+    "counts": {
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.261,064.85",
+          "2.270,949.42",
+          "2.350,000.00",
+          "2.826,631.04",
+          "3.168,892.49"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

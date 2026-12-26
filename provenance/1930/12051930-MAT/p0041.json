@@ -1,0 +1,287 @@
+{
+  "source": {
+    "edition_id": "12051930-MAT",
+    "year": 1930,
+    "page": 41,
+    "path": "1930/05/12051930-MAT.pdf",
+    "pdf_sha256": "c7900aacea9c743de4178440339749b8b89a46a3e94c214b5bcee15717bd5609",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/12051930-MAT-p0041.png",
+    "rendered_sha256": "5e5dc17b19d1eaa24f97ca84a2d4a4cc05f91d30e993563368ad40b828754654",
+    "input_sha256": "5e5dc17b19d1eaa24f97ca84a2d4a4cc05f91d30e993563368ad40b828754654",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6fadbc785f9e8bfa81f8f6f0164d2dd19e50a0cbe0b6a0ce4f5ee767a1c64651",
+    "output_sha256": "4d2253ccb8f8323ab9fe194052f94bfd4a6230438d7710b3ca98345aaa26d7e2",
+    "finish_reason": "stop",
+    "tokens": 2577,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 1,
+      "text": 5,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "Junios"
+          ],
+          "alternative": [
+            "Lunes"
+          ],
+          "before": [],
+          "after": [
+            "12",
+            "de",
+            "mayo",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "mayo",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            31,
+            32,
+            30,
+            31
+          ],
+          "spark": [
+            "7.00"
+          ],
+          "alternative": [
+            "7.09"
+          ],
+          "before": [
+            "10",
+            ".",
+            "Cuota",
+            ".",
+            "$"
+          ],
+          "after": [
+            "Enero",
+            "de",
+            "1930",
+            ".",
+            "6875"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            584,
+            585,
+            583,
+            584
+          ],
+          "spark": [
+            "Heney"
+          ],
+          "alternative": [
+            "Haney"
+          ],
+          "before": [
+            ".",
+            "J",
+            ".",
+            "P",
+            "."
+          ],
+          "after": [
+            ".",
+            "Colégio",
+            "de",
+            "Niñas",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            664,
+            665,
+            663,
+            664
+          ],
+          "spark": [
+            "Vizcaíñas"
+          ],
+          "alternative": [
+            "Vizcaínas"
+          ],
+          "before": [
+            "San",
+            "Juan",
+            "de",
+            "Letrán",
+            "y"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            695,
+            696,
+            694,
+            695
+          ],
+          "spark": [
+            "Lévi"
+          ],
+          "alternative": [
+            "Levi"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "7368"
+          ],
+          "after": [
+            "Levin",
+            ".",
+            "Jardín",
+            "Santos",
+            "Degollado"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            712,
+            713,
+            711,
+            712
+          ],
+          "spark": [
+            "1925"
+          ],
+          "alternative": [
+            "1929"
+          ],
+          "before": [
+            ",",
+            "4.50",
+            "Mayo",
+            ",",
+            ","
+          ],
+          "after": [
+            ".",
+            "7369",
+            "Moisés",
+            "López",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

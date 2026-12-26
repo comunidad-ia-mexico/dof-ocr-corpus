@@ -1,0 +1,349 @@
+{
+  "source": {
+    "edition_id": "10051930-MAT",
+    "year": 1930,
+    "page": 37,
+    "path": "1930/05/10051930-MAT.pdf",
+    "pdf_sha256": "7d94a1e2bcfa19cca26a7f3c06809ad3732f7c25c0ad3104a451af3b9227a90c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/10051930-MAT-p0037.png",
+    "rendered_sha256": "52650bf60e0117c29515d11b711204b96a8b5aaa0887dd6e2df5132ecffc9bf3",
+    "input_sha256": "52650bf60e0117c29515d11b711204b96a8b5aaa0887dd6e2df5132ecffc9bf3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3fc65ceab6e35bb9b41d717fc30dced6476a5e63a4c8e8bdeee13ae3ecda2cf5",
+    "output_sha256": "dd1a8ca29e9077ef5dfe125fbef60031340e941f33d6b1ade42b7b0e34d398d8",
+    "finish_reason": "stop",
+    "tokens": 2783,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "table": 1,
+      "placement": 1,
+      "text": 5,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 De julio de 1925"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 De julio de 1925"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              45,
+              6
+            ]
+          ],
+          [
+            [
+              45,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "De julio de 1925 a diciembre de 1929, y",
+          [
+            [
+              1,
+              "1942",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "1942",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "mayo",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            28,
+            29,
+            27,
+            28
+          ],
+          "spark": [
+            "Quota"
+          ],
+          "alternative": [
+            "Cuota"
+          ],
+          "before": [
+            ".",
+            "Tacuba",
+            "número",
+            "38",
+            "."
+          ],
+          "after": [
+            ".",
+            "$",
+            "13.00",
+            "Enero",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            37,
+            38,
+            36,
+            37
+          ],
+          "spark": [
+            "Banito"
+          ],
+          "alternative": [
+            "Benito"
+          ],
+          "before": [
+            "Enero",
+            "de",
+            "1930",
+            ".",
+            "1732"
+          ],
+          "after": [
+            "Melink",
+            ".",
+            "Avenida",
+            "Brasil",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            674,
+            675,
+            673,
+            674
+          ],
+          "spark": [
+            "1,500.00"
+          ],
+          "alternative": [
+            "1,300.00"
+          ],
+          "before": [
+            "número",
+            "14",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "De",
+            "julio",
+            "de",
+            "1925",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            685,
+            686,
+            684,
+            685
+          ],
+          "spark": [
+            "Quota"
+          ],
+          "alternative": [
+            "Cuota"
+          ],
+          "before": [
+            "diciembre",
+            "de",
+            "1929",
+            ",",
+            "y"
+          ],
+          "after": [
+            ".",
+            "$",
+            "13.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            801,
+            802,
+            800,
+            801
+          ],
+          "spark": [
+            "Zeferino"
+          ],
+          "alternative": [
+            "Zoferino"
+          ],
+          "before": [
+            "Adic",
+            ".",
+            "$",
+            "50.00",
+            "1982"
+          ],
+          "after": [
+            "Diez",
+            ".",
+            "República",
+            "de",
+            "Chile"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            893,
+            894,
+            892,
+            893
+          ],
+          "spark": [
+            "26.00"
+          ],
+          "alternative": [
+            "20.00"
+          ],
+          "before": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

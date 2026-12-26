@@ -1,0 +1,139 @@
+{
+  "source": {
+    "edition_id": "12051930-MAT",
+    "year": 1930,
+    "page": 36,
+    "path": "1930/05/12051930-MAT.pdf",
+    "pdf_sha256": "c7900aacea9c743de4178440339749b8b89a46a3e94c214b5bcee15717bd5609",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12051930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n5/images/12051930-MAT-p0036.png",
+    "rendered_sha256": "070f97bff4b64858a60bdc623e564d07c3895894a0822e89a8cc1d70175eea18",
+    "input_sha256": "070f97bff4b64858a60bdc623e564d07c3895894a0822e89a8cc1d70175eea18",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "99a95104ac3ecd73f2d9121da48fa22be4edc04a72d2d7fa5fa6060f9f1e9873",
+    "output_sha256": "ef7e390fdf1bec6fabd761b227908e7cd901f65d92ebac589baa2f1130e5e82b",
+    "finish_reason": "stop",
+    "tokens": 2465,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            414,
+            415,
+            414,
+            415
+          ],
+          "spark": [
+            "Testamentaria"
+          ],
+          "alternative": [
+            "Testamentaría"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "5460"
+          ],
+          "after": [
+            "de",
+            "Ernesto",
+            "Cerf",
+            ".",
+            "Avenida"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            479,
+            480,
+            479,
+            480
+          ],
+          "spark": [
+            "Crhirstiades"
+          ],
+          "alternative": [
+            "Chirstiades"
+          ],
+          "before": [
+            ",",
+            "5498",
+            "Demetrio",
+            "S",
+            "."
+          ],
+          "after": [
+            ".",
+            "Avenida",
+            "Independencia",
+            "número",
+            "40"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n5",
+  "plan_sha256": "1063d1224eedf7b8d65461649846c804c65a204a12306dbc773256b999a5d136",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
