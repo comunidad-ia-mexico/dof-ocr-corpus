@@ -1,0 +1,588 @@
+{
+  "source": {
+    "edition_id": "11061930-MAT",
+    "year": 1930,
+    "page": 23,
+    "path": "1930/06/11061930-MAT.pdf",
+    "pdf_sha256": "0b6943c895b97c61f74da01e6c08bca27ec8fea2fc386d96f7768617812e0cd0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=11061930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/11061930-MAT-p0023.png",
+    "rendered_sha256": "a8959695968910caf6ede15db050d096c1ea643b4c27635038ddb28cc5c30082",
+    "input_sha256": "a8959695968910caf6ede15db050d096c1ea643b4c27635038ddb28cc5c30082",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f3d1d3f4a1ca53349a7bcd13796691b309ff0cdb3950da8765ea773683ccd5b2",
+    "output_sha256": "115c81ab37f682ea6708ee6e5e4548691616739992df81afd5ceb85802e84eac",
+    "finish_reason": "stop",
+    "tokens": 2407,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table"
+    ],
+    "reasons": [
+      "date",
+      "table"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 2,
+      "placement": 8,
+      "text": 6,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          8
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              23,
+              5
+            ],
+            [
+              13,
+              6
+            ]
+          ],
+          [
+            [
+              23,
+              7
+            ],
+            [
+              15,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 5,000.00",
+          [
+            [
+              2,
+              "100214",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "100085",
+              "column 4"
+            ],
+            [
+              2,
+              "100214",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1er. ,, ,, ,,",
+          [
+            [
+              1,
+              "92401",
+              "VIGENCIA"
+            ],
+            [
+              1,
+              "92417",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100210",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "92401",
+              "VIGENCIA"
+            ],
+            [
+              1,
+              "92417",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100210",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1er. bimestre ,, ,,",
+          [
+            [
+              1,
+              "92378",
+              "VIGENCIA"
+            ],
+            [
+              1,
+              "92453",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100057",
+              "column 5"
+            ],
+            [
+              2,
+              "100094",
+              "column 5"
+            ],
+            [
+              2,
+              "100108",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "92378",
+              "VIGENCIA"
+            ],
+            [
+              1,
+              "92453",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100057",
+              "column 6"
+            ],
+            [
+              2,
+              "100094",
+              "column 6"
+            ],
+            [
+              2,
+              "100108",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2o. bimestre ,, ,,",
+          [
+            [
+              1,
+              "92397",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100208",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "92397",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100208",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2o. bimestre ,, 1930.",
+          [
+            [
+              1,
+              "90413",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "100233",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "90413",
+              "VIGENCIA"
+            ],
+            [
+              2,
+              "",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2o. bimestre de 1930.",
+          [
+            [
+              2,
+              "100002",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              2,
+              "100002",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Adic. art. 63 y 2 horas.",
+          [
+            [
+              2,
+              "100142",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Adic. art. 63.",
+          [
+            [
+              2,
+              "100233",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            202,
+            203,
+            202,
+            203
+          ],
+          "spark": [
+            "Leona"
+          ],
+          "alternative": [
+            "Lecna"
+          ],
+          "before": [
+            "Cerezo",
+            ".",
+            "Esquina",
+            "Carmen",
+            "y"
+          ],
+          "after": [
+            "Vicario",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            417,
+            419,
+            417,
+            417
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "$",
+            "2,800.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "23",
+            "34",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            477,
+            478,
+            475,
+            476
+          ],
+          "spark": [
+            "Virginía"
+          ],
+          "alternative": [
+            "Virginia"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "92521"
+          ],
+          "after": [
+            "Tovar",
+            ".",
+            "Avenida",
+            "del",
+            "Consulado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            553,
+            554,
+            551,
+            552
+          ],
+          "spark": [
+            "Tlacoquemecatí"
+          ],
+          "alternative": [
+            "Tlacoquemecatl"
+          ],
+          "before": [
+            "Francisco",
+            "Avila",
+            ".",
+            "Pueblo",
+            "de"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            598,
+            598,
+            596,
+            598
+          ],
+          "spark": [],
+          "alternative": [
+            "Laborato",
+            "-"
+          ],
+          "before": [
+            "100085",
+            "Guillo",
+            "'",
+            "s",
+            "Hygienic"
+          ],
+          "after": [
+            "Laboratorios",
+            ".",
+            "Los",
+            "Amores",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            598,
+            599,
+            598,
+            599
+          ],
+          "spark": [
+            "Laboratorios"
+          ],
+          "alternative": [
+            "ries"
+          ],
+          "before": [
+            "100085",
+            "Guillo",
+            "'",
+            "s",
+            "Hygienic"
+          ],
+          "after": [
+            ".",
+            "Los",
+            "Amores",
+            "número",
+            "311"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            606,
+            607,
+            606,
+            607
+          ],
+          "spark": [
+            "5.000.00"
+          ],
+          "alternative": [
+            "5,000.00"
+          ],
+          "before": [
+            "Amores",
+            "número",
+            "311",
+            ".",
+            "$"
+          ],
+          "after": [
+            ",",
+            ",",
+            "41.67",
+            "Abril",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

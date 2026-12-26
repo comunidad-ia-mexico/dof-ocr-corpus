@@ -1,0 +1,300 @@
+{
+  "source": {
+    "edition_id": "04071930-MAT",
+    "year": 1930,
+    "page": 9,
+    "path": "1930/07/04071930-MAT.pdf",
+    "pdf_sha256": "8a244e5b1f761001653bbda87bf3b02f492812b70e78676fd8a59ec9fe1fbaa5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04071930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/04071930-MAT-p0009.png",
+    "rendered_sha256": "9b426a5e0f61cf05ace6f659a9e2b5eb2c49d2c278591da13105850d23b3451c",
+    "input_sha256": "9b426a5e0f61cf05ace6f659a9e2b5eb2c49d2c278591da13105850d23b3451c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "5ee4ee8cb834c0119917af2e33350bdafb323789eccccf1c13e8d9905b4cc57b",
+    "output_sha256": "096d0d31b4998b9fedf49246fddd88ba32bbc9833e95f3267d8b62f19e4bf243",
+    "finish_reason": "stop",
+    "tokens": 2550,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 2,
+      "text": 3,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "67 Mayo de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "67 Mayo de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              35,
+              6
+            ]
+          ],
+          [
+            [
+              40,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Febrero ,, 1930.",
+          [
+            [
+              1,
+              "7493",
+              "VIGENCIA"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "y Adic. ,, 50.00",
+          [
+            [
+              1,
+              "6344",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "6344",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "julio",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            135,
+            135,
+            136,
+            138
+          ],
+          "spark": [],
+          "alternative": [
+            "Guana",
+            "-"
+          ],
+          "before": [
+            "Cía",
+            ".",
+            "Hidro",
+            "-",
+            "Eléctrica"
+          ],
+          "after": [
+            "Guanajuatense",
+            ",",
+            "S",
+            ".",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            135,
+            136,
+            138,
+            139
+          ],
+          "spark": [
+            "Guanajuatense"
+          ],
+          "alternative": [
+            "juatense"
+          ],
+          "before": [
+            "Cía",
+            ".",
+            "Hidro",
+            "-",
+            "Eléctrica"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            264,
+            267,
+            267,
+            267
+          ],
+          "spark": [
+            ",",
+            ",",
+            "7,500.00"
+          ],
+          "alternative": [],
+          "before": [
+            "Art",
+            ".",
+            "68",
+            "$",
+            "75.00"
+          ],
+          "after": [
+            "Adic",
+            ".",
+            "Art",
+            ".",
+            "63"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            276,
+            276,
+            276,
+            279
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            "7,500.00"
+          ],
+          "before": [
+            "63",
+            ",",
+            ",",
+            "70.00",
+            "y"
+          ],
+          "after": [
+            "Adic",
+            ".",
+            "Art",
+            ".",
+            "68"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

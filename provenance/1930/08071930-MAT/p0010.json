@@ -1,0 +1,167 @@
+{
+  "source": {
+    "edition_id": "08071930-MAT",
+    "year": 1930,
+    "page": 10,
+    "path": "1930/07/08071930-MAT.pdf",
+    "pdf_sha256": "e817051a388b2a716bc1417e88780de682636744236ffbd1ddeb4751b2b34384",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08071930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/08071930-MAT-p0010.png",
+    "rendered_sha256": "2c84df4ce2dfa495c130d25d81829d6489c95c688f6edb970727141397cf393f",
+    "input_sha256": "2c84df4ce2dfa495c130d25d81829d6489c95c688f6edb970727141397cf393f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9774da66f64bc7ac9f5e5429f8209f108e32243e4cffd4f5a7a9fb567a334da2",
+    "output_sha256": "16fbe2b5125f712d38753c915d3e45d290669b60aae9e7cb46f86a1ff5990c66",
+    "finish_reason": "stop",
+    "tokens": 2414,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            3,
+            4,
+            3,
+            4
+          ],
+          "spark": [
+            "julio"
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            "Martes",
+            "8",
+            "de"
+          ],
+          "after": [
+            "de",
+            "1930",
+            ".",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            6,
+            7,
+            6,
+            6
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "8",
+            "de",
+            "julio",
+            "de",
+            "1930"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            472,
+            473,
+            471,
+            472
+          ],
+          "spark": [
+            "Benjamín"
+          ],
+          "alternative": [
+            "Benjamin"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "56176"
+          ],
+          "after": [
+            "Medina",
+            ".",
+            "Lerdo",
+            "número",
+            "200"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

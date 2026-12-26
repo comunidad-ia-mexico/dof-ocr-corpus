@@ -1,0 +1,353 @@
+{
+  "source": {
+    "edition_id": "07071930-MAT",
+    "year": 1930,
+    "page": 10,
+    "path": "1930/07/07071930-MAT.pdf",
+    "pdf_sha256": "6e649ceb692f3212ce375f5d68b31c842df1f9a83a0ddcc85f1e0e244552f923",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07071930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/07071930-MAT-p0010.png",
+    "rendered_sha256": "93fad79f87d03a259843d28094fcaf50ceaff193aa7e8ac560f8df871698d2b7",
+    "input_sha256": "93fad79f87d03a259843d28094fcaf50ceaff193aa7e8ac560f8df871698d2b7",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "fbe1026720eb94026b37da3858c263a47ba723315e0c01048ae7c0b783407c22",
+    "output_sha256": "dc78ef25858c51ce15baf760d72d97b4986f4b47ccc7d58d9f4c8b402070ec6a",
+    "finish_reason": "stop",
+    "tokens": 2844,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 5,
+      "number": 2,
+      "block": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Abril de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Abril de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "julio",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            22,
+            23,
+            23,
+            24
+          ],
+          "spark": [
+            "Oropesa"
+          ],
+          "alternative": [
+            "Oropeza"
+          ],
+          "before": [
+            "CUOTA",
+            "VIGENCIA",
+            "43039",
+            "María",
+            "Carmen"
+          ],
+          "after": [
+            ".",
+            "Nicaragua",
+            "y",
+            "Honduras",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            215,
+            216,
+            216,
+            217
+          ],
+          "spark": [
+            "Cuauhtemocitín"
+          ],
+          "alternative": [
+            "Cuauhtemoctzin"
+          ],
+          "before": [
+            ",",
+            "43406",
+            "Crescencio",
+            "Polo",
+            "."
+          ],
+          "after": [
+            "y",
+            "Bolívar",
+            ".",
+            "$",
+            "3,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            273,
+            274,
+            274,
+            275
+          ],
+          "spark": [
+            "Ildefonso"
+          ],
+          "alternative": [
+            "Hdefonso"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "43430"
+          ],
+          "after": [
+            "Almanza",
+            ".",
+            "Bolívar",
+            "número",
+            "363"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            503,
+            504,
+            504,
+            505
+          ],
+          "spark": [
+            "Gutiérrez"
+          ],
+          "alternative": [
+            "Gatiérrez"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "43468",
+            "Ramón"
+          ],
+          "after": [
+            ".",
+            "Isabel",
+            "la",
+            "Católica",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            824,
+            825,
+            825,
+            825
+          ],
+          "spark": [
+            "10"
+          ],
+          "alternative": [],
+          "before": [
+            "10.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "(",
+            "Continuará",
+            ".",
+            ")",
+            "La"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            829,
+            831,
+            829,
+            831
+          ],
+          "spark": [
+            "La",
+            "imagen"
+          ],
+          "alternative": [
+            "|",
+            "10"
+          ],
+          "before": [
+            "10",
+            "(",
+            "Continuará",
+            ".",
+            ")"
+          ],
+          "after": [
+            "que",
+            "se",
+            "muestra",
+            "se",
+            "originó"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            831,
+            862,
+            831,
+            831
+          ],
+          "spark": [
+            "que",
+            "se",
+            "muestra",
+            "se",
+            "originó",
+            "de",
+            "un",
+            "proceso",
+            "de",
+            "digitalización",
+            "a",
+            "partir",
+            "del",
+            "original",
+            "que",
+            "refleja",
+            "el",
+            "estado",
+            "en",
+            "que",
+            "se",
+            "encuentra",
+            ".",
+            "Estamos",
+            "trabajando",
+            "para",
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Continuará",
+            ".",
+            ")",
+            "La",
+            "imagen"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

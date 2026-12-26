@@ -1,0 +1,503 @@
+{
+  "source": {
+    "edition_id": "05071930-MAT",
+    "year": 1930,
+    "page": 11,
+    "path": "1930/07/05071930-MAT.pdf",
+    "pdf_sha256": "8aaf9fc8d0f1f631709a85a477edc1c3faf365607deb5fc075eb2815a39ee8da",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05071930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/05071930-MAT-p0011.png",
+    "rendered_sha256": "af62b679ea4f657143a3c508cb99bc92c3b2d5b27011b1296f25957b073e949f",
+    "input_sha256": "af62b679ea4f657143a3c508cb99bc92c3b2d5b27011b1296f25957b073e949f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1b7b533ad49c3619a404b6cf5a9a45033ef274b789c1adfd2de5c00d821d5483",
+    "output_sha256": "9351d7b234a6cae20e1296eb56c55955cb8573ffba158686607397c60447d559",
+    "finish_reason": "stop",
+    "tokens": 2538,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "table": 2,
+      "placement": 5,
+      "text": 9
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Abril de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Abril de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              40,
+              7
+            ]
+          ],
+          [
+            [
+              40,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1 hora extra.",
+          [
+            [
+              1,
+              "30815",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "30815",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Abril de 1930.",
+          [
+            [
+              1,
+              "24902",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "24902",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Ad. Art. 63.",
+          [
+            [
+              1,
+              "",
+              "UBICACIÓN"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Ad. Art. 68.",
+          [
+            [
+              1,
+              "",
+              "UBICACIÓN"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Enero de 1930.",
+          [
+            [
+              1,
+              "30261",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "30261",
+              "VIGENCIA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            46,
+            47,
+            46,
+            47
+          ],
+          "spark": [
+            "/"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            ".",
+            "Escuela",
+            "de",
+            "Tiro",
+            "s"
+          ],
+          "after": [
+            "n",
+            ".",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            334,
+            336,
+            334,
+            334
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "68",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "10.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            425,
+            427,
+            423,
+            423
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "2,400.00",
+            "Fr",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "25.00",
+            "Enero",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            455,
+            457,
+            451,
+            451
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "15.00",
+            "Fr",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "25.00",
+            "Ad",
+            ".",
+            "Art",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            466,
+            468,
+            460,
+            460
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "63",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "50.00",
+            "Enero",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            640,
+            640,
+            632,
+            634
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "38.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "31538",
+            "Antonía",
+            "Tinoco",
+            ".",
+            "Peña"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            641,
+            642,
+            635,
+            636
+          ],
+          "spark": [
+            "Antonía"
+          ],
+          "alternative": [
+            "Antonia"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "31538"
+          ],
+          "after": [
+            "Tinoco",
+            ".",
+            "Peña",
+            "y",
+            "Peña"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            752,
+            753,
+            746,
+            747
+          ],
+          "spark": [
+            "/"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            ".",
+            "Art",
+            ".",
+            "63",
+            "B"
+          ],
+          "after": [
+            "c",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            754,
+            756,
+            748,
+            748
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "63",
+            "B",
+            "/",
+            "c"
+          ],
+          "after": [
+            ",",
+            ",",
+            "5.00",
+            "Feb",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

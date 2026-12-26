@@ -1,0 +1,186 @@
+{
+  "source": {
+    "edition_id": "03071930-MAT",
+    "year": 1930,
+    "page": 11,
+    "path": "1930/07/03071930-MAT.pdf",
+    "pdf_sha256": "43e9929d464192cb01110ba191048777aca847c99ecd5bae4ea50195ce8db4ce",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=03071930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/03071930-MAT-p0011.png",
+    "rendered_sha256": "36d39a366254f535e897ce333edf51b12c63b58150b4bde0ea9ec65ca941c214",
+    "input_sha256": "36d39a366254f535e897ce333edf51b12c63b58150b4bde0ea9ec65ca941c214",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3bba5c9e20c8c82c36ee73fd18250153da637a842f15c5b505be8389d4f93d39",
+    "output_sha256": "71aec26ab557f8d842da8ec0988d470242b9480f5812c9d4b73968be6edcaa08",
+    "finish_reason": "stop",
+    "tokens": 2682,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 1,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Febrero de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "y Adic. ,, 50.00",
+          [
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "4507",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "4552",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "4507",
+              "CAPITAL O CUOTA"
+            ],
+            [
+              1,
+              "4552",
+              "CAPITAL O CUOTA"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            12,
+            13,
+            12,
+            13
+          ],
+          "spark": [
+            "Yutkiewicz"
+          ],
+          "alternative": [
+            "Yutkiewich"
+          ],
+          "before": [
+            "O",
+            "CUOTA",
+            "VIGENCIA",
+            "3211",
+            "Ysay"
+          ],
+          "after": [
+            ".",
+            "San",
+            "Juan",
+            "de",
+            "Letrán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            387,
+            388,
+            387,
+            388
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "4170"
+          ],
+          "after": [
+            "Guadalupe",
+            "Aranda",
+            ".",
+            "Bolívar",
+            "número"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

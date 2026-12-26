@@ -1,0 +1,303 @@
+{
+  "source": {
+    "edition_id": "07071930-MAT",
+    "year": 1930,
+    "page": 5,
+    "path": "1930/07/07071930-MAT.pdf",
+    "pdf_sha256": "6e649ceb692f3212ce375f5d68b31c842df1f9a83a0ddcc85f1e0e244552f923",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07071930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/07071930-MAT-p0005.png",
+    "rendered_sha256": "a5b58281fdc15dd947e7f7238838c7176ed83fe372940df7423dcefad273d953",
+    "input_sha256": "a5b58281fdc15dd947e7f7238838c7176ed83fe372940df7423dcefad273d953",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "5943b6ef45b96fb8c9c0ad42e92d764a1cd804e5b0a14ac991e6fb12d5febf7c",
+    "output_sha256": "fb56f28ed4ff8082441024f13de4b53ffe0e7feef7a7d88e044eedec7a0b73ba",
+    "finish_reason": "stop",
+    "tokens": 2082,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "number-format"
+    ],
+    "reasons": [
+      "date",
+      "number-format"
+    ],
+    "counts": {
+      "date": 2,
+      "number-format": 2,
+      "table": 1,
+      "placement": 1,
+      "text": 4,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "number-format",
+        "spark",
+        [
+          "3.725,000.00"
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "3.725,000.00"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Ad. Art. 63.",
+          [
+            [
+              1,
+              "",
+              "CAPITAL O CUOTA"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "UBICACION"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            318,
+            320,
+            318,
+            318
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "9.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "32185",
+            "Gonzalo",
+            "Tapia",
+            ".",
+            "Díaz"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            340,
+            340,
+            338,
+            339
+          ],
+          "spark": [],
+          "alternative": [
+            "Be"
+          ],
+          "before": [
+            "Ad",
+            ".",
+            "Art",
+            ".",
+            "63"
+          ],
+          "after": [
+            ",",
+            ",",
+            "25.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            385,
+            386,
+            384,
+            385
+          ],
+          "spark": [
+            "22,000.00"
+          ],
+          "alternative": [
+            "22.000.00"
+          ],
+          "before": [
+            ".",
+            "Cap",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "Enero",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            459,
+            461,
+            458,
+            458
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "6.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "32351",
+            "Cía",
+            ".",
+            "Mex",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            568,
+            570,
+            565,
+            565
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "3.50",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "32722",
+            "Luis",
+            "M",
+            ".",
+            "García"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            698,
+            698,
+            693,
+            695
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "5"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

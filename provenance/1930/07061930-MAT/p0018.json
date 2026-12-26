@@ -1,0 +1,97 @@
+{
+  "source": {
+    "edition_id": "07061930-MAT",
+    "year": 1930,
+    "page": 18,
+    "path": "1930/06/07061930-MAT.pdf",
+    "pdf_sha256": "e61f89aa4ae3c8e70fae137975032780a36483d69c4b6b1b74edc30177727926",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07061930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-121258-222032/images/07061930-MAT-p0018.png",
+    "rendered_sha256": "033e16426ffe1286a93dbd49ede3776e7fd664554c8ca9c362734e78db26ed55",
+    "input_sha256": "033e16426ffe1286a93dbd49ede3776e7fd664554c8ca9c362734e78db26ed55",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1a3fbfd692a6cf0056cace375b58d1e34414e95b43ef0a9e479cb969ddd19b0c",
+    "output_sha256": "2954bdb87c54a1faab23ecd515755db40e6cfe79e5d0d445c3e3f5ef4951d3b2",
+    "finish_reason": "stop",
+    "tokens": 1904,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 7
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Mayo de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Diciembre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Mayo de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Marzo de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Diciembre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Febrero de 1930"
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20261226-121258-222032",
+  "plan_sha256": "8a19badcd33510993ebac54910b247bf1e3aba4540829c23868e371d659b022e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
