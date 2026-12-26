@@ -1,0 +1,453 @@
+{
+  "source": {
+    "edition_id": "13021930-MAT",
+    "year": 1930,
+    "page": 39,
+    "path": "1930/02/13021930-MAT.pdf",
+    "pdf_sha256": "55e477a596e9494f2d8a022d4afdde29d3e23b763cad5860acb7d35fa2483c60",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13021930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n2/images/13021930-MAT-p0039.png",
+    "rendered_sha256": "a6a1928b95bd7d6ab97f3c57b31f996375f8fedb5a3b51f4c6e29968baaf7843",
+    "input_sha256": "a6a1928b95bd7d6ab97f3c57b31f996375f8fedb5a3b51f4c6e29968baaf7843",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1d4d0f837c6806ff6c7d09c551129bfd4cad0528c91edf6947599bc49cc43aaa",
+    "output_sha256": "1c561bde75155f616588a3a014ef5a0b27264bdf47f97ac0c4d80a6995e9af81",
+    "finish_reason": "stop",
+    "tokens": 1880,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 2,
+      "legal": 1,
+      "text": 7,
+      "number": 3
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          3,
+          [],
+          5
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          3,
+          [],
+          5
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "183",
+          [
+            [
+              1,
+              "Hacienda de \"Lagunilla,\" propiedad de Francisco de la Fuente y condueño, con",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              1,
+              "Hacienda de \"Lagúnilla,\" propiedad de Francisco de la Fuente y condueño, con",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "370-00-00",
+          [
+            [
+              2,
+              "De la hacienda de Lagunilla, propiedad de Francisco de la Fuente y con dueña",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              2,
+              "De la hacienda de Lagunilla, propiedad de Francisco de la Fuente y con- dueña",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 90",
+            "artículo 28"
+          ],
+          [
+            "artículo 90.",
+            "artículo 28"
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            13,
+            14,
+            13,
+            14
+          ],
+          "spark": [
+            "Lagunilla"
+          ],
+          "alternative": [
+            "Lagúnilla"
+          ],
+          "before": [
+            "OFICIAL",
+            "7",
+            "Hacienda",
+            "de",
+            "\""
+          ],
+          "after": [
+            ",",
+            "\"",
+            "propiedad",
+            "de",
+            "Francisco"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            45,
+            46,
+            45,
+            46
+          ],
+          "spark": [
+            "230"
+          ],
+          "alternative": [
+            "239"
+          ],
+          "before": [
+            "de",
+            "Gregorio",
+            "Gutiérrez",
+            ",",
+            "con"
+          ],
+          "after": [
+            ",",
+            ",",
+            "Propiedades",
+            "de",
+            "María"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            164,
+            164,
+            164,
+            165
+          ],
+          "spark": [],
+          "alternative": [
+            "-"
+          ],
+          "before": [
+            "de",
+            "la",
+            "Fuente",
+            "y",
+            "con"
+          ],
+          "after": [
+            "dueña",
+            "Hs",
+            ".",
+            "370",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            260,
+            261,
+            261,
+            262
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "dotación",
+            "a",
+            "200",
+            "individuos",
+            "capacitados"
+          ],
+          "after": [
+            "puesto",
+            "que",
+            "—",
+            "expresa",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            361,
+            361,
+            361
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "de",
+            "la",
+            "hacienda",
+            "Lagunilla"
+          ],
+          "after": [
+            "por",
+            "estar",
+            "muy",
+            "distantes",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            618,
+            619,
+            618,
+            619
+          ],
+          "spark": [
+            "Ugarte"
+          ],
+          "alternative": [
+            "Ugarie"
+          ],
+          "before": [
+            "señora",
+            "María",
+            "Guadalupe",
+            "Vizcaíno",
+            "de"
+          ],
+          "after": [
+            "y",
+            "San",
+            "Pedro",
+            "y",
+            "Anexos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            710,
+            711,
+            710,
+            711
+          ],
+          "spark": [
+            "Moras"
+          ],
+          "alternative": [
+            "Morras"
+          ],
+          "before": [
+            "a",
+            "las",
+            "rancherías",
+            "de",
+            "Las"
+          ],
+          "after": [
+            ",",
+            "La",
+            "Barranca",
+            ",",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            835,
+            835,
+            835,
+            836
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "que",
+            "señala",
+            "el",
+            "artículo",
+            "90"
+          ],
+          "after": [
+            "del",
+            "Reglamento",
+            "Agrario",
+            ",",
+            "en"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            894,
+            895,
+            895,
+            896
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "2,182"
+          ],
+          "before": [
+            "poseen",
+            "entre",
+            "7",
+            "resultan",
+            "faltando"
+          ],
+          "after": [
+            ",",
+            "182",
+            "Hs",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            895,
+            897,
+            896,
+            896
+          ],
+          "spark": [
+            ",",
+            "182"
+          ],
+          "alternative": [],
+          "before": [
+            "entre",
+            "7",
+            "resultan",
+            "faltando",
+            "2"
+          ],
+          "after": [
+            "Hs",
+            ".",
+            ",",
+            "45",
+            "As"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n2",
+  "plan_sha256": "29031dea16ccaa4cdc251692ae1ef9d476caa0302f697a160bfb962707b83dbe",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

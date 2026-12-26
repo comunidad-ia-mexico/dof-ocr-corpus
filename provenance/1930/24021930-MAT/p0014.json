@@ -1,0 +1,67 @@
+{
+  "source": {
+    "edition_id": "24021930-MAT",
+    "year": 1930,
+    "page": 14,
+    "path": "1930/02/24021930-MAT.pdf",
+    "pdf_sha256": "8beb183f3e684a5f2bbc955138613ce8d0a6e9018c64c3164a8e0ff28bbcf31f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24021930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n2/images/24021930-MAT-p0014.png",
+    "rendered_sha256": "cd5c80543e500de7ee5c43aac8c7609a3b7dfb8fdada17a13f87991e8dd5d5cc",
+    "input_sha256": "cd5c80543e500de7ee5c43aac8c7609a3b7dfb8fdada17a13f87991e8dd5d5cc",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "729288bea97fcf8719b4c9d054ead5c978d0fc82535f03c4efa0529acde3bf78",
+    "output_sha256": "188d8ef451f2ed31a5f7786d54b784e25000cb6af0b05e3e6c36286332a51f28",
+    "finish_reason": "stop",
+    "tokens": 1835,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "repeat"
+    ],
+    "reasons": [
+      "repeat"
+    ],
+    "counts": {
+      "repeat": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "pipeline-1930-1225-n2",
+  "plan_sha256": "29031dea16ccaa4cdc251692ae1ef9d476caa0302f697a160bfb962707b83dbe",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

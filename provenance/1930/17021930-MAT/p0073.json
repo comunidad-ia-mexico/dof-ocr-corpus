@@ -1,0 +1,825 @@
+{
+  "source": {
+    "edition_id": "17021930-MAT",
+    "year": 1930,
+    "page": 73,
+    "path": "1930/02/17021930-MAT.pdf",
+    "pdf_sha256": "eba83cf959ee407f8fc3e90cbd9568e97cef407ac5b1c89a6943d5d6d28e6bbf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17021930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "pipeline-1930-1225-n2/images/17021930-MAT-p0073.png",
+    "rendered_sha256": "2251c7c581a6bc86b23b68c32bb9cd58d0a903ceb881b230a26991429c87f340",
+    "input_sha256": "2251c7c581a6bc86b23b68c32bb9cd58d0a903ceb881b230a26991429c87f340",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "914ef2bb3935e59ab5e59617a64f4b45b0dbe34360dbcbd9e5e715f2395d2728",
+    "output_sha256": "1cdf99095a8d5c9946daac0b618d0fa15afb68d1a657df3180a34162af08bbcf",
+    "finish_reason": "stop",
+    "tokens": 1930,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "number": 18,
+      "text": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              4,
+              3
+            ]
+          ],
+          []
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            22,
+            22,
+            22,
+            24
+          ],
+          "spark": [],
+          "alternative": [
+            "2.284",
+            "-"
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ],
+          "after": [
+            "2.284.00",
+            "Hs",
+            ".",
+            "147",
+            "2"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "spark": [
+            "2.284.00"
+          ],
+          "alternative": [
+            "00"
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ],
+          "after": [
+            "Hs",
+            ".",
+            "147",
+            "2",
+            "parcelas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            40,
+            40,
+            42,
+            44
+          ],
+          "spark": [],
+          "alternative": [
+            "1.766",
+            "-"
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ],
+          "after": [
+            "1.766.40",
+            "Hs",
+            ".",
+            "130.3",
+            "parcelas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            40,
+            43,
+            44,
+            47
+          ],
+          "spark": [
+            "1.766.40",
+            "Hs",
+            "."
+          ],
+          "alternative": [
+            "40",
+            ",",
+            ","
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ],
+          "after": [
+            "130.3",
+            "parcelas",
+            "de",
+            "cerril",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            46,
+            47,
+            50,
+            51
+          ],
+          "spark": [
+            "cerril"
+          ],
+          "alternative": [
+            "cerral"
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "130.3",
+            "parcelas",
+            "de"
+          ],
+          "after": [
+            "a",
+            "24",
+            "Hs",
+            ".",
+            "cada"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            48,
+            49,
+            52,
+            53
+          ],
+          "spark": [
+            "24"
+          ],
+          "alternative": [
+            "21"
+          ],
+          "before": [
+            "130.3",
+            "parcelas",
+            "de",
+            "cerril",
+            "a"
+          ],
+          "after": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            54,
+            54,
+            58,
+            60
+          ],
+          "spark": [],
+          "alternative": [
+            "3.127",
+            "-"
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ],
+          "after": [
+            "3.127.20",
+            "Hs",
+            ".",
+            "563.0",
+            "parcelas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            54,
+            57,
+            60,
+            63
+          ],
+          "spark": [
+            "3.127.20",
+            "Hs",
+            "."
+          ],
+          "alternative": [
+            "20",
+            ",",
+            ","
+          ],
+          "before": [
+            "Hs",
+            ".",
+            "cada",
+            "una",
+            "."
+          ],
+          "after": [
+            "563.0",
+            "parcelas",
+            ".",
+            "TOTAL",
+            "7.177.60"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            61,
+            61,
+            67,
+            72
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            "7.177",
+            "-"
+          ],
+          "before": [
+            ".",
+            "563.0",
+            "parcelas",
+            ".",
+            "TOTAL"
+          ],
+          "after": [
+            "7.177.60",
+            "Hs",
+            ".",
+            "Concluyo",
+            "el"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            61,
+            62,
+            72,
+            73
+          ],
+          "spark": [
+            "7.177.60"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            ".",
+            "563.0",
+            "parcelas",
+            ".",
+            "TOTAL"
+          ],
+          "after": [
+            "Hs",
+            ".",
+            "Concluyo",
+            "el",
+            "ciudadano"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            620,
+            621,
+            631,
+            632
+          ],
+          "spark": [
+            "5"
+          ],
+          "alternative": [
+            "8"
+          ],
+          "before": [
+            "se",
+            "encuentra",
+            "a",
+            "menos",
+            "de"
+          ],
+          "after": [
+            "kilómetros",
+            "de",
+            "una",
+            "vía",
+            "férrea"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            741,
+            741,
+            752,
+            754
+          ],
+          "spark": [],
+          "alternative": [
+            "1.766",
+            "-"
+          ],
+          "before": [
+            "se",
+            "forman",
+            "285.5",
+            "parcelas",
+            ";"
+          ],
+          "after": [
+            "1.766.40",
+            "hectáreas",
+            "en",
+            "terrenos",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            741,
+            742,
+            754,
+            755
+          ],
+          "spark": [
+            "1.766.40"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "se",
+            "forman",
+            "285.5",
+            "parcelas",
+            ";"
+          ],
+          "after": [
+            "hectáreas",
+            "en",
+            "terrenos",
+            "de",
+            "temporal"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            755,
+            755,
+            768,
+            770
+          ],
+          "spark": [],
+          "alternative": [
+            "3.127",
+            "-"
+          ],
+          "before": [
+            "formar",
+            "147.2",
+            "parcelas",
+            ";",
+            "y"
+          ],
+          "after": [
+            "3.127.20",
+            "hectáreas",
+            "en",
+            "terrenos",
+            "cerriles"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            755,
+            756,
+            770,
+            771
+          ],
+          "spark": [
+            "3.127.20"
+          ],
+          "alternative": [
+            "20"
+          ],
+          "before": [
+            "formar",
+            "147.2",
+            "parcelas",
+            ";",
+            "y"
+          ],
+          "after": [
+            "hectáreas",
+            "en",
+            "terrenos",
+            "cerriles",
+            "para"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            776,
+            776,
+            791,
+            793
+          ],
+          "spark": [],
+          "alternative": [
+            "7.177",
+            "-"
+          ],
+          "before": [
+            "parcelas",
+            "y",
+            "una",
+            "superficie",
+            "de"
+          ],
+          "after": [
+            "7.177.60",
+            "hectáreas",
+            ",",
+            "que",
+            "se"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            776,
+            777,
+            793,
+            794
+          ],
+          "spark": [
+            "7.177.60"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "parcelas",
+            "y",
+            "una",
+            "superficie",
+            "de"
+          ],
+          "after": [
+            "hectáreas",
+            ",",
+            "que",
+            "se",
+            "expropiarán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            863,
+            864,
+            880,
+            881
+          ],
+          "spark": [
+            "invalida"
+          ],
+          "alternative": [
+            "inválida"
+          ],
+          "before": [
+            "decirse",
+            "que",
+            "ello",
+            "en",
+            "nada"
+          ],
+          "after": [
+            "la",
+            "capacidad",
+            "legal",
+            "que",
+            "existe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1000,
+            1001,
+            1017,
+            1018
+          ],
+          "spark": [
+            "Comisión"
+          ],
+          "alternative": [
+            "Nacional"
+          ],
+          "before": [
+            "Circular",
+            "número",
+            "25",
+            "de",
+            "esta"
+          ],
+          "after": [
+            "Agraria",
+            ",",
+            "así",
+            "como",
+            "el"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1028,
+            1028,
+            1045,
+            1047
+          ],
+          "spark": [],
+          "alternative": [
+            "7.177",
+            "-"
+          ],
+          "before": [
+            "cubrir",
+            "la",
+            "dotación",
+            "de",
+            "las"
+          ],
+          "after": [
+            "7.177.60",
+            "hectáreas",
+            ",",
+            "deben",
+            "expropiarse"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1028,
+            1029,
+            1047,
+            1048
+          ],
+          "spark": [
+            "7.177.60"
+          ],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "cubrir",
+            "la",
+            "dotación",
+            "de",
+            "las"
+          ],
+          "after": [
+            "hectáreas",
+            ",",
+            "deben",
+            "expropiarse",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1181,
+            1182,
+            1200,
+            1201
+          ],
+          "spark": [
+            "debia"
+          ],
+          "alternative": [
+            "debía"
+          ],
+          "before": [
+            "Presidente",
+            "de",
+            "la",
+            "República",
+            ","
+          ],
+          "after": [
+            "resolver",
+            "y",
+            "resuelve",
+            ":",
+            "PRIMERO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1220,
+            1221,
+            1239,
+            1240
+          ],
+          "spark": [
+            "Tehuacán"
+          ],
+          "alternative": [
+            "Tlahuacán"
+          ],
+          "before": [
+            ",",
+            "ex",
+            "-",
+            "Distrito",
+            "de"
+          ],
+          "after": [
+            ",",
+            "Estado",
+            "de",
+            "Puebla",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "pipeline-1930-1225-n2",
+  "plan_sha256": "29031dea16ccaa4cdc251692ae1ef9d476caa0302f697a160bfb962707b83dbe",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
