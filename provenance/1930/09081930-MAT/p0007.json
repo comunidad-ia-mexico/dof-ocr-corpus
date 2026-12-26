@@ -1,0 +1,203 @@
+{
+  "source": {
+    "edition_id": "09081930-MAT",
+    "year": 1930,
+    "page": 7,
+    "path": "1930/08/09081930-MAT.pdf",
+    "pdf_sha256": "1d8e48aea4817e2d5a520b0e237c4084f17940b6fcacc462ddfb6cdf37b3a1e3",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09081930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-134358-141976/images/09081930-MAT-p0007.png",
+    "rendered_sha256": "8369d8d8eb7be041b00de6dc31711ff0a33635306a41c37ae95936d696adf250",
+    "input_sha256": "8369d8d8eb7be041b00de6dc31711ff0a33635306a41c37ae95936d696adf250",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9912f74279703f56c27d04beb4f90c980ae8842514bd550923d3a71289eb1a4a",
+    "output_sha256": "1335f14ce8712c9fb69fb57fb8236730d3327e5b846d0f0109155d2efc2b1779",
+    "finish_reason": "stop",
+    "tokens": 2689,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "number": 1,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Mayo de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Mayo de 1930"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            66,
+            67,
+            66,
+            67
+          ],
+          "spark": [
+            "33"
+          ],
+          "alternative": [
+            "38"
+          ],
+          "before": [
+            ".",
+            "República",
+            "del",
+            "Salvador",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            391,
+            392,
+            391,
+            392
+          ],
+          "spark": [
+            "Sui"
+          ],
+          "alternative": [
+            "Suizas"
+          ],
+          "before": [
+            ",",
+            "7905",
+            "Compañía",
+            "de",
+            "Anilinas"
+          ],
+          "after": [
+            "-",
+            "zas",
+            ",",
+            "S",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            392,
+            394,
+            392,
+            392
+          ],
+          "spark": [
+            "-",
+            "zas"
+          ],
+          "alternative": [],
+          "before": [
+            "7905",
+            "Compañía",
+            "de",
+            "Anilinas",
+            "Sui"
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            491,
+            492,
+            489,
+            490
+          ],
+          "spark": [
+            "Mijayiovitz"
+          ],
+          "alternative": [
+            "Mijaylovitz"
+          ],
+          "before": [
+            ",",
+            ",",
+            "7921",
+            "A",
+            "."
+          ],
+          "after": [
+            "e",
+            "Ilie",
+            ".",
+            "Isabel",
+            "la"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-134358-141976",
+  "plan_sha256": "95c43e8481193c9803c562ff170ec0a115055fa5bc7c2107f9fd53b7d691192d",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

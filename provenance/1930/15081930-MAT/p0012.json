@@ -1,0 +1,265 @@
+{
+  "source": {
+    "edition_id": "15081930-MAT",
+    "year": 1930,
+    "page": 12,
+    "path": "1930/08/15081930-MAT.pdf",
+    "pdf_sha256": "08f7a5cb4da20f2ad0cb769dbe0fad90e741f326d61beecd6a5e59287f462be3",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15081930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-134358-141976/images/15081930-MAT-p0012.png",
+    "rendered_sha256": "b5cb71dfc403ee4ce2a6d425f321947de86da18262c92387fd1bf79297fb6868",
+    "input_sha256": "b5cb71dfc403ee4ce2a6d425f321947de86da18262c92387fd1bf79297fb6868",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c70cbba33c6a8129bc0baa195dc3c8902060f07c3a51e00e9bece3850c8f52ff",
+    "output_sha256": "4a5d004d07f72fa8a9b4bcfffeb360eff5beb0be2c13eb2c27ae32ad47f713be",
+    "finish_reason": "stop",
+    "tokens": 2644,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 6
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "50 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "50 Enero de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "agosto",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            291,
+            291,
+            292
+          ],
+          "spark": [
+            "Alejandro"
+          ],
+          "alternative": [
+            "Alejandrina"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "33473"
+          ],
+          "after": [
+            "Jiménez",
+            ".",
+            "San",
+            "Antonio",
+            "Tomatlán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            441,
+            442,
+            442,
+            443
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            "Razo",
+            "viuda",
+            "de",
+            "Islas",
+            "."
+          ],
+          "after": [
+            "número",
+            "138",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            461,
+            462,
+            462,
+            463
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            "de",
+            "J",
+            ".",
+            "Hoyo",
+            "."
+          ],
+          "after": [
+            "número",
+            "86",
+            "-",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            573,
+            574,
+            574,
+            575
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            ",",
+            "33716",
+            "Juan",
+            "Hernández",
+            "."
+          ],
+          "after": [
+            "número",
+            "40",
+            "-",
+            "L",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            635,
+            636,
+            636,
+            637
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            ",",
+            "33989",
+            "Angel",
+            "Dozal",
+            "."
+          ],
+          "after": [
+            "número",
+            "83",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-134358-141976",
+  "plan_sha256": "95c43e8481193c9803c562ff170ec0a115055fa5bc7c2107f9fd53b7d691192d",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

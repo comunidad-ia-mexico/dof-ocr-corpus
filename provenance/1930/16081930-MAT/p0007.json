@@ -1,0 +1,363 @@
+{
+  "source": {
+    "edition_id": "16081930-MAT",
+    "year": 1930,
+    "page": 7,
+    "path": "1930/08/16081930-MAT.pdf",
+    "pdf_sha256": "72451b214c3ae1393227ccf1df891b0d269fbfc39c6b5de5c08330ca30f6bd86",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=16081930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-134358-141976/images/16081930-MAT-p0007.png",
+    "rendered_sha256": "ec168368fd08d252430f6423bb0506da40a11a1725de27867b3e82611e91958a",
+    "input_sha256": "ec168368fd08d252430f6423bb0506da40a11a1725de27867b3e82611e91958a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b0c7a6863249d93ed4c77081a1871b08bfb38abcb8702510a27e9f47c1b28488",
+    "output_sha256": "bfd744166b1c570f801e90c694f1279632118c8bf0be527d9873401fbbe3670d",
+    "finish_reason": "stop",
+    "tokens": 2784,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 9
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Junio de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Junio de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            10
+          ],
+          "spark": [
+            "Año"
+          ],
+          "alternative": [
+            "Núm"
+          ],
+          "before": [
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            ".",
+            "de",
+            "cuenta",
+            "NOMBRE",
+            "UBICACION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            20,
+            21,
+            20,
+            21
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            "CAPITAL",
+            "O",
+            "CUOTA",
+            "VIGENCIA",
+            "34309"
+          ],
+          "after": [
+            "C",
+            ".",
+            "Moreno",
+            ".",
+            "Calzada"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            55,
+            56,
+            55,
+            56
+          ],
+          "spark": [
+            "Mariana"
+          ],
+          "alternative": [
+            "Marina"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34311"
+          ],
+          "after": [
+            "Ramírez",
+            "Seminario",
+            "número",
+            "10",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            135,
+            136,
+            135,
+            136
+          ],
+          "spark": [
+            "Aguilá"
+          ],
+          "alternative": [
+            "Aguila"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "34316",
+            "Angela"
+          ],
+          "after": [
+            "Peña",
+            ".",
+            "Francisco",
+            "Espejel",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            179,
+            178,
+            179
+          ],
+          "spark": [
+            "Abraham"
+          ],
+          "alternative": [
+            "Abram"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34318"
+          ],
+          "after": [
+            "Cárdenas",
+            ".",
+            "Moneda",
+            "número",
+            "18"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            319,
+            320,
+            319,
+            320
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34325"
+          ],
+          "after": [
+            "Santaella",
+            ".",
+            "Herreros",
+            "número",
+            "17"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            508,
+            509,
+            508,
+            509
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34338"
+          ],
+          "after": [
+            "Moreno",
+            ".",
+            "Lecumberri",
+            "número",
+            "73"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            674,
+            675,
+            674,
+            675
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34346"
+          ],
+          "after": [
+            "L",
+            ".",
+            "de",
+            "Tozcano",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            743,
+            744,
+            743,
+            744
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            "34350",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "y",
+            "Gorostiza",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-134358-141976",
+  "plan_sha256": "95c43e8481193c9803c562ff170ec0a115055fa5bc7c2107f9fd53b7d691192d",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
