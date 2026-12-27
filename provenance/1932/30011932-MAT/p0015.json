@@ -1,0 +1,419 @@
+{
+  "source": {
+    "edition_id": "30011932-MAT",
+    "year": 1932,
+    "page": 15,
+    "path": "1932/01/30011932-MAT.pdf",
+    "pdf_sha256": "29e145e902ac7353c21e2bf509de3a3cc4d69deaa2071f126bd426828417a77e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=30011932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-105037-444083/images/30011932-MAT-p0015.png",
+    "rendered_sha256": "eda9deac0de04fde679be2ec541fe9b347002bd9ce45f57db932af77c2f320d9",
+    "input_sha256": "eda9deac0de04fde679be2ec541fe9b347002bd9ce45f57db932af77c2f320d9",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "bf0710b18b94a325481c888fdb68fd94b2bacca62ef91ae80f2936eb121fecfe",
+    "output_sha256": "51ae194ab18de7c085483e0381f256eede16da76fb303fbf102dbe716653175e",
+    "finish_reason": "stop",
+    "tokens": 1820,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "legal": 1,
+      "text": 7,
+      "number": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de noviembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "31 de noviembre de 1930"
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 350.",
+            "artículos 10",
+            "artículo 37"
+          ],
+          [
+            "artículo 350.",
+            "artículos 40",
+            "artículo 37"
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            10,
+            11
+          ],
+          "spark": [
+            "Soc"
+          ],
+          "alternative": [
+            "SOC"
+          ],
+          "before": [
+            "1932",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "15"
+          ],
+          "after": [
+            ".",
+            "Cop",
+            ".",
+            "de",
+            "Obreros"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            12,
+            13,
+            12,
+            13
+          ],
+          "spark": [
+            "Cop"
+          ],
+          "alternative": [
+            "COP"
+          ],
+          "before": [
+            "DIARIO",
+            "OFICIAL",
+            "15",
+            "Soc",
+            "."
+          ],
+          "after": [
+            ".",
+            "de",
+            "Obreros",
+            "y",
+            "Em"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            14,
+            18,
+            14,
+            18
+          ],
+          "spark": [
+            "de",
+            "Obreros",
+            "y",
+            "Em"
+          ],
+          "alternative": [
+            "DE",
+            "OBREROS",
+            "Y",
+            "EM"
+          ],
+          "before": [
+            "15",
+            "Soc",
+            ".",
+            "Cop",
+            "."
+          ],
+          "after": [
+            ".",
+            "de",
+            "Fábriles",
+            ",",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            19,
+            21,
+            19,
+            21
+          ],
+          "spark": [
+            "de",
+            "Fábriles"
+          ],
+          "alternative": [
+            "DE",
+            "FABRILES"
+          ],
+          "before": [
+            "de",
+            "Obreros",
+            "y",
+            "Em",
+            "."
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            54,
+            55
+          ],
+          "spark": [
+            "Deficit"
+          ],
+          "alternative": [
+            "Déficit"
+          ],
+          "before": [
+            "Deuda",
+            "$",
+            "123,960.68",
+            ".",
+            "—"
+          ],
+          "after": [
+            "$",
+            "164,816.49",
+            ".",
+            "—",
+            "Suma"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            109,
+            110,
+            109,
+            110
+          ],
+          "spark": [
+            "Deficit"
+          ],
+          "alternative": [
+            "Déficit"
+          ],
+          "before": [
+            "socios",
+            "$",
+            "141,093.86",
+            ".",
+            "—"
+          ],
+          "after": [
+            "$",
+            "136,307.20",
+            ".",
+            "—",
+            "Cap"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            157,
+            158,
+            157,
+            158
+          ],
+          "spark": [
+            "68"
+          ],
+          "alternative": [
+            "66"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "QUIMICA",
+            "SCHERING",
+            "MEXICANA",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            534,
+            535,
+            534,
+            535
+          ],
+          "spark": [
+            "entere"
+          ],
+          "alternative": [
+            "entregue"
+          ],
+          "before": [
+            "\"",
+            "de",
+            "la",
+            "Federación",
+            ","
+          ],
+          "after": [
+            "en",
+            "la",
+            "Caja",
+            "de",
+            "esta"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            657,
+            658,
+            657,
+            658
+          ],
+          "spark": [
+            "10"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "disposiciones",
+            "contenidas",
+            "en",
+            "los",
+            "artículos"
+          ],
+          "after": [
+            "y",
+            "12",
+            "de",
+            "la",
+            "Ley"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            659,
+            660,
+            659,
+            660
+          ],
+          "spark": [
+            "12"
+          ],
+          "alternative": [
+            "42"
+          ],
+          "before": [
+            "en",
+            "los",
+            "artículos",
+            "10",
+            "y"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Ley",
+            "Orgánica",
+            "de"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-105037-444083",
+  "plan_sha256": "851f882a21460cf84e3afb2104e3d6eace4fe7b04b8f1b3227de8df73e51b52b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

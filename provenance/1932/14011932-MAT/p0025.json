@@ -1,0 +1,285 @@
+{
+  "source": {
+    "edition_id": "14011932-MAT",
+    "year": 1932,
+    "page": 25,
+    "path": "1932/01/14011932-MAT.pdf",
+    "pdf_sha256": "c5ff6bc607925a861035cfb89a4313dba6f1d5f947fc94af7454e900939f207a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-105037-444083/images/14011932-MAT-p0025.png",
+    "rendered_sha256": "06d50919a46176606ec9d8f46d3dd6b18b52c48ee099b5351ed05a3df9c8bacb",
+    "input_sha256": "06d50919a46176606ec9d8f46d3dd6b18b52c48ee099b5351ed05a3df9c8bacb",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3af9a14681f742baae3ecb8508a77be75d9424236fd82bb24568369d0bc59eff",
+    "output_sha256": "c67b864c7313ff841c38b578b6a6fefa65d6c875f7dc5be1a1ab54c639f0e15f",
+    "finish_reason": "stop",
+    "tokens": 3032,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 4,
+      "text": 4
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "$ 1,483.73",
+          [
+            [
+              1,
+              "Hídrac Eduardo",
+              "Cuota anual"
+            ]
+          ],
+          [
+            [
+              1,
+              "Hidrac Eduardo",
+              "Cuota anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1,731.01",
+          [
+            [
+              1,
+              "Salinas Gil Indalecio",
+              "Cuota anual"
+            ]
+          ],
+          [
+            [
+              1,
+              "Salinas Gil Indalécio",
+              "Cuota anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "54,750",
+          [
+            [
+              1,
+              "Hídrac Eduardo",
+              "Litraje anual"
+            ],
+            [
+              1,
+              "Mondragón José",
+              "Litraje anual"
+            ]
+          ],
+          [
+            [
+              1,
+              "Hidrac Eduardo",
+              "Litraje anual"
+            ],
+            [
+              1,
+              "Mondragón José",
+              "Litraje anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "63,875",
+          [
+            [
+              1,
+              "Salinas Gil Indalecio",
+              "Litraje anual"
+            ]
+          ],
+          [
+            [
+              1,
+              "Salinas Gil Indalécio",
+              "Litraje anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            15,
+            16,
+            15,
+            16
+          ],
+          "spark": [
+            "timacal"
+          ],
+          "alternative": [
+            "tinacal"
+          ],
+          "before": [
+            "Nombre",
+            "del",
+            "productor",
+            "Ubicación",
+            "del"
+          ],
+          "after": [
+            "Litraje",
+            "anual",
+            "Cuota",
+            "anual",
+            "Hídrac"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            20,
+            21,
+            20,
+            21
+          ],
+          "spark": [
+            "Hídrac"
+          ],
+          "alternative": [
+            "Hidrac"
+          ],
+          "before": [
+            "timacal",
+            "Litraje",
+            "anual",
+            "Cuota",
+            "anual"
+          ],
+          "after": [
+            "Eduardo",
+            "San",
+            "Salvador",
+            "54,750",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            433,
+            434,
+            433,
+            434
+          ],
+          "spark": [
+            "Indalecio"
+          ],
+          "alternative": [
+            "Indalécio"
+          ],
+          "before": [
+            ",",
+            ",",
+            "618.23",
+            "Salinas",
+            "Gil"
+          ],
+          "after": [
+            "Tetepango",
+            "63,875",
+            ",",
+            ",",
+            "1,731.01"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            488,
+            489,
+            488,
+            489
+          ],
+          "spark": [
+            "Atotónilco"
+          ],
+          "alternative": [
+            "Atotonilco"
+          ],
+          "before": [
+            ",",
+            "123.66",
+            "Testamentaria",
+            "Rafael",
+            "Gil"
+          ],
+          "after": [
+            "de",
+            "Tula",
+            "18,250",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-105037-444083",
+  "plan_sha256": "851f882a21460cf84e3afb2104e3d6eace4fe7b04b8f1b3227de8df73e51b52b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

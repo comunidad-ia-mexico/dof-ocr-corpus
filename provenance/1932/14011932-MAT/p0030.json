@@ -1,0 +1,230 @@
+{
+  "source": {
+    "edition_id": "14011932-MAT",
+    "year": 1932,
+    "page": 30,
+    "path": "1932/01/14011932-MAT.pdf",
+    "pdf_sha256": "c5ff6bc607925a861035cfb89a4313dba6f1d5f947fc94af7454e900939f207a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-105037-444083/images/14011932-MAT-p0030.png",
+    "rendered_sha256": "429bab62081f2d172aad743d7b0dd24ebd0f60c15c47dd922550ec4c79872f4c",
+    "input_sha256": "429bab62081f2d172aad743d7b0dd24ebd0f60c15c47dd922550ec4c79872f4c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8e6814ce6818a052deaeba02a9624a8f074724615b7e91c096d4188c493f37e6",
+    "output_sha256": "888ba4f4c58f774ac022ac824017a81a1ab39f327aa173b51b337e66738c1899",
+    "finish_reason": "stop",
+    "tokens": 2727,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 3,
+      "number": 2,
+      "text": 1
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          ",, 5,138.60",
+          [
+            [
+              2,
+              "Faldivar y Flores, Suc. de Miguel",
+              "Cuota anual"
+            ]
+          ],
+          [
+            [
+              2,
+              "Faldívar y Flores, Suc. de Miguel",
+              "Cuota anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "18,000",
+          [
+            [
+              1,
+              "Alberto Reyes, Coop.",
+              "Litraje anual"
+            ]
+          ],
+          [
+            [
+              1,
+              "Alberto Reyes, Coop.",
+              "Litraje anual"
+            ],
+            [
+              1,
+              "José Cruz",
+              "Litraje anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "190,000",
+          [
+            [
+              2,
+              "Faldivar y Flores, Suc. de Miguel",
+              "Litraje anual"
+            ]
+          ],
+          [
+            [
+              2,
+              "Faldívar y Flores, Suc. de Miguel",
+              "Litraje anual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            192,
+            193,
+            192,
+            193
+          ],
+          "spark": [
+            "13,000"
+          ],
+          "alternative": [
+            "18,000"
+          ],
+          "before": [
+            "J",
+            ".",
+            "de",
+            "las",
+            "Huertas"
+          ],
+          "after": [
+            ",",
+            ",",
+            "352.30",
+            "Maruna",
+            "Mora"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            283,
+            284,
+            283,
+            284
+          ],
+          "spark": [
+            "Zinancantepec"
+          ],
+          "alternative": [
+            "Zinacantepec"
+          ],
+          "before": [
+            ",",
+            ",",
+            "191.87",
+            "Eduardo",
+            "Garrido"
+          ],
+          "after": [
+            "3,600",
+            ",",
+            ",",
+            "97.56",
+            "Angela"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            524,
+            526,
+            524,
+            526
+          ],
+          "spark": [
+            "406.68",
+            "Faldivar"
+          ],
+          "alternative": [
+            "405.68",
+            "Faldívar"
+          ],
+          "before": [
+            "de",
+            "Tepetlaoxtoc",
+            "15,000",
+            ",",
+            ","
+          ],
+          "after": [
+            "y",
+            "Flores",
+            ",",
+            "Suc",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-105037-444083",
+  "plan_sha256": "851f882a21460cf84e3afb2104e3d6eace4fe7b04b8f1b3227de8df73e51b52b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,158 @@
+{
+  "source": {
+    "edition_id": "26011932-MAT",
+    "year": 1932,
+    "page": 13,
+    "path": "1932/01/26011932-MAT.pdf",
+    "pdf_sha256": "67008ebabbb372b4ea6e01ff053b734fc21f06ffe15c5ee41e68ba58513c9bae",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=26011932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-105037-444083/images/26011932-MAT-p0013.png",
+    "rendered_sha256": "04d6ddd90d5eac9f639d0d44b648f4776ebc4410d6e44bb668f03e1908682891",
+    "input_sha256": "04d6ddd90d5eac9f639d0d44b648f4776ebc4410d6e44bb668f03e1908682891",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e779dbd73613f0c084a80036c8f0f944ac222c98e22e9f2a3738a5ad7babaa24",
+    "output_sha256": "673ca1517c7362f85f4abd47c6844579b1770cc5e133407b322f402d2c9d22e1",
+    "finish_reason": "stop",
+    "tokens": 2244,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 3
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            71,
+            72,
+            71,
+            72
+          ],
+          "spark": [
+            "asevera"
+          ],
+          "alternative": [
+            "aseverá"
+          ],
+          "before": [
+            "finca",
+            "$",
+            "424,180.42",
+            ",",
+            "según"
+          ],
+          "after": [
+            "en",
+            "la",
+            "escritura",
+            ",",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1536,
+            1537,
+            1536,
+            1537
+          ],
+          "spark": [
+            "Reglamento"
+          ],
+          "alternative": [
+            "Reglamentación"
+          ],
+          "before": [
+            "del",
+            "Ministerio",
+            "Público",
+            "Federal",
+            "y"
+          ],
+          "after": [
+            "de",
+            "sus",
+            "funciones",
+            ";",
+            "20"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1604,
+            1605,
+            1604,
+            1605
+          ],
+          "spark": [
+            "del"
+          ],
+          "alternative": [
+            "el"
+          ],
+          "before": [
+            ",",
+            "en",
+            "juicio",
+            "ordinario",
+            "contra"
+          ],
+          "after": [
+            "canónigo",
+            "José",
+            "del",
+            "Refugio",
+            "Delgado"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-105037-444083",
+  "plan_sha256": "851f882a21460cf84e3afb2104e3d6eace4fe7b04b8f1b3227de8df73e51b52b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
