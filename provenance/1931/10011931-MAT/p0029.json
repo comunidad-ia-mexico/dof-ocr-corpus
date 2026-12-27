@@ -1,0 +1,255 @@
+{
+  "source": {
+    "edition_id": "10011931-MAT",
+    "year": 1931,
+    "page": 29,
+    "path": "1931/01/10011931-MAT.pdf",
+    "pdf_sha256": "48ad4ee96b329b403fdc89f57b2ce103977ec9bc2282b7141113f5fd81f98c8d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/10011931-MAT-p0029.png",
+    "rendered_sha256": "3bd7ea7c51044768803d8f1a29392bf442b75459d4a579455ce6cb3acbb98de3",
+    "input_sha256": "3bd7ea7c51044768803d8f1a29392bf442b75459d4a579455ce6cb3acbb98de3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "19edcb5d0616936a524bebaeea32ca889c5183d4b22d49eb9321d89c0fa1f978",
+    "output_sha256": "6b93d5eff1b58945820ea0e4401cc791e3ff1cf83a58f0fec7a53b36bb172383",
+    "finish_reason": "stop",
+    "tokens": 2645,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3,
+      "number": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "spark": [],
+          "alternative": [
+            "handwritten"
+          ],
+          "before": [
+            "!",
+            "[",
+            "logo",
+            ":"
+          ],
+          "after": [
+            "1101",
+            "]",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            4,
+            5,
+            5,
+            6
+          ],
+          "spark": [
+            "1101"
+          ],
+          "alternative": [
+            "mark"
+          ],
+          "before": [
+            "!",
+            "[",
+            "logo",
+            ":"
+          ],
+          "after": [
+            "]",
+            "Núm",
+            ".",
+            "de",
+            "Cuenta"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            109,
+            110,
+            110,
+            111
+          ],
+          "spark": [
+            "Calle"
+          ],
+          "alternative": [
+            "Calte"
+          ],
+          "before": [
+            ".",
+            "55934",
+            "Celia",
+            "Rangel",
+            "."
+          ],
+          "after": [
+            "1910",
+            ".",
+            "Acc",
+            ".",
+            "Colonia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            160,
+            161,
+            161,
+            162
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "56379"
+          ],
+          "after": [
+            "Galindo",
+            ".",
+            "Matamoros",
+            "número",
+            "13"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            822,
+            822,
+            823,
+            824
+          ],
+          "spark": [],
+          "alternative": [
+            "13"
+          ],
+          "before": [
+            "de",
+            "1931",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            855,
+            857,
+            857,
+            857
+          ],
+          "spark": [
+            "|",
+            "13"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,265 @@
+{
+  "source": {
+    "edition_id": "29011931-MAT",
+    "year": 1931,
+    "page": 29,
+    "path": "1931/01/29011931-MAT.pdf",
+    "pdf_sha256": "ac47a5a9b254ea455ef049e8bd42e1cdcd6975e289e3be8310c0950a9a8d01fe",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/29011931-MAT-p0029.png",
+    "rendered_sha256": "05f646e579b96a1e330225cadf9c1cacf29bde313d28f7470a3a9167e0647070",
+    "input_sha256": "05f646e579b96a1e330225cadf9c1cacf29bde313d28f7470a3a9167e0647070",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "95279c15544c3c44f03c17bb26bdb767db3b43bd82a12cc8096a55b804a145a5",
+    "output_sha256": "31e334e58775b4135b824e6be881cd7e63f4e5eb21d969b0c0c05e292e3bdb51",
+    "finish_reason": "stop",
+    "tokens": 1919,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 de octubre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 de octubre de 1929"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            149,
+            150,
+            149,
+            150
+          ],
+          "spark": [
+            "Tlalcaltenco"
+          ],
+          "alternative": [
+            "Tlalxcaltenco"
+          ],
+          "before": [
+            "Mártires",
+            "número",
+            "8",
+            ",",
+            "paraje"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Renta",
+            "de",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            259,
+            261,
+            259,
+            261
+          ],
+          "spark": [
+            "42.00",
+            ";"
+          ],
+          "alternative": [
+            "420.00",
+            ","
+          ],
+          "before": [
+            "2",
+            ".",
+            "—",
+            "Valor",
+            "$"
+          ],
+          "after": [
+            "al",
+            "5",
+            "al",
+            "millar",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            358,
+            358,
+            358,
+            359
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "en",
+            "Santa",
+            "Ursula",
+            "\"",
+            "Teopanquitán"
+          ],
+          "after": [
+            "\"",
+            "—",
+            "Renta",
+            "$",
+            "2.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            408,
+            409,
+            409,
+            410
+          ],
+          "spark": [
+            "/"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "Nápoles",
+            "Terreno",
+            "Santa",
+            "Ana",
+            "s"
+          ],
+          "after": [
+            "n",
+            ".",
+            "en",
+            "el",
+            "pueblo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            743,
+            743,
+            744,
+            746
+          ],
+          "spark": [],
+          "alternative": [
+            "Bon",
+            "'"
+          ],
+          "before": [
+            "3.00",
+            ".",
+            "U",
+            "-",
+            "3125"
+          ],
+          "after": [
+            "Bonifacia",
+            "Jiménez",
+            "Terreno",
+            "Nopalitla",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            743,
+            744,
+            746,
+            747
+          ],
+          "spark": [
+            "Bonifacia"
+          ],
+          "alternative": [
+            "facia"
+          ],
+          "before": [
+            "3.00",
+            ".",
+            "U",
+            "-",
+            "3125"
+          ],
+          "after": [
+            "Jiménez",
+            "Terreno",
+            "Nopalitla",
+            "en",
+            "el"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,169 @@
+{
+  "source": {
+    "edition_id": "14011931-MAT",
+    "year": 1931,
+    "page": 20,
+    "path": "1931/01/14011931-MAT.pdf",
+    "pdf_sha256": "95037ac4ccf2e7e67152ec8556a150310f763ce4f4c2c34e133fd18d1ae5a8ed",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/14011931-MAT-p0020.png",
+    "rendered_sha256": "80a9075688d2b2f5b90cd38e4aeffc1e0b710aa18f2410bb439fc813429dd939",
+    "input_sha256": "80a9075688d2b2f5b90cd38e4aeffc1e0b710aa18f2410bb439fc813429dd939",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "26e7b03bfe0345b61d3a15aa171ae3bf7f75a9c77046d3e5eeefc68a41a6a552",
+    "output_sha256": "d9c11629d37df5474b84fa6447ef0fa4321a81d6515b0a1fcefe89894fa8c204",
+    "finish_reason": "stop",
+    "tokens": 2352,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Octubre de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            457,
+            458,
+            457,
+            458
+          ],
+          "spark": [
+            "Rachèd"
+          ],
+          "alternative": [
+            "Raché"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "100259",
+            "Félix"
+          ],
+          "after": [
+            ".",
+            "Mercado",
+            "F",
+            ".",
+            "I"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            570,
+            571,
+            570,
+            571
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [
+            "ª"
+          ],
+          "before": [
+            ".",
+            "de",
+            "Rivas",
+            ".",
+            "1"
+          ],
+          "after": [
+            "Hidalgo",
+            "número",
+            "11",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            666,
+            667,
+            666,
+            667
+          ],
+          "spark": [
+            "Huesta"
+          ],
+          "alternative": [
+            "Huesca"
+          ],
+          "before": [
+            ",",
+            ",",
+            "100943",
+            "Alicia",
+            "Pérez"
+          ],
+          "after": [
+            ".",
+            "Esquina",
+            "Cerro",
+            "San",
+            "Borja"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

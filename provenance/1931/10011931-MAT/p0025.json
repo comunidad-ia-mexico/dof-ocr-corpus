@@ -1,0 +1,475 @@
+{
+  "source": {
+    "edition_id": "10011931-MAT",
+    "year": 1931,
+    "page": 25,
+    "path": "1931/01/10011931-MAT.pdf",
+    "pdf_sha256": "48ad4ee96b329b403fdc89f57b2ce103977ec9bc2282b7141113f5fd81f98c8d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/10011931-MAT-p0025.png",
+    "rendered_sha256": "47cc742c297f011b8e1df4dc68d541a21b35d171afdedf8794911508801a6464",
+    "input_sha256": "47cc742c297f011b8e1df4dc68d541a21b35d171afdedf8794911508801a6464",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "43dd5b58c98768cad8c3cfd44092ad1a2a6fde51f67e334ba550770937c3aa74",
+    "output_sha256": "986329d96be2c56195ffc1fe778eae31dbaac27f1050ef9d0cf48feaabc33f7b",
+    "finish_reason": "stop",
+    "tokens": 2883,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "block": 2,
+      "number": 1,
+      "text": 9
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Octubre de 1930"
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            0,
+            0,
+            0,
+            17
+          ],
+          "spark": [],
+          "alternative": [
+            "!",
+            "[",
+            "logo",
+            ":",
+            "handwritten",
+            "mark",
+            "]",
+            "|",
+            "Sábado",
+            "10",
+            "de",
+            "enero",
+            "de",
+            "1931",
+            ".",
+            "|",
+            "DIARIO"
+          ],
+          "before": [],
+          "after": [
+            "8007",
+            "Núm",
+            ".",
+            "de",
+            "Cuenta"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            17,
+            18
+          ],
+          "spark": [
+            "8007"
+          ],
+          "alternative": [
+            "OFICIAL"
+          ],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            45,
+            47,
+            62,
+            62
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "15.00",
+            "Noviembre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            181,
+            181,
+            196,
+            198
+          ],
+          "spark": [],
+          "alternative": [
+            "Carra",
+            "-"
+          ],
+          "before": [
+            "Luis",
+            "Arrubarena",
+            "y",
+            "J",
+            "."
+          ],
+          "after": [
+            "Carracedo",
+            ".",
+            "Toltecas",
+            "y",
+            "Peñón"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            181,
+            182,
+            198,
+            199
+          ],
+          "spark": [
+            "Carracedo"
+          ],
+          "alternative": [
+            "cedo"
+          ],
+          "before": [
+            "Luis",
+            "Arrubarena",
+            "y",
+            "J",
+            "."
+          ],
+          "after": [
+            ".",
+            "Toltecas",
+            "y",
+            "Peñón",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            376,
+            377,
+            393,
+            394
+          ],
+          "spark": [
+            "cxtra"
+          ],
+          "alternative": [
+            "extra"
+          ],
+          "before": [
+            ",",
+            ",",
+            "120.00",
+            "Una",
+            "hora"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "15.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            386,
+            387,
+            403,
+            404
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "33291"
+          ],
+          "after": [
+            "Gómez",
+            ".",
+            "6",
+            "a",
+            "Tenochtitlán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            391,
+            392,
+            408,
+            409
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            "Maria",
+            "Gómez",
+            ".",
+            "6",
+            "a"
+          ],
+          "after": [
+            "número",
+            "116",
+            ".",
+            "Cuota",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            411,
+            412,
+            428,
+            429
+          ],
+          "spark": [
+            "Cixtura"
+          ],
+          "alternative": [
+            "Ciktura"
+          ],
+          "before": [
+            "Esteves",
+            "Escamilla",
+            ".",
+            "Mecánicos",
+            "Ferrocarril"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            570,
+            571,
+            587,
+            588
+          ],
+          "spark": [
+            "Penitenciaría"
+          ],
+          "alternative": [
+            "Penitenciaria"
+          ],
+          "before": [
+            ",",
+            "34430",
+            "Miguel",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "número",
+            "66",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            625,
+            627,
+            642,
+            644
+          ],
+          "spark": [
+            "Victor",
+            "Galvez"
+          ],
+          "alternative": [
+            "Víctor",
+            "Gálvez"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34634"
+          ],
+          "after": [
+            ".",
+            "Aluminio",
+            "número",
+            "199",
+            "."
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            847,
+            862,
+            864,
+            864
+          ],
+          "spark": [
+            "Sábado",
+            "10",
+            "de",
+            "enero",
+            "de",
+            "1931",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "Copia",
+            "DOF",
+            "9",
+            "-",
+            "16",
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

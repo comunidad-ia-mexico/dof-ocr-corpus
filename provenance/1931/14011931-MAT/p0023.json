@@ -1,0 +1,1127 @@
+{
+  "source": {
+    "edition_id": "14011931-MAT",
+    "year": 1931,
+    "page": 23,
+    "path": "1931/01/14011931-MAT.pdf",
+    "pdf_sha256": "95037ac4ccf2e7e67152ec8556a150310f763ce4f4c2c34e133fd18d1ae5a8ed",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/14011931-MAT-p0023.png",
+    "rendered_sha256": "d5609c62f13d10a12428b9a870dbaaaf1363730ae7b1bef4c9eb9e0fb7d6bf97",
+    "input_sha256": "d5609c62f13d10a12428b9a870dbaaaf1363730ae7b1bef4c9eb9e0fb7d6bf97",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "90e1df779aded48f97939db58056810bacd8226cdcfb04881ec963098a437ca0",
+    "output_sha256": "460518198d40a7b6124b7b748d6f50b417dd7ee2de60fc0e0e1797522b95c3b7",
+    "finish_reason": "stop",
+    "tokens": 2519,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "table": 3,
+      "placement": 5,
+      "text": 13,
+      "number": 12
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          1
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          2,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              19,
+              5
+            ],
+            [
+              22,
+              6
+            ]
+          ],
+          [
+            [
+              18,
+              5
+            ],
+            [
+              22,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1.00",
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 10.00",
+          [
+            [
+              1,
+              "N.—517",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—260",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—261",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—396",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—403",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—405",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "N.—517",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "O.—260",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—261",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—396",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—403",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—405",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 12.00",
+          [
+            [
+              1,
+              "N.—846",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—397",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "N.—846",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "O.—397",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 3,500.00",
+          [
+            [
+              2,
+              "O.—253",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "O.—254",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              2,
+              "O.—251",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "O.—252",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "O.—253",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "O.—254",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 41.67",
+          [
+            [
+              1,
+              "N.—527",
+              "Fecha de Vigencia"
+            ],
+            [
+              2,
+              "O.—255",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              2,
+              "O.—255",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            106,
+            106,
+            106,
+            109
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "55,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "238.33",
+            "N",
+            ".",
+            "—",
+            "510"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            106,
+            107,
+            109,
+            110
+          ],
+          "spark": [
+            "238.33"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "55,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "510",
+            "Ruperto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            125,
+            125,
+            128,
+            131
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "2,800.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "23.33",
+            "N",
+            ".",
+            "—",
+            "511"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            125,
+            126,
+            131,
+            132
+          ],
+          "spark": [
+            "23.33"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "2,800.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "511",
+            "Francisco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            144,
+            150,
+            153
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "95,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "411.67",
+            "N",
+            ".",
+            "—",
+            "512"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            144,
+            145,
+            153,
+            154
+          ],
+          "spark": [
+            "411.67"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "95,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "512",
+            "Los"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            168,
+            168,
+            177,
+            180
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "160,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "586.67",
+            "N",
+            ".",
+            "—",
+            "514"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            168,
+            169,
+            180,
+            181
+          ],
+          "spark": [
+            "586.67"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "160,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "514",
+            "Francisco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            189,
+            189,
+            201,
+            204
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "50,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "233.34",
+            "N",
+            ".",
+            "—",
+            "517"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            189,
+            190,
+            204,
+            205
+          ],
+          "spark": [
+            "233.34"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "50,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "517",
+            "Florencio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            205,
+            205,
+            220,
+            226
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Aragón",
+            ".",
+            ",",
+            ",",
+            "10.00"
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "519",
+            "Antonio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            224,
+            224,
+            245,
+            248
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "10,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "66.67",
+            "N",
+            ".",
+            "—",
+            "521"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            224,
+            225,
+            248,
+            249
+          ],
+          "spark": [
+            "66.67"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "10,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "521",
+            "Javier"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            243,
+            243,
+            267,
+            270
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "10,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "66.67",
+            "N",
+            ".",
+            "—",
+            "525"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            243,
+            244,
+            270,
+            271
+          ],
+          "spark": [
+            "66.67"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "10,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "525",
+            "Gil"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            260,
+            260,
+            287,
+            290
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "12,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "70.00",
+            "N",
+            ".",
+            "—",
+            "527"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            260,
+            261,
+            290,
+            291
+          ],
+          "spark": [
+            "70.00"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "12,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "527",
+            "Adolfo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            276,
+            276,
+            306,
+            309
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "5,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "41.67",
+            "N",
+            ".",
+            "—",
+            "647"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            276,
+            277,
+            309,
+            310
+          ],
+          "spark": [
+            "41.67"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "5,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "647",
+            "José"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            294,
+            294,
+            327,
+            330
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "4,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33.34",
+            "N",
+            ".",
+            "—",
+            "846"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            294,
+            295,
+            330,
+            331
+          ],
+          "spark": [
+            "33.34"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "4,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "N",
+            ".",
+            "—",
+            "846",
+            "Elena"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            374,
+            375,
+            410,
+            411
+          ],
+          "spark": [
+            "3.500.00"
+          ],
+          "alternative": [
+            "3,500.00"
+          ],
+          "before": [
+            "del",
+            "Nogal",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "29.17",
+            "Enero",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            396,
+            397,
+            432,
+            433
+          ],
+          "spark": [
+            "3.500.00"
+          ],
+          "alternative": [
+            "3,500.00"
+          ],
+          "before": [
+            "de",
+            "Galeana",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "29.17",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            671,
+            672,
+            707,
+            708
+          ],
+          "spark": [
+            "Camiló"
+          ],
+          "alternative": [
+            "Camilo"
+          ],
+          "before": [
+            ",",
+            "O",
+            ".",
+            "—",
+            "396"
+          ],
+          "after": [
+            "Figueroa",
+            ".",
+            "Calzada",
+            "de",
+            "Guadalupe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            736,
+            737,
+            772,
+            773
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            "O",
+            ".",
+            "—",
+            "399"
+          ],
+          "after": [
+            "Guadalupe",
+            "Rubio",
+            ".",
+            "C",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

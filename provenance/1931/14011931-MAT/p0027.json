@@ -1,0 +1,6623 @@
+{
+  "source": {
+    "edition_id": "14011931-MAT",
+    "year": 1931,
+    "page": 27,
+    "path": "1931/01/14011931-MAT.pdf",
+    "pdf_sha256": "95037ac4ccf2e7e67152ec8556a150310f763ce4f4c2c34e133fd18d1ae5a8ed",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/14011931-MAT-p0027.png",
+    "rendered_sha256": "0653a842c7485f904e55e4c0bc4e929b7b8865f88cfc8379971085f62193901d",
+    "input_sha256": "0653a842c7485f904e55e4c0bc4e929b7b8865f88cfc8379971085f62193901d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "210e28ce7902f03141d081fc42df2aee42bbac00d23812b0ae60bd0edfac10f6",
+    "output_sha256": "c8a57a3874b3d7411cb1288c4ad2ce1e18a2d8185fe50d1ee2a594f2f46defc4",
+    "finish_reason": "stop",
+    "tokens": 2452,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "number": 3,
+      "text": 198,
+      "block": 1,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "spark": [
+            "Miércoles",
+            "14",
+            "de",
+            "enero",
+            "de",
+            "1931",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            48,
+            48,
+            39,
+            40
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Pueblo",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            48,
+            49,
+            40,
+            41
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Pueblo",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            50,
+            42,
+            45
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            53,
+            45,
+            48
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "462",
+            "Gregorio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            66,
+            66,
+            61,
+            62
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "5.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            66,
+            67,
+            62,
+            63
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "5.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            68,
+            64,
+            67
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            71,
+            67,
+            70
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "464",
+            "Guadalupe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            83,
+            83,
+            82,
+            83
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Callejón",
+            "de",
+            "La",
+            "Paz",
+            "."
+          ],
+          "after": [
+            "”",
+            "8.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            83,
+            84,
+            83,
+            84
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Callejón",
+            "de",
+            "La",
+            "Paz",
+            "."
+          ],
+          "after": [
+            "8.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            85,
+            85,
+            88
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "La",
+            "Paz",
+            ".",
+            "”",
+            "8.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            88,
+            88,
+            91
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "La",
+            "Paz",
+            ".",
+            "”",
+            "8.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "465",
+            "Pascual"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            98,
+            101,
+            102
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Granados",
+            ".",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "6.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            99,
+            102,
+            103
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Granados",
+            ".",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "6.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            100,
+            100,
+            104,
+            107
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "6.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            100,
+            103,
+            107,
+            110
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "6.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "470",
+            "Marcos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            117,
+            117,
+            124,
+            125
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "barrio",
+            "San",
+            "Antonio",
+            "."
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            117,
+            118,
+            125,
+            126
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "barrio",
+            "San",
+            "Antonio",
+            "."
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            119,
+            119,
+            127,
+            130
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ".",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            119,
+            122,
+            130,
+            133
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ".",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "471",
+            "Victoriano"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            136,
+            136,
+            147,
+            148
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Reyes",
+            ".",
+            "Pueblo",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "5.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            136,
+            137,
+            148,
+            149
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Reyes",
+            ".",
+            "Pueblo",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "5.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            138,
+            150,
+            153
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Pueblo",
+            "Culhuacán",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            141,
+            153,
+            156
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Pueblo",
+            "Culhuacán",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "472",
+            "Basilio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            148,
+            163,
+            164
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "472",
+            "Basilio",
+            "Morales",
+            "."
+          ],
+          "after": [
+            "”",
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            149,
+            164,
+            165
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "472",
+            "Basilio",
+            "Morales",
+            "."
+          ],
+          "after": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            154,
+            154,
+            170,
+            171
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            154,
+            155,
+            171,
+            172
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            156,
+            156,
+            173,
+            176
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            156,
+            159,
+            176,
+            179
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "473",
+            "Gerardo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            166,
+            166,
+            186,
+            187
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "473",
+            "Gerardo",
+            "Valdés",
+            "."
+          ],
+          "after": [
+            "”",
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            166,
+            167,
+            187,
+            188
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "473",
+            "Gerardo",
+            "Valdés",
+            "."
+          ],
+          "after": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            172,
+            172,
+            193,
+            194
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            172,
+            173,
+            194,
+            195
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            174,
+            174,
+            196,
+            199
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            174,
+            177,
+            199,
+            202
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "474",
+            "Concepción"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            191,
+            191,
+            216,
+            217
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "barrio",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            191,
+            192,
+            217,
+            218
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "barrio",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            193,
+            193,
+            219,
+            222
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            193,
+            196,
+            222,
+            225
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "475",
+            "Juan"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            209,
+            209,
+            238,
+            239
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            209,
+            210,
+            239,
+            240
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "San",
+            "Antonio",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            211,
+            211,
+            241,
+            244
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            211,
+            214,
+            244,
+            247
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "476",
+            "Melitón"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            227,
+            260,
+            261
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            228,
+            261,
+            262
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            229,
+            229,
+            263,
+            266
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            229,
+            232,
+            266,
+            269
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "477",
+            "Luis"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            245,
+            282,
+            283
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            246,
+            283,
+            284
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            247,
+            247,
+            285,
+            288
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            247,
+            250,
+            288,
+            291
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "478",
+            "Francisco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            261,
+            261,
+            302,
+            303
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Pueblo",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            261,
+            262,
+            303,
+            304
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Pueblo",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            263,
+            263,
+            305,
+            308
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            263,
+            266,
+            308,
+            311
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "485",
+            "Rómulo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            276,
+            276,
+            321,
+            322
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Reyes",
+            ".",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "5.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            276,
+            277,
+            322,
+            323
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Reyes",
+            ".",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "5.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            278,
+            278,
+            324,
+            327
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            278,
+            281,
+            327,
+            330
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "494",
+            "Aurelio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            295,
+            295,
+            344,
+            345
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "José",
+            ",",
+            "Sección",
+            "6",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            295,
+            296,
+            345,
+            346
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "José",
+            ",",
+            "Sección",
+            "6",
+            "ª"
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            297,
+            297,
+            347,
+            350
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "6",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            297,
+            300,
+            350,
+            353
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "6",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "495",
+            "Cruz"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            307,
+            307,
+            360,
+            361
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "495",
+            "Cruz",
+            "Maya",
+            "."
+          ],
+          "after": [
+            "”",
+            "Santa",
+            "Bárbara",
+            ",",
+            "Sección"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            307,
+            308,
+            361,
+            362
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "495",
+            "Cruz",
+            "Maya",
+            "."
+          ],
+          "after": [
+            "Santa",
+            "Bárbara",
+            ",",
+            "Sección",
+            "2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            314,
+            314,
+            368,
+            369
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Bárbara",
+            ",",
+            "Sección",
+            "2",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            314,
+            315,
+            369,
+            370
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Bárbara",
+            ",",
+            "Sección",
+            "2",
+            "ª"
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            316,
+            316,
+            371,
+            374
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "2",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            316,
+            319,
+            374,
+            377
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "2",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "497",
+            "Antonio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            333,
+            333,
+            391,
+            392
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ticomán",
+            ",",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            333,
+            334,
+            392,
+            393
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ticomán",
+            ",",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            335,
+            335,
+            394,
+            397
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            335,
+            338,
+            397,
+            400
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "498",
+            "Maruel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            348,
+            348,
+            410,
+            411
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Cedillo",
+            ".",
+            "Sección",
+            "5",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "6.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            348,
+            349,
+            411,
+            412
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Cedillo",
+            ".",
+            "Sección",
+            "5",
+            "ª"
+          ],
+          "after": [
+            "6.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            350,
+            350,
+            413,
+            416
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "5",
+            "ª",
+            "”",
+            "6.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            350,
+            353,
+            416,
+            419
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "5",
+            "ª",
+            "”",
+            "6.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "499",
+            "Perfecto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            360,
+            426,
+            427
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "499",
+            "Perfecto",
+            "Morales",
+            "."
+          ],
+          "after": [
+            "”",
+            "1",
+            "ª",
+            "”",
+            "2.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            361,
+            427,
+            428
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "499",
+            "Perfecto",
+            "Morales",
+            "."
+          ],
+          "after": [
+            "1",
+            "ª",
+            "”",
+            "2.00",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            363,
+            363,
+            430,
+            431
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Morales",
+            ".",
+            "”",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            363,
+            364,
+            431,
+            432
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Morales",
+            ".",
+            "”",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            365,
+            365,
+            433,
+            436
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "1",
+            "ª",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            365,
+            368,
+            436,
+            439
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "1",
+            "ª",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "504",
+            "Felipe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            381,
+            381,
+            452,
+            453
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            381,
+            382,
+            453,
+            454
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ",",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            383,
+            383,
+            455,
+            458
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            383,
+            386,
+            458,
+            461
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Culhuacán",
+            ".",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "507",
+            "Isauro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            401,
+            401,
+            476,
+            477
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Reyes",
+            ",",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            401,
+            402,
+            477,
+            478
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Reyes",
+            ",",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            403,
+            403,
+            479,
+            482
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            403,
+            406,
+            482,
+            485
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "509",
+            "Benito"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            415,
+            416,
+            494,
+            495
+          ],
+          "spark": [
+            "Anaya"
+          ],
+          "alternative": [
+            "Apaya"
+          ],
+          "before": [
+            "Benito",
+            "Salazar",
+            ".",
+            "Calle",
+            "Avenida"
+          ],
+          "after": [
+            ",",
+            "Sección",
+            "2",
+            "ª",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            420,
+            420,
+            499,
+            500
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Anaya",
+            ",",
+            "Sección",
+            "2",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            420,
+            421,
+            500,
+            501
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Anaya",
+            ",",
+            "Sección",
+            "2",
+            "ª"
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            422,
+            422,
+            502,
+            505
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "2",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            422,
+            425,
+            505,
+            508
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "2",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "510",
+            "José"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            435,
+            518,
+            519
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Díaz",
+            ".",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            436,
+            519,
+            520
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Díaz",
+            ".",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            437,
+            437,
+            521,
+            524
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            437,
+            440,
+            524,
+            527
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "511",
+            "Agustín"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            454,
+            454,
+            541,
+            542
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "13",
+            ",",
+            "Sección",
+            "7",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            454,
+            455,
+            542,
+            543
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "13",
+            ",",
+            "Sección",
+            "7",
+            "ª"
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            456,
+            456,
+            544,
+            547
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "7",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            456,
+            459,
+            547,
+            550
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "7",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "519",
+            "Antonio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            471,
+            471,
+            562,
+            563
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Calle",
+            "Cuauhtémoc",
+            "número",
+            "43",
+            "."
+          ],
+          "after": [
+            "”",
+            "5.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            471,
+            472,
+            563,
+            564
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Calle",
+            "Cuauhtémoc",
+            "número",
+            "43",
+            "."
+          ],
+          "after": [
+            "5.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            473,
+            473,
+            565,
+            568
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "43",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            473,
+            476,
+            568,
+            571
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "43",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "520",
+            "Teófila"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            490,
+            490,
+            585,
+            586
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ignacio",
+            ",",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            490,
+            491,
+            586,
+            587
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ignacio",
+            ",",
+            "Sección",
+            "1",
+            "ª"
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            492,
+            492,
+            588,
+            591
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            492,
+            495,
+            591,
+            594
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "1",
+            "ª",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "530",
+            "Margarito"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            505,
+            505,
+            604,
+            605
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "González",
+            ".",
+            "Sección",
+            "6",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            505,
+            506,
+            605,
+            606
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "González",
+            ".",
+            "Sección",
+            "6",
+            "ª"
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            507,
+            507,
+            607,
+            610
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "6",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            507,
+            510,
+            610,
+            613
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "6",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "540",
+            "Narcisa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            522,
+            522,
+            625,
+            626
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Pueblo",
+            "de",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            522,
+            523,
+            626,
+            627
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Pueblo",
+            "de",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            524,
+            524,
+            628,
+            631
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            524,
+            527,
+            631,
+            634
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "541",
+            "Tomás"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            534,
+            534,
+            641,
+            642
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "541",
+            "Tomás",
+            "Santeliz",
+            "."
+          ],
+          "after": [
+            "”",
+            "Los",
+            "Reyes",
+            ".",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            534,
+            535,
+            642,
+            643
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "541",
+            "Tomás",
+            "Santeliz",
+            "."
+          ],
+          "after": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            538,
+            538,
+            646,
+            647
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "”",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            538,
+            539,
+            647,
+            648
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "”",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            540,
+            540,
+            649,
+            652
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            540,
+            543,
+            652,
+            655
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "547",
+            "Remigio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            550,
+            550,
+            662,
+            663
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "547",
+            "Remigio",
+            "Palma",
+            "."
+          ],
+          "after": [
+            "”",
+            "San",
+            "Lorerzo",
+            ".",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            550,
+            551,
+            663,
+            664
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "547",
+            "Remigio",
+            "Palma",
+            "."
+          ],
+          "after": [
+            "San",
+            "Lorerzo",
+            ".",
+            "”",
+            "4.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            552,
+            553,
+            665,
+            666
+          ],
+          "spark": [
+            "Lorerzo"
+          ],
+          "alternative": [
+            "Lorenzo"
+          ],
+          "before": [
+            "Remigio",
+            "Palma",
+            ".",
+            "”",
+            "San"
+          ],
+          "after": [
+            ".",
+            "”",
+            "4.00",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            554,
+            554,
+            667,
+            668
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "”",
+            "San",
+            "Lorerzo",
+            "."
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            554,
+            555,
+            668,
+            669
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "”",
+            "San",
+            "Lorerzo",
+            "."
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            556,
+            556,
+            670,
+            673
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "San",
+            "Lorerzo",
+            ".",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            556,
+            559,
+            673,
+            676
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "San",
+            "Lorerzo",
+            ".",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "552",
+            "Aniceto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            573,
+            573,
+            690,
+            691
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Antonio",
+            ",",
+            "pueblo",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            573,
+            574,
+            691,
+            692
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Antonio",
+            ",",
+            "pueblo",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            575,
+            575,
+            693,
+            696
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "pueblo",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            575,
+            578,
+            696,
+            699
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "pueblo",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "555",
+            "J"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            589,
+            589,
+            710,
+            711
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ricardo",
+            "D",
+            ".",
+            "Ortega",
+            "."
+          ],
+          "after": [
+            "”",
+            "San",
+            "Miguel",
+            ",",
+            "Sección"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            589,
+            590,
+            711,
+            712
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ricardo",
+            "D",
+            ".",
+            "Ortega",
+            "."
+          ],
+          "after": [
+            "San",
+            "Miguel",
+            ",",
+            "Sección",
+            "8"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            596,
+            596,
+            718,
+            719
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Miguel",
+            ",",
+            "Sección",
+            "8",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "4.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            596,
+            597,
+            719,
+            720
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Miguel",
+            ",",
+            "Sección",
+            "8",
+            "ª"
+          ],
+          "after": [
+            "4.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            598,
+            598,
+            721,
+            724
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "8",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            598,
+            601,
+            724,
+            727
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "8",
+            "ª",
+            "”",
+            "4.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "559",
+            "Francisco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            614,
+            614,
+            740,
+            741
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Pueblo",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            614,
+            615,
+            741,
+            742
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Pueblo",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            616,
+            616,
+            743,
+            746
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            616,
+            619,
+            746,
+            749
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "560",
+            "Macario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            626,
+            626,
+            756,
+            757
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "560",
+            "Macario",
+            "Fragoso",
+            "."
+          ],
+          "after": [
+            "”",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            626,
+            627,
+            757,
+            758
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "560",
+            "Macario",
+            "Fragoso",
+            "."
+          ],
+          "after": [
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            629,
+            629,
+            760,
+            761
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Fragoso",
+            ".",
+            "”",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            629,
+            630,
+            761,
+            762
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Fragoso",
+            ".",
+            "”",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            631,
+            631,
+            763,
+            766
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            631,
+            634,
+            766,
+            769
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "561",
+            "Antonio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            641,
+            641,
+            776,
+            777
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "561",
+            "Antonio",
+            "Morales",
+            "."
+          ],
+          "after": [
+            "”",
+            "Los",
+            "Reyes",
+            ".",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            641,
+            642,
+            777,
+            778
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "561",
+            "Antonio",
+            "Morales",
+            "."
+          ],
+          "after": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            645,
+            645,
+            781,
+            782
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "”",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            645,
+            646,
+            782,
+            783
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "”",
+            "Los",
+            "Reyes",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            647,
+            647,
+            784,
+            787
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            647,
+            650,
+            787,
+            790
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Los",
+            "Reyes",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "563",
+            "Felipe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            661,
+            661,
+            801,
+            802
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Barrio",
+            "de",
+            "Aculco",
+            "."
+          ],
+          "after": [
+            "”",
+            "2.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            661,
+            662,
+            802,
+            803
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Barrio",
+            "de",
+            "Aculco",
+            "."
+          ],
+          "after": [
+            "2.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            663,
+            663,
+            804,
+            807
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "de",
+            "Aculco",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            663,
+            666,
+            807,
+            810
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "de",
+            "Aculco",
+            ".",
+            "”",
+            "2.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "565",
+            "Antonio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            679,
+            679,
+            823,
+            824
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Culhuacán",
+            ",",
+            "San",
+            "Simón",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            679,
+            680,
+            824,
+            825
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Culhuacán",
+            ",",
+            "San",
+            "Simón",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            681,
+            681,
+            826,
+            829
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "San",
+            "Simón",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            681,
+            684,
+            829,
+            832
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "San",
+            "Simón",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "566",
+            "Albino"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            691,
+            691,
+            839,
+            840
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "566",
+            "Albino",
+            "Rodríguez",
+            "."
+          ],
+          "after": [
+            "”",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            691,
+            692,
+            840,
+            841
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "566",
+            "Albino",
+            "Rodríguez",
+            "."
+          ],
+          "after": [
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            694,
+            694,
+            843,
+            844
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Rodríguez",
+            ".",
+            "”",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            694,
+            695,
+            844,
+            845
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Rodríguez",
+            ".",
+            "”",
+            "Culhuacán",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            696,
+            696,
+            846,
+            849
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            696,
+            699,
+            849,
+            852
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "Culhuacán",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "568",
+            "Fernando"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            706,
+            706,
+            859,
+            860
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "568",
+            "Fernando",
+            "Rodríguez",
+            "."
+          ],
+          "after": [
+            "”",
+            "Aculco",
+            ".",
+            "”",
+            "5.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            706,
+            707,
+            860,
+            861
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "568",
+            "Fernando",
+            "Rodríguez",
+            "."
+          ],
+          "after": [
+            "Aculco",
+            ".",
+            "”",
+            "5.00",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            709,
+            709,
+            863,
+            864
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Rodríguez",
+            ".",
+            "”",
+            "Aculco",
+            "."
+          ],
+          "after": [
+            "”",
+            "5.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            709,
+            710,
+            864,
+            865
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Rodríguez",
+            ".",
+            "”",
+            "Aculco",
+            "."
+          ],
+          "after": [
+            "5.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            711,
+            711,
+            866,
+            869
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "Aculco",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            711,
+            714,
+            869,
+            872
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "”",
+            "Aculco",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "573",
+            "Sixto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            721,
+            721,
+            879,
+            880
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "573",
+            "Sixto",
+            "Contreras",
+            "."
+          ],
+          "after": [
+            "”",
+            "Santa",
+            "Cruz",
+            "Meyehualco",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            721,
+            722,
+            880,
+            881
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "573",
+            "Sixto",
+            "Contreras",
+            "."
+          ],
+          "after": [
+            "Santa",
+            "Cruz",
+            "Meyehualco",
+            ".",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            726,
+            726,
+            885,
+            886
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "”",
+            "Santa",
+            "Cruz",
+            "Meyehualco",
+            "."
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            726,
+            727,
+            886,
+            887
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "”",
+            "Santa",
+            "Cruz",
+            "Meyehualco",
+            "."
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            728,
+            728,
+            888,
+            891
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Cruz",
+            "Meyehualco",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            728,
+            731,
+            891,
+            894
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Cruz",
+            "Meyehualco",
+            ".",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "577",
+            "Pedro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            742,
+            742,
+            905,
+            906
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Santa",
+            "Cruz",
+            "Meyehualco",
+            "."
+          ],
+          "after": [
+            "”",
+            "5.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            742,
+            743,
+            906,
+            907
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "Santa",
+            "Cruz",
+            "Meyehualco",
+            "."
+          ],
+          "after": [
+            "5.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            744,
+            744,
+            908,
+            911
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Cruz",
+            "Meyehualco",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            744,
+            747,
+            911,
+            914
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Cruz",
+            "Meyehualco",
+            ".",
+            "”",
+            "5.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "588",
+            "Eulalia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            757,
+            757,
+            924,
+            925
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Granados",
+            ".",
+            "Sección",
+            "7",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            757,
+            758,
+            925,
+            926
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Granados",
+            ".",
+            "Sección",
+            "7",
+            "ª"
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            759,
+            759,
+            927,
+            930
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "7",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "T",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            759,
+            762,
+            930,
+            933
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Sección",
+            "7",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "T",
+            ".",
+            "—",
+            "591",
+            "Joaquín"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            769,
+            769,
+            940,
+            941
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "591",
+            "Joaquín",
+            "Neria",
+            "."
+          ],
+          "after": [
+            "”",
+            "7",
+            "ª",
+            "”",
+            "3.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            769,
+            770,
+            941,
+            942
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "—",
+            "591",
+            "Joaquín",
+            "Neria",
+            "."
+          ],
+          "after": [
+            "7",
+            "ª",
+            "”",
+            "3.00",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            772,
+            772,
+            944,
+            945
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Neria",
+            ".",
+            "”",
+            "7",
+            "ª"
+          ],
+          "after": [
+            "”",
+            "3.00",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            772,
+            773,
+            945,
+            946
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Neria",
+            ".",
+            "”",
+            "7",
+            "ª"
+          ],
+          "after": [
+            "3.00",
+            "”",
+            "”",
+            "”",
+            "La"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            774,
+            774,
+            947,
+            960
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ",",
+            ",",
+            "Miércoles",
+            "14",
+            "de",
+            "enero",
+            "de",
+            "1931",
+            "."
+          ],
+          "before": [
+            "”",
+            "7",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "La",
+            "imagen"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            774,
+            777,
+            960,
+            963
+          ],
+          "spark": [
+            "”",
+            "”",
+            "”"
+          ],
+          "alternative": [
+            "DIARIO",
+            "OFICIAL",
+            "11"
+          ],
+          "before": [
+            "”",
+            "7",
+            "ª",
+            "”",
+            "3.00"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            810,
+            812,
+            996,
+            996
+          ],
+          "spark": [
+            "|",
+            "11"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre",
+            "Ubicación",
+            "Capital",
+            "o"
+          ],
+          9,
+          0
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

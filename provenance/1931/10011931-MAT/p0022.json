@@ -1,0 +1,270 @@
+{
+  "source": {
+    "edition_id": "10011931-MAT",
+    "year": 1931,
+    "page": 22,
+    "path": "1931/01/10011931-MAT.pdf",
+    "pdf_sha256": "48ad4ee96b329b403fdc89f57b2ce103977ec9bc2282b7141113f5fd81f98c8d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/10011931-MAT-p0022.png",
+    "rendered_sha256": "c46f99c80d32f5695d8c8be842b6e191528021e1a282c6a5e52703f0ebc9a0ea",
+    "input_sha256": "c46f99c80d32f5695d8c8be842b6e191528021e1a282c6a5e52703f0ebc9a0ea",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9fe1f1ad3a5320fe4e079c66f85745e0285eea7d1860ed939cd711535de0e543",
+    "output_sha256": "8d84266afcd324afa91aba2a276af131c711d195b359c56c0deb776219a44bfe",
+    "finish_reason": "stop",
+    "tokens": 2542,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 2,
+      "text": 3,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 2.00",
+          [
+            [
+              1,
+              "8714",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "8742",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "8788",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "8714",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "8743",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "8788",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4a. del Ayuntamiento, letra G.",
+          [
+            [
+              1,
+              "8742",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "8743",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            172,
+            173,
+            172,
+            173
+          ],
+          "spark": [
+            "Aldaco"
+          ],
+          "alternative": [
+            "Alcacho"
+          ],
+          "before": [
+            "8716",
+            "Enrique",
+            "Torres",
+            "Calderón",
+            "."
+          ],
+          "after": [
+            "número",
+            "16",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            459,
+            460,
+            459,
+            460
+          ],
+          "spark": [
+            "Prfa"
+          ],
+          "alternative": [
+            "Pría"
+          ],
+          "before": [
+            "8736",
+            "Carmen",
+            "A",
+            ".",
+            "de"
+          ],
+          "after": [
+            ".",
+            "Avenida",
+            "Independencia",
+            "número",
+            "17"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            564,
+            565,
+            564,
+            565
+          ],
+          "spark": [
+            "8742"
+          ],
+          "alternative": [
+            "8743"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Genaro",
+            "Ceballos",
+            ".",
+            "4",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            898,
+            898,
+            898,
+            904
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "51",
+            ".",
+            ",",
+            ",",
+            "6,000.00"
+          ],
+          "after": [
+            "8907",
+            "Tomás",
+            "Cobo",
+            ".",
+            "Luis"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

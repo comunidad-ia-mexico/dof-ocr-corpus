@@ -1,0 +1,459 @@
+{
+  "source": {
+    "edition_id": "17021931-MAT",
+    "year": 1931,
+    "page": 20,
+    "path": "1931/02/17021931-MAT.pdf",
+    "pdf_sha256": "f2c479791b109da95870649921094d2a5e5ba647b60217a62c9f68bca904c1ef",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17021931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/17021931-MAT-p0020.png",
+    "rendered_sha256": "41bf46378b1f0770948561b5dcd8da6c3ba64c8232883cabc78d04aa6f35fc78",
+    "input_sha256": "41bf46378b1f0770948561b5dcd8da6c3ba64c8232883cabc78d04aa6f35fc78",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f0c3873bb2f46be4ca7f1f153ca89575e24dfd8bd6d5430ef49f5dd8f9790482",
+    "output_sha256": "dff1667f6222408a6b2f95657c4fe8135184004d7d15249b0cb257ad82f0273e",
+    "finish_reason": "stop",
+    "tokens": 2834,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "number": 5,
+      "text": 7
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Octubre de 1930"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            10,
+            0,
+            0
+          ],
+          "spark": [
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "Martes",
+            "17",
+            "de",
+            "febrero",
+            "de",
+            "1931",
+            "."
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            106,
+            107,
+            96,
+            96
+          ],
+          "spark": [
+            "50.00"
+          ],
+          "alternative": [],
+          "before": [
+            "número",
+            "69",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "50.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            139,
+            139,
+            128,
+            129
+          ],
+          "spark": [],
+          "alternative": [
+            "San"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "3108"
+          ],
+          "after": [
+            "Santiago",
+            "Arena",
+            "Z",
+            ".",
+            "Pino"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            139,
+            140,
+            129,
+            130
+          ],
+          "spark": [
+            "Santiago"
+          ],
+          "alternative": [
+            "tiago"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "3108"
+          ],
+          "after": [
+            "Arena",
+            "Z",
+            ".",
+            "Pino",
+            "Suárez"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            319,
+            320,
+            309,
+            310
+          ],
+          "spark": [
+            "3.00"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "$",
+            "5,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "3943"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            324,
+            324,
+            314,
+            315
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3943",
+            "Franz",
+            "Brejcher",
+            ".",
+            "Capuchinas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            368,
+            368,
+            359,
+            363
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "y",
+            ",",
+            ","
+          ],
+          "after": [
+            "225,000.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            383,
+            384,
+            378,
+            379
+          ],
+          "spark": [
+            "Gorodoquíñ"
+          ],
+          "alternative": [
+            "Gorodoquín"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "4231",
+            "Sara"
+          ],
+          "after": [
+            ".",
+            "5",
+            "de",
+            "Febrero",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            569,
+            570,
+            564,
+            565
+          ],
+          "spark": [
+            "18.00"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "número",
+            "106",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "18.00",
+            "Enero",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            572,
+            572,
+            567,
+            568
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "18.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "18.00",
+            "Enero",
+            ",",
+            ",",
+            "1931"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            611,
+            611,
+            607,
+            609
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2,100.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "30.00",
+            "Enero",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            857,
+            857,
+            855,
+            864
+          ],
+          "spark": [],
+          "alternative": [
+            "DIARIO",
+            "OFICIAL",
+            "Martes",
+            "17",
+            "de",
+            "Febrero",
+            "de",
+            "1931",
+            "."
+          ],
+          "before": [
+            "12.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

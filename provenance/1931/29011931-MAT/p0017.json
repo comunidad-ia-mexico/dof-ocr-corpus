@@ -1,0 +1,137 @@
+{
+  "source": {
+    "edition_id": "29011931-MAT",
+    "year": 1931,
+    "page": 17,
+    "path": "1931/01/29011931-MAT.pdf",
+    "pdf_sha256": "ac47a5a9b254ea455ef049e8bd42e1cdcd6975e289e3be8310c0950a9a8d01fe",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/29011931-MAT-p0017.png",
+    "rendered_sha256": "a30e7e3396d2e19fe6c4c7e55710a12e3656be9e6fd85b5bbae5fcdca339d037",
+    "input_sha256": "a30e7e3396d2e19fe6c4c7e55710a12e3656be9e6fd85b5bbae5fcdca339d037",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0e8dab29e5aa1ae6b0775777c684977e393337848f29c26ba3ef1f5109e88767",
+    "output_sha256": "f4f01e1415ddc8649eb4196c4309fe5827be06311e572cf38652ddf2c3784c57",
+    "finish_reason": "stop",
+    "tokens": 947,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 de marzo de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 de marzo de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            239,
+            238,
+            239
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            ":"
+          ],
+          "before": [
+            "520",
+            ",",
+            "Lomas",
+            "de",
+            "Chapultepec"
+          ],
+          "after": [
+            "—",
+            "Renta",
+            "$",
+            "60.00",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            323,
+            324,
+            323,
+            324
+          ],
+          "spark": [
+            "Testamentaria"
+          ],
+          "alternative": [
+            "Testamentaría"
+          ],
+          "before": [
+            "10",
+            "al",
+            "millar",
+            ".",
+            "3690"
+          ],
+          "after": [
+            "Alejo",
+            "Vargas",
+            ".",
+            "—",
+            "("
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

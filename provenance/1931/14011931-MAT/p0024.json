@@ -1,0 +1,301 @@
+{
+  "source": {
+    "edition_id": "14011931-MAT",
+    "year": 1931,
+    "page": 24,
+    "path": "1931/01/14011931-MAT.pdf",
+    "pdf_sha256": "95037ac4ccf2e7e67152ec8556a150310f763ce4f4c2c34e133fd18d1ae5a8ed",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-195848-919632/images/14011931-MAT-p0024.png",
+    "rendered_sha256": "52038e1e4b9d60068e4b44af7ab85fe79c4b427dd880267a658351c615d4e351",
+    "input_sha256": "52038e1e4b9d60068e4b44af7ab85fe79c4b427dd880267a658351c615d4e351",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "166b33940028dd0d43d47a354b7f7ad1557ac1c6578f64f281dc55c1727f9396",
+    "output_sha256": "d1aab1af9217d3acce381360a8a6bcf6fdd0b6d0cfca4084fc88b96b5a5ad0f6",
+    "finish_reason": "stop",
+    "tokens": 2824,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 2,
+      "block": 1,
+      "text": 3,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            10,
+            10,
+            10,
+            27
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "E",
+            "L",
+            "E",
+            "G",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "D",
+            "E",
+            "C",
+            "O",
+            "Y",
+            "O",
+            "A"
+          ],
+          "before": [
+            "1931",
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "DELEGACION",
+            "DE",
+            "COYOACAN",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            13,
+            27,
+            30
+          ],
+          "spark": [
+            "DELEGACION",
+            "DE",
+            "COYOACAN"
+          ],
+          "alternative": [
+            "C",
+            "A",
+            "N"
+          ],
+          "before": [
+            "1931",
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            161,
+            162,
+            178,
+            179
+          ],
+          "spark": [
+            "Mérigó"
+          ],
+          "alternative": [
+            "Mérigo"
+          ],
+          "before": [
+            "P",
+            ".",
+            "—",
+            "319",
+            "Carolina"
+          ],
+          "after": [
+            "Vda",
+            ".",
+            "de",
+            "S",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            428,
+            429,
+            445,
+            446
+          ],
+          "spark": [
+            "Reyes"
+          ],
+          "alternative": [
+            "Reyeros"
+          ],
+          "before": [
+            "P",
+            ".",
+            "—",
+            "346",
+            "Enrique"
+          ],
+          "after": [
+            ".",
+            "Colonia",
+            "Concepción",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            503,
+            504,
+            520,
+            521
+          ],
+          "spark": [
+            "135"
+          ],
+          "alternative": [
+            "185"
+          ],
+          "before": [
+            "M",
+            ".",
+            "de",
+            "Castro",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "2,100.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1066,
+            1066,
+            1083,
+            1085
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "8"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-195848-919632",
+  "plan_sha256": "8aaefff3f99d488eb2532fbacc4259ec034d47066fc5f34d5327b5ccf7200326",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
