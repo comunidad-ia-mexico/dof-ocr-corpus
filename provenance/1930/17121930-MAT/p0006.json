@@ -1,0 +1,277 @@
+{
+  "source": {
+    "edition_id": "17121930-MAT",
+    "year": 1930,
+    "page": 6,
+    "path": "1930/12/17121930-MAT.pdf",
+    "pdf_sha256": "482c9dfb1d0475ecc60c1aa8f976c33644d83eee22dde068c740d10ffe53b0b8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17121930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-182108-066614/images/17121930-MAT-p0006.png",
+    "rendered_sha256": "917f7f9387d3b7d86bae0f3b043dde0ed7383440cffc3feb366f73a3df49d3b1",
+    "input_sha256": "917f7f9387d3b7d86bae0f3b043dde0ed7383440cffc3feb366f73a3df49d3b1",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7c56d71a2abf8ee70fa964698e1cd899c87de5ad960c004722b2d8cf2fa3d871",
+    "output_sha256": "fc15d06bf8caf4a7b32e7ab7593d803925f81583795998e63ef83a0f154d0485",
+    "finish_reason": "stop",
+    "tokens": 2237,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "block": 1,
+      "text": 4
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              37,
+              6
+            ]
+          ],
+          [
+            [
+              37,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            39,
+            39,
+            39,
+            58
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "E",
+            "L",
+            "E",
+            "G",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "D",
+            "E",
+            "X",
+            "O",
+            "C",
+            "H",
+            "I",
+            "M",
+            "I"
+          ],
+          "before": [
+            "MODIFICADA",
+            ".",
+            "(",
+            "Continúa",
+            ")"
+          ],
+          "after": [
+            "DELEGACION",
+            "DE",
+            "XOCHIMILCO",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            39,
+            42,
+            58,
+            61
+          ],
+          "spark": [
+            "DELEGACION",
+            "DE",
+            "XOCHIMILCO"
+          ],
+          "alternative": [
+            "L",
+            "C",
+            "O"
+          ],
+          "before": [
+            "MODIFICADA",
+            ".",
+            "(",
+            "Continúa",
+            ")"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            171,
+            173,
+            190,
+            192
+          ],
+          "spark": [
+            "Ladislaol",
+            "Velasco"
+          ],
+          "alternative": [
+            "Ladislao",
+            "Velásco"
+          ],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "—",
+            "377"
+          ],
+          "after": [
+            ".",
+            "Barrio",
+            "Concepción",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            613,
+            614,
+            632,
+            633
+          ],
+          "spark": [
+            "Enríquez"
+          ],
+          "alternative": [
+            "Erriquez"
+          ],
+          "before": [
+            "S",
+            ".",
+            "—",
+            "517",
+            "Julián"
+          ],
+          "after": [
+            ".",
+            "Pueblo",
+            "Atlapulco",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            634,
+            635,
+            653,
+            654
+          ],
+          "spark": [
+            "Guadaluquita"
+          ],
+          "alternative": [
+            "Guadalupita"
+          ],
+          "before": [
+            "518",
+            "Pedro",
+            "Eslava",
+            ".",
+            "Barrio"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "8.00",
+            "Enero"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-182108-066614",
+  "plan_sha256": "e70209771ab37b235df23a452e7a382dc96e2b8f3ce5294cd70ed449858ccb26",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

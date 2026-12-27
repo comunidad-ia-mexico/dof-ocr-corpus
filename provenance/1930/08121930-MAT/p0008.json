@@ -1,0 +1,342 @@
+{
+  "source": {
+    "edition_id": "08121930-MAT",
+    "year": 1930,
+    "page": 8,
+    "path": "1930/12/08121930-MAT.pdf",
+    "pdf_sha256": "4030e4c573eaed436a88e7d5d344433802147877ca1781303d183bdfa69ac38e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08121930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-182108-066614/images/08121930-MAT-p0008.png",
+    "rendered_sha256": "61d26e801e82fd9716ee29f75695c437935552de92430391657235632679a477",
+    "input_sha256": "61d26e801e82fd9716ee29f75695c437935552de92430391657235632679a477",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "dc6f1f560ee6cdde4d4f435e4e62510fbe872a826753c8c54fa73ac2213d6c03",
+    "output_sha256": "acd60ad92546427250bc852ca2ace867f0b7a16a8863f8e5e2422cef67afb32d",
+    "finish_reason": "stop",
+    "tokens": 2472,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 2,
+      "text": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 50.00",
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Dominó. ,, 10.00",
+          [
+            [
+              1,
+              "43027",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "43122",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "43610",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "43027",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "43122",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "43610",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "diciembre",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            381,
+            382,
+            382,
+            383
+          ],
+          "spark": [
+            "Cuauhemotzin"
+          ],
+          "alternative": [
+            "Cuauhemotzín"
+          ],
+          "before": [
+            ",",
+            "43068",
+            "Pedro",
+            "Zárate",
+            "."
+          ],
+          "after": [
+            "número",
+            "134",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            446,
+            447,
+            447,
+            448
+          ],
+          "spark": [
+            "Cuauhtemotzin"
+          ],
+          "alternative": [
+            "Cuauhtemotzín"
+          ],
+          "before": [
+            "43122",
+            "Puertas",
+            "y",
+            "García",
+            "."
+          ],
+          "after": [
+            "número",
+            "417",
+            ".",
+            "Dominó",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            638,
+            639,
+            639,
+            640
+          ],
+          "spark": [
+            "Cuauhtemotzin"
+          ],
+          "alternative": [
+            "Cuauhtemotzín"
+          ],
+          "before": [
+            ",",
+            "43686",
+            "Clara",
+            "García",
+            "."
+          ],
+          "after": [
+            "número",
+            "42",
+            ",",
+            "accesoría",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            791,
+            792,
+            792,
+            793
+          ],
+          "spark": [
+            "accesoria"
+          ],
+          "alternative": [
+            "accesoría"
+          ],
+          "before": [
+            "y",
+            "Lavista",
+            "número",
+            "90",
+            ","
+          ],
+          "after": [
+            "H",
+            ".",
+            "Fr",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            840,
+            842,
+            841,
+            841
+          ],
+          "spark": [
+            "|",
+            "8"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-182108-066614",
+  "plan_sha256": "e70209771ab37b235df23a452e7a382dc96e2b8f3ce5294cd70ed449858ccb26",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

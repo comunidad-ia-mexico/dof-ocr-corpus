@@ -1,0 +1,333 @@
+{
+  "source": {
+    "edition_id": "16121930-MAT",
+    "year": 1930,
+    "page": 7,
+    "path": "1930/12/16121930-MAT.pdf",
+    "pdf_sha256": "a9c6c4be47034f2f4d2b45ff7f17cd0f90862c051f796e65dbc6534eced1e879",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=16121930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-182108-066614/images/16121930-MAT-p0007.png",
+    "rendered_sha256": "f3400ce45bae17c7a4455b705e5af1d714af88fc4afc636d7948897f178b3e74",
+    "input_sha256": "f3400ce45bae17c7a4455b705e5af1d714af88fc4afc636d7948897f178b3e74",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0b64cc9d0468b41b5c28a886f18ac2dfc09806a4ac306774ad2920f02c5a81c6",
+    "output_sha256": "8dff659e9fec3b2795d5f454c53d413270e783676d8a18b4f951a2fb46dda655",
+    "finish_reason": "stop",
+    "tokens": 2466,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 6,
+      "table": 1,
+      "number": 3,
+      "text": 3,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Noviembre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              43,
+              6
+            ]
+          ],
+          [
+            [
+              43,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            9,
+            0,
+            0
+          ],
+          "spark": [
+            "Martes",
+            "16",
+            "de",
+            "diciembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            246,
+            236,
+            237
+          ],
+          "spark": [
+            "Fronte"
+          ],
+          "alternative": [
+            "Frente"
+          ],
+          "before": [
+            "—",
+            "529",
+            "Francisco",
+            "Echeverría",
+            "."
+          ],
+          "after": [
+            "Escuela",
+            "San",
+            "Andrés",
+            "Tetepilco",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            264,
+            265,
+            255,
+            256
+          ],
+          "spark": [
+            "Kagán"
+          ],
+          "alternative": [
+            "Kágan"
+          ],
+          "before": [
+            "R",
+            ".",
+            "—",
+            "541",
+            "Isaac"
+          ],
+          "after": [
+            ".",
+            "Víctor",
+            "Hugo",
+            "y",
+            "Antillas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            287,
+            288,
+            278,
+            279
+          ],
+          "spark": [
+            "Cuarta"
+          ],
+          "alternative": [
+            "Cuarto"
+          ],
+          "before": [
+            "J",
+            ".",
+            "de",
+            "Arronis",
+            "."
+          ],
+          "after": [
+            "Sevilla",
+            ",",
+            "Portales",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            760,
+            760,
+            751,
+            761
+          ],
+          "spark": [],
+          "alternative": [
+            "Martes",
+            "16",
+            "de",
+            "diciembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "."
+          ],
+          "before": [
+            ",",
+            "4.65",
+            "No",
+            "alteró",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            793,
+            793,
+            794,
+            800
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "Copia",
+            "DOF",
+            "7",
+            "-",
+            "16"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": [
+            "|",
+            "7"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre",
+            "Ubicación",
+            "Capital",
+            "o"
+          ],
+          9,
+          0
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-182108-066614",
+  "plan_sha256": "e70209771ab37b235df23a452e7a382dc96e2b8f3ce5294cd70ed449858ccb26",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,686 @@
+{
+  "source": {
+    "edition_id": "09121930-MAT",
+    "year": 1930,
+    "page": 28,
+    "path": "1930/12/09121930-MAT.pdf",
+    "pdf_sha256": "9f867be81bc415e10a3700084b54fcdecbc0fd5c003451d62eec0a12cd29d3d0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09121930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-182108-066614/images/09121930-MAT-p0028.png",
+    "rendered_sha256": "638414333e41761a30551d4e44c2559d62b9fecfea01645612b24982e82ed9ea",
+    "input_sha256": "638414333e41761a30551d4e44c2559d62b9fecfea01645612b24982e82ed9ea",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "29a9c43123f64ac44e43f93b2cd6bd0ca08e1c63c3377673e01f582ecf8c19b4",
+    "output_sha256": "bcefdc64cf28a7d2c5bca350f20f6dcccbd149c9504352938ec5e845864c4859",
+    "finish_reason": "stop",
+    "tokens": 2617,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 14
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          7
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 1929.",
+          [
+            [
+              1,
+              "52276",
+              "column 6"
+            ],
+            [
+              1,
+              "52279",
+              "column 6"
+            ],
+            [
+              1,
+              "52283",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "52276",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52279",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52283",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 1930.",
+          [
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 10.00",
+          [
+            [
+              1,
+              "51654",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "51990",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "51654",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "51990",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 15.00",
+          [
+            [
+              1,
+              "51787",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52244",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "51787",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52244",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 25.00",
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "51286",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 40.00",
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 5.00",
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52242",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52276",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52277",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52278",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52279",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52283",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52242",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52276",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52277",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52278",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52279",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52283",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 6.00",
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52282",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "52282",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 60.00",
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 7.00",
+          [
+            [
+              1,
+              "52275",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "52275",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 9.17",
+          [
+            [
+              1,
+              "52234",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "52234",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Agosto ,, 1930.",
+          [
+            [
+              1,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Enero ,, 1929.",
+          [
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "52275",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52275",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Octubre ,, 1930.",
+          [
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "52235",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "52235",
+              "Fecha de Vigencia"
+            ],
+            [
+              1,
+              "",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-182108-066614",
+  "plan_sha256": "e70209771ab37b235df23a452e7a382dc96e2b8f3ce5294cd70ed449858ccb26",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

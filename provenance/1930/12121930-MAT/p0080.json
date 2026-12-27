@@ -1,0 +1,234 @@
+{
+  "source": {
+    "edition_id": "12121930-MAT",
+    "year": 1930,
+    "page": 80,
+    "path": "1930/12/12121930-MAT.pdf",
+    "pdf_sha256": "8efc134f3f3982942e21d5a3ff03dfd34fb07582ae7bc28d2842e8852d7e4670",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12121930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-182108-066614/images/12121930-MAT-p0080.png",
+    "rendered_sha256": "45609f9a0694afe4bef7b382fb05a7a5886823593e9f4deb6e8524ea61a12282",
+    "input_sha256": "45609f9a0694afe4bef7b382fb05a7a5886823593e9f4deb6e8524ea61a12282",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "02d17a0a741bfa1ed1400c249c999e4fd52589e1ecd19663fe28441183459a93",
+    "output_sha256": "416182d9b636b9b480a2d5050a0f6981770f14341916ff5910f80d57974e24bd",
+    "finish_reason": "stop",
+    "tokens": 1887,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 2,
+      "number": 1,
+      "block": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "50 Octubre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "50 Octubre de 1930"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            163,
+            162,
+            163
+          ],
+          "spark": [
+            "accesoría"
+          ],
+          "alternative": [
+            "accesoria"
+          ],
+          "before": [
+            "Avenida",
+            "Tacubaya",
+            "número",
+            "15",
+            ","
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "5.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            405,
+            406,
+            405,
+            406
+          ],
+          "spark": [
+            "accesoría"
+          ],
+          "alternative": [
+            "accesoria"
+          ],
+          "before": [
+            "o",
+            ".",
+            "de",
+            "Mayo",
+            ","
+          ],
+          "after": [
+            "número",
+            "220",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            629,
+            636,
+            629,
+            636
+          ],
+          "spark": [
+            "64",
+            "|",
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "64",
+            "-",
+            "64",
+            "|",
+            "64"
+          ],
+          "before": [
+            "Oficina",
+            ",",
+            "Joaquín",
+            "Dondé",
+            "."
+          ],
+          "after": [
+            "se",
+            "originó",
+            "de",
+            "un",
+            "proceso"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            636,
+            664,
+            636,
+            636
+          ],
+          "spark": [
+            "se",
+            "originó",
+            "de",
+            "un",
+            "proceso",
+            "de",
+            "digitalización",
+            "a",
+            "partir",
+            "del",
+            "original",
+            "que",
+            "refleja",
+            "el",
+            "estado",
+            "en",
+            "que",
+            "se",
+            "encuentra",
+            ".",
+            "Estamos",
+            "trabajando",
+            "para",
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-182108-066614",
+  "plan_sha256": "e70209771ab37b235df23a452e7a382dc96e2b8f3ce5294cd70ed449858ccb26",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

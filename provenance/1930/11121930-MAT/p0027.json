@@ -1,0 +1,394 @@
+{
+  "source": {
+    "edition_id": "11121930-MAT",
+    "year": 1930,
+    "page": 27,
+    "path": "1930/12/11121930-MAT.pdf",
+    "pdf_sha256": "71ba575333d99454d42a63a435c2fac9af71089615257b8ac10565c15970bae0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=11121930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-182108-066614/images/11121930-MAT-p0027.png",
+    "rendered_sha256": "4721b809bfc0a68b606484b3e678319fd25ef7a0fcb8eb51e312cc8ec4bd1680",
+    "input_sha256": "4721b809bfc0a68b606484b3e678319fd25ef7a0fcb8eb51e312cc8ec4bd1680",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "796345a2667d3f6ceecc33972dd25d57979450e155fa37e79b4a9c095ce858eb",
+    "output_sha256": "b5043c0ac161bde8a6c7f63fef21df1c4ec9c87431324608438c43a133cd9754",
+    "finish_reason": "stop",
+    "tokens": 2299,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 3,
+      "text": 6,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Julio de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Julio de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, ,, 10.00",
+          [
+            [
+              1,
+              "82418",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "80785",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "82418",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Fr. $ 25.00",
+          [
+            [
+              1,
+              "80734",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "80784",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Plaza Romita número 28.",
+          [
+            [
+              1,
+              "80734",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "80784",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            13,
+            14,
+            13,
+            13
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de",
+            "Cuenta"
+          ],
+          "after": [
+            "Nombre",
+            "Ubicación",
+            "Capital",
+            "o",
+            "Cuota"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            22,
+            23,
+            21,
+            22
+          ],
+          "spark": [
+            "80734"
+          ],
+          "alternative": [
+            "80784"
+          ],
+          "before": [
+            "o",
+            "Cuota",
+            "Fecha",
+            "de",
+            "Vigencia"
+          ],
+          "after": [
+            "Leandro",
+            "Goldaraz",
+            ".",
+            "Plaza",
+            "Romita"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            60,
+            61,
+            59,
+            60
+          ],
+          "spark": [
+            "80735"
+          ],
+          "alternative": [
+            "80785"
+          ],
+          "before": [
+            "5.00",
+            "Julio",
+            "de",
+            "1930",
+            "."
+          ],
+          "after": [
+            "Isabel",
+            "Robledo",
+            ".",
+            "Guaymas",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            70,
+            70,
+            69,
+            71
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "y",
+            "Puebla",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "10.00",
+            "No",
+            "altera",
+            ".",
+            "80897"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            143,
+            143,
+            144,
+            146
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "252",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "12,400.00",
+            "Adic",
+            ".",
+            "Art",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            649,
+            650,
+            652,
+            653
+          ],
+          "spark": [
+            "Pia"
+          ],
+          "alternative": [
+            "Pla"
+          ],
+          "before": [
+            ",",
+            ",",
+            "82422",
+            "Gerardo",
+            "García"
+          ],
+          "after": [
+            ".",
+            "Av",
+            ".",
+            "Sonora",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            689,
+            690,
+            692,
+            693
+          ],
+          "spark": [
+            "Palemón"
+          ],
+          "alternative": [
+            "Palémon"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "82424"
+          ],
+          "after": [
+            "Hinojosa",
+            ".",
+            "Av",
+            ".",
+            "Sonora"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            705,
+            705,
+            708,
+            710
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "2.00"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "82425"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-182108-066614",
+  "plan_sha256": "e70209771ab37b235df23a452e7a382dc96e2b8f3ce5294cd70ed449858ccb26",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
