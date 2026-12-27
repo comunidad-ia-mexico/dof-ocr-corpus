@@ -1,0 +1,567 @@
+{
+  "source": {
+    "edition_id": "11031932-MAT",
+    "year": 1932,
+    "page": 51,
+    "path": "1932/03/11031932-MAT.pdf",
+    "pdf_sha256": "83e61a8c444f263eb09819ad9b02ecc7f1d41d69873c33299b92d5d7d2d3c167",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=11031932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-134626-810910/images/11031932-MAT-p0051.png",
+    "rendered_sha256": "2386a6212594b16ced3dc440d37fc94cd7f7d790bb114502a7b0bd7af14e19b8",
+    "input_sha256": "2386a6212594b16ced3dc440d37fc94cd7f7d790bb114502a7b0bd7af14e19b8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "13669ef4546dab76a01cb6e16f907f36b197952deff78f6e07cd926144f1d336",
+    "output_sha256": "c5d99207ca3ce8963833f2c53ab3e46590533786fe4b05c7f2c27cd6d0d98ec5",
+    "finish_reason": "stop",
+    "tokens": 1481,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 3,
+      "number": 3,
+      "text": 10
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          5
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          42
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              38,
+              4
+            ]
+          ],
+          [
+            [
+              38,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 3.81",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Juan P. Lozano y L.—Avenida Juárez número 148",
+          [
+            [
+              1,
+              "",
+              "Causante y ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $15.00",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            37,
+            38,
+            37,
+            38
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "0.30"
+          ],
+          "before": [
+            "$",
+            "250.00",
+            "$",
+            "63.50",
+            "Excedencia"
+          ],
+          "after": [
+            ",",
+            "0.80",
+            "$",
+            "64.30",
+            "Federal"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            38,
+            40,
+            38,
+            38
+          ],
+          "spark": [
+            ",",
+            "0.80"
+          ],
+          "alternative": [],
+          "before": [
+            "250.00",
+            "$",
+            "63.50",
+            "Excedencia",
+            ","
+          ],
+          "after": [
+            "$",
+            "64.30",
+            "Federal",
+            "sobre",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            82,
+            84,
+            80,
+            80
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "125.00",
+            "$",
+            "31.75",
+            "Excedencia"
+          ],
+          "after": [
+            "3.94",
+            "$",
+            "35.69",
+            "Federal",
+            "sobre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            120,
+            122,
+            116,
+            116
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "150.00",
+            "$",
+            "38.10",
+            "Excedencia"
+          ],
+          "after": [
+            "5.74",
+            "$",
+            "43.84",
+            "Federal",
+            "sobre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            145,
+            146,
+            139,
+            139
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Santa",
+            "Cruz",
+            "núm",
+            ".",
+            "30"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "196.66",
+            "$",
+            "49.95"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            152,
+            154,
+            145,
+            145
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "196.66",
+            "$",
+            "49.95",
+            "Excedencia"
+          ],
+          "after": [
+            "5.41",
+            "$",
+            "55.36",
+            "Federal",
+            "sobre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            185,
+            187,
+            176,
+            176
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "181.66",
+            "$",
+            "46.14",
+            "Excedencia"
+          ],
+          "after": [
+            "4.95",
+            "$",
+            "51.09",
+            "Federal",
+            "sobre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            225,
+            227,
+            214,
+            214
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "43.48",
+            "Federal",
+            "sobre",
+            "$",
+            "43.48"
+          ],
+          "after": [
+            "8.70",
+            "$",
+            "52.18",
+            "66081",
+            "Luz"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            262,
+            264,
+            249,
+            249
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "27.94",
+            "Federal",
+            "sobre",
+            "$",
+            "27.94"
+          ],
+          "after": [
+            "5.60",
+            "$",
+            "33.54",
+            "Juan",
+            "P"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            267,
+            267,
+            252,
+            253
+          ],
+          "spark": [],
+          "alternative": [
+            "66128"
+          ],
+          "before": [
+            ",",
+            ",",
+            "5.60",
+            "$",
+            "33.54"
+          ],
+          "after": [
+            "Juan",
+            "P",
+            ".",
+            "Lozano",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            288,
+            290,
+            274,
+            274
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "3.81",
+            "Federal",
+            "sobre",
+            "$",
+            "3.81"
+          ],
+          "after": [
+            "0.80",
+            "$",
+            "4.61",
+            "66171",
+            "Guadalupe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            314,
+            316,
+            298,
+            298
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "19.05",
+            "Federal",
+            "sobre",
+            "$",
+            "19.05"
+          ],
+          "after": [
+            "3.85",
+            "$",
+            "22.90",
+            "Copia",
+            "DOF"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            321,
+            322,
+            303,
+            304
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "3.85",
+            "$",
+            "22.90",
+            "Copia",
+            "DOF"
+          ],
+          "after": [
+            "19",
+            "-",
+            "32",
+            "|",
+            "La"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-134626-810910",
+  "plan_sha256": "6026810833db797794b4364edd91037865bac1bf4819fa4e943aa44f9999ff59",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

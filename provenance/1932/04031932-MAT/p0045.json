@@ -1,0 +1,251 @@
+{
+  "source": {
+    "edition_id": "04031932-MAT",
+    "year": 1932,
+    "page": 45,
+    "path": "1932/03/04031932-MAT.pdf",
+    "pdf_sha256": "80e777f3765ee3d8857f9c14558b9245f3c1801ca099baa2914b7c45c5ebbf69",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04031932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-134626-810910/images/04031932-MAT-p0045.png",
+    "rendered_sha256": "c63d4f2599f9178e7f6604ffb105b1933b1c83f1f03a5b5cca895dce48729400",
+    "input_sha256": "c63d4f2599f9178e7f6604ffb105b1933b1c83f1f03a5b5cca895dce48729400",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0b8f6458da3d35e7f612775d729e8c9dd82f9fca4dd1172403a5a9f69be1c85f",
+    "output_sha256": "5bc4513d4b8ae1a2102507c135ced1f0bb55835ae94b4e5032d8bf035e578e0e",
+    "finish_reason": "stop",
+    "tokens": 1563,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          32
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              38,
+              5
+            ]
+          ],
+          [
+            [
+              38,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 18.29",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 38.10",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 54.87",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 67.08",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 91.45",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            325,
+            325,
+            325,
+            331
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "29",
+            "-",
+            "32",
+            "|"
+          ],
+          "before": [
+            ",",
+            ",",
+            "9.15",
+            "$",
+            "54.87"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-134626-810910",
+  "plan_sha256": "6026810833db797794b4364edd91037865bac1bf4819fa4e943aa44f9999ff59",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

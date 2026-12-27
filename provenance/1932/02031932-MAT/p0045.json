@@ -1,0 +1,666 @@
+{
+  "source": {
+    "edition_id": "02031932-MAT",
+    "year": 1932,
+    "page": 45,
+    "path": "1932/03/02031932-MAT.pdf",
+    "pdf_sha256": "e3cb78e8853044e43a8c321cc985e6cd56b53e05d4bee7944670e45d55615a59",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02031932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-134626-810910/images/02031932-MAT-p0045.png",
+    "rendered_sha256": "a7430de6db7a2537cb4f86abfe7f2665ad993985f1ffea3c97073b471aa2be24",
+    "input_sha256": "a7430de6db7a2537cb4f86abfe7f2665ad993985f1ffea3c97073b471aa2be24",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e041d42284045eaefdbebe1d5c0cf94e7b2e47ba3332316235122973abb22ae2",
+    "output_sha256": "18f27df973faf7679a103f1382ef6f5d9b4a78ff0a57844196cb8613f28eba51",
+    "finish_reason": "stop",
+    "tokens": 1586,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 3,
+      "text": 16,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 10.45",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 25.73",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 51.28",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            18,
+            17,
+            18
+          ],
+          "spark": [
+            "Cella"
+          ],
+          "alternative": [
+            "Celia"
+          ],
+          "before": [
+            "y",
+            "ubicación",
+            "Base",
+            "Cuota",
+            "34763"
+          ],
+          "after": [
+            "Simó",
+            "de",
+            "Muñoz",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            35,
+            35,
+            35,
+            37
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "105.00",
+            "$",
+            "26.67",
+            "Menos",
+            "terreno"
+          ],
+          "after": [
+            ",",
+            ",",
+            "2.00",
+            "$",
+            "24.67"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            44,
+            44,
+            46,
+            48
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "24.67",
+            "Federal",
+            "sobre",
+            "$",
+            "24.67"
+          ],
+          "after": [
+            ",",
+            ",",
+            "4.95",
+            "$",
+            "29.62"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            67,
+            67,
+            71,
+            73
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "208.92",
+            "Federal",
+            "sobre",
+            "$",
+            "208.92"
+          ],
+          "after": [
+            ",",
+            ",",
+            "41.80",
+            "$",
+            "250.72"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            93,
+            93,
+            99,
+            101
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "$",
+            "1,064.63",
+            "$",
+            "270.42",
+            "Agua"
+          ],
+          "after": [
+            "36.00",
+            "Federal",
+            "sobre",
+            "$",
+            "270.42"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            98,
+            106,
+            108
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "36.00",
+            "Federal",
+            "sobre",
+            "$",
+            "270.42"
+          ],
+          "after": [
+            ",",
+            ",",
+            "54.10",
+            "$",
+            "360.52"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            124,
+            124,
+            134,
+            136
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "$",
+            "125.00",
+            "$",
+            "31.75",
+            "Excedencia"
+          ],
+          "after": [
+            ",",
+            ",",
+            "0.93",
+            "$",
+            "32.73"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            126,
+            127,
+            138,
+            139
+          ],
+          "spark": [
+            "0.93"
+          ],
+          "alternative": [
+            "0.98"
+          ],
+          "before": [
+            "$",
+            "31.75",
+            "Excedencia",
+            ",",
+            ","
+          ],
+          "after": [
+            "$",
+            "32.73",
+            "Agua",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            137,
+            137,
+            149,
+            151
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "32.73"
+          ],
+          "after": [
+            ",",
+            ",",
+            "6.55",
+            "$",
+            "51.28"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            158,
+            158,
+            172,
+            174
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "45.00",
+            "$",
+            "11.43",
+            "Menos",
+            "terreno"
+          ],
+          "after": [
+            ",",
+            ",",
+            "2.73",
+            "$",
+            "8.70"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            167,
+            167,
+            183,
+            185
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "8.70",
+            "Federal",
+            "sobre",
+            "$",
+            "8.70"
+          ],
+          "after": [
+            ",",
+            ",",
+            "1.75",
+            "$",
+            "10.45"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            194,
+            194,
+            212,
+            214
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "11.43"
+          ],
+          "after": [
+            ",",
+            ",",
+            "2.30",
+            "$",
+            "25.73"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            230,
+            230,
+            250,
+            252
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "Avenida",
+            "Chapultepec",
+            "núm",
+            ".",
+            "45"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "131.25",
+            "$",
+            "33.34"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            239,
+            239,
+            261,
+            263
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "33.34",
+            "Federal",
+            "sobre",
+            "$",
+            "33.34"
+          ],
+          "after": [
+            ",",
+            ",",
+            "6.70",
+            "$",
+            "40.04"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            270,
+            270,
+            294,
+            296
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "58.42",
+            "Federal",
+            "sobre",
+            "$",
+            "58.42"
+          ],
+          "after": [
+            ",",
+            ",",
+            "11.70",
+            "$",
+            "70.12"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            294,
+            294,
+            320,
+            322
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "45.72",
+            "Federal",
+            "sobre",
+            "$",
+            "45.72"
+          ],
+          "after": [
+            ",",
+            ",",
+            "9.15",
+            "$",
+            "54.87"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            322,
+            322,
+            350,
+            352
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "391.44"
+          ],
+          "after": [
+            ",",
+            ",",
+            "78.30",
+            "$",
+            "481.74"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-134626-810910",
+  "plan_sha256": "6026810833db797794b4364edd91037865bac1bf4819fa4e943aa44f9999ff59",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

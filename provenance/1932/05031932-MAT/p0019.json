@@ -1,0 +1,211 @@
+{
+  "source": {
+    "edition_id": "05031932-MAT",
+    "year": 1932,
+    "page": 19,
+    "path": "1932/03/05031932-MAT.pdf",
+    "pdf_sha256": "03472a489536d2b15b87dd5718606dec180582ef82deeeb6a7ece4dba76ab393",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05031932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-134626-810910/images/05031932-MAT-p0019.png",
+    "rendered_sha256": "d5a1127a8955752b2967ca1d0ff34b5b60b2221ae88c07cdb87d165a79f4013f",
+    "input_sha256": "d5a1127a8955752b2967ca1d0ff34b5b60b2221ae88c07cdb87d165a79f4013f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "758d87d05bfa6fc73fc6b4cbe994333cebe4ad1f7b3971e515a0aadf3bceeb54",
+    "output_sha256": "a89380810ec57ace3a84f1d8e4347597fed6785b6894e8d8deb3aa271673bcbe",
+    "finish_reason": "stop",
+    "tokens": 1418,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 2,
+      "text": 2,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 16.27",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 42.38",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            205,
+            205,
+            205,
+            206
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "—",
+            "Nautla",
+            "núm",
+            ".",
+            "13"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "150.00",
+            "$",
+            "38.10"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            235,
+            235,
+            236,
+            237
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "—",
+            "Manzanillo",
+            "núm",
+            ".",
+            "141"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "60.00",
+            "$",
+            "15.24"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            281,
+            281,
+            283,
+            289
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "3",
+            "-",
+            "32",
+            "|"
+          ],
+          "before": [
+            ",",
+            ",",
+            "2.75",
+            "$",
+            "16.27"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-134626-810910",
+  "plan_sha256": "6026810833db797794b4364edd91037865bac1bf4819fa4e943aa44f9999ff59",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

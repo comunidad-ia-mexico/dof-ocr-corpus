@@ -1,0 +1,389 @@
+{
+  "source": {
+    "edition_id": "16031932-MAT",
+    "year": 1932,
+    "page": 42,
+    "path": "1932/03/16031932-MAT.pdf",
+    "pdf_sha256": "8b75701054109e2d475d645e5ae9d9abac0559df6d02f28cb339b12f8eeb13ea",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=16031932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-134626-810910/images/16031932-MAT-p0042.png",
+    "rendered_sha256": "1cb41cfb00ba297f500e78da0744c075567641dd90d27a4ae0047aa133d342de",
+    "input_sha256": "1cb41cfb00ba297f500e78da0744c075567641dd90d27a4ae0047aa133d342de",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "59b056986c232520b1c6d2fd988312da748d081587918bcea2c916dd62fcb6eb",
+    "output_sha256": "3bc31015b6332afd7a5c77357f6b7dc2922d201e92fd8d4db7d7a0cc4da67807",
+    "finish_reason": "stop",
+    "tokens": 1519,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 5,
+      "number": 2,
+      "text": 4
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          41
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              40,
+              5
+            ]
+          ],
+          [
+            [
+              39,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 22.86",
+          [
+            [
+              1,
+              "5837",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "5837",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 27.94",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "5836",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "P. C. de Escalante y E.—Chapala núm. 440 y Ferrocarril de Cuernavaca",
+          [
+            [
+              1,
+              "5837",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "5837",
+              "Causante y ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $110.00",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "5836",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $90.00",
+          [
+            [
+              1,
+              "5837",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "5837",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            54,
+            55
+          ],
+          "spark": [
+            "14"
+          ],
+          "alternative": [
+            "11"
+          ],
+          "before": [
+            "de",
+            "García",
+            ".",
+            "—",
+            "Avenida"
+          ],
+          "after": [
+            ",",
+            "lotes",
+            "250",
+            "y",
+            "251"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            112,
+            112,
+            112,
+            114
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "de",
+            "Barcelona",
+            "núm",
+            ".",
+            "30"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "50.00",
+            "$",
+            "12.70"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            203,
+            205,
+            207
+          ],
+          "spark": [],
+          "alternative": [
+            "-",
+            "-"
+          ],
+          "before": [
+            "Eduwigis",
+            "Games",
+            "de",
+            "Arbaiz",
+            ","
+          ],
+          "after": [
+            "—",
+            "Calle",
+            "15",
+            "núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            204,
+            207,
+            208
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [
+            "-"
+          ],
+          "before": [
+            "Eduwigis",
+            "Games",
+            "de",
+            "Arbaiz",
+            ","
+          ],
+          "after": [
+            "Calle",
+            "15",
+            "núm",
+            ".",
+            "74"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            267,
+            267,
+            271,
+            273
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "Lote",
+            "2",
+            ",",
+            "manzana",
+            "10"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "110.00",
+            "$",
+            "27.94"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            310,
+            310,
+            316,
+            322
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "26",
+            "-",
+            "32",
+            "|"
+          ],
+          "before": [
+            "$",
+            "22.86",
+            "4.60",
+            "$",
+            "27.46"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-134626-810910",
+  "plan_sha256": "6026810833db797794b4364edd91037865bac1bf4819fa4e943aa44f9999ff59",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
