@@ -1,0 +1,962 @@
+{
+  "source": {
+    "edition_id": "01091931-MAT",
+    "year": 1931,
+    "page": 15,
+    "path": "1931/09/01091931-MAT.pdf",
+    "pdf_sha256": "04cc56b93a6980732313b195b70b5ed7058bd84b945b33561a98f7fefeda6cee",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-035530-446205/images/01091931-MAT-p0015.png",
+    "rendered_sha256": "e81cfdc302b4b03021913d4ad2ea3822b498a0caf947fe08b99de2cbfce7b1b0",
+    "input_sha256": "e81cfdc302b4b03021913d4ad2ea3822b498a0caf947fe08b99de2cbfce7b1b0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f2283925dcb05042fd4275c204283dc157abc24565977741c0a4cac2f2aaaa47",
+    "output_sha256": "fa83cb81db5cb25505c18c1a2d24f68a189bc8370a312986b8d4590097cdaa98",
+    "finish_reason": "stop",
+    "tokens": 3341,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 1,
+      "placement": 8,
+      "text": 11,
+      "number": 10
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.247,962.24",
+          "2.064,405.00",
+          "2.273,250.00",
+          "2.392,151.87",
+          "2.562,290.89"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.247,962.24",
+          "2.064,405.00",
+          "2.273,250.00",
+          "2.392,151.87",
+          "2.562,290.89"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              64,
+              5
+            ]
+          ],
+          [
+            [
+              64,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1.247,962.24",
+          [
+            [
+              1,
+              "",
+              "A C T I V O :"
+            ],
+            [
+              1,
+              "",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Suma",
+              "A C T I V O :"
+            ],
+            [
+              1,
+              "Suma",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.064,405.00",
+          [
+            [
+              1,
+              "Dólares.—Libro de Valuaciones de Reservas, Página Número 77, $ 971,484.00 al 2.125",
+              "P A S I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Dólares.—Libro de Valuaciones de Reservas, Página Número 77, $ 971.484.00 al 2.125",
+              "P A S I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.273,250.00",
+          [
+            [
+              1,
+              "",
+              "P A S I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Suma",
+              "P A S I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.392,151.87",
+          [
+            [
+              1,
+              "SUMMA",
+              "P A S I V O :"
+            ],
+            [
+              1,
+              "SUMMA",
+              "P A S I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Suma",
+              "P A S I V O :"
+            ],
+            [
+              1,
+              "Suma",
+              "P A S I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 132,344.03",
+          [
+            [
+              1,
+              "Bonos en libras esterlinas 1899, £12,786-17-3 al 10.35",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Bonos en libras esterlinas 1899, £ 12,786-17-3 al 10.35",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 136,613.18",
+          [
+            [
+              1,
+              "Bonos en libras esterlinas 1899, £13,199-6-10 al 10.35",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Bonos en libras esterlinas 1899, £ 13.199-6-10 al 10.35",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 44,198.13",
+          [
+            [
+              1,
+              "Bonos Ferrocariles Nacionales 20,799.12 al 2.125",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Bonos Ferrocarriles Nacionales 20,799.12 al 2.125",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 63,674.31",
+          [
+            [
+              1,
+              "Bonos en Oro Americano, $29,964.38 al 2.125",
+              "A C T I V O :"
+            ]
+          ],
+          [
+            [
+              1,
+              "Bonos en Oro Americano, $ 29,964.38 al 2.125",
+              "A C T I V O :"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            46,
+            47,
+            46,
+            47
+          ],
+          "spark": [
+            "Vacent"
+          ],
+          "alternative": [
+            "Vencido"
+          ],
+          "before": [
+            "República",
+            "Mexicana",
+            "durante",
+            "el",
+            "Ejercicio"
+          ],
+          "after": [
+            "de",
+            "19",
+            "-",
+            "30",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            48,
+            49,
+            48,
+            49
+          ],
+          "spark": [
+            "19"
+          ],
+          "alternative": [
+            "1930"
+          ],
+          "before": [
+            "durante",
+            "el",
+            "Ejercicio",
+            "Vacent",
+            "de"
+          ],
+          "after": [
+            "-",
+            "30",
+            ".",
+            "A",
+            "C"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            49,
+            51,
+            49,
+            49
+          ],
+          "spark": [
+            "-",
+            "30"
+          ],
+          "alternative": [],
+          "before": [
+            "el",
+            "Ejercicio",
+            "Vacent",
+            "de",
+            "19"
+          ],
+          "after": [
+            ".",
+            "A",
+            "C",
+            "T",
+            "I"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            114,
+            115,
+            112,
+            113
+          ],
+          "spark": [
+            "143,870.30"
+          ],
+          "alternative": [
+            "148,870.30"
+          ],
+          "before": [
+            "Dólares",
+            "70,056.61",
+            "al",
+            "2.125",
+            "$"
+          ],
+          "after": [
+            "Oro",
+            "Nacional",
+            "12,070.18",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            120,
+            121,
+            118,
+            119
+          ],
+          "spark": [
+            "12.070.18"
+          ],
+          "alternative": [
+            "12,070.18"
+          ],
+          "before": [
+            "Oro",
+            "Nacional",
+            "12,070.18",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "160,940.48",
+            "Suma",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            144,
+            145,
+            142,
+            143
+          ],
+          "spark": [
+            "5.383.86"
+          ],
+          "alternative": [
+            "5,383.86"
+          ],
+          "before": [
+            "Oro",
+            "Nacional",
+            "5,383.86",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "8,143.05",
+            "Intereses",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            166,
+            167,
+            164,
+            165
+          ],
+          "spark": [
+            "13,199"
+          ],
+          "alternative": [
+            "13.199"
+          ],
+          "before": [
+            "libras",
+            "esterlinas",
+            "1899",
+            ",",
+            "£"
+          ],
+          "after": [
+            "-",
+            "6",
+            "-",
+            "10",
+            "al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            189,
+            190,
+            187,
+            188
+          ],
+          "spark": [
+            "Ferrocariles"
+          ],
+          "alternative": [
+            "Ferrocarriles"
+          ],
+          "before": [
+            "2.125",
+            ",",
+            ",",
+            "63,674.31",
+            "Bonos"
+          ],
+          "after": [
+            "Nacionales",
+            "20,799.12",
+            "al",
+            "2.125",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            374,
+            375,
+            372,
+            373
+          ],
+          "spark": [
+            "971,484.00"
+          ],
+          "alternative": [
+            "971.484.00"
+          ],
+          "before": [
+            "Página",
+            "Número",
+            "77",
+            ",",
+            "$"
+          ],
+          "after": [
+            "al",
+            "2.125",
+            "$",
+            "2.064,405.00",
+            "Oro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            390,
+            390,
+            388,
+            389
+          ],
+          "spark": [],
+          "alternative": [
+            "Suma"
+          ],
+          "before": [
+            ".",
+            "78",
+            ",",
+            ",",
+            "208,845.00"
+          ],
+          "after": [
+            "$",
+            "2.273,250.00",
+            "Reservas",
+            "de",
+            "Previsión"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            401,
+            402,
+            400,
+            401
+          ],
+          "spark": [
+            "111.071.87"
+          ],
+          "alternative": [
+            "111,071.87"
+          ],
+          "before": [
+            "—",
+            "Oro",
+            "Nacional",
+            ",",
+            ","
+          ],
+          "after": [
+            "Reservas",
+            "para",
+            "Siniestros",
+            "ocurridos",
+            ":"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            436,
+            437,
+            435,
+            436
+          ],
+          "spark": [
+            "SUMMA"
+          ],
+          "alternative": [
+            "Suma"
+          ],
+          "before": [
+            ".",
+            ".",
+            ",",
+            ",",
+            "376.00"
+          ],
+          "after": [
+            "$",
+            "2.392,151.87",
+            "$",
+            "2.392,151.87",
+            "Reservas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            542,
+            544,
+            541,
+            541
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Dólares",
+            "104.92",
+            "al",
+            "2.125"
+          ],
+          "after": [
+            "222.96",
+            "Dividendos",
+            "sobre",
+            "Pólizas",
+            "dejados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            556,
+            558,
+            553,
+            553
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Dólares",
+            "18,727.17",
+            "al",
+            "2.125"
+          ],
+          "after": [
+            "39,795.24",
+            "Contribuciones",
+            "e",
+            "Impuestos",
+            "vencidos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            570,
+            572,
+            565,
+            565
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "pagados",
+            ":",
+            "Oro",
+            "Nacional",
+            "6,136.22"
+          ],
+          "after": [
+            "6,136.22",
+            "Dividendos",
+            "a",
+            "los",
+            "Asegurados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            585,
+            587,
+            578,
+            578
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "Dólares",
+            "7,361.06",
+            "al",
+            "2.125"
+          ],
+          "after": [
+            "15,642.25",
+            "TOTAL",
+            "$",
+            "2.562,290.89",
+            "I"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            591,
+            592,
+            582,
+            583
+          ],
+          "spark": [
+            "I"
+          ],
+          "alternative": [
+            "L"
+          ],
+          "before": [
+            ",",
+            "15,642.25",
+            "TOTAL",
+            "$",
+            "2.562,290.89"
+          ],
+          "after": [
+            ".",
+            "Leycegui",
+            ",",
+            "Contador",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            593,
+            595,
+            584,
+            586
+          ],
+          "spark": [
+            "Leycegui",
+            ","
+          ],
+          "alternative": [
+            "Leyseguir",
+            "."
+          ],
+          "before": [
+            "TOTAL",
+            "$",
+            "2.562,290.89",
+            "I",
+            "."
+          ],
+          "after": [
+            "Contador",
+            ".",
+            "P",
+            ".",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            602,
+            603,
+            593,
+            594
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "P",
+            ".",
+            "C",
+            ".",
+            "Grover"
+          ],
+          "after": [
+            "Gerente",
+            "General",
+            ".",
+            "10",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            610,
+            615,
+            601,
+            601
+          ],
+          "spark": [
+            "(",
+            "R",
+            ".",
+            "2098",
+            ")"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "10",
+            ".",
+            "sept",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            648,
+            648,
+            634,
+            640
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "(",
+            "R",
+            ".",
+            "2008",
+            ")"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-035530-446205",
+  "plan_sha256": "a0fc8132b0cae9346c51f34f49543ba61559e43a6c66600b5e700409ce716a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

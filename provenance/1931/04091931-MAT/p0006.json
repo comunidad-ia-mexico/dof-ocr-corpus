@@ -1,0 +1,999 @@
+{
+  "source": {
+    "edition_id": "04091931-MAT",
+    "year": 1931,
+    "page": 6,
+    "path": "1931/09/04091931-MAT.pdf",
+    "pdf_sha256": "afeaf316008877530b769a7e79da4cbe152ab603a1a7b1fa189f0f9fdea01ff9",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-035530-446205/images/04091931-MAT-p0006.png",
+    "rendered_sha256": "175c115a9019b8c31dec4bb9de30ba08b197e4630518307bf6a52aef76141a15",
+    "input_sha256": "175c115a9019b8c31dec4bb9de30ba08b197e4630518307bf6a52aef76141a15",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "96cb763fb19468a3898cfc31474f99ddcbe41abf809edd9f2a0f340e9b788605",
+    "output_sha256": "8411cec500effde9b88980f3944ad756afe8da7207e527da83ad39b293a93218",
+    "finish_reason": "stop",
+    "tokens": 2195,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 16,
+      "number": 14
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            11,
+            12,
+            11,
+            11
+          ],
+          "spark": [
+            "duría"
+          ],
+          "alternative": [],
+          "before": [
+            "septiembre",
+            "de",
+            "1931",
+            ".",
+            "cura"
+          ],
+          "after": [
+            "General",
+            "de",
+            "la",
+            "República",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            80,
+            81,
+            79,
+            80
+          ],
+          "spark": [
+            "ocasionaron"
+          ],
+          "alternative": [
+            "ocasionaren"
+          ],
+          "before": [
+            "más",
+            "los",
+            "gastos",
+            "que",
+            "se"
+          ],
+          "after": [
+            "con",
+            "motivo",
+            "del",
+            "presente",
+            "juicio"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            106,
+            106,
+            105,
+            106
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            "derecho",
+            ".",
+            "HECHOS",
+            ":",
+            "\""
+          ],
+          "after": [
+            "10",
+            ".",
+            "—",
+            "Con",
+            "fecha"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            106,
+            107,
+            106,
+            107
+          ],
+          "spark": [
+            "10"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "derecho",
+            ".",
+            "HECHOS",
+            ":",
+            "\""
+          ],
+          "after": [
+            ".",
+            "—",
+            "Con",
+            "fecha",
+            "diecinueve"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            158,
+            158,
+            158,
+            159
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Ejecutivo",
+            "Federal",
+            ",",
+            "vendió",
+            "y"
+          ],
+          "after": [
+            "por",
+            "consiguiente",
+            ",",
+            "ministró",
+            "al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            247,
+            248,
+            248,
+            249
+          ],
+          "spark": [
+            "Stock"
+          ],
+          "alternative": [
+            "Stook"
+          ],
+          "before": [
+            "\"",
+            ";",
+            "tres",
+            "cultivadoras",
+            "Georgia"
+          ],
+          "after": [
+            "sin",
+            "reja",
+            ";",
+            "una",
+            "cultivadora"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            259,
+            260,
+            260,
+            261
+          ],
+          "spark": [
+            "molidora"
+          ],
+          "alternative": [
+            "moladora"
+          ],
+          "before": [
+            "con",
+            "reja",
+            "lagunera",
+            ";",
+            "una"
+          ],
+          "after": [
+            "-",
+            "picadora",
+            "Letz",
+            "Dixie",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            298,
+            298,
+            299,
+            300
+          ],
+          "spark": [],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            "alambre",
+            "de",
+            "púas",
+            ".",
+            "\""
+          ],
+          "after": [
+            "29",
+            ".",
+            "—",
+            "Los",
+            "expresados"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            298,
+            299,
+            300,
+            301
+          ],
+          "spark": [
+            "29"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "alambre",
+            "de",
+            "púas",
+            ".",
+            "\""
+          ],
+          "after": [
+            ".",
+            "—",
+            "Los",
+            "expresados",
+            "objetos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            314,
+            315,
+            316,
+            317
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "por",
+            "el",
+            "contrato",
+            "respectivo",
+            "que"
+          ],
+          "after": [
+            "como",
+            "anexo",
+            "número",
+            "dos",
+            "("
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            350,
+            350,
+            352,
+            353
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ],
+          "after": [
+            "y",
+            "copias",
+            "certificadas",
+            "de",
+            "las"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            359,
+            360,
+            362,
+            363
+          ],
+          "spark": [
+            "extraviado"
+          ],
+          "alternative": [
+            "extaviado"
+          ],
+          "before": [
+            "las",
+            "fianzas",
+            "extendidas",
+            "por",
+            "haberse"
+          ],
+          "after": [
+            "los",
+            "demás",
+            "conocimientos",
+            "relativos",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            443,
+            443,
+            446,
+            447
+          ],
+          "spark": [],
+          "alternative": [
+            "3"
+          ],
+          "before": [
+            "el",
+            "referido",
+            "contrato",
+            ".",
+            "\""
+          ],
+          "after": [
+            "30",
+            ".",
+            "—",
+            "El",
+            "señor"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            443,
+            444,
+            447,
+            448
+          ],
+          "spark": [
+            "30"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "el",
+            "referido",
+            "contrato",
+            ".",
+            "\""
+          ],
+          "after": [
+            ".",
+            "—",
+            "El",
+            "señor",
+            "Jesús"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            550,
+            551,
+            554,
+            555
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "verse",
+            "en",
+            "la",
+            "liquidación",
+            "que"
+          ],
+          "after": [
+            "como",
+            "anexo",
+            "número",
+            "doce",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            571,
+            571,
+            575,
+            576
+          ],
+          "spark": [],
+          "alternative": [
+            "4"
+          ],
+          "before": [
+            "veinte",
+            "centavos",
+            ")",
+            ".",
+            "\""
+          ],
+          "after": [
+            "49",
+            ".",
+            "—",
+            "A",
+            "pesar"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            571,
+            572,
+            576,
+            577
+          ],
+          "spark": [
+            "49"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "veinte",
+            "centavos",
+            ")",
+            ".",
+            "\""
+          ],
+          "after": [
+            ".",
+            "—",
+            "A",
+            "pesar",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            615,
+            615,
+            620,
+            621
+          ],
+          "spark": [],
+          "alternative": [
+            "5"
+          ],
+          "before": [
+            "suma",
+            "que",
+            "adeuda",
+            ".",
+            "\""
+          ],
+          "after": [
+            "50",
+            ".",
+            "—",
+            "En",
+            "la"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            615,
+            616,
+            621,
+            622
+          ],
+          "spark": [
+            "50"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "suma",
+            "que",
+            "adeuda",
+            ".",
+            "\""
+          ],
+          "after": [
+            ".",
+            "—",
+            "En",
+            "la",
+            "disposición"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            691,
+            691,
+            697,
+            698
+          ],
+          "spark": [],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            "General",
+            "de",
+            "la",
+            "República",
+            ","
+          ],
+          "after": [
+            "29",
+            "del",
+            "Código",
+            "Federal",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            691,
+            692,
+            698,
+            699
+          ],
+          "spark": [
+            "29"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "General",
+            "de",
+            "la",
+            "República",
+            ","
+          ],
+          "after": [
+            "del",
+            "Código",
+            "Federal",
+            "de",
+            "Procedimientos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            699,
+            699,
+            706,
+            707
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            "Federal",
+            "de",
+            "Procedimientos",
+            "Civiles",
+            "y"
+          ],
+          "after": [
+            "19",
+            "y",
+            "18",
+            ",",
+            "fracción"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            699,
+            700,
+            707,
+            708
+          ],
+          "spark": [
+            "19"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "Federal",
+            "de",
+            "Procedimientos",
+            "Civiles",
+            "y"
+          ],
+          "after": [
+            "y",
+            "18",
+            ",",
+            "fracción",
+            "I"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            811,
+            811,
+            819,
+            821
+          ],
+          "spark": [],
+          "alternative": [
+            "de",
+            "-"
+          ],
+          "before": [
+            "más",
+            "personas",
+            "se",
+            "transfieren",
+            "un"
+          ],
+          "after": [
+            "derecho",
+            "o",
+            "contraen",
+            "alguna",
+            "obligación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1119,
+            1119,
+            1129,
+            1130
+          ],
+          "spark": [],
+          "alternative": [
+            "al"
+          ],
+          "before": [
+            "si",
+            "por",
+            "sentencia",
+            "debiere",
+            "pagarse"
+          ],
+          "after": [
+            "alguno",
+            ",",
+            "su",
+            "tasa",
+            "será"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1119,
+            1120,
+            1130,
+            1131
+          ],
+          "spark": [
+            "alguno"
+          ],
+          "alternative": [
+            "uno"
+          ],
+          "before": [
+            "si",
+            "por",
+            "sentencia",
+            "debiere",
+            "pagarse"
+          ],
+          "after": [
+            ",",
+            "su",
+            "tasa",
+            "será",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1217,
+            1218,
+            1228,
+            1229
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "documentos",
+            "y",
+            "copias",
+            "simples",
+            "que"
+          ],
+          "after": [
+            ",",
+            "demandando",
+            ",",
+            "en",
+            "juicio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1349,
+            1350,
+            1360,
+            1361
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "del",
+            "precitado",
+            "Código",
+            "Procesal",
+            ","
+          ],
+          "after": [
+            "copia",
+            "de",
+            "la",
+            "demanda",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1592,
+            1592,
+            1603,
+            1605
+          ],
+          "spark": [],
+          "alternative": [
+            "Re",
+            "-"
+          ],
+          "before": [
+            "la",
+            "Unión",
+            "y",
+            "vistos",
+            ":"
+          ],
+          "after": [
+            "Resultrese",
+            "la",
+            "entrada",
+            "de",
+            "este"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1592,
+            1593,
+            1605,
+            1606
+          ],
+          "spark": [
+            "Resultrese"
+          ],
+          "alternative": [
+            "listrese"
+          ],
+          "before": [
+            "la",
+            "Unión",
+            "y",
+            "vistos",
+            ":"
+          ],
+          "after": [
+            "la",
+            "entrada",
+            "de",
+            "este",
+            "asunto"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-035530-446205",
+  "plan_sha256": "a0fc8132b0cae9346c51f34f49543ba61559e43a6c66600b5e700409ce716a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
