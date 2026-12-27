@@ -1,0 +1,683 @@
+{
+  "source": {
+    "edition_id": "15041932-MAT",
+    "year": 1932,
+    "page": 39,
+    "path": "1932/04/15041932-MAT.pdf",
+    "pdf_sha256": "1532602b0c4c66c9f38987838b170a5d37aa02f2508e72ce2d7dfe6c70d0b07f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15041932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-152832-434641/images/15041932-MAT-p0039.png",
+    "rendered_sha256": "34419b1716c52895b490939f79dd3bdbb91cb966dac0a60822a2322f5d9ce784",
+    "input_sha256": "34419b1716c52895b490939f79dd3bdbb91cb966dac0a60822a2322f5d9ce784",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "99aedee19e158cec8615180c16a7157fcc0b25b215c4d765d29d46e28689a6a9",
+    "output_sha256": "8bcb93683cd0627fb3cd1d2f5ed6d881ccf27ca4ff251b6c7644829e6e616124",
+    "finish_reason": "stop",
+    "tokens": 2368,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "number": 14,
+      "text": 4,
+      "block": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de febrero de 1932"
+      ],
+      [
+        "date",
+        "full",
+        "31 de febrero de 1932"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            53,
+            53,
+            53,
+            54
+          ],
+          "spark": [],
+          "alternative": [
+            "184"
+          ],
+          "before": [
+            "autorizados",
+            "42,080.28",
+            "Préstamos",
+            "y",
+            "Descuentos"
+          ],
+          "after": [
+            "184,368.73",
+            "Bancos",
+            "Extranjeros",
+            "37,020.30",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            53,
+            54,
+            54,
+            55
+          ],
+          "spark": [
+            "184,368.73"
+          ],
+          "alternative": [
+            "368.73"
+          ],
+          "before": [
+            "autorizados",
+            "42,080.28",
+            "Préstamos",
+            "y",
+            "Descuentos"
+          ],
+          "after": [
+            "Bancos",
+            "Extranjeros",
+            "37,020.30",
+            "$",
+            "297,878.86"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            58,
+            58,
+            59,
+            60
+          ],
+          "spark": [],
+          "alternative": [
+            "297"
+          ],
+          "before": [
+            "184,368.73",
+            "Bancos",
+            "Extranjeros",
+            "37,020.30",
+            "$"
+          ],
+          "after": [
+            "297,878.86",
+            "Deudores",
+            "Diversos",
+            "$",
+            "29,930.50"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            58,
+            59,
+            60,
+            61
+          ],
+          "spark": [
+            "297,878.86"
+          ],
+          "alternative": [
+            "878.86"
+          ],
+          "before": [
+            "184,368.73",
+            "Bancos",
+            "Extranjeros",
+            "37,020.30",
+            "$"
+          ],
+          "after": [
+            "Deudores",
+            "Diversos",
+            "$",
+            "29,930.50",
+            "Créditos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            62,
+            63,
+            64,
+            65
+          ],
+          "spark": [
+            "29,930.50"
+          ],
+          "alternative": [
+            "29,930.59"
+          ],
+          "before": [
+            "$",
+            "297,878.86",
+            "Deudores",
+            "Diversos",
+            "$"
+          ],
+          "after": [
+            "Créditos",
+            "Hipotecarios",
+            "13,000.00",
+            "Inversiones",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            65,
+            65,
+            67,
+            69
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Diversos",
+            "$",
+            "29,930.50",
+            "Créditos",
+            "Hipotecarios"
+          ],
+          "after": [
+            "13,000.00",
+            "Inversiones",
+            ",",
+            "Inmuebles",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            92,
+            92,
+            96,
+            98
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "$",
+            "56",
+            "091.02",
+            "Acreedores",
+            "Diversos"
+          ],
+          "after": [
+            "2,050.19",
+            "Cuentas",
+            "en",
+            "Monedas",
+            "Extranjeras"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            99,
+            100,
+            105,
+            106
+          ],
+          "spark": [
+            "76,588.79"
+          ],
+          "alternative": [
+            "76.588.79"
+          ],
+          "before": [
+            "en",
+            "Monedas",
+            "Extranjeras",
+            "18,447.58",
+            "$"
+          ],
+          "after": [
+            "Obligaciones",
+            "a",
+            "Plazo",
+            "Mayor",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            109,
+            110,
+            115,
+            116
+          ],
+          "spark": [
+            "117,055.31"
+          ],
+          "alternative": [
+            "117.055.31"
+          ],
+          "before": [
+            "de",
+            "30",
+            "días",
+            ",",
+            ","
+          ],
+          "after": [
+            "Cuentas",
+            "de",
+            "Resultados",
+            "$",
+            "18,723.02"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            114,
+            115,
+            120,
+            121
+          ],
+          "spark": [
+            "18,723.02"
+          ],
+          "alternative": [
+            "8,723.02"
+          ],
+          "before": [
+            "117,055.31",
+            "Cuentas",
+            "de",
+            "Resultados",
+            "$"
+          ],
+          "after": [
+            "Capital",
+            "y",
+            "Fondo",
+            "de",
+            "Reserva"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            146,
+            150,
+            152
+          ],
+          "spark": [
+            "Eduardo",
+            "Castelaazo"
+          ],
+          "alternative": [
+            "Ednardo",
+            "Castelazo"
+          ],
+          "before": [
+            "de",
+            "Instituciones",
+            "de",
+            "Crédito",
+            ","
+          ],
+          "after": [
+            "Mena",
+            ".",
+            "15",
+            "de",
+            "abril"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            215,
+            215,
+            221,
+            222
+          ],
+          "spark": [],
+          "alternative": [
+            "102"
+          ],
+          "before": [
+            "159,104.91",
+            "Deudores",
+            "Diversos",
+            ",",
+            ","
+          ],
+          "after": [
+            "102,220.65",
+            "Inversiones",
+            ",",
+            "Muebles",
+            "e"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            215,
+            216,
+            222,
+            223
+          ],
+          "spark": [
+            "102,220.65"
+          ],
+          "alternative": [
+            "220.65"
+          ],
+          "before": [
+            "159,104.91",
+            "Deudores",
+            "Diversos",
+            ",",
+            ","
+          ],
+          "after": [
+            "Inversiones",
+            ",",
+            "Muebles",
+            "e",
+            "Inmuebles"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            309,
+            310,
+            316,
+            317
+          ],
+          "spark": [
+            "700"
+          ],
+          "alternative": [
+            "760"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "QUEROUIL",
+            "Y",
+            "DE",
+            "LA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            382,
+            382,
+            389,
+            390
+          ],
+          "spark": [],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "Depósitos",
+            "$",
+            "141,669.65",
+            "Acreedores",
+            "Diversos"
+          ],
+          "after": [
+            "40,730.88",
+            "Cuentas",
+            "en",
+            "Moneda",
+            "Extranjera"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            382,
+            383,
+            390,
+            391
+          ],
+          "spark": [
+            "40,730.88"
+          ],
+          "alternative": [
+            "730.88"
+          ],
+          "before": [
+            "Depósitos",
+            "$",
+            "141,669.65",
+            "Acreedores",
+            "Diversos"
+          ],
+          "after": [
+            "Cuentas",
+            "en",
+            "Moneda",
+            "Extranjera",
+            "55,722.40"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            406,
+            406,
+            414,
+            415
+          ],
+          "spark": [],
+          "alternative": [
+            "$"
+          ],
+          "before": [
+            "días",
+            "moneda",
+            "nacional",
+            "y",
+            "extranjera"
+          ],
+          "after": [
+            "17,117.30",
+            "Ajuste",
+            "de",
+            "Saldos",
+            "Moneda"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            429,
+            430,
+            438,
+            439
+          ],
+          "spark": [
+            "157,468.90"
+          ],
+          "alternative": [
+            "157,458.90"
+          ],
+          "before": [
+            "6,359.06",
+            "Capital",
+            "150,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "$",
+            "422,018.38",
+            "México",
+            ",",
+            "D"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            432,
+            445,
+            441,
+            441
+          ],
+          "spark": [
+            "México",
+            ",",
+            "D",
+            ".",
+            "F",
+            ".",
+            ",",
+            "18",
+            "de",
+            "febrero",
+            "de",
+            "1932",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            "157,468.90",
+            "$",
+            "422,018.38"
+          ],
+          "after": [
+            "Querouil",
+            "y",
+            "de",
+            "la",
+            "Parra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-152832-434641",
+  "plan_sha256": "5d4860bd9e4ee00752856c63becc0df07fd9259e89ffa6adb9cfb6ec72996584",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,465 @@
+{
+  "source": {
+    "edition_id": "11041932-MAT",
+    "year": 1932,
+    "page": 181,
+    "path": "1932/04/11041932-MAT.pdf",
+    "pdf_sha256": "94918837105655e134e615f0932b7b8c94dfbb5218f5e5999cc6e43993e63127",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=11041932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-152832-434641/images/11041932-MAT-p0181.png",
+    "rendered_sha256": "52686bef17e195d069a5f1e739c7faf7257ae7edc881c7efe766846872613298",
+    "input_sha256": "52686bef17e195d069a5f1e739c7faf7257ae7edc881c7efe766846872613298",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b0756eb4c95b19f0fac063e3f3c6946625865d090d321cf0f2209b3700c0b1f5",
+    "output_sha256": "e0ad48ff7e95f018da9b493253f39a2ed88b63bb8687fac26c0cf0e030a20788",
+    "finish_reason": "stop",
+    "tokens": 3524,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 12
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "165",
+            "ESTADOS",
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            400,
+            401,
+            399,
+            400
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            "M",
+            ".",
+            "H",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            402,
+            403,
+            401,
+            402
+          ],
+          "spark": [
+            "M"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            "H",
+            "."
+          ],
+          "after": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            404,
+            405,
+            403,
+            404
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ],
+          "after": [
+            ".",
+            "M",
+            ".",
+            "H",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            406,
+            407,
+            405,
+            406
+          ],
+          "spark": [
+            "M"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "M",
+            ".",
+            "H",
+            "."
+          ],
+          "after": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            408,
+            409,
+            407,
+            408
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ],
+          "after": [
+            ".",
+            "M",
+            ".",
+            "H",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            410,
+            411,
+            409,
+            410
+          ],
+          "spark": [
+            "M"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "M",
+            ".",
+            "H",
+            "."
+          ],
+          "after": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            412,
+            413,
+            411,
+            412
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ],
+          "after": [
+            ".",
+            "M",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            414,
+            415,
+            413,
+            414
+          ],
+          "spark": [
+            "M"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "M",
+            ".",
+            "H",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            428,
+            428,
+            427,
+            435
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Chihuahua",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            936,
+            936,
+            943,
+            944
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "H",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            936,
+            937,
+            944,
+            945
+          ],
+          "spark": [
+            "H"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-152832-434641",
+  "plan_sha256": "5d4860bd9e4ee00752856c63becc0df07fd9259e89ffa6adb9cfb6ec72996584",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
