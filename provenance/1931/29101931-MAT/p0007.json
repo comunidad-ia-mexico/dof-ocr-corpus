@@ -1,0 +1,559 @@
+{
+  "source": {
+    "edition_id": "29101931-MAT",
+    "year": 1931,
+    "page": 7,
+    "path": "1931/10/29101931-MAT.pdf",
+    "pdf_sha256": "e2e17ca4c201544afab0a249bac5741a1708bc59d8e31555de8818fb3c53107b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29101931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/29101931-MAT-p0007.png",
+    "rendered_sha256": "e84d77d434469967acaf7626789244cc5d38edb3d416e1e3620d7aefaa121e08",
+    "input_sha256": "e84d77d434469967acaf7626789244cc5d38edb3d416e1e3620d7aefaa121e08",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7479af0c49105fe0295b2f1bc3ece516eadf4e8bc6e2ceddd0b79f4cde93d4f4",
+    "output_sha256": "685edef54e2fb384130f2ea4f7cca8ebfdd2ed727317772c578e9d7373b24448",
+    "finish_reason": "stop",
+    "tokens": 696,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "number": 1,
+      "text": 10,
+      "block": 2,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [
+            "overlapping spans"
+          ],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [
+            "overlapping spans"
+          ],
+          2
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            0,
+            0,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "Jueves",
+            "29",
+            "de",
+            "octubre",
+            "de",
+            "1931",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [],
+          "after": [
+            "MODELO",
+            "NUM",
+            ".",
+            "1",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            5,
+            5,
+            13,
+            17
+          ],
+          "spark": [],
+          "alternative": [
+            "SOLICITUD",
+            "DE",
+            "EXTRACCION",
+            "DE"
+          ],
+          "before": [
+            "MODELO",
+            "NUM",
+            ".",
+            "1",
+            "."
+          ],
+          "after": [
+            "|",
+            "Corresponde",
+            "a",
+            "la",
+            "Frac"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            5,
+            6,
+            17,
+            18
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [
+            "UNIDADES"
+          ],
+          "before": [
+            "MODELO",
+            "NUM",
+            ".",
+            "1",
+            "."
+          ],
+          "after": [
+            "Corresponde",
+            "a",
+            "la",
+            "Frac",
+            "I"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            18,
+            20,
+            30,
+            30
+          ],
+          "spark": [
+            "SOLICITUD",
+            "DE"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "26",
+            "del",
+            "Reglamento",
+            "."
+          ],
+          "after": [
+            "EXTRACCION",
+            "DE",
+            "UNIDADES",
+            "EXTRACCION",
+            "NUM"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            21,
+            24,
+            31,
+            31
+          ],
+          "spark": [
+            "DE",
+            "UNIDADES",
+            "EXTRACCION"
+          ],
+          "alternative": [],
+          "before": [
+            "Reglamento",
+            ".",
+            "SOLICITUD",
+            "DE",
+            "EXTRACCION"
+          ],
+          "after": [
+            "NUM",
+            ".",
+            "[",
+            "]",
+            "FECHA"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            104,
+            104,
+            111,
+            129
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "A",
+            "T",
+            "O",
+            "S",
+            "I",
+            "D",
+            "E",
+            "N",
+            "T",
+            "I",
+            "F",
+            "I",
+            "C",
+            "A",
+            "T",
+            "I",
+            "V"
+          ],
+          "before": [
+            "las",
+            "siguientes",
+            "unidades",
+            ":",
+            "CANTIDAD"
+          ],
+          "after": [
+            "DATOS",
+            "IDENTIFICATIVOS",
+            "DATOS",
+            "ARANCELARIOS",
+            "VALOR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            104,
+            106,
+            129,
+            131
+          ],
+          "spark": [
+            "DATOS",
+            "IDENTIFICATIVOS"
+          ],
+          "alternative": [
+            "O",
+            "S"
+          ],
+          "before": [
+            "las",
+            "siguientes",
+            "unidades",
+            ":",
+            "CANTIDAD"
+          ],
+          "after": [
+            "DATOS",
+            "ARANCELARIOS",
+            "VALOR",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            209,
+            216,
+            234,
+            234
+          ],
+          "spark": [
+            "CUMPLIDO",
+            ".",
+            "Entregué",
+            "[",
+            "]",
+            "UNIDADES",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "entrega",
+            "de",
+            "las",
+            "UNIDADES",
+            "."
+          ],
+          "after": [
+            "(",
+            "Firma",
+            ")",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            228,
+            235,
+            246,
+            253
+          ],
+          "spark": [
+            "(",
+            "Lugar",
+            "y",
+            "fecha",
+            ")",
+            "[",
+            "]"
+          ],
+          "alternative": [
+            "CUMPLIDO",
+            ".",
+            "Entregué",
+            "[",
+            "]",
+            "UNIDADES",
+            "."
+          ],
+          "before": [
+            "y",
+            "fecha",
+            ")",
+            "[",
+            "]"
+          ],
+          "after": [
+            "RECIBI",
+            "(",
+            "MOS",
+            ")",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            248,
+            251,
+            266,
+            266
+          ],
+          "spark": [
+            "El",
+            "Almacenista",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "UNIDADES",
+            ".",
+            "EL",
+            "VISTA",
+            ","
+          ],
+          "after": [
+            "(",
+            "Firma",
+            ")",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            263,
+            263,
+            278,
+            281
+          ],
+          "spark": [],
+          "alternative": [
+            "El",
+            "Almacenista",
+            ","
+          ],
+          "before": [
+            "y",
+            "fecha",
+            ")",
+            "[",
+            "]"
+          ],
+          "after": [
+            "(",
+            "Firma",
+            ")",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            269,
+            269,
+            287,
+            292
+          ],
+          "spark": [],
+          "alternative": [
+            "Firma",
+            ")",
+            "[",
+            "]",
+            "("
+          ],
+          "before": [
+            "Firma",
+            ")",
+            "[",
+            "]",
+            "("
+          ],
+          "after": [
+            "VUELTA",
+            ")",
+            ".",
+            "La",
+            "imagen"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            305,
+            317,
+            328,
+            328
+          ],
+          "spark": [
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "Jueves",
+            "29",
+            "de",
+            "octubre",
+            "de",
+            "1931",
+            "|",
+            "7"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            ",",
+            "(",
+            "Firma",
+            ")",
+            "[",
+            "]",
+            "(",
+            "Lugar"
+          ],
+          250,
+          265
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

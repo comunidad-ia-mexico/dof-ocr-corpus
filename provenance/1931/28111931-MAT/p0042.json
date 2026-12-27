@@ -1,0 +1,405 @@
+{
+  "source": {
+    "edition_id": "28111931-MAT",
+    "year": 1931,
+    "page": 42,
+    "path": "1931/11/28111931-MAT.pdf",
+    "pdf_sha256": "9bee273c201794cbccd963684ebaf495f027cf752c1e56e68c1d7377157bff31",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28111931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/28111931-MAT-p0042.png",
+    "rendered_sha256": "7398a6dc7f92407edf729ba8ce39116b76ff2a5284cf263ba5d109714b87204e",
+    "input_sha256": "7398a6dc7f92407edf729ba8ce39116b76ff2a5284cf263ba5d109714b87204e",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1ffb0c30f9b2a5432a2765b3fb288094f278eb000fd8bf0490aaca3b974e83db",
+    "output_sha256": "0977b61ed19c8dc752ee90b57bd05315902eb3a3f16d2b9ba7d5937be15e77d7",
+    "finish_reason": "stop",
+    "tokens": 2535,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "placement": 4,
+      "text": 2,
+      "number": 4
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.087,977.50",
+          "1.317,017.13",
+          "1.389,007.78",
+          "1.419,940.56",
+          "1.673,803.43"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.087,977.50",
+          "1.317,017.13",
+          "1.389,007.78",
+          "1.419,940.56",
+          "1.673,803.43"
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3.980,415.14",
+          [
+            [
+              1,
+              "31",
+              "DEBE"
+            ],
+            [
+              1,
+              "31",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "211",
+              "DEBE"
+            ],
+            [
+              1,
+              "211",
+              "HABER"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "447,428.50",
+          [
+            [
+              1,
+              "32",
+              "DEBE"
+            ],
+            [
+              1,
+              "32",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "212",
+              "DEBE"
+            ],
+            [
+              1,
+              "212",
+              "HABER"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "515,176.80",
+          [
+            [
+              1,
+              "33",
+              "DEBE"
+            ],
+            [
+              1,
+              "33",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "213",
+              "DEBE"
+            ],
+            [
+              1,
+              "213",
+              "HABER"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "7.990,958.36",
+          [
+            [
+              1,
+              "34",
+              "DEBE"
+            ],
+            [
+              1,
+              "34",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "214",
+              "DEBE"
+            ],
+            [
+              1,
+              "214",
+              "HABER"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            36,
+            37,
+            36,
+            37
+          ],
+          "spark": [
+            "Número"
+          ],
+          "alternative": [
+            "Numero"
+          ],
+          "before": [
+            "31",
+            "DE",
+            "DICIEMBRE",
+            "DE",
+            "1930"
+          ],
+          "after": [
+            "de",
+            "las",
+            "cuentas",
+            "TITULOS",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            180,
+            181,
+            180,
+            181
+          ],
+          "spark": [
+            "31"
+          ],
+          "alternative": [
+            "211"
+          ],
+          "before": [
+            "Reforma",
+            "y",
+            "Social",
+            "1.087,977.50",
+            "1.087,977.50"
+          ],
+          "after": [
+            "Ramo",
+            "XI",
+            ".",
+            "—",
+            "Justicia"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            188,
+            189,
+            188,
+            189
+          ],
+          "spark": [
+            "32"
+          ],
+          "alternative": [
+            "212"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Justicia",
+            "3.980,415.14",
+            "3.980,415.14"
+          ],
+          "after": [
+            "Ramo",
+            "XII",
+            ".",
+            "—",
+            "Servicios"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            197,
+            198,
+            197,
+            198
+          ],
+          "spark": [
+            "33"
+          ],
+          "alternative": [
+            "213"
+          ],
+          "before": [
+            "—",
+            "Servicios",
+            "Especiales",
+            "447,428.50",
+            "447,428.50"
+          ],
+          "after": [
+            "Ramo",
+            "XIII",
+            ".",
+            "—",
+            "Delegaciones"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            205,
+            206,
+            205,
+            206
+          ],
+          "spark": [
+            "34"
+          ],
+          "alternative": [
+            "214"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Delegaciones",
+            "515,176.80",
+            "515,176.80"
+          ],
+          "after": [
+            "Ramo",
+            "XIV",
+            ".",
+            "—",
+            "Servicios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            218,
+            219,
+            218,
+            219
+          ],
+          "spark": [
+            "FLUIDO"
+          ],
+          "alternative": [
+            "FIJO"
+          ],
+          "before": [
+            "7.990,958.36",
+            "CUENTAS",
+            "DE",
+            "ACTIVO",
+            "ACTIVO"
+          ],
+          "after": [
+            "31.1",
+            "Edificios",
+            "y",
+            "Terrenos",
+            "39.252,096.72"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

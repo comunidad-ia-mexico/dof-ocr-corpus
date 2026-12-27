@@ -1,0 +1,1458 @@
+{
+  "source": {
+    "edition_id": "28111931-MAT",
+    "year": 1931,
+    "page": 25,
+    "path": "1931/11/28111931-MAT.pdf",
+    "pdf_sha256": "9bee273c201794cbccd963684ebaf495f027cf752c1e56e68c1d7377157bff31",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28111931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/28111931-MAT-p0025.png",
+    "rendered_sha256": "1e03d4d21cf2e1d3ec9ba937c81f35873d3d1ec1c8c9cf04dd3443fbceedac41",
+    "input_sha256": "1e03d4d21cf2e1d3ec9ba937c81f35873d3d1ec1c8c9cf04dd3443fbceedac41",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "a028fc2a31cb8e5f794ba004e0a898f77ac9db0f03dc8e14224669a55e346b11",
+    "output_sha256": "c5ea954be2327b7fbed791c274bee056c4aa48350d54c40443e278272604434a",
+    "finish_reason": "stop",
+    "tokens": 4825,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 3,
+      "placement": 40,
+      "text": 4,
+      "number": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "3.764,065.00",
+          "3.861,547.50",
+          "3.913,144.00",
+          "3.924,714.00"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          46
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "3.764,065.00",
+          "3.861,547.50",
+          "3.913,144.00",
+          "3.924,714.00"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              47,
+              10
+            ]
+          ],
+          [
+            [
+              49,
+              9
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1,080.00",
+          [
+            [
+              1,
+              "11122602",
+              "column 3"
+            ],
+            [
+              1,
+              "11122602",
+              "column 5"
+            ],
+            [
+              1,
+              "11122602",
+              "column 7"
+            ],
+            [
+              1,
+              "11122602",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "11122602",
+              "column 2"
+            ],
+            [
+              1,
+              "11122602",
+              "column 4"
+            ],
+            [
+              1,
+              "11122602",
+              "column 6"
+            ],
+            [
+              1,
+              "11122602",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1,342.00",
+          [
+            [
+              1,
+              "11111820",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1,380.00",
+          [
+            [
+              1,
+              "11122603",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "11122603",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1,440.00",
+          [
+            [
+              1,
+              "11122603",
+              "column 3"
+            ],
+            [
+              1,
+              "11122603",
+              "column 5"
+            ],
+            [
+              1,
+              "11122603",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "11122603",
+              "column 2"
+            ],
+            [
+              1,
+              "11122603",
+              "column 4"
+            ],
+            [
+              1,
+              "11122603",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "102,525.50",
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "103,477.50",
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11111816",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11111817",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11111818",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11111819",
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "13,355.00",
+          [
+            [
+              1,
+              "11111821",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16,052.00",
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16,060.00",
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16,425.00",
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 8"
+            ],
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ],
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2,100.00",
+          [
+            [
+              1,
+              "",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2,495.00",
+          [
+            [
+              1,
+              "11111823",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2,725.50",
+          [
+            [
+              1,
+              "11111822",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "200,542.00",
+          [
+            [
+              1,
+              "11111824",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "205,495.00",
+          [
+            [
+              1,
+              "11111824",
+              "column 3"
+            ],
+            [
+              1,
+              "11111824",
+              "column 5"
+            ],
+            [
+              1,
+              "11111824",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "346,020.00",
+          [
+            [
+              1,
+              "11111821",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "352,467.00",
+          [
+            [
+              1,
+              "11111821",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "359,375.00",
+          [
+            [
+              1,
+              "11111821",
+              "column 5"
+            ],
+            [
+              1,
+              "11111821",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "360.00",
+          [
+            [
+              1,
+              "11122605",
+              "column 3"
+            ],
+            [
+              1,
+              "11122605",
+              "column 5"
+            ],
+            [
+              1,
+              "11122605",
+              "column 7"
+            ],
+            [
+              1,
+              "11122605",
+              "column 8"
+            ],
+            [
+              1,
+              "11122607",
+              "column 2"
+            ],
+            [
+              1,
+              "11122607",
+              "column 4"
+            ],
+            [
+              1,
+              "11122607",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "11122605",
+              "column 2"
+            ],
+            [
+              1,
+              "11122605",
+              "column 4"
+            ],
+            [
+              1,
+              "11122605",
+              "column 6"
+            ],
+            [
+              1,
+              "11122605",
+              "column 7"
+            ],
+            [
+              1,
+              "11122607",
+              "column 2"
+            ],
+            [
+              1,
+              "11122607",
+              "column 4"
+            ],
+            [
+              1,
+              "11122607",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4,953.00",
+          [
+            [
+              1,
+              "11111824",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5,200.00",
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "555.00",
+          [
+            [
+              1,
+              "11111825",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "11111825",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6,908.00",
+          [
+            [
+              1,
+              "11111821",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "60.00",
+          [
+            [
+              1,
+              "11122603",
+              "column 9"
+            ]
+          ],
+          [
+            [
+              1,
+              "11122603",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "63,628.00",
+          [
+            [
+              1,
+              "11111820",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "64,970.00",
+          [
+            [
+              1,
+              "11111820",
+              "column 3"
+            ],
+            [
+              1,
+              "11111820",
+              "column 5"
+            ],
+            [
+              1,
+              "11111820",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "69,045.00",
+          [
+            [
+              1,
+              "11111823",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "7,300.00",
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ],
+            [
+              1,
+              "",
+              "column 6"
+            ],
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "71,540.00",
+          [
+            [
+              1,
+              "11111823",
+              "column 3"
+            ],
+            [
+              1,
+              "11111823",
+              "column 5"
+            ],
+            [
+              1,
+              "11111823",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "72,099.50",
+          [
+            [
+              1,
+              "11111822",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 8"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "720.00",
+          [
+            [
+              1,
+              "11122606",
+              "column 3"
+            ],
+            [
+              1,
+              "11122606",
+              "column 5"
+            ],
+            [
+              1,
+              "11122606",
+              "column 7"
+            ],
+            [
+              1,
+              "11122606",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "11122606",
+              "column 2"
+            ],
+            [
+              1,
+              "11122606",
+              "column 4"
+            ],
+            [
+              1,
+              "11122606",
+              "column 6"
+            ],
+            [
+              1,
+              "11122606",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "74,825.00",
+          [
+            [
+              1,
+              "11111822",
+              "column 3"
+            ],
+            [
+              1,
+              "11111822",
+              "column 5"
+            ],
+            [
+              1,
+              "11111822",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 3"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "8.00",
+          [
+            [
+              1,
+              "",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "952.00",
+          [
+            [
+              1,
+              "",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 9"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "97,812.50",
+          [
+            [
+              1,
+              "11111825",
+              "column 8"
+            ]
+          ],
+          [
+            [
+              1,
+              "11111825",
+              "column 7"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "98,367.50",
+          [
+            [
+              1,
+              "11111825",
+              "column 3"
+            ],
+            [
+              1,
+              "11111825",
+              "column 5"
+            ],
+            [
+              1,
+              "11111825",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "11111825",
+              "column 2"
+            ],
+            [
+              1,
+              "11111825",
+              "column 4"
+            ],
+            [
+              1,
+              "11111825",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            3,
+            4,
+            3,
+            4
+          ],
+          "spark": [
+            "Noviembre"
+          ],
+          "alternative": [
+            "noviembre"
+          ],
+          "before": [
+            "Sábado",
+            "28",
+            "de"
+          ],
+          "after": [
+            "de",
+            "1934",
+            "DIARIO",
+            "OFICIAL",
+            "RAMO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            5,
+            6,
+            5,
+            6
+          ],
+          "spark": [
+            "1934"
+          ],
+          "alternative": [
+            "1931"
+          ],
+          "before": [
+            "Sábado",
+            "28",
+            "de",
+            "Noviembre",
+            "de"
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "RAMO",
+            "IX",
+            "9111001"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            165,
+            165,
+            165,
+            166
+          ],
+          "spark": [],
+          "alternative": [
+            "Gastos"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            "600.00",
+            "600.00"
+          ],
+          "after": [
+            "SUMAN",
+            "LOS",
+            "GASTOS",
+            "$",
+            "458,400.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            399,
+            399,
+            400,
+            401
+          ],
+          "spark": [],
+          "alternative": [
+            "Gastos"
+          ],
+          "before": [
+            ".",
+            ".",
+            "3,000.00",
+            "2,580.00",
+            "420.00"
+          ],
+          "after": [
+            "SUMAN",
+            "LOS",
+            "GASTOS",
+            "$",
+            "964,410.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1123,
+            1124,
+            1125,
+            1125
+          ],
+          "spark": [
+            "Gastos"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            "18,980.00",
+            "18,980.00"
+          ],
+          "after": [
+            "11111816",
+            "16,425.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

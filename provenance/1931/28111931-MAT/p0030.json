@@ -1,0 +1,378 @@
+{
+  "source": {
+    "edition_id": "28111931-MAT",
+    "year": 1931,
+    "page": 30,
+    "path": "1931/11/28111931-MAT.pdf",
+    "pdf_sha256": "9bee273c201794cbccd963684ebaf495f027cf752c1e56e68c1d7377157bff31",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28111931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/28111931-MAT-p0030.png",
+    "rendered_sha256": "48fdc81bb8f9ed48d8ba6845ffd9be920e6747e83275cab858ef49a8e480247a",
+    "input_sha256": "48fdc81bb8f9ed48d8ba6845ffd9be920e6747e83275cab858ef49a8e480247a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8977a981c8ce0578c830b07ede63e7c410c5e6bb690bc64ff1b31385db29b4a2",
+    "output_sha256": "1a5264fd0a41aacd46b05d4f64e98f16b4e952ebc47bb9d1539552c6322a0795",
+    "finish_reason": "stop",
+    "tokens": 2765,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "placement": 1,
+      "number": 5,
+      "text": 3
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.048,000.00",
+          "1.231,000.00",
+          "1.241,671.91",
+          "1.361,110.75",
+          "1.400,000.00"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.048,000.00",
+          "1.231,000.00",
+          "1.241,671.91",
+          "1.361,110.75",
+          "1.400,000.00"
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 217,000.00",
+          [
+            [
+              1,
+              "Erogaciones Complementarias",
+              "Saldos"
+            ]
+          ],
+          [
+            [
+              1,
+              "Erogaciones Complementarias",
+              "Total"
+            ],
+            [
+              1,
+              "Erogaciones Complementarias",
+              "Saldos"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            20,
+            21,
+            20,
+            21
+          ],
+          "spark": [
+            "343,000.00"
+          ],
+          "alternative": [
+            "313,000.00"
+          ],
+          "before": [
+            "la",
+            "vuelta",
+            "$",
+            "705,000.00",
+            "$"
+          ],
+          "after": [
+            "$",
+            "1.048,000.00",
+            "$",
+            "130,789.25",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            28,
+            29,
+            28,
+            29
+          ],
+          "spark": [
+            "886,217.67"
+          ],
+          "alternative": [
+            "836,217.67"
+          ],
+          "before": [
+            "$",
+            "130,789.25",
+            "$",
+            "917,210.75",
+            "$"
+          ],
+          "after": [
+            "$",
+            "80,993.08",
+            "Adquisiciones",
+            "14423201",
+            "5,000.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            91,
+            92,
+            91,
+            92
+          ],
+          "spark": [
+            "308,000.80"
+          ],
+          "alternative": [
+            "308,000.00"
+          ],
+          "before": [
+            "6,991.00",
+            "14425001",
+            "400,000.00",
+            "400,000.00",
+            "92,000.00"
+          ],
+          "after": [
+            "286,354.86",
+            "21,645.14",
+            "SUMAN",
+            "LAS",
+            "ADQUISICIONES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            187,
+            188,
+            187,
+            187
+          ],
+          "spark": [
+            "-"
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "100,000.00",
+            "$",
+            "117,000.00",
+            "$"
+          ],
+          "after": [
+            "217,000.00",
+            "$",
+            "217,000.00",
+            "$",
+            "203,363.07"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            254,
+            253,
+            255
+          ],
+          "spark": [],
+          "alternative": [
+            "Cance",
+            "'"
+          ],
+          "before": [
+            "de",
+            "Egresos",
+            "Asignaciones",
+            "Ampliaciones",
+            "Total"
+          ],
+          "after": [
+            "Cancelaciones",
+            "Saldos",
+            "Ejercicio",
+            "Economías",
+            "RAMO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            255,
+            255,
+            256
+          ],
+          "spark": [
+            "Cancelaciones"
+          ],
+          "alternative": [
+            "aciones"
+          ],
+          "before": [
+            "de",
+            "Egresos",
+            "Asignaciones",
+            "Ampliaciones",
+            "Total"
+          ],
+          "after": [
+            "Saldos",
+            "Ejercicio",
+            "Economías",
+            "RAMO",
+            "I"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            293,
+            302,
+            294,
+            294
+          ],
+          "spark": [
+            "DIARIO",
+            "OFICIAL",
+            "Sábado",
+            "28",
+            "de",
+            "noviembre",
+            "de",
+            "1931",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "691,864.20",
+            "$",
+            "683,532.20",
+            "$",
+            "8,332.00"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            334,
+            334,
+            326,
+            337
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "Sábado",
+            "28",
+            "de",
+            "noviembre",
+            "de",
+            "1931"
+          ],
+          "before": [
+            "para",
+            "mejorar",
+            "su",
+            "calidad",
+            "visual"
+          ],
+          "after": [
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

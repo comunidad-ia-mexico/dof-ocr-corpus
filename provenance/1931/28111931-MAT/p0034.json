@@ -1,0 +1,649 @@
+{
+  "source": {
+    "edition_id": "28111931-MAT",
+    "year": 1931,
+    "page": 34,
+    "path": "1931/11/28111931-MAT.pdf",
+    "pdf_sha256": "9bee273c201794cbccd963684ebaf495f027cf752c1e56e68c1d7377157bff31",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28111931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/28111931-MAT-p0034.png",
+    "rendered_sha256": "145a979ebe38335b57bac41e285a698736f8beab057fbff547a34c07638e3c1f",
+    "input_sha256": "145a979ebe38335b57bac41e285a698736f8beab057fbff547a34c07638e3c1f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6c0fcc24f63ab2a4fe34630fb60f92210771e5fcc226afb290144ed6a427269d",
+    "output_sha256": "6e0f478faab96c4ec5b784dd8734ecf89f61b3d6155b79ae8f63dbf80e5298de",
+    "finish_reason": "stop",
+    "tokens": 1788,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "table"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 3,
+      "placement": 8,
+      "text": 5,
+      "number": 2,
+      "block": 2
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.213,429.21",
+          "2.962,165.79",
+          "23.531,829.83",
+          "28.318,101.26",
+          "3.583,563.88"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          42
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.213,429.21",
+          "2.962,165.79",
+          "23.531,829.83",
+          "28.318,101.26",
+          "3.583,563.88"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              43,
+              5
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              42,
+              4
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 40.206,775.95",
+          [
+            [
+              1,
+              "SUMAS IGUALES",
+              "DEBE"
+            ],
+            [
+              1,
+              "SUMAS IGUALES",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "SUMAS IGUALES",
+              "DE BE"
+            ],
+            [
+              1,
+              "SUMAS IGUALES",
+              "H A B E R"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 419,962.55",
+          [
+            [
+              1,
+              "Existencia de Entrada",
+              "DEBE"
+            ]
+          ],
+          [
+            [
+              1,
+              "Existencia de Entrada",
+              "DE BE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 833.24",
+          [
+            [
+              1,
+              "Ramo VI.—Dirección de Obras Públicas",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "Ramo VI — Dirección de Obras Públicas",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 850,003.52",
+          [
+            [
+              1,
+              "Ramo VI.—Dirección de Obras Públicas",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "Ramo VI.—Dirección de Obras Públicas",
+              "H A B E R"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "33.458,645.35",
+          [
+            [
+              1,
+              "Impuestos",
+              "DEBE"
+            ]
+          ],
+          [
+            [
+              1,
+              "Impuestos",
+              "DE BE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "38.821,726.63",
+          [
+            [
+              1,
+              "Traspaso de Fondos",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "Traspaso de Fondos",
+              "DE BE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "535,045.80",
+          [
+            [
+              1,
+              "Existencia de Salida",
+              "HABER"
+            ]
+          ],
+          [
+            [
+              1,
+              "Existencia de Salida",
+              "H A B E R"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6.328,168.05",
+          [
+            [
+              1,
+              "Talleres en las Dependencias.—Cuenta de Explotación",
+              "DEBE"
+            ]
+          ],
+          [
+            [
+              1,
+              "Acreedores Diversos",
+              "DE BE"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            18,
+            17,
+            18
+          ],
+          "spark": [
+            "SECCIÓN"
+          ],
+          "alternative": [
+            "SECCION"
+          ],
+          "before": [
+            "DISTRITO",
+            "FEDERAL",
+            "OFICINA",
+            "DE",
+            "HACIENDA"
+          ],
+          "after": [
+            "DE",
+            "CONTABILIDAD",
+            "Y",
+            "GLOSA",
+            "ESTADO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            40,
+            50,
+            40,
+            50
+          ],
+          "spark": [
+            "DEBE",
+            "HABER",
+            "Existencia",
+            "de",
+            "Entrada",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [
+            "DE",
+            "BE",
+            "H",
+            "A",
+            "B",
+            "E",
+            "R",
+            "Existencia",
+            "de",
+            "Entrada"
+          ],
+          "before": [
+            "EL",
+            "EJERCICIO",
+            "FISCAL",
+            "DE",
+            "1930"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            57,
+            65,
+            57,
+            57
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "$",
+            "419,962.55",
+            "INGRESOS",
+            "Impuestos",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            89,
+            89,
+            81,
+            82
+          ],
+          "spark": [],
+          "alternative": [
+            "6.328,168.05"
+          ],
+          "before": [
+            "ENTRADAS",
+            "Acreedores",
+            "Diversos",
+            "$",
+            "552,691.92"
+          ],
+          "after": [
+            "Deudores",
+            "Varios",
+            "108,359.74",
+            "Depósitos",
+            "Diversos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            134,
+            135,
+            127,
+            127
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "los",
+            "siguientes",
+            ":",
+            "Ramo",
+            "VI"
+          ],
+          "after": [
+            "—",
+            "Dirección",
+            "de",
+            "Obras",
+            "Públicas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            160,
+            161,
+            152,
+            152
+          ],
+          "spark": [
+            "6.328,168.05"
+          ],
+          "alternative": [],
+          "before": [
+            "—",
+            "Cuenta",
+            "de",
+            "Explotación",
+            "53,979.60"
+          ],
+          "after": [
+            "Traspaso",
+            "de",
+            "Fondos",
+            "133,683.90",
+            "EGRESOS"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            277,
+            303,
+            268,
+            268
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "535,045.80",
+            "SUMAS",
+            "IGUALES",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            313,
+            326,
+            278,
+            278
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "$",
+            "40.206,775.95",
+            "$",
+            "40.206,775.95",
+            "México"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            364,
+            365,
+            316,
+            316
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "INURRETA",
+            ".",
+            "Conforme",
+            ".",
+            "Vº"
+          ],
+          "after": [
+            "Bº",
+            ".",
+            "El",
+            "Jefe",
+            "de"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,250 @@
+{
+  "source": {
+    "edition_id": "24101931-MAT",
+    "year": 1931,
+    "page": 19,
+    "path": "1931/10/24101931-MAT.pdf",
+    "pdf_sha256": "36b9134841f4c54f0fac03c9c395de9a29dedca75906b1c0c5ccf8fb88305365",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24101931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/24101931-MAT-p0019.png",
+    "rendered_sha256": "69e12aaaf4fcc420e6aed4531b163bebde23be3acd5177125a7de4e56749a99c",
+    "input_sha256": "69e12aaaf4fcc420e6aed4531b163bebde23be3acd5177125a7de4e56749a99c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1fe75d3f8fc1aa63dfc025b9e84cfc4b3838e93797e2537919f5b458df6f6026",
+    "output_sha256": "e51e54d3dfa48f33b026a28e37a7e87fb3f09b6c6e7ce41def86e408f4f77452",
+    "finish_reason": "stop",
+    "tokens": 3485,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "placement": 1,
+      "number": 2
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "3.851,230.76",
+          "4.110,807.59",
+          "4.626,502.76"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "3.851,230.76",
+          "4.110,807.59",
+          "4.626,502.76"
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1,000.00",
+          [
+            [
+              1,
+              "5120208",
+              "Reducción"
+            ],
+            [
+              1,
+              "5120808",
+              "Asignación líquida"
+            ],
+            [
+              1,
+              "5123508",
+              "Reducción"
+            ],
+            [
+              1,
+              "5123508",
+              "Asignación líquida"
+            ],
+            [
+              1,
+              "5110715",
+              "Asignación original"
+            ],
+            [
+              1,
+              "5111215",
+              "Asignación original"
+            ],
+            [
+              1,
+              "5410315",
+              "Reducción"
+            ],
+            [
+              1,
+              "5412615",
+              "Reducción"
+            ],
+            [
+              1,
+              "5425015",
+              "Asignación líquida"
+            ]
+          ],
+          [
+            [
+              1,
+              "5120208",
+              "Reducción"
+            ],
+            [
+              1,
+              "5120808",
+              "Asignación líquida"
+            ],
+            [
+              1,
+              "5123508",
+              "Reducción"
+            ],
+            [
+              1,
+              "5123508",
+              "Asignación líquida"
+            ],
+            [
+              1,
+              "5110715",
+              "Asignación original"
+            ],
+            [
+              1,
+              "5111215",
+              "Asignación original"
+            ],
+            [
+              1,
+              "5123515",
+              "Reducción"
+            ],
+            [
+              1,
+              "5410315",
+              "Reducción"
+            ],
+            [
+              1,
+              "5412615",
+              "Reducción"
+            ],
+            [
+              1,
+              "5425015",
+              "Asignación líquida"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "spark": [
+            "21"
+          ],
+          "alternative": [
+            "24"
+          ],
+          "before": [
+            "Sábado"
+          ],
+          "after": [
+            "de",
+            "octubre",
+            "de",
+            "1931",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            440,
+            441,
+            440,
+            441
+          ],
+          "spark": [
+            "1,600.00"
+          ],
+          "alternative": [
+            "1,000.00"
+          ],
+          "before": [
+            ",",
+            ",",
+            "2,400.00",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "1,400.00",
+            "5124015",
+            "Servicios"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

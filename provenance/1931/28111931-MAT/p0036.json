@@ -1,0 +1,225 @@
+{
+  "source": {
+    "edition_id": "28111931-MAT",
+    "year": 1931,
+    "page": 36,
+    "path": "1931/11/28111931-MAT.pdf",
+    "pdf_sha256": "9bee273c201794cbccd963684ebaf495f027cf752c1e56e68c1d7377157bff31",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28111931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-073147-091813/images/28111931-MAT-p0036.png",
+    "rendered_sha256": "a5c2c4ab4605f71ccb0dc254c6b6870ddd3e0194f26d16db757d24745882736f",
+    "input_sha256": "a5c2c4ab4605f71ccb0dc254c6b6870ddd3e0194f26d16db757d24745882736f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1eac206e12fa0e16c75569d2aba65a505c3f2e2630f9d6037ace4ff81a9befa8",
+    "output_sha256": "6573690677eaf6875705ecff6e57b03e151b5759445a6c0051858cc855890fa0",
+    "finish_reason": "stop",
+    "tokens": 878,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "table"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 3,
+      "placement": 1,
+      "number": 1,
+      "block": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "24.860,692.24",
+          "27.479,915.98",
+          "27.576,794.45",
+          "55.478,219.73"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          17
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.865,010.34",
+          "24.860,692.24",
+          "27.479,915.98",
+          "27.576,794.45",
+          "55.478,219.73"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          34
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              18,
+              5
+            ]
+          ],
+          [
+            [
+              18,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "27.479,915.98",
+          [
+            [
+              1,
+              "Traspaso de Fondos",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "Traspaso de Fondos",
+              "column 6"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            41,
+            42,
+            41,
+            42
+          ],
+          "spark": [
+            "1,865,010.34"
+          ],
+          "alternative": [
+            "1.865,010.34"
+          ],
+          "before": [
+            "27.576,794.45",
+            "SALIDAS",
+            "Acreedores",
+            "Diversos",
+            "$"
+          ],
+          "after": [
+            "Acreedores",
+            "por",
+            "Servicios",
+            "Personales",
+            "12,319.76"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            102,
+            102,
+            102,
+            120
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "167.50",
+            "Traspaso",
+            "de",
+            "Fondos",
+            "24.860,692.24"
+          ],
+          "after": [
+            "27.479,915.98",
+            "Existencia",
+            "de",
+            "Salida",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-073147-091813",
+  "plan_sha256": "55e59ddf46934db29ef91b75a470c92f32fe3d65d2e705a37e58b670bdb2a7ac",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
