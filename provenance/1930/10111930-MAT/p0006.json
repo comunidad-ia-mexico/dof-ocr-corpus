@@ -1,0 +1,921 @@
+{
+  "source": {
+    "edition_id": "10111930-MAT",
+    "year": 1930,
+    "page": 6,
+    "path": "1930/11/10111930-MAT.pdf",
+    "pdf_sha256": "a0654ab117bb01452e3eb77ce2abd271ffc2f78b43f843ee63ef4babe2a4241f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/10111930-MAT-p0006.png",
+    "rendered_sha256": "cb4675841e420b9c1f2df33a29b6b58822d031b2af40827ff883dfe5e2bb2081",
+    "input_sha256": "cb4675841e420b9c1f2df33a29b6b58822d031b2af40827ff883dfe5e2bb2081",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "28f968592f48bf77d42f47a809f6dbe09ef3bb034385ee10e6784eec22a7d217",
+    "output_sha256": "783c3c621b74e441f34bf66229ba241eb4b43f0bcc216cf61dc4f0ae955742fd",
+    "finish_reason": "stop",
+    "tokens": 2227,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 2,
+      "number": 5,
+      "text": 20
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              34,
+              7
+            ]
+          ],
+          [
+            [
+              34,
+              6
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Moneda número 76.",
+          [
+            [
+              1,
+              "32973.",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "32973",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Septiembre de 1930.",
+          [
+            [
+              1,
+              "32973.",
+              "Fecha de Vigencia"
+            ]
+          ],
+          [
+            [
+              1,
+              "32973",
+              "Fecha de Vigencia"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "DIARIO"
+          ],
+          "alternative": [
+            "30.11.10.09"
+          ],
+          "before": [],
+          "after": [
+            "OFICIAL",
+            "Lunes",
+            "10",
+            "de",
+            "noviembre"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1,
+            9,
+            1,
+            1
+          ],
+          "spark": [
+            "OFICIAL",
+            "Lunes",
+            "10",
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "DIARIO"
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL",
+            "30.11.10.09"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            13,
+            14,
+            5,
+            5
+          ],
+          "spark": [
+            "30.11.10.09"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "after": [
+            "RELACIÓN",
+            "DE",
+            "LOS",
+            "GIROS",
+            "MERCANTILES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            70,
+            71,
+            61,
+            61
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "10.00",
+            "No",
+            "altera",
+            ".",
+            "32973"
+          ],
+          "after": [
+            "Jalif",
+            "Barimbaum",
+            ".",
+            "Moneda",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            111,
+            111,
+            101,
+            103
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "5.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33063",
+            "Alberto",
+            "A",
+            ".",
+            "Rosenthal"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            210,
+            210,
+            202,
+            206
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "8.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33179",
+            "Vicente",
+            "Franco",
+            ".",
+            "Plaza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            322,
+            322,
+            318,
+            322
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "15.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33361",
+            "Margarita",
+            "E",
+            ".",
+            "Hidalgo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            344,
+            344,
+            344,
+            346
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "7.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33471",
+            "Baldomero",
+            "Canales",
+            ".",
+            "Tenoxtitlán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            348,
+            349,
+            350,
+            351
+          ],
+          "spark": [
+            "Tenoxtitlán"
+          ],
+          "alternative": [
+            "Tenotitlán"
+          ],
+          "before": [
+            ",",
+            "33471",
+            "Baldomero",
+            "Canales",
+            "."
+          ],
+          "after": [
+            "número",
+            "111",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            359,
+            359,
+            361,
+            365
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "5.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33662",
+            "Sástenes",
+            "Torres",
+            ".",
+            "Aluminio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            361,
+            366,
+            367
+          ],
+          "spark": [
+            "Sástenes"
+          ],
+          "alternative": [
+            "Séstenes"
+          ],
+          "before": [
+            ",",
+            "5.00",
+            ",",
+            ",",
+            "33662"
+          ],
+          "after": [
+            "Torres",
+            ".",
+            "Aluminio",
+            "número",
+            "173"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            374,
+            374,
+            380,
+            382
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "12.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33721",
+            "Rómulo",
+            "Alva",
+            ".",
+            "Carpintería"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            389,
+            389,
+            397,
+            399
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "12.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33723",
+            "Elena",
+            "Ruiz",
+            ".",
+            "1"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            407,
+            407,
+            417,
+            419
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "20.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33784",
+            "León",
+            "Rovner",
+            ".",
+            "Nicaragua"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            422,
+            422,
+            434,
+            438
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "7.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33926",
+            "Godofredo",
+            "Barrenschea",
+            ".",
+            "Inguarán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            424,
+            425,
+            440,
+            441
+          ],
+          "spark": [
+            "Barrenschea"
+          ],
+          "alternative": [
+            "Barrensechea"
+          ],
+          "before": [
+            "7.00",
+            ",",
+            ",",
+            "33926",
+            "Godofredo"
+          ],
+          "after": [
+            ".",
+            "Inguarán",
+            "número",
+            "3",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            464,
+            464,
+            480,
+            482
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "2.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "33989",
+            "Ismael",
+            "García",
+            ".",
+            "Tenoxtitlán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            468,
+            469,
+            486,
+            487
+          ],
+          "spark": [
+            "Tenoxtitlán"
+          ],
+          "alternative": [
+            "Tenotitlán"
+          ],
+          "before": [
+            ",",
+            "33989",
+            "Ismael",
+            "García",
+            "."
+          ],
+          "after": [
+            "número",
+            "83",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            479,
+            479,
+            497,
+            499
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "5.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "34059",
+            "José",
+            "T",
+            ".",
+            "Camarena"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            503,
+            503,
+            523,
+            525
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "10.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "34064",
+            "Isaac",
+            "Kuchick",
+            ".",
+            "Academia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            536,
+            536,
+            558,
+            560
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "5.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "34389",
+            "Carlos",
+            "Durán",
+            ".",
+            "Florida"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            573,
+            573,
+            597,
+            599
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "20.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "34409",
+            "Alfonso",
+            "López",
+            "Arteche",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            593,
+            593,
+            619,
+            621
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "8,500.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "34488",
+            "José",
+            "Kaeser",
+            "y",
+            "Co"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            610,
+            612,
+            638,
+            640
+          ],
+          "spark": [
+            "6",
+            "|"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "3,500.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            645,
+            645,
+            673,
+            679
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "Copia",
+            "DOF",
+            "6",
+            "-",
+            "16"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

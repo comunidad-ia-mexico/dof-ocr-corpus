@@ -1,0 +1,201 @@
+{
+  "source": {
+    "edition_id": "26111930-MAT",
+    "year": 1930,
+    "page": 26,
+    "path": "1930/11/26111930-MAT.pdf",
+    "pdf_sha256": "713da6e20a99ffb3c38f1617a54d95f3dce7c29b51b9bcb1ffa8575530d4c647",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=26111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/26111930-MAT-p0026.png",
+    "rendered_sha256": "54c740b66a5e34118f63a81c910545e871890255cb11c3d86983cad8ee8ee66c",
+    "input_sha256": "54c740b66a5e34118f63a81c910545e871890255cb11c3d86983cad8ee8ee66c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "71ca9486fcd15e2f5e1ebb0ccea3c679dafbe2441d2f8f4dba6d2356c806b26f",
+    "output_sha256": "4b3de604533c738d67a4fca494b2ee262ab7d89e8a6aa83f26dc9483bb78221c",
+    "finish_reason": "stop",
+    "tokens": 2397,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "block": 1,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1929"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1929"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            156,
+            156,
+            156,
+            172
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "E",
+            "L",
+            "E",
+            "G",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "D",
+            "E",
+            "S",
+            "A",
+            "N",
+            "A"
+          ],
+          "before": [
+            "Mayo",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "DELEGACION",
+            "DE",
+            "SAN",
+            "ANGEL",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            156,
+            160,
+            172,
+            176
+          ],
+          "spark": [
+            "DELEGACION",
+            "DE",
+            "SAN",
+            "ANGEL"
+          ],
+          "alternative": [
+            "N",
+            "G",
+            "E",
+            "L"
+          ],
+          "before": [
+            "Mayo",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            278,
+            279,
+            294,
+            295
+          ],
+          "spark": [
+            "Artsaga"
+          ],
+          "alternative": [
+            "Artzaga"
+          ],
+          "before": [
+            "—",
+            "96",
+            "José",
+            "Téllez",
+            "."
+          ],
+          "after": [
+            "y",
+            "Dr",
+            ".",
+            "Gálvez",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

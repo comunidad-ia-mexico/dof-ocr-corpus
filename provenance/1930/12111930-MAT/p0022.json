@@ -1,0 +1,260 @@
+{
+  "source": {
+    "edition_id": "12111930-MAT",
+    "year": 1930,
+    "page": 22,
+    "path": "1930/11/12111930-MAT.pdf",
+    "pdf_sha256": "99a7ff0563969ac221ea0bd04239444aae9b068d8704177558aea77d222ba720",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/12111930-MAT-p0022.png",
+    "rendered_sha256": "d5e54a64a98c795989876195928144eff1f7ad904d8949f060b3a64e38ffb780",
+    "input_sha256": "d5e54a64a98c795989876195928144eff1f7ad904d8949f060b3a64e38ffb780",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "5cbbaa110eb898c33745f43016f4c070055b808a76d3aed0bee0a8712e2b263f",
+    "output_sha256": "34ad2cfca92a157859a3f88ef2ae36986dc052066bb1f49f14363c5ae8b2d144",
+    "finish_reason": "stop",
+    "tokens": 2537,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 2,
+      "number": 1,
+      "text": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Octubre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Octubre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              45,
+              5
+            ]
+          ],
+          [
+            [
+              45,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 8.00",
+          [
+            [
+              1,
+              "55256",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55338",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55363",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55663",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55759",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55773",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55857",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "55256",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55338",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55368",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55663",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55759",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55773",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "55857",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Ecuador número 16-B.",
+          [
+            [
+              1,
+              "55363",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "55368",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            225,
+            226,
+            225,
+            226
+          ],
+          "spark": [
+            "55363"
+          ],
+          "alternative": [
+            "55368"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Ernestina",
+            "Beltrán",
+            ".",
+            "Ecuador",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            529,
+            529,
+            529,
+            530
+          ],
+          "spark": [],
+          "alternative": [
+            "'"
+          ],
+          "before": [
+            "número",
+            "45",
+            "y",
+            "Esquina",
+            "F"
+          ],
+          "after": [
+            "Mexicano",
+            ".",
+            ",",
+            ",",
+            "13.00"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

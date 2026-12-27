@@ -1,0 +1,253 @@
+{
+  "source": {
+    "edition_id": "13111930-MAT",
+    "year": 1930,
+    "page": 22,
+    "path": "1930/11/13111930-MAT.pdf",
+    "pdf_sha256": "ca2c8db8c564d56c6d858fdf4d14251dafd01b3d4d12b2630f627b91b9cdc906",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/13111930-MAT-p0022.png",
+    "rendered_sha256": "101d278386e96cfbd68f361210cf70d1fc8b7059d7a4c6a717da1e82e7e6e533",
+    "input_sha256": "101d278386e96cfbd68f361210cf70d1fc8b7059d7a4c6a717da1e82e7e6e533",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "23ac9dd1285b33f855ac6164e603bc9608af66555edcb9653c19ed455ae632b5",
+    "output_sha256": "83de6493c8e7ba0a7ce1cd411efd6b646e4a1611b48afc45f28185eb2afed3b3",
+    "finish_reason": "stop",
+    "tokens": 2460,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 5
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              42,
+              6
+            ]
+          ],
+          [
+            [
+              42,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            78,
+            79,
+            78,
+            79
+          ],
+          "spark": [
+            "Lleja"
+          ],
+          "alternative": [
+            "Lieja"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "80179",
+            "Fernando"
+          ],
+          "after": [
+            ".",
+            "Tlacotalpan",
+            "y",
+            "Quintana",
+            "Roo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            343,
+            344,
+            343,
+            344
+          ],
+          "spark": [
+            "Tehuantepec"
+          ],
+          "alternative": [
+            "Tahuantepec"
+          ],
+          "before": [
+            "Cano",
+            "Hermanos",
+            ".",
+            "Medellín",
+            "y"
+          ],
+          "after": [
+            ".",
+            "Cap",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            388,
+            389,
+            388,
+            389
+          ],
+          "spark": [
+            "P"
+          ],
+          "alternative": [
+            "Pínzón"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "81434",
+            "José"
+          ],
+          "after": [
+            ".",
+            "ínzón",
+            ".",
+            "Valladolid",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            390,
+            392,
+            390,
+            390
+          ],
+          "spark": [
+            "ínzón",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "81434",
+            "José",
+            "P",
+            "."
+          ],
+          "after": [
+            "Valladolid",
+            "número",
+            "76",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            525,
+            526,
+            523,
+            524
+          ],
+          "spark": [
+            "Darío"
+          ],
+          "alternative": [
+            "Dario"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "81633"
+          ],
+          "after": [
+            "Díaz",
+            ".",
+            "11",
+            "a",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

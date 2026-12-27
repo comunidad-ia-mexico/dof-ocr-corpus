@@ -1,0 +1,521 @@
+{
+  "source": {
+    "edition_id": "12111930-MAT",
+    "year": 1930,
+    "page": 19,
+    "path": "1930/11/12111930-MAT.pdf",
+    "pdf_sha256": "99a7ff0563969ac221ea0bd04239444aae9b068d8704177558aea77d222ba720",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/12111930-MAT-p0019.png",
+    "rendered_sha256": "0d27f6a8205e17008c5844d51f0c94c1759332c0409df1fc42168beb305167f3",
+    "input_sha256": "0d27f6a8205e17008c5844d51f0c94c1759332c0409df1fc42168beb305167f3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "fa500c40c48a0779d6cb59d35b12337c81c71b15b3c7c22c38d2d7439d2f2b87",
+    "output_sha256": "5118d3ab0ebb6aa97b84d231842e72ce70b63a899a4f33930bbd3d067e7ab43b",
+    "finish_reason": "stop",
+    "tokens": 2151,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 2,
+      "number": 5,
+      "text": 8
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Av. Brasil número 65.",
+          [
+            [
+              1,
+              "53521",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "53524",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Capital. ,, 6,631.50",
+          [
+            [
+              1,
+              "53521",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "53524",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "spark": [],
+          "alternative": [
+            "30"
+          ],
+          "before": [
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "after": [
+            "*",
+            "30.11.12",
+            "17",
+            "*",
+            "RELACIÓN"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            4,
+            8,
+            5,
+            9
+          ],
+          "spark": [
+            "*",
+            "30.11.12",
+            "17",
+            "*"
+          ],
+          "alternative": [
+            ".",
+            "d",
+            ".",
+            "12.17"
+          ],
+          "before": [
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "after": [
+            "RELACIÓN",
+            "DE",
+            "LOS",
+            "GIROS",
+            "MERCANTILES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            93,
+            94,
+            94,
+            95
+          ],
+          "spark": [
+            "Dominio"
+          ],
+          "alternative": [
+            "Dominó"
+          ],
+          "before": [
+            "extras",
+            ".",
+            ",",
+            ",",
+            "45.00"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "10.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            139,
+            139,
+            140,
+            141
+          ],
+          "spark": [],
+          "alternative": [
+            "-"
+          ],
+          "before": [
+            "Hnos",
+            ".",
+            "Honduras",
+            "número",
+            "54"
+          ],
+          "after": [
+            "B",
+            ".",
+            ",",
+            ",",
+            "12,500.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            143,
+            143,
+            145,
+            147
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "54",
+            "B",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "12,500.00",
+            "Septiembre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            255,
+            258,
+            259
+          ],
+          "spark": [
+            "Tlaltelolco"
+          ],
+          "alternative": [
+            "Tlalteolco"
+          ],
+          "before": [
+            "53187",
+            "Expedita",
+            "Bastida",
+            ".",
+            "Santiago"
+          ],
+          "after": [
+            "número",
+            "5",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            339,
+            339,
+            343,
+            345
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "63",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "4,000.00",
+            "Octubre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            355,
+            355,
+            361,
+            363
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "37",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "3,300.00",
+            "Julio",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            371,
+            371,
+            379,
+            381
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "47",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "22,958.50",
+            "Adic",
+            ".",
+            "Art",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            532,
+            533,
+            542,
+            543
+          ],
+          "spark": [
+            "161"
+          ],
+          "alternative": [
+            "101"
+          ],
+          "before": [
+            "Santa",
+            "María",
+            "la",
+            "Redonda",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            589,
+            590,
+            599,
+            600
+          ],
+          "spark": [
+            "53521"
+          ],
+          "alternative": [
+            "53524"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Alfonso",
+            "P",
+            ".",
+            "Rocha",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            621,
+            621,
+            631,
+            633
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "número",
+            "8",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "10,000.00",
+            "Junio",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            723,
+            723,
+            735,
+            737
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "3"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

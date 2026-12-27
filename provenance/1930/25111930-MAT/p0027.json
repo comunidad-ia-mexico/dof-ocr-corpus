@@ -1,0 +1,421 @@
+{
+  "source": {
+    "edition_id": "25111930-MAT",
+    "year": 1930,
+    "page": 27,
+    "path": "1930/11/25111930-MAT.pdf",
+    "pdf_sha256": "1ba8c0cc05f7cab8d3ee6626fd512ec6188f3287a945dbf9fade27f69a7acd23",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/25111930-MAT-p0027.png",
+    "rendered_sha256": "5e27c0c787dfed64c1d3bc6f0157be25db99daab599643ff014d757c2eeb87bf",
+    "input_sha256": "5e27c0c787dfed64c1d3bc6f0157be25db99daab599643ff014d757c2eeb87bf",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ff1571696adfe5929d3fb5fa8d1e4f1c51f4f74a368636bfc8ec8eb7290a2a11",
+    "output_sha256": "7fda4828eb5bcf5ec2d57ef0cc1e7fe4990ff32e69ef1a7ceaea6732738247a3",
+    "finish_reason": "stop",
+    "tokens": 2279,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 6,
+      "block": 3,
+      "text": 3,
+      "number": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Junio de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Marzo de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Junio de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Marzo de 1930"
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            0,
+            0,
+            0,
+            19
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "E",
+            "L",
+            "E",
+            "G",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "D",
+            "E",
+            "C",
+            "U",
+            "A",
+            "J",
+            "I",
+            "M",
+            "A"
+          ],
+          "before": [],
+          "after": [
+            "DELEGACION",
+            "DE",
+            "CUAJIMALPA",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            3,
+            19,
+            22
+          ],
+          "spark": [
+            "DELEGACION",
+            "DE",
+            "CUAJIMALPA"
+          ],
+          "alternative": [
+            "L",
+            "P",
+            "A"
+          ],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            56,
+            56,
+            75,
+            91
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "E",
+            "L",
+            "E",
+            "G",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "D",
+            "E",
+            "T",
+            "L",
+            "A",
+            "L"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "DELEGACION",
+            "DE",
+            "TLALPAN",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            56,
+            59,
+            91,
+            94
+          ],
+          "spark": [
+            "DELEGACION",
+            "DE",
+            "TLALPAN"
+          ],
+          "alternative": [
+            "P",
+            "A",
+            "N"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            259,
+            260,
+            294,
+            295
+          ],
+          "spark": [
+            "30"
+          ],
+          "alternative": [
+            "39"
+          ],
+          "before": [
+            ".",
+            "Avenida",
+            "del",
+            "Trabajo",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            520,
+            520,
+            555,
+            574
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            "E",
+            "L",
+            "E",
+            "G",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "D",
+            "E",
+            "I",
+            "X",
+            "T",
+            "A",
+            "P",
+            "A",
+            "L"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DELEGACION",
+            "DE",
+            "IXTAPALAPA",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            520,
+            523,
+            574,
+            577
+          ],
+          "spark": [
+            "DELEGACION",
+            "DE",
+            "IXTAPALAPA"
+          ],
+          "alternative": [
+            "A",
+            "P",
+            "A"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            "1930",
+            "."
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            763,
+            763,
+            817,
+            818
+          ],
+          "spark": [],
+          "alternative": [
+            "11"
+          ],
+          "before": [
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            796,
+            798,
+            851,
+            851
+          ],
+          "spark": [
+            "|",
+            "11"
+          ],
+          "alternative": [],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

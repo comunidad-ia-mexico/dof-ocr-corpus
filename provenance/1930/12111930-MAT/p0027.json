@@ -1,0 +1,342 @@
+{
+  "source": {
+    "edition_id": "12111930-MAT",
+    "year": 1930,
+    "page": 27,
+    "path": "1930/11/12111930-MAT.pdf",
+    "pdf_sha256": "99a7ff0563969ac221ea0bd04239444aae9b068d8704177558aea77d222ba720",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/12111930-MAT-p0027.png",
+    "rendered_sha256": "b00a7fefb7ea5fdf9181a2cadb903eacbb84f68fd7b6425e113c30d98ec248cd",
+    "input_sha256": "b00a7fefb7ea5fdf9181a2cadb903eacbb84f68fd7b6425e113c30d98ec248cd",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c2afb908a7ec23d95b54c9888a964e6340960b14a39ef14ea9d2ba7d4b7ff050",
+    "output_sha256": "169052f05162b0f12391837cefa751c79bf7f10eb99b0fc8291d414a8e7e1bab",
+    "finish_reason": "stop",
+    "tokens": 2460,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "number": 2,
+      "text": 5,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              42,
+              5
+            ]
+          ],
+          [
+            [
+              42,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            0,
+            0,
+            9
+          ],
+          "spark": [],
+          "alternative": [
+            "Miércoles",
+            "12",
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            208,
+            209,
+            217,
+            218
+          ],
+          "spark": [
+            "Misteriores"
+          ],
+          "alternative": [
+            "Misterios"
+          ],
+          "before": [
+            "Roberto",
+            "Rivero",
+            ".",
+            "Calzada",
+            "Los"
+          ],
+          "after": [
+            "núm",
+            ".",
+            "110",
+            "-",
+            "F"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            271,
+            272,
+            280,
+            281
+          ],
+          "spark": [
+            "Tlalnahuac"
+          ],
+          "alternative": [
+            "Tolnahuac"
+          ],
+          "before": [
+            "Camilio",
+            "Osio",
+            ".",
+            "Zarco",
+            "y"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "5.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            300,
+            302,
+            309,
+            309
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57152",
+            "César",
+            "Fernández",
+            ".",
+            "Allende"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            342,
+            344,
+            349,
+            349
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "5.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57154",
+            "Josefina",
+            "Hernández",
+            ".",
+            "Mina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            714,
+            715,
+            719,
+            720
+          ],
+          "spark": [
+            "Zepeña"
+          ],
+          "alternative": [
+            "Zepeda"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "57177",
+            "Leonardo"
+          ],
+          "after": [
+            ".",
+            "Honduras",
+            "número",
+            "19",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            780,
+            789,
+            785,
+            785
+          ],
+          "spark": [
+            "Miercoles",
+            "12",
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [
+            "10.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "12",
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          781,
+          1
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

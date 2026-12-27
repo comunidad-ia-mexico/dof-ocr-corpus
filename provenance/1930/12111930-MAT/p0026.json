@@ -1,0 +1,1075 @@
+{
+  "source": {
+    "edition_id": "12111930-MAT",
+    "year": 1930,
+    "page": 26,
+    "path": "1930/11/12111930-MAT.pdf",
+    "pdf_sha256": "99a7ff0563969ac221ea0bd04239444aae9b068d8704177558aea77d222ba720",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/12111930-MAT-p0026.png",
+    "rendered_sha256": "e61fafb35ddfc9497108a6e6449f72e58099e53cf6a30011868c0a04c1b4d805",
+    "input_sha256": "e61fafb35ddfc9497108a6e6449f72e58099e53cf6a30011868c0a04c1b4d805",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "39ca2a544565a0405602032f16ba31dbd1107999bdf95652fbc1df853fa22f3c",
+    "output_sha256": "c7f1ec2401372f1aeda4d1cafdcbfe95189242db9d013a869bc914e3c17090fa",
+    "finish_reason": "stop",
+    "tokens": 2460,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "placement": 1,
+      "legal": 1,
+      "text": 29,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              43,
+              5
+            ]
+          ],
+          [
+            [
+              43,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 10.00",
+          [
+            [
+              1,
+              "57097",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "57098",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "57100",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "57097",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [],
+          [
+            "Art. 63."
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            7,
+            7,
+            8
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "DE",
+            "NOVIEMBRE",
+            "DE",
+            "1930",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            214,
+            215,
+            217
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "10.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57098",
+            "Teodorina",
+            "Soto",
+            "de",
+            "Hernández"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            220,
+            221,
+            223,
+            224
+          ],
+          "spark": [
+            "Luña"
+          ],
+          "alternative": [
+            "Lúna"
+          ],
+          "before": [
+            "Teodorina",
+            "Soto",
+            "de",
+            "Hernández",
+            "."
+          ],
+          "after": [
+            "número",
+            "29",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            224,
+            224,
+            227,
+            229
+          ],
+          "spark": [],
+          "alternative": [
+            "Fr",
+            "."
+          ],
+          "before": [
+            ".",
+            "Luña",
+            "número",
+            "29",
+            "."
+          ],
+          "after": [
+            ",",
+            ",",
+            "10.00",
+            "Fr",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            228,
+            232,
+            233
+          ],
+          "spark": [
+            "Fr"
+          ],
+          "alternative": [
+            "Adic"
+          ],
+          "before": [
+            "29",
+            ".",
+            ",",
+            ",",
+            "10.00"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "50.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            229,
+            234,
+            238
+          ],
+          "spark": [],
+          "alternative": [
+            "Art",
+            ".",
+            "63",
+            "."
+          ],
+          "before": [
+            ",",
+            ",",
+            "10.00",
+            "Fr",
+            "."
+          ],
+          "after": [
+            ",",
+            ",",
+            "50.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            239,
+            240,
+            248,
+            249
+          ],
+          "spark": [
+            "Yeeck"
+          ],
+          "alternative": [
+            "Yeek"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "57099"
+          ],
+          "after": [
+            "Trombka",
+            ".",
+            "Brasil",
+            "número",
+            "92"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            254,
+            263,
+            265
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57100",
+            "Victor",
+            "G",
+            ".",
+            "Cosío"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            255,
+            256,
+            266,
+            267
+          ],
+          "spark": [
+            "Victor"
+          ],
+          "alternative": [
+            "Víctor"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "57100"
+          ],
+          "after": [
+            "G",
+            ".",
+            "Cosío",
+            ".",
+            "Plaza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            265,
+            265,
+            276,
+            278
+          ],
+          "spark": [],
+          "alternative": [
+            "Fr",
+            "."
+          ],
+          "before": [
+            "Plaza",
+            "Comonfort",
+            "número",
+            "22",
+            "."
+          ],
+          "after": [
+            ",",
+            ",",
+            "10.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            292,
+            292,
+            305,
+            307
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57104",
+            "Nicolás",
+            "Arreola",
+            ".",
+            "Mascagni"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            307,
+            307,
+            322,
+            324
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "5.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57105",
+            "Nicolás",
+            "Arrubarena",
+            ".",
+            "Pensador"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            323,
+            323,
+            340,
+            342
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "20.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57106",
+            "Manuel",
+            "Canúdas",
+            ".",
+            "Santa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            325,
+            326,
+            344,
+            345
+          ],
+          "spark": [
+            "Canúdas"
+          ],
+          "alternative": [
+            "Canudas"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "57106",
+            "Manuel"
+          ],
+          "after": [
+            ".",
+            "Santa",
+            "María",
+            "la",
+            "Redonda"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            341,
+            341,
+            360,
+            362
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57107",
+            "Margarita",
+            "Díaz",
+            ".",
+            "Gounod"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            356,
+            356,
+            377,
+            379
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "5.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57108",
+            "Manuel",
+            "Díaz",
+            ".",
+            "Plaza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            390,
+            390,
+            413,
+            415
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57110",
+            "Jesús",
+            "B",
+            ".",
+            "Hinojosa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            408,
+            408,
+            433,
+            435
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "7.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57111",
+            "Salvador",
+            "Jiménez",
+            ".",
+            "2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            426,
+            426,
+            453,
+            455
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57112",
+            "Juan",
+            "E",
+            ".",
+            "Merino"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            445,
+            445,
+            474,
+            476
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57113",
+            "Daniel",
+            "Ortega",
+            "y",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            464,
+            464,
+            495,
+            497
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57114",
+            "Juan",
+            "Romo",
+            ".",
+            "Santa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            486,
+            487,
+            519,
+            520
+          ],
+          "spark": [
+            "Donizetti"
+          ],
+          "alternative": [
+            "Donizzeti"
+          ],
+          "before": [
+            ",",
+            "57115",
+            "Joaquín",
+            "Suárez",
+            "."
+          ],
+          "after": [
+            "número",
+            "800",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            497,
+            497,
+            530,
+            532
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "20.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57116",
+            "Rosaura",
+            "Suárez",
+            ".",
+            "Libertad"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            514,
+            514,
+            549,
+            551
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57117",
+            "Concepción",
+            "Soria",
+            ".",
+            "Pegollado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            531,
+            531,
+            568,
+            570
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "5.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57118",
+            "Martiniano",
+            "Salas",
+            ".",
+            "Plaza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            577,
+            577,
+            616,
+            618
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "5.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57122",
+            "Angelina",
+            "Montiel",
+            ".",
+            "Allende"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            592,
+            592,
+            633,
+            635
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "3.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57123",
+            "Victoria",
+            "Palacios",
+            ".",
+            "Allende"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            607,
+            607,
+            650,
+            652
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "4.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57124",
+            "Justino",
+            "Peña",
+            ".",
+            "Comonfort"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            695,
+            695,
+            740,
+            742
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "2.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "57128",
+            "Virginia",
+            "Reynoso",
+            ".",
+            "Ma"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            729,
+            729,
+            776,
+            778
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "43",
+            ".",
+            ",",
+            ",",
+            "18.50"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "57131"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,298 @@
+{
+  "source": {
+    "edition_id": "25111930-MAT",
+    "year": 1930,
+    "page": 26,
+    "path": "1930/11/25111930-MAT.pdf",
+    "pdf_sha256": "1ba8c0cc05f7cab8d3ee6626fd512ec6188f3287a945dbf9fade27f69a7acd23",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25111930-MAT.pdf&anio=1930&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-170313-774568/images/25111930-MAT-p0026.png",
+    "rendered_sha256": "810afbb54d534093823032903df4a25d20d9d06a0c48b9b35c170b04ca328e73",
+    "input_sha256": "810afbb54d534093823032903df4a25d20d9d06a0c48b9b35c170b04ca328e73",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "65426b909481c97b3c4f9f5670d9ea816023a29b4955d47d4fbb8814cc71ef94",
+    "output_sha256": "e6bc02b8617cc49506a5c60ef4e3962cda477547fd41ba042d3213a85427b846",
+    "finish_reason": "stop",
+    "tokens": 1618,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 6,
+      "number": 5,
+      "text": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Julio de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Julio de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1930"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            7,
+            0,
+            7
+          ],
+          "spark": [
+            "Marles",
+            "25",
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            "."
+          ],
+          "alternative": [
+            "30",
+            "-",
+            "11",
+            "-",
+            "25",
+            "/",
+            "8"
+          ],
+          "before": [],
+          "after": [
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL",
+            "*"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            11,
+            16,
+            11,
+            11
+          ],
+          "spark": [
+            "*",
+            "30.11.25",
+            "/",
+            "8",
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "after": [
+            "RELACION",
+            "DE",
+            "LOS",
+            "GIROS",
+            "MERCANTILES"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            39,
+            39,
+            34,
+            43
+          ],
+          "spark": [],
+          "alternative": [
+            "DIARIO",
+            "OFICIAL",
+            "Martes",
+            "25",
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            "."
+          ],
+          "before": [
+            "IMPUESTO",
+            "HA",
+            "SIDO",
+            "MODIFICADA",
+            "."
+          ],
+          "after": [
+            "TESORERIA",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL",
+            "OFICINA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            224,
+            225,
+            228,
+            229
+          ],
+          "spark": [
+            "Tlatlenco"
+          ],
+          "alternative": [
+            "Tlatenco"
+          ],
+          "before": [
+            "Avenida",
+            "Guerrero",
+            ",",
+            "pueblo",
+            "de"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            471,
+            472,
+            475,
+            476
+          ],
+          "spark": [
+            "1930"
+          ],
+          "alternative": [
+            "1929"
+          ],
+          "before": [
+            "3.00",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            ".",
+            "W",
+            ".",
+            "—",
+            "28"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            543,
+            544,
+            547,
+            547
+          ],
+          "spark": [
+            "10"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-170313-774568",
+  "plan_sha256": "f0f68a188fdf412208c95cf4fad28d91cc316d1aa293333d9cebbd0b87a11a82",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
