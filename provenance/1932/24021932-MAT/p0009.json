@@ -1,0 +1,218 @@
+{
+  "source": {
+    "edition_id": "24021932-MAT",
+    "year": 1932,
+    "page": 9,
+    "path": "1932/02/24021932-MAT.pdf",
+    "pdf_sha256": "4d4f43250e76eb989465384d9b7b9231557536ef38bc5434b655bd966ff2a4b7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24021932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-121322-990580/images/24021932-MAT-p0009.png",
+    "rendered_sha256": "c06c029d99cab03a9c9b7199c38db328aa0f812d61bbb0fbf8fc505121a605f9",
+    "input_sha256": "c06c029d99cab03a9c9b7199c38db328aa0f812d61bbb0fbf8fc505121a605f9",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4c211a452bab0a0645823155f4041e828de505160d521124c45be23f4481183a",
+    "output_sha256": "be186af66e4d4968dd6bfe659c8e2631c4b1ba69a0c8ea9af120858b9c7da412",
+    "finish_reason": "stop",
+    "tokens": 2153,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 5
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            10,
+            11
+          ],
+          "spark": [
+            "garia"
+          ],
+          "alternative": [
+            "garía"
+          ],
+          "before": [
+            "1932",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "9"
+          ],
+          "after": [
+            "$",
+            "55,000.00",
+            "a",
+            "la",
+            "acreedora"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            361,
+            362,
+            361,
+            362
+          ],
+          "spark": [
+            "ascevera"
+          ],
+          "alternative": [
+            "asevera"
+          ],
+          "before": [
+            ",",
+            "$",
+            "424,180.42",
+            ",",
+            "según"
+          ],
+          "after": [
+            "en",
+            "la",
+            "escritura",
+            ",",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1022,
+            1023,
+            1022,
+            1022
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "unos",
+            "a",
+            "otros",
+            "sin",
+            "dificultad"
+          ],
+          "after": [
+            "alguna",
+            ",",
+            "por",
+            "lo",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1150,
+            1151,
+            1149,
+            1149
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "que",
+            "se",
+            "hacía",
+            "al",
+            "obispo"
+          ],
+          "after": [
+            "como",
+            "aparece",
+            ".",
+            "La",
+            "anterior"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1369,
+            1370,
+            1367,
+            1368
+          ],
+          "spark": [
+            "hiciese"
+          ],
+          "alternative": [
+            "hiciere"
+          ],
+          "before": [
+            "que",
+            "en",
+            "lo",
+            "futuro",
+            "se"
+          ],
+          "after": [
+            "por",
+            "las",
+            "corporaciones",
+            "a",
+            "que"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-121322-990580",
+  "plan_sha256": "1dac0b34ee9e003f10e8ff92b733ea15577e1036007efdc8c019f442d6530478",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

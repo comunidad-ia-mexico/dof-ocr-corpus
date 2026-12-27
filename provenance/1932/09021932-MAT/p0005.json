@@ -1,0 +1,232 @@
+{
+  "source": {
+    "edition_id": "09021932-MAT",
+    "year": 1932,
+    "page": 5,
+    "path": "1932/02/09021932-MAT.pdf",
+    "pdf_sha256": "126d8dcbbdca4722e39133bf9264ffdc86946c508c49c40e3078d65fedef5419",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09021932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-121322-990580/images/09021932-MAT-p0005.png",
+    "rendered_sha256": "7fde86ff3f074a62a4f27e9cc10dfdd9234cda04e09fdf5517bff6e6f01d0022",
+    "input_sha256": "7fde86ff3f074a62a4f27e9cc10dfdd9234cda04e09fdf5517bff6e6f01d0022",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "759531f1abec7bebf7cec2e810ea467fa273eb2d1e9ec6880a8ae99f77a874d2",
+    "output_sha256": "25db66be8b7506906322098ab14bb564df6f6640c6da3af6d19538213307a266",
+    "finish_reason": "stop",
+    "tokens": 299,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            82,
+            82,
+            82,
+            83
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "*",
+            "a",
+            "*",
+            "[",
+            "]"
+          ],
+          "after": [
+            "de",
+            "[",
+            "]",
+            "de",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            83,
+            83,
+            84,
+            85
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "a",
+            "*",
+            "[",
+            "]",
+            "de"
+          ],
+          "after": [
+            "[",
+            "]",
+            "de",
+            "[",
+            "]"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            85,
+            87,
+            88
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "[",
+            "]",
+            "de",
+            "[",
+            "]"
+          ],
+          "after": [
+            "de",
+            "[",
+            "]",
+            "*",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            86,
+            86,
+            89,
+            90
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "]",
+            "de",
+            "[",
+            "]",
+            "de"
+          ],
+          "after": [
+            "[",
+            "]",
+            "*",
+            "El",
+            "*"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            118,
+            120,
+            120
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "Comandante",
+            "del",
+            "Batallón",
+            ".",
+            "*"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-121322-990580",
+  "plan_sha256": "1dac0b34ee9e003f10e8ff92b733ea15577e1036007efdc8c019f442d6530478",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

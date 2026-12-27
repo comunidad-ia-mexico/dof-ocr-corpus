@@ -1,0 +1,165 @@
+{
+  "source": {
+    "edition_id": "29021932-MAT",
+    "year": 1932,
+    "page": 12,
+    "path": "1932/02/29021932-MAT.pdf",
+    "pdf_sha256": "9667ced37374b8d1edb1883fad68d1e6128e558ccc352f796fb4bbcfd53c2eac",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29021932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-121322-990580/images/29021932-MAT-p0012.png",
+    "rendered_sha256": "bfd17e45a4243dd7e9baacd90010fc05a02ca4d76ebc5deea4d6c9d22bfedfc2",
+    "input_sha256": "bfd17e45a4243dd7e9baacd90010fc05a02ca4d76ebc5deea4d6c9d22bfedfc2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "573e4b9349825aa8364fd796e4b9734221ad84b7a235d60aeeb1605ce288d790",
+    "output_sha256": "61f65e67e70018f1f2f1e6210c0116573bae2b207a60618a6ab1c6e2475df225",
+    "finish_reason": "stop",
+    "tokens": 2183,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 1,
+      "number": 1,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "29 de febrero de 1939"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            8,
+            9,
+            8,
+            9
+          ],
+          "spark": [
+            "1939"
+          ],
+          "alternative": [
+            "1932"
+          ],
+          "before": [
+            "Lunes",
+            "29",
+            "de",
+            "febrero",
+            "de"
+          ],
+          "after": [
+            "sentación",
+            "del",
+            "señor",
+            "Javier",
+            "Icaza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            291,
+            290,
+            291
+          ],
+          "spark": [
+            "dió"
+          ],
+          "alternative": [
+            "dio"
+          ],
+          "before": [
+            ";",
+            "pero",
+            "el",
+            "Notario",
+            "no"
+          ],
+          "after": [
+            "fe",
+            "de",
+            "la",
+            "entrega",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            911,
+            912,
+            911,
+            912
+          ],
+          "spark": [
+            "dió"
+          ],
+          "alternative": [
+            "dijo"
+          ],
+          "before": [
+            "supuesta",
+            "venta",
+            "de",
+            "la",
+            "hacienda"
+          ],
+          "after": [
+            ",",
+            "según",
+            "se",
+            "entiende",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-121322-990580",
+  "plan_sha256": "1dac0b34ee9e003f10e8ff92b733ea15577e1036007efdc8c019f442d6530478",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

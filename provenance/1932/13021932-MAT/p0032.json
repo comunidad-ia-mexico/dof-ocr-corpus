@@ -1,0 +1,348 @@
+{
+  "source": {
+    "edition_id": "13021932-MAT",
+    "year": 1932,
+    "page": 32,
+    "path": "1932/02/13021932-MAT.pdf",
+    "pdf_sha256": "3e236f06f3213f7881d6a9665d84fbc252e3e415694be87b5c6f72ee06c0c89f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13021932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-121322-990580/images/13021932-MAT-p0032.png",
+    "rendered_sha256": "d01a0cadebbce29c50c135c411b11f33fb974bb401f726a727ed13ca39f33315",
+    "input_sha256": "d01a0cadebbce29c50c135c411b11f33fb974bb401f726a727ed13ca39f33315",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4f8d3a9d55ae804359a5fedcf07af2a6a44e635a765509cd1d40b5369dfd9474",
+    "output_sha256": "3be32684d8ab2a4283dd7ecbabe928ba625734f2eff61f6f545b3e8e297d72a8",
+    "finish_reason": "stop",
+    "tokens": 2413,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 5,
+      "text": 3,
+      "order": 1
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            953,
+            953,
+            953,
+            960
+          ],
+          "spark": [],
+          "alternative": [
+            "S",
+            ".",
+            "—",
+            ",",
+            ",",
+            "119",
+            "."
+          ],
+          "before": [
+            ".",
+            "—",
+            "Lote",
+            "97",
+            "."
+          ],
+          "after": [
+            "Sufragio",
+            "Efectivo",
+            ".",
+            "No",
+            "Reelección"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            959,
+            960,
+            966,
+            967
+          ],
+          "spark": [
+            "S"
+          ],
+          "alternative": [
+            "E"
+          ],
+          "before": [
+            "Efectivo",
+            ".",
+            "No",
+            "Reelección",
+            "."
+          ],
+          "after": [
+            ".",
+            "—",
+            ",",
+            ",",
+            "119"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            962,
+            962,
+            969,
+            970
+          ],
+          "spark": [],
+          "alternative": [
+            "Lotes"
+          ],
+          "before": [
+            "Reelección",
+            ".",
+            "S",
+            ".",
+            "—"
+          ],
+          "after": [
+            ",",
+            ",",
+            "119",
+            ".",
+            "México"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            962,
+            965,
+            970,
+            973
+          ],
+          "spark": [
+            ",",
+            ",",
+            "119"
+          ],
+          "alternative": [
+            "117",
+            "y",
+            "104"
+          ],
+          "before": [
+            "Reelección",
+            ".",
+            "S",
+            ".",
+            "—"
+          ],
+          "after": [
+            ".",
+            "México",
+            ",",
+            "D",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            983,
+            984,
+            991,
+            992
+          ],
+          "spark": [
+            "E"
+          ],
+          "alternative": [
+            "W"
+          ],
+          "before": [
+            "1932",
+            ".",
+            "—",
+            "El",
+            "Oficial"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Lotes",
+            "117",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            986,
+            988,
+            994,
+            996
+          ],
+          "spark": [
+            "Lotes",
+            "117"
+          ],
+          "alternative": [
+            "Lote",
+            "102"
+          ],
+          "before": [
+            "El",
+            "Oficial",
+            "E",
+            ".",
+            "—"
+          ],
+          "after": [
+            "y",
+            "104",
+            ".",
+            "Mayor",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            988,
+            990,
+            996,
+            996
+          ],
+          "spark": [
+            "y",
+            "104"
+          ],
+          "alternative": [],
+          "before": [
+            "E",
+            ".",
+            "—",
+            "Lotes",
+            "117"
+          ],
+          "after": [
+            ".",
+            "Mayor",
+            ",",
+            "Enrique",
+            "Ortiz"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            998,
+            1004,
+            1004,
+            1004
+          ],
+          "spark": [
+            ".",
+            "W",
+            ".",
+            "—",
+            "Lote",
+            "102"
+          ],
+          "alternative": [],
+          "before": [
+            "Enrique",
+            "Ortiz",
+            ".",
+            "—",
+            "Rúbrica"
+          ],
+          "after": [
+            ".",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "E",
+            ".",
+            "—",
+            "Lotes",
+            "117",
+            "y",
+            "104",
+            "."
+          ],
+          983,
+          966
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-121322-990580",
+  "plan_sha256": "1dac0b34ee9e003f10e8ff92b733ea15577e1036007efdc8c019f442d6530478",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

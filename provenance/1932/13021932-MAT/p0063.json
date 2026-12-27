@@ -1,0 +1,836 @@
+{
+  "source": {
+    "edition_id": "13021932-MAT",
+    "year": 1932,
+    "page": 63,
+    "path": "1932/02/13021932-MAT.pdf",
+    "pdf_sha256": "3e236f06f3213f7881d6a9665d84fbc252e3e415694be87b5c6f72ee06c0c89f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13021932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-121322-990580/images/13021932-MAT-p0063.png",
+    "rendered_sha256": "fef1f72938da3bd827750b9fde8fd8979a0bcb96f230baa0847d55d8eb75c241",
+    "input_sha256": "fef1f72938da3bd827750b9fde8fd8979a0bcb96f230baa0847d55d8eb75c241",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e05396e776a2a283380ffdf7b9bc068e9f8886a9ace062454d3c3884c0cecfb2",
+    "output_sha256": "a68f96f47cd0eb33e7a3da448ee097168e56ddcbc29ae6f3fee6741a438b6cfd",
+    "finish_reason": "stop",
+    "tokens": 1472,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 4,
+      "text": 21
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          78
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              40,
+              6
+            ]
+          ],
+          [
+            [
+              40,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 68.18",
+          [
+            [
+              1,
+              "",
+              "column 6"
+            ]
+          ],
+          [
+            [
+              1,
+              "20476",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 93.83",
+          [
+            [
+              1,
+              "20474",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Causante y ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "20474",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $268.42",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "20476",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Trinidad Ordaz.—Aranda núm. 54",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "20476",
+              "Causante y ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            35,
+            37,
+            35,
+            35
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "453.00",
+            "$",
+            "57.53",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "57.53"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            42,
+            44,
+            40,
+            40
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "57.53"
+          ],
+          "after": [
+            "11.55",
+            "$",
+            "81.08",
+            "20468",
+            "J"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            64,
+            66,
+            60,
+            60
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "658.76",
+            "$",
+            "167.33",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "167.33"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            71,
+            73,
+            65,
+            65
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "167.33"
+          ],
+          "after": [
+            "33.50",
+            "$",
+            "212.83",
+            "20469",
+            "Carlos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            86,
+            86,
+            78,
+            80
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "—",
+            "Aranda",
+            "núm",
+            ".",
+            "38"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "708.00",
+            "$",
+            "179.83"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            92,
+            94,
+            86,
+            86
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "708.00",
+            "$",
+            "179.83",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "179.83"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            99,
+            101,
+            91,
+            91
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "179.83"
+          ],
+          "after": [
+            "36.00",
+            "$",
+            "227.83",
+            "20470",
+            "María"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            121,
+            123,
+            111,
+            111
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "671.00",
+            "$",
+            "170.43",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "170.43"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            128,
+            130,
+            116,
+            116
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "170.43"
+          ],
+          "after": [
+            "34.10",
+            "$",
+            "216.53",
+            "20471",
+            "Luis"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            144,
+            130,
+            132
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "Ernesto",
+            "Pugibet",
+            "núm",
+            ".",
+            "2"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "1,095.84",
+            "$",
+            "278.34"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            150,
+            152,
+            138,
+            138
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "1,095.84",
+            "$",
+            "278.34",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "278.34"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            157,
+            159,
+            143,
+            143
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "278.34"
+          ],
+          "after": [
+            "55.70",
+            "$",
+            "346.04",
+            "20472",
+            "Quirina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            180,
+            182,
+            164,
+            164
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "981.84",
+            "$",
+            "249.39",
+            "Agua"
+          ],
+          "after": [
+            "24.00",
+            "Federal",
+            "sobre",
+            "$",
+            "249.39"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            187,
+            189,
+            169,
+            169
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "24.00",
+            "Federal",
+            "sobre",
+            "$",
+            "249.39"
+          ],
+          "after": [
+            "49.90",
+            "$",
+            "323.29",
+            "20473",
+            "Saturnino"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            208,
+            210,
+            188,
+            188
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "189.00",
+            "$",
+            "48.00",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "48.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            215,
+            217,
+            193,
+            193
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "48.00"
+          ],
+          "after": [
+            "9.60",
+            "$",
+            "69.60",
+            "20474",
+            "J"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            240,
+            214,
+            214
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "369.42",
+            "$",
+            "93.83",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "93.83"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            247,
+            219,
+            219
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "93.83"
+          ],
+          "after": [
+            "18.80",
+            "$",
+            "124.63",
+            "20475",
+            "Ricardo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            268,
+            270,
+            240,
+            240
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "161.25",
+            "Federal",
+            "sobre",
+            "$",
+            "161.25"
+          ],
+          "after": [
+            "32.25",
+            "$",
+            "193.50",
+            "20476",
+            "Trinidad"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            288,
+            290,
+            258,
+            258
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "268.42",
+            "$",
+            "68.18",
+            "Agua"
+          ],
+          "after": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "68.18"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            295,
+            297,
+            263,
+            263
+          ],
+          "spark": [
+            ",",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "12.00",
+            "Federal",
+            "sobre",
+            "$",
+            "68.18"
+          ],
+          "after": [
+            "13.65",
+            "$",
+            "93.83",
+            "La",
+            "imagen"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-121322-990580",
+  "plan_sha256": "1dac0b34ee9e003f10e8ff92b733ea15577e1036007efdc8c019f442d6530478",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
