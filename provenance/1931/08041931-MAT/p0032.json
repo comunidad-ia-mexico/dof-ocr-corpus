@@ -1,0 +1,220 @@
+{
+  "source": {
+    "edition_id": "08041931-MAT",
+    "year": 1931,
+    "page": 32,
+    "path": "1931/04/08041931-MAT.pdf",
+    "pdf_sha256": "1cf8a1f28e08a9d08938d64324cc317ab2f041be8385473422e281492d21ec98",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08041931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-225949-041792/images/08041931-MAT-p0032.png",
+    "rendered_sha256": "0b435bf13063e534413d9d84ba2c0163c0efcb39603db9fb871d1d0956cea505",
+    "input_sha256": "0b435bf13063e534413d9d84ba2c0163c0efcb39603db9fb871d1d0956cea505",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "124c8b4e87d8107b245a3f1f8fe7d7d60897d124a08fae61154f981543df1d5a",
+    "output_sha256": "d5155eecd98dff9e302d6e1eb78b7fbee37ce6efd95a0866467c859d6596ee16",
+    "finish_reason": "stop",
+    "tokens": 2867,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 1,
+      "number": 1,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1931"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1931"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Adic. Art. 68.",
+          [
+            [
+              1,
+              "",
+              "Ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "38"
+          ],
+          "alternative": [
+            "30"
+          ],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            365,
+            366,
+            365,
+            366
+          ],
+          "spark": [
+            "Maria"
+          ],
+          "alternative": [
+            "María"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "34808"
+          ],
+          "after": [
+            "Ana",
+            "Palmas",
+            ".",
+            "5",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            416,
+            417,
+            416,
+            417
+          ],
+          "spark": [
+            "Tenochtitlán"
+          ],
+          "alternative": [
+            "Tenoxtitlán"
+          ],
+          "before": [
+            "Miguel",
+            "P",
+            ".",
+            "Salgado",
+            "."
+          ],
+          "after": [
+            "número",
+            "83",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            821,
+            822,
+            821,
+            822
+          ],
+          "spark": [
+            "DIARIO"
+          ],
+          "alternative": [
+            "DIAARIO"
+          ],
+          "before": [
+            "Enero",
+            ",",
+            ",",
+            "1931",
+            "."
+          ],
+          "after": [
+            "OFICIAL",
+            "Miércoles",
+            "8",
+            "de",
+            "abril"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-225949-041792",
+  "plan_sha256": "515616340c209de412ad7bbd1ae248a372deabb8a42ce7c1d942963cacbc70e2",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

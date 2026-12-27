@@ -1,0 +1,251 @@
+{
+  "source": {
+    "edition_id": "08041931-MAT",
+    "year": 1931,
+    "page": 30,
+    "path": "1931/04/08041931-MAT.pdf",
+    "pdf_sha256": "1cf8a1f28e08a9d08938d64324cc317ab2f041be8385473422e281492d21ec98",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08041931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-225949-041792/images/08041931-MAT-p0030.png",
+    "rendered_sha256": "c7e398f24b5563a58531fc703f467a2e79af86ba406395d2f85b45772ae3cf79",
+    "input_sha256": "c7e398f24b5563a58531fc703f467a2e79af86ba406395d2f85b45772ae3cf79",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "96c0f9a89ab06133d4c6a69e18b9310cf6a90a4084a38d33c922638a26265a96",
+    "output_sha256": "843a2006a6962e14545484b9fe39b84763e6148d45af22d160a1c112f86c2bc9",
+    "finish_reason": "stop",
+    "tokens": 2377,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "dense"
+    ],
+    "counts": {
+      "date": 2,
+      "placement": 1,
+      "text": 2,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Enero de 1931"
+      ],
+      [
+        "date",
+        "full",
+        "00 Enero de 1931"
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 5,000.00",
+          [
+            [
+              1,
+              "31847",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "32755",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "32988",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "33070",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "31847",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "32755",
+              "Capital o Cuota"
+            ],
+            [
+              1,
+              "32988",
+              "Capital o Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            37,
+            38,
+            37,
+            38
+          ],
+          "spark": [
+            "Monedas"
+          ],
+          "alternative": [
+            "Moneda"
+          ],
+          "before": [
+            "María",
+            "Ramos",
+            "de",
+            "Carpio",
+            "."
+          ],
+          "after": [
+            "número",
+            "22",
+            ".",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            286,
+            287,
+            286,
+            287
+          ],
+          "spark": [
+            "103"
+          ],
+          "alternative": [
+            "108"
+          ],
+          "before": [
+            "Avenida",
+            "República",
+            "del",
+            "Perú",
+            "número"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            433,
+            434,
+            433,
+            434
+          ],
+          "spark": [
+            "Guadalupe"
+          ],
+          "alternative": [
+            "Cuadalupe"
+          ],
+          "before": [
+            ",",
+            ",",
+            "1931",
+            ".",
+            "32785"
+          ],
+          "after": [
+            "P",
+            ".",
+            "de",
+            "León",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            599,
+            600,
+            599,
+            600
+          ],
+          "spark": [
+            "5,000.00"
+          ],
+          "alternative": [
+            "5.000.00"
+          ],
+          "before": [
+            "número",
+            "73",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "Fr",
+            ".",
+            ",",
+            ",",
+            "20.00"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-225949-041792",
+  "plan_sha256": "515616340c209de412ad7bbd1ae248a372deabb8a42ce7c1d942963cacbc70e2",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

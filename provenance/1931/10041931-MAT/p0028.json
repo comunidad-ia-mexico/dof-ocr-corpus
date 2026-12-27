@@ -1,0 +1,438 @@
+{
+  "source": {
+    "edition_id": "10041931-MAT",
+    "year": 1931,
+    "page": 28,
+    "path": "1931/04/10041931-MAT.pdf",
+    "pdf_sha256": "66f5f82b7e5085f7f109d9935f332d1be2444d682919fa8d923c85a31210a971",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10041931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-225949-041792/images/10041931-MAT-p0028.png",
+    "rendered_sha256": "ac1abd5a45cd7c69db9aa64bfdee488145388f892792032c1b950537fca4972b",
+    "input_sha256": "ac1abd5a45cd7c69db9aa64bfdee488145388f892792032c1b950537fca4972b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "87419bca051cf489f8fc07fa9c1fc015e0b8f4988c8c0739202178f19c66cf88",
+    "output_sha256": "6dacc62cb6b20c2427500dd1c0b00c68484796f61ef2f8b9f652d719c0984915",
+    "finish_reason": "stop",
+    "tokens": 2192,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "date",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "date": 4,
+      "table": 2,
+      "placement": 2,
+      "number": 1,
+      "text": 8
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "spark",
+        "00 Diciembre de 1930"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          1
+        ]
+      ],
+      [
+        "date",
+        "full",
+        "00 Septiembre de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 Diciembre de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          2,
+          [],
+          1
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Adic. Art. 63.",
+          [
+            [
+              2,
+              "",
+              "Capital o Cuota"
+            ],
+            [
+              2,
+              "",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "Ubicación"
+            ],
+            [
+              2,
+              "",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Art. 63.",
+          [
+            [
+              2,
+              "",
+              "Capital o Cuota"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "Ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "spark": [
+            "12"
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "Cuenta",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            61,
+            61,
+            60,
+            62
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            ",",
+            "1.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            61,
+            63,
+            62,
+            64
+          ],
+          "spark": [
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            ",",
+            "1.00"
+          ],
+          "after": [
+            "”",
+            "P",
+            ".",
+            "—",
+            "677"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            110,
+            111,
+            112
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            ",",
+            "1.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "P",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            111,
+            112,
+            113
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            ",",
+            "1.00"
+          ],
+          "after": [
+            "”",
+            "P",
+            ".",
+            "—",
+            "686"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            159,
+            159,
+            161,
+            163
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            ",",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "”",
+            "”",
+            "DELEGACION",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            159,
+            161,
+            163,
+            165
+          ],
+          "spark": [
+            "”",
+            "”"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            ",",
+            "2.00"
+          ],
+          "after": [
+            "”",
+            "DELEGACION",
+            "DE",
+            "ATZCAPOTZALCO",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            356,
+            356,
+            360,
+            361
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Oliveros",
+            ".",
+            "Barrio",
+            "San",
+            "Juan"
+          ],
+          "after": [
+            "Tlihuaca",
+            ".",
+            ",",
+            ",",
+            "5.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            625,
+            626,
+            630,
+            631
+          ],
+          "spark": [
+            "Abril"
+          ],
+          "alternative": [
+            "abril"
+          ],
+          "before": [
+            "DIARIO",
+            "OFICIAL",
+            "Viernes",
+            "10",
+            "de"
+          ],
+          "after": [
+            "de",
+            "1931",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-225949-041792",
+  "plan_sha256": "515616340c209de412ad7bbd1ae248a372deabb8a42ce7c1d942963cacbc70e2",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
