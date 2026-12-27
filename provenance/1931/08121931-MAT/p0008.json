@@ -1,0 +1,158 @@
+{
+  "source": {
+    "edition_id": "08121931-MAT",
+    "year": 1931,
+    "page": 8,
+    "path": "1931/12/08121931-MAT.pdf",
+    "pdf_sha256": "47f5471741c5e5c43153c58dd780a8b1a78e226c9978ef7b8e08c8086dfbd626",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08121931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-090527-913471/images/08121931-MAT-p0008.png",
+    "rendered_sha256": "18407a151c54e690b14f848bbff4de594035b503d185f5fb619dee71f8d9a09b",
+    "input_sha256": "18407a151c54e690b14f848bbff4de594035b503d185f5fb619dee71f8d9a09b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "08a940683f7bacadc9e1287baf15295abcbc4b4c7b99dfe1299cdf71e79b8869",
+    "output_sha256": "94b3b529fc3d5d2a8318076f4efed3ad9f276843b07542b071e9e35431b34c5a",
+    "finish_reason": "stop",
+    "tokens": 2209,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 3
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            243,
+            244,
+            243,
+            244
+          ],
+          "spark": [
+            "Notarias"
+          ],
+          "alternative": [
+            "Notarías"
+          ],
+          "before": [
+            ",",
+            "el",
+            "Archivo",
+            "General",
+            "de"
+          ],
+          "after": [
+            "remitió",
+            "tres",
+            "testimonios",
+            ",",
+            "dos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            755,
+            756,
+            755,
+            756
+          ],
+          "spark": [
+            "Segui"
+          ],
+          "alternative": [
+            "Seguí"
+          ],
+          "before": [
+            ",",
+            "el",
+            "licenciado",
+            "Claudio",
+            "Limón"
+          ],
+          "after": [
+            ",",
+            "vende",
+            "a",
+            "Trinidad",
+            "Pérez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1442,
+            1443,
+            1442,
+            1443
+          ],
+          "spark": [
+            "desprende"
+          ],
+          "alternative": [
+            "desprenden"
+          ],
+          "before": [
+            "la",
+            "Secretaría",
+            "de",
+            "Hacienda",
+            "se"
+          ],
+          "after": [
+            ",",
+            "que",
+            "los",
+            "inmuebles",
+            "indicados"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-090527-913471",
+  "plan_sha256": "6b8c6fa16f55012f332446728895504a8625f733322677bf0d6b0d3f10242220",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

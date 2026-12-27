@@ -1,0 +1,347 @@
+{
+  "source": {
+    "edition_id": "02011932-MAT",
+    "year": 1932,
+    "page": 48,
+    "path": "1932/01/02011932-MAT.pdf",
+    "pdf_sha256": "2077431a2c6c9ded2a13dc827553f32e6987176dc0c65a49cb1ad956bb0a7ca8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=02011932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-090527-913471/images/02011932-MAT-p0048.png",
+    "rendered_sha256": "a31da994f5f4ef6a62bb3e7b5b1c65fe01b94da059ec874c629d495f858d967d",
+    "input_sha256": "a31da994f5f4ef6a62bb3e7b5b1c65fe01b94da059ec874c629d495f858d967d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "32e506021d82378a14af179862e40ff4a3b41f41b0ba7f771fff2080e94e20da",
+    "output_sha256": "6c983025391b12cd744841ee802784b62343689f96333b7a3d4badbd02dd75ac",
+    "finish_reason": "stop",
+    "tokens": 3264,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 3,
+      "text": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          27
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          30
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "” 1,267.35",
+          [
+            [
+              1,
+              "Vargas Nemesio.",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "Vargas Nemésio.",
+              "column 10"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "” 150.00",
+          [
+            [
+              1,
+              "Barrios Ramón.",
+              "column 10"
+            ],
+            [
+              1,
+              "Guerra Max.",
+              "column 11"
+            ]
+          ],
+          [
+            [
+              1,
+              "Barrios Ramón.",
+              "column 10"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "” 600.00",
+          [
+            [
+              1,
+              "Florés Lizárraga Felipe.",
+              "column 10"
+            ]
+          ],
+          [
+            [
+              1,
+              "Flores Lizárraga Felipe.",
+              "column 10"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            26,
+            26,
+            26,
+            31
+          ],
+          "spark": [],
+          "alternative": [
+            "E",
+            "D",
+            "I",
+            "C",
+            "T"
+          ],
+          "before": [
+            "Segunda",
+            ".",
+            "—",
+            "Grupo",
+            "Segundo"
+          ],
+          "after": [
+            "EDICTO",
+            "Requerimiento",
+            "A",
+            "los",
+            "deudores"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            26,
+            27,
+            31,
+            32
+          ],
+          "spark": [
+            "EDICTO"
+          ],
+          "alternative": [
+            "O"
+          ],
+          "before": [
+            "Segunda",
+            ".",
+            "—",
+            "Grupo",
+            "Segundo"
+          ],
+          "after": [
+            "Requerimiento",
+            "A",
+            "los",
+            "deudores",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            344,
+            345,
+            349,
+            350
+          ],
+          "spark": [
+            "Florés"
+          ],
+          "alternative": [
+            "Flores"
+          ],
+          "before": [
+            "Julio",
+            ".",
+            "”",
+            "”",
+            "142.45"
+          ],
+          "after": [
+            "Lizárraga",
+            "Felipe",
+            ".",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            500,
+            501,
+            505,
+            506
+          ],
+          "spark": [
+            "Nemesio"
+          ],
+          "alternative": [
+            "Nemésio"
+          ],
+          "before": [
+            "de",
+            "”",
+            "”",
+            "22,429.80",
+            "Vargas"
+          ],
+          "after": [
+            ".",
+            "”",
+            "”",
+            "”",
+            "”"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            528,
+            529,
+            533,
+            534
+          ],
+          "spark": [
+            "175.00"
+          ],
+          "alternative": [
+            "475.00"
+          ],
+          "before": [
+            "y",
+            "junio",
+            ".",
+            "”",
+            "”"
+          ],
+          "after": [
+            "Antuña",
+            "Juan",
+            ".",
+            "Agente",
+            "Civil"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            536,
+            537,
+            541,
+            542
+          ],
+          "spark": [
+            "Sría"
+          ],
+          "alternative": [
+            "Sria"
+          ],
+          "before": [
+            ".",
+            "Agente",
+            "Civil",
+            "de",
+            "la"
+          ],
+          "after": [
+            ".",
+            "de",
+            "Agric",
+            ".",
+            "y"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-090527-913471",
+  "plan_sha256": "6b8c6fa16f55012f332446728895504a8625f733322677bf0d6b0d3f10242220",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

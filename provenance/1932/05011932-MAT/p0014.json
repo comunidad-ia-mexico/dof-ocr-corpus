@@ -1,0 +1,848 @@
+{
+  "source": {
+    "edition_id": "05011932-MAT",
+    "year": 1932,
+    "page": 14,
+    "path": "1932/01/05011932-MAT.pdf",
+    "pdf_sha256": "55b6ba161e56488dddc36b9a0fcd156746f8b33dc85650cd5546d93cbaa17921",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05011932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-090527-913471/images/05011932-MAT-p0014.png",
+    "rendered_sha256": "1d97b4c3c7528bdc2149caafa6f474b1536c541aa4e33199753eaca7abbc4ef2",
+    "input_sha256": "1d97b4c3c7528bdc2149caafa6f474b1536c541aa4e33199753eaca7abbc4ef2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b21b058690518985ecee154a1bc3115b2787eb41396a713db575e8a5d722fa4c",
+    "output_sha256": "d5aeaf83b0a6685faf740f978b6d5ab91164dd5b213f1a085a4f1baf2dd3cd86",
+    "finish_reason": "stop",
+    "tokens": 2200,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "legal": 1,
+      "text": 8,
+      "number": 16
+    },
+    "findings": [
+      [
+        "legal",
+        "full",
+        [
+          [
+            "fracción 2a",
+            "artículo 15",
+            "artículo 14",
+            "artículo 17"
+          ],
+          [
+            "fracción 3a",
+            "artículo 15",
+            "artículo 14",
+            "artículo 17"
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            14,
+            15,
+            14,
+            15
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "mento",
+            "número",
+            "tres",
+            ")"
+          ],
+          "after": [
+            "otorgada",
+            "en",
+            "Durango",
+            "y",
+            "ante"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            72,
+            73,
+            72,
+            73
+          ],
+          "spark": [
+            "424.180.42"
+          ],
+          "alternative": [
+            "424,180.42"
+          ],
+          "before": [
+            "por",
+            "el",
+            "precio",
+            "de",
+            "$"
+          ],
+          "after": [
+            ",",
+            "que",
+            "la",
+            "señora",
+            "declaró"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            149,
+            150,
+            149,
+            150
+          ],
+          "spark": [
+            "424.180.42"
+          ],
+          "alternative": [
+            "424,180.42"
+          ],
+          "before": [
+            "ellos",
+            "la",
+            "suma",
+            "de",
+            "$"
+          ],
+          "after": [
+            "en",
+            "pago",
+            "del",
+            "legado",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            179,
+            180,
+            179,
+            180
+          ],
+          "spark": [
+            "dió"
+          ],
+          "alternative": [
+            "dio"
+          ],
+          "before": [
+            ";",
+            "pero",
+            "el",
+            "Notario",
+            "no"
+          ],
+          "after": [
+            "fe",
+            "de",
+            "la",
+            "entrega",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            259,
+            260,
+            259,
+            260
+          ],
+          "spark": [
+            "45.000.00"
+          ],
+          "alternative": [
+            "45,000.00"
+          ],
+          "before": [
+            "por",
+            "el",
+            "precio",
+            "de",
+            "$"
+          ],
+          "after": [
+            "que",
+            "dijo",
+            "haber",
+            "recibido",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            272,
+            273,
+            272,
+            273
+          ],
+          "spark": [
+            "55.000.00"
+          ],
+          "alternative": [
+            "55,000.00"
+          ],
+          "before": [
+            "que",
+            "el",
+            "comprador",
+            "pagaría",
+            "$"
+          ],
+          "after": [
+            "a",
+            "la",
+            "acreedora",
+            "hipotecaria",
+            "señora"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            293,
+            294,
+            293,
+            294
+          ],
+          "spark": [
+            "110.000.00"
+          ],
+          "alternative": [
+            "110,000.00"
+          ],
+          "before": [
+            "mitad",
+            "del",
+            "gravamen",
+            "de",
+            "$"
+          ],
+          "after": [
+            "que",
+            "el",
+            "mismo",
+            "vendedor",
+            "manifestó"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            615,
+            616,
+            615,
+            616
+          ],
+          "spark": [
+            "424.180.42"
+          ],
+          "alternative": [
+            "424,180.42"
+          ],
+          "before": [
+            "valor",
+            "de",
+            "la",
+            "finca",
+            "$"
+          ],
+          "after": [
+            ",",
+            "según",
+            "asevera",
+            "en",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            724,
+            725,
+            724,
+            724
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "que",
+            "les",
+            "costara",
+            "su",
+            "precio"
+          ],
+          "after": [
+            "pues",
+            "se",
+            "les",
+            "devolvió",
+            "el"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            753,
+            754,
+            752,
+            753
+          ],
+          "spark": [
+            "452.546.45"
+          ],
+          "alternative": [
+            "452,546.45"
+          ],
+          "before": [
+            "tenía",
+            "el",
+            "valor",
+            "de",
+            "$"
+          ],
+          "after": [
+            "y",
+            "la",
+            "venta",
+            "se",
+            "hizo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            761,
+            762,
+            760,
+            761
+          ],
+          "spark": [
+            "424.180.42"
+          ],
+          "alternative": [
+            "424,180.42"
+          ],
+          "before": [
+            "venta",
+            "se",
+            "hizo",
+            "por",
+            "$"
+          ],
+          "after": [
+            ",",
+            "de",
+            "manera",
+            "que",
+            "se"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            791,
+            792,
+            790,
+            791
+          ],
+          "spark": [
+            "dió"
+          ],
+          "alternative": [
+            "dijo"
+          ],
+          "before": [
+            "supuesta",
+            "venta",
+            "de",
+            "la",
+            "hacienda"
+          ],
+          "after": [
+            ",",
+            "según",
+            "se",
+            "entiende",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            798,
+            799,
+            797,
+            798
+          ],
+          "spark": [
+            "212.090.41"
+          ],
+          "alternative": [
+            "212,090.41"
+          ],
+          "before": [
+            "según",
+            "se",
+            "entiende",
+            ",",
+            "$"
+          ],
+          "after": [
+            ",",
+            "o",
+            "aunque",
+            "no",
+            "los"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            832,
+            833,
+            831,
+            832
+          ],
+          "spark": [
+            "45.000.00"
+          ],
+          "alternative": [
+            "45,000.00"
+          ],
+          "before": [
+            "vendido",
+            "esa",
+            "mitad",
+            "en",
+            "$"
+          ],
+          "after": [
+            "con",
+            "la",
+            "obligación",
+            "de",
+            "parte"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            849,
+            850,
+            848,
+            849
+          ],
+          "spark": [
+            "55.000.00"
+          ],
+          "alternative": [
+            "55,000.00"
+          ],
+          "before": [
+            "Delgado",
+            ",",
+            "de",
+            "pagar",
+            "$"
+          ],
+          "after": [
+            "mitad",
+            "del",
+            "gravamen",
+            "que",
+            "reportaba"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            874,
+            875,
+            873,
+            874
+          ],
+          "spark": [
+            "95.000.00"
+          ],
+          "alternative": [
+            "95,000.00"
+          ],
+          "before": [
+            "obispo",
+            "Alva",
+            "vendía",
+            "en",
+            "$"
+          ],
+          "after": [
+            "lo",
+            "que",
+            "le",
+            "había",
+            "costado"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            886,
+            887,
+            885,
+            886
+          ],
+          "spark": [
+            "212.090.41"
+          ],
+          "alternative": [
+            "212,090.41"
+          ],
+          "before": [
+            "a",
+            "lo",
+            "menos",
+            "valía",
+            "$"
+          ],
+          "after": [
+            ".",
+            "De",
+            "estos",
+            "hechos",
+            "y"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1047,
+            1048,
+            1046,
+            1047
+          ],
+          "spark": [
+            "95.000.00"
+          ],
+          "alternative": [
+            "95,000.00"
+          ],
+          "before": [
+            "la",
+            "iglesia",
+            ",",
+            "en",
+            "$"
+          ],
+          "after": [
+            "como",
+            "se",
+            "ha",
+            "explicado",
+            "valiendo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1056,
+            1057,
+            1055,
+            1056
+          ],
+          "spark": [
+            "212.090.41"
+          ],
+          "alternative": [
+            "212,090.41"
+          ],
+          "before": [
+            "explicado",
+            "valiendo",
+            "esta",
+            "mitad",
+            "$"
+          ],
+          "after": [
+            "o",
+            "más",
+            ",",
+            "si",
+            "se"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1301,
+            1302,
+            1300,
+            1301
+          ],
+          "spark": [
+            "Nótese"
+          ],
+          "alternative": [
+            "Notese"
+          ],
+          "before": [
+            "hacía",
+            "al",
+            "canónigo",
+            "Delgado",
+            "."
+          ],
+          "after": [
+            "que",
+            "en",
+            "la",
+            "escritura",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1328,
+            1329,
+            1327,
+            1328
+          ],
+          "spark": [
+            "vendé"
+          ],
+          "alternative": [
+            "vende"
+          ],
+          "before": [
+            "Flores",
+            "viuda",
+            "de",
+            "Flores",
+            ","
+          ],
+          "after": [
+            "a",
+            "favor",
+            "del",
+            "señor",
+            "obispo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1470,
+            1471,
+            1469,
+            1470
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "3"
+          ],
+          "before": [
+            "ley",
+            "y",
+            "de",
+            "la",
+            "fracción"
+          ],
+          "after": [
+            "a",
+            "del",
+            "artículo",
+            "15",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1496,
+            1497,
+            1495,
+            1496
+          ],
+          "spark": [
+            "refices"
+          ],
+          "alternative": [
+            "raíces"
+          ],
+          "before": [
+            "nunca",
+            "podrán",
+            "consistir",
+            "en",
+            "bienes"
+          ],
+          "after": [
+            ",",
+            "reconocimiento",
+            "sobre",
+            "ellos",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1546,
+            1547,
+            1545,
+            1546
+          ],
+          "spark": [
+            "refices"
+          ],
+          "alternative": [
+            "raíces"
+          ],
+          "before": [
+            "institución",
+            "religiosa",
+            "podía",
+            "adquirir",
+            "bienes"
+          ],
+          "after": [
+            "con",
+            "la",
+            "excepción",
+            "que",
+            "expresa"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-090527-913471",
+  "plan_sha256": "6b8c6fa16f55012f332446728895504a8625f733322677bf0d6b0d3f10242220",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
