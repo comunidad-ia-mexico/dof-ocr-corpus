@@ -1,0 +1,972 @@
+{
+  "source": {
+    "edition_id": "20061931-MAT",
+    "year": 1931,
+    "page": 90,
+    "path": "1931/06/20061931-MAT.pdf",
+    "pdf_sha256": "ae9e4b27581186da6714a1c5c4fcaf483d1c5f16a7993ca5e3a90f558950de3c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20061931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-004840-856050/images/20061931-MAT-p0090.png",
+    "rendered_sha256": "a75fde75af6782c250e01a26374978055141e0ef4c26e9aa54ac8c579b632b06",
+    "input_sha256": "a75fde75af6782c250e01a26374978055141e0ef4c26e9aa54ac8c579b632b06",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3ee2400b1cdc30d3ffa72aeff7a30f2cf8afc27635aa3728ae857c8a2fe979bb",
+    "output_sha256": "04b77c143aba78116145b7c94fa6dd60505e88c830a6e76e21ad79de033f57a9",
+    "finish_reason": "stop",
+    "tokens": 5733,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 10,
+      "text": 1,
+      "number": 4
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Quintana Roo",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Michoacán",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Quintana Roo",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "Extranjeros"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "16",
+          [
+            [
+              1,
+              "Quintana Roo",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Quintana Roo",
+              "Extranjeros"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "H."
+            ],
+            [
+              1,
+              "Quintana Roo",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "H."
+            ],
+            [
+              1,
+              "Quintana Roo",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "25",
+          [
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Distrito Federal",
+              "Extranjeros"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5",
+          [
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "54",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "Extranjeros"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "8",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "México",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "México",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "9",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            127,
+            131,
+            127,
+            127
+          ],
+          "spark": [
+            "H",
+            ".",
+            "M",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "H",
+            ".",
+            "M",
+            "."
+          ],
+          "after": [
+            "E",
+            ".",
+            "U",
+            ".",
+            "MEXICANOS"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            149,
+            150,
+            145,
+            146
+          ],
+          "spark": [
+            "30"
+          ],
+          "alternative": [
+            "20"
+          ],
+          "before": [
+            "15",
+            "9",
+            "4",
+            ".",
+            "."
+          ],
+          "after": [
+            "4",
+            "2",
+            "6",
+            "9",
+            "4"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            516,
+            517,
+            512,
+            513
+          ],
+          "spark": [
+            "5"
+          ],
+          "alternative": [
+            "6"
+          ],
+          "before": [
+            ".",
+            ".",
+            "11",
+            "4",
+            "1"
+          ],
+          "after": [
+            "9",
+            "2",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1280,
+            1280,
+            1276,
+            1277
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            "1",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1282,
+            1283,
+            1279,
+            1279
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-004840-856050",
+  "plan_sha256": "50b26fe16a655c67d13a87d6b28edc423bdbf3e6f2dc90498e595f96c1481d11",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

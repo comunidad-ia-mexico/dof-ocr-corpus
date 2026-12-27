@@ -1,0 +1,59 @@
+{
+  "source": {
+    "edition_id": "19061931-MAT",
+    "year": 1931,
+    "page": 9,
+    "path": "1931/06/19061931-MAT.pdf",
+    "pdf_sha256": "405569b3b00cca35d218eb2fb0783be4e6652829c31c86431b3064ee5db7a290",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19061931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-004840-856050/images/19061931-MAT-p0009.png",
+    "rendered_sha256": "bea5c49c430faca86a70167451321d5329e4b60e968ba12bd2157827f1bf9ea6",
+    "input_sha256": "bea5c49c430faca86a70167451321d5329e4b60e968ba12bd2157827f1bf9ea6",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "727a157066b5d9bd2e7f5078a4b2d4b35b418466f6715c92b78dbde7d38b8f72",
+    "output_sha256": "181107d774982c0252cf591636a06ea6d73147759caaef59b0aee0e4904b24a5",
+    "finish_reason": "stop",
+    "tokens": 2274,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "unchecked",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {},
+    "findings": [],
+    "retry": false
+  },
+  "attempt": "production-20261227-004840-856050",
+  "plan_sha256": "50b26fe16a655c67d13a87d6b28edc423bdbf3e6f2dc90498e595f96c1481d11",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

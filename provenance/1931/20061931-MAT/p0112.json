@@ -1,0 +1,409 @@
+{
+  "source": {
+    "edition_id": "20061931-MAT",
+    "year": 1931,
+    "page": 112,
+    "path": "1931/06/20061931-MAT.pdf",
+    "pdf_sha256": "ae9e4b27581186da6714a1c5c4fcaf483d1c5f16a7993ca5e3a90f558950de3c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20061931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-004840-856050/images/20061931-MAT-p0112.png",
+    "rendered_sha256": "1014364c19a6c929ad4a2cb0f13943b27f75dcbde5476021c057add28491b332",
+    "input_sha256": "1014364c19a6c929ad4a2cb0f13943b27f75dcbde5476021c057add28491b332",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9ad2b7c40166614b7e98e7772936711555c2b82e761ae8e6a35b9e7cbbd0d9f9",
+    "output_sha256": "f0542a7a7c7dd91ef3935a6d7e4912cbb922edad54ca99724ad11e7f0ff1189b",
+    "finish_reason": "stop",
+    "tokens": 4096,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 5,
+      "number": 4
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12",
+          [
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "H."
+            ],
+            [
+              1,
+              "Oaxaca",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "Aguascalientes",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "H."
+            ],
+            [
+              1,
+              "Oaxaca",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA",
+            "DE",
+            "GOBERNACION"
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "DE",
+            "MIGRACION",
+            "ENTRADA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            116,
+            117,
+            115,
+            116
+          ],
+          "spark": [
+            "305"
+          ],
+          "alternative": [
+            "805"
+          ],
+          "before": [
+            ".",
+            "U",
+            ".",
+            "MEXICANOS",
+            "6,987"
+          ],
+          "after": [
+            "4,180",
+            "241",
+            "33",
+            "20",
+            "53"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            134,
+            135,
+            133,
+            134
+          ],
+          "spark": [
+            "124"
+          ],
+          "alternative": [
+            "12"
+          ],
+          "before": [
+            "4,161",
+            "3,911",
+            "Aguascalientes",
+            "164",
+            "7"
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            169,
+            170,
+            168,
+            169
+          ],
+          "spark": [
+            "88"
+          ],
+          "alternative": [
+            "38"
+          ],
+          "before": [
+            "Baja",
+            "California",
+            "63",
+            "12",
+            "1,545"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            405,
+            405,
+            404,
+            405
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            "2",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            "1",
+            "1,008",
+            "324",
+            "53"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            407,
+            408,
+            407,
+            408
+          ],
+          "spark": [
+            "1,008"
+          ],
+          "alternative": [
+            "1,068"
+          ],
+          "before": [
+            "2",
+            ".",
+            ".",
+            "1",
+            "1"
+          ],
+          "after": [
+            "324",
+            "53",
+            "63",
+            "Guanajuato",
+            "1,101"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            439,
+            439,
+            439,
+            440
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "3,718",
+            "552",
+            "20",
+            "25",
+            "Guerrero"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            534,
+            534,
+            535,
+            536
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            552,
+            552,
+            554,
+            555
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            "5",
+            "1"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-004840-856050",
+  "plan_sha256": "50b26fe16a655c67d13a87d6b28edc423bdbf3e6f2dc90498e595f96c1481d11",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

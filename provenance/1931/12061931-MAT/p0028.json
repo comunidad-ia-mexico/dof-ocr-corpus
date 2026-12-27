@@ -1,0 +1,77 @@
+{
+  "source": {
+    "edition_id": "12061931-MAT",
+    "year": 1931,
+    "page": 28,
+    "path": "1931/06/12061931-MAT.pdf",
+    "pdf_sha256": "42784c1e65f056935334785737a0b07f2b7e988c8b8768eee713c4a5f059b73e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12061931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-004840-856050/images/12061931-MAT-p0028.png",
+    "rendered_sha256": "cf5220d3621b477b1441f573e9f82bb8ddea4cf14b2983a7a1e5f1e7d3b15995",
+    "input_sha256": "cf5220d3621b477b1441f573e9f82bb8ddea4cf14b2983a7a1e5f1e7d3b15995",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1b6106e74b0feca18cf0be74b30c5a801ec4b8c7a112459ea55a7ea597b65f72",
+    "output_sha256": "fa124c049486df9399dbe2f08ddb4bff5d65767657a2b383c3558a4553c7d584",
+    "finish_reason": "stop",
+    "tokens": 1752,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "figure",
+      "repeat"
+    ],
+    "reasons": [
+      "figure",
+      "repeat"
+    ],
+    "counts": {
+      "repeat": 1,
+      "figure": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "figure",
+        "spark",
+        [
+          "![drawing: official seal or mark]"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20261227-004840-856050",
+  "plan_sha256": "50b26fe16a655c67d13a87d6b28edc423bdbf3e6f2dc90498e595f96c1481d11",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

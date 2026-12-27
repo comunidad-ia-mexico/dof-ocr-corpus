@@ -1,0 +1,433 @@
+{
+  "source": {
+    "edition_id": "20061931-MAT",
+    "year": 1931,
+    "page": 69,
+    "path": "1931/06/20061931-MAT.pdf",
+    "pdf_sha256": "ae9e4b27581186da6714a1c5c4fcaf483d1c5f16a7993ca5e3a90f558950de3c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20061931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-004840-856050/images/20061931-MAT-p0069.png",
+    "rendered_sha256": "533807d3c6d0f2a654a956c8ffefe2cdfba269aeda6c0125efdeb0fa5d4aada6",
+    "input_sha256": "533807d3c6d0f2a654a956c8ffefe2cdfba269aeda6c0125efdeb0fa5d4aada6",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "600f78a93074ebaba53bf899e350e756105b3bec56f0e21d6e4c4422783867d0",
+    "output_sha256": "dc39e4f1db8c01a2dde8faef59c9bae52495f43649700230cc156853625035eb",
+    "finish_reason": "stop",
+    "tokens": 4579,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 4,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Guanajuato",
+              "H."
+            ],
+            [
+              1,
+              "Hidalgo",
+              "M."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Oaxaca",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Hidalgo",
+              "M."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Oaxaca",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "37",
+            "ESTADOS",
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            58,
+            59,
+            57,
+            58
+          ],
+          "spark": [
+            "N"
+          ],
+          "alternative": [
+            "NACIONALIDAD"
+          ],
+          "before": [
+            "NACIONAL",
+            "DE",
+            "ESTADISTICA",
+            "ENTIDADES",
+            "FEDERATIVAS"
+          ],
+          "after": [
+            "A",
+            "C",
+            "I",
+            "O",
+            "N"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            59,
+            70,
+            58,
+            58
+          ],
+          "spark": [
+            "A",
+            "C",
+            "I",
+            "O",
+            "N",
+            "A",
+            "L",
+            "I",
+            "D",
+            "A",
+            "D"
+          ],
+          "alternative": [],
+          "before": [
+            "DE",
+            "ESTADISTICA",
+            "ENTIDADES",
+            "FEDERATIVAS",
+            "N"
+          ],
+          "after": [
+            "INDOSTANICA",
+            "INGLESA",
+            "ITALIANA",
+            "JAPONESA",
+            "LETONA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            640,
+            640,
+            628,
+            630
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            640,
+            641,
+            630,
+            631
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-004840-856050",
+  "plan_sha256": "50b26fe16a655c67d13a87d6b28edc423bdbf3e6f2dc90498e595f96c1481d11",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
