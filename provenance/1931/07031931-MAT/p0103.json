@@ -1,0 +1,1119 @@
+{
+  "source": {
+    "edition_id": "07031931-MAT",
+    "year": 1931,
+    "page": 103,
+    "path": "1931/03/07031931-MAT.pdf",
+    "pdf_sha256": "3298cbdde8258b370fb06e1483a7d3fbee9c64c4e4ad565d7e1ff91e8eed0eb5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07031931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-213225-726659/images/07031931-MAT-p0103.png",
+    "rendered_sha256": "4bd3c41c4b5b950cbb072210fdcac361c9ce34f33c2b18a53a270afc730e7e70",
+    "input_sha256": "4bd3c41c4b5b950cbb072210fdcac361c9ce34f33c2b18a53a270afc730e7e70",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6e7f4989872d44abdad05611017bbde2adfbb3c16ffc2cb6968ccd9d2e57e5be",
+    "output_sha256": "bd5d31e348b9790638a9dc1c72fd4f566d6adfa996cb4a9c31ec987eff51e323",
+    "finish_reason": "stop",
+    "tokens": 6348,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 3,
+      "text": 22,
+      "number": 9
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          36
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              35,
+              30
+            ]
+          ],
+          [
+            [
+              35,
+              29
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            391,
+            391,
+            391,
+            399
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Coahuila",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            424,
+            424,
+            432,
+            436
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2",
+            ".",
+            ".",
+            "45",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            487,
+            488,
+            499,
+            500
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            489,
+            490,
+            501,
+            502
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            "1",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            572,
+            572,
+            584,
+            586
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Chihuahua",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            606,
+            606,
+            620,
+            622
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "5",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            719,
+            721,
+            735,
+            735
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "4",
+            ".",
+            ".",
+            "4",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            785,
+            787,
+            799,
+            799
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "17",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            854,
+            854,
+            866,
+            867
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            "1",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            856,
+            857,
+            869,
+            870
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            882,
+            882,
+            895,
+            896
+          ],
+          "spark": [],
+          "alternative": [
+            "Hidalgo"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            "Hidalgo",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            885,
+            886,
+            899,
+            900
+          ],
+          "spark": [
+            "Hidalgo"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            948,
+            948,
+            962,
+            966
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Jalisco",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            983,
+            985,
+            1001,
+            1001
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "12",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1072,
+            1073,
+            1088,
+            1089
+          ],
+          "spark": [
+            "Michoacán"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1080,
+            1080,
+            1096,
+            1097
+          ],
+          "spark": [],
+          "alternative": [
+            "Michoacán"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            "7",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1081,
+            1082,
+            1098,
+            1099
+          ],
+          "spark": [
+            "7"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1088,
+            1089,
+            1105,
+            1106
+          ],
+          "spark": [
+            "11"
+          ],
+          "alternative": [
+            "7"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1095,
+            1095,
+            1112,
+            1113
+          ],
+          "spark": [],
+          "alternative": [
+            "11"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1109,
+            1109,
+            1127,
+            1131
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "12",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1200,
+            1200,
+            1222,
+            1230
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Nayarit",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1241,
+            1241,
+            1271,
+            1273
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1389,
+            1389,
+            1421,
+            1429
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Puebla",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1438,
+            1440,
+            1478,
+            1480
+          ],
+          "spark": [
+            "2",
+            "1"
+          ],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1446,
+            1446,
+            1486,
+            1488
+          ],
+          "spark": [],
+          "alternative": [
+            "2",
+            "1"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1452,
+            1452,
+            1494,
+            1498
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Querétaro",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1514,
+            1514,
+            1560,
+            1566
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Quintana",
+            "Roo",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1578,
+            1578,
+            1630,
+            1638
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "San",
+            "Luis",
+            "Potosí",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1826,
+            1826,
+            1886,
+            1894
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Tamaulipas",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1947,
+            1947,
+            2015,
+            2025
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Veracruz",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1948,
+            1948,
+            2026,
+            2028
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "Veracruz"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-213225-726659",
+  "plan_sha256": "3a070ad1c4544d1e972384b19eac7979be0f03d984e0662bc2f3deeb8d72f6be",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

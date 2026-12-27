@@ -1,0 +1,690 @@
+{
+  "source": {
+    "edition_id": "07031931-MAT",
+    "year": 1931,
+    "page": 47,
+    "path": "1931/03/07031931-MAT.pdf",
+    "pdf_sha256": "3298cbdde8258b370fb06e1483a7d3fbee9c64c4e4ad565d7e1ff91e8eed0eb5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07031931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-213225-726659/images/07031931-MAT-p0047.png",
+    "rendered_sha256": "48f45aba0cb9c9718d139e2b047211e76a1f2983d37a9d696605aac15ac39c22",
+    "input_sha256": "48f45aba0cb9c9718d139e2b047211e76a1f2983d37a9d696605aac15ac39c22",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "098def8a5dfb34a42d92c591c6a2dccb1cda3dd53ddc56d782c9a61579a139c9",
+    "output_sha256": "ea5e0f177284f70485923f314ae0eca40c0ca0e3d2f78f5e920a16ce34c5059e",
+    "finish_reason": "stop",
+    "tokens": 5604,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          3
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          6
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "Aguascalientes",
+              "H."
+            ],
+            [
+              1,
+              "Aguascalientes",
+              "M."
+            ],
+            [
+              1,
+              "Aguascalientes",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Campeche",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "M."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "M."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Aguascalientes",
+              "H."
+            ],
+            [
+              1,
+              "Aguascalientes",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Campeche",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "M."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "M."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            6,
+            6,
+            6,
+            7
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA",
+            "DE",
+            "GOBERNACION"
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "DE",
+            "MIGRACION",
+            "ENTRADA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            180,
+            180,
+            181,
+            188
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            180,
+            181,
+            188,
+            189
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2675,
+            2677,
+            2683,
+            2683
+          ],
+          "spark": [
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "(",
+            "Continúa",
+            ")",
+            "|",
+            "31"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2680,
+            2681,
+            2686,
+            2686
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "DIARIO",
+            "OFICIAL",
+            "(",
+            "Continúa",
+            ")"
+          ],
+          "after": [
+            "31",
+            "|",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2682,
+            2683,
+            2687,
+            2687
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "(",
+            "Continúa",
+            ")",
+            "|",
+            "31"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-213225-726659",
+  "plan_sha256": "3a070ad1c4544d1e972384b19eac7979be0f03d984e0662bc2f3deeb8d72f6be",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

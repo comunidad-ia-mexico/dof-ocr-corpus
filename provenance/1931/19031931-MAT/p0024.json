@@ -1,0 +1,316 @@
+{
+  "source": {
+    "edition_id": "19031931-MAT",
+    "year": 1931,
+    "page": 24,
+    "path": "1931/03/19031931-MAT.pdf",
+    "pdf_sha256": "fbe4a3fbc28866135ec4043aece50b7d36a098b7781fba9a04c0c9c97a733cab",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19031931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-213225-726659/images/19031931-MAT-p0024.png",
+    "rendered_sha256": "2de7a7cb60916b490faba248f79d52f676810459d3f84b4c8ee35979fd9fb146",
+    "input_sha256": "2de7a7cb60916b490faba248f79d52f676810459d3f84b4c8ee35979fd9fb146",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "63301ee64b18419476d0c56bf6351600c4b2b907eea8b44425926872c9bb7fdf",
+    "output_sha256": "3978fbe0c926b21c3162dad7b662eca8f273ace8a8d8fb7baaf39623c7252df6",
+    "finish_reason": "stop",
+    "tokens": 1846,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "table": 1,
+      "text": 6,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "00 de enero de 1930"
+      ],
+      [
+        "date",
+        "full",
+        "00 de enero de 1930"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              22,
+              5
+            ]
+          ],
+          [
+            [
+              23,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            13,
+            14,
+            13,
+            14
+          ],
+          "spark": [
+            "Act"
+          ],
+          "alternative": [
+            "Propietario"
+          ],
+          "before": [
+            "1931",
+            ".",
+            "Número",
+            "de",
+            "cuenta"
+          ],
+          "after": [
+            ".",
+            "Ant",
+            ".",
+            "Propietario",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            15,
+            15,
+            15,
+            16
+          ],
+          "spark": [],
+          "alternative": [
+            "UBICACION"
+          ],
+          "before": [
+            "Número",
+            "de",
+            "cuenta",
+            "Act",
+            "."
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "Propietario",
+            ".",
+            "UBICACION"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            15,
+            16,
+            16,
+            17
+          ],
+          "spark": [
+            "Ant"
+          ],
+          "alternative": [
+            "Act"
+          ],
+          "before": [
+            "Número",
+            "de",
+            "cuenta",
+            "Act",
+            "."
+          ],
+          "after": [
+            ".",
+            "Propietario",
+            ".",
+            "UBICACION",
+            "14122"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            18,
+            18,
+            19
+          ],
+          "spark": [
+            "Propietario"
+          ],
+          "alternative": [
+            "Ant"
+          ],
+          "before": [
+            "cuenta",
+            "Act",
+            ".",
+            "Ant",
+            "."
+          ],
+          "after": [
+            ".",
+            "UBICACION",
+            "14122",
+            "Heliodoro",
+            "Tapia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            19,
+            20,
+            20,
+            20
+          ],
+          "spark": [
+            "UBICACION"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Ant",
+            ".",
+            "Propietario",
+            "."
+          ],
+          "after": [
+            "14122",
+            "Heliodoro",
+            "Tapia",
+            "Calle",
+            "Central"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            375,
+            376,
+            375,
+            376
+          ],
+          "spark": [
+            "Florencia"
+          ],
+          "alternative": [
+            "Florecia"
+          ],
+          "before": [
+            "P",
+            ".",
+            "no",
+            "E",
+            "."
+          ],
+          "after": [
+            "Reséndiz",
+            "Calle",
+            "de",
+            "Juan",
+            "Ruiz"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            653,
+            653,
+            653,
+            659
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "8",
+            "-",
+            "16",
+            "|"
+          ],
+          "before": [
+            "—",
+            "Renta",
+            "$",
+            "30.00",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-213225-726659",
+  "plan_sha256": "3a070ad1c4544d1e972384b19eac7979be0f03d984e0662bc2f3deeb8d72f6be",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

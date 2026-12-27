@@ -1,0 +1,1129 @@
+{
+  "source": {
+    "edition_id": "20021931-MAT",
+    "year": 1931,
+    "page": 20,
+    "path": "1931/02/20021931-MAT.pdf",
+    "pdf_sha256": "83adf124083f402709846f3dbd7ea251847282ce7cadfa059936058859356617",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=20021931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261226-213225-726659/images/20021931-MAT-p0020.png",
+    "rendered_sha256": "66992aa9b532a40c182d3ddff13a2eed6d5bb8427ef73b702ea7003f89176ea0",
+    "input_sha256": "66992aa9b532a40c182d3ddff13a2eed6d5bb8427ef73b702ea7003f89176ea0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "df23fce4143b5305e3a4a550e5e61ed65cddb9f66a6c440d3243e361e00b991d",
+    "output_sha256": "e8927d6ac05268b2d37b59e2fc4bf4f8da845b3995bf345fd7173cd4b5a7a779",
+    "finish_reason": "stop",
+    "tokens": 1723,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 1,
+      "table": 1,
+      "placement": 2,
+      "number": 17,
+      "legal": 4,
+      "text": 9
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "30 de febrero de 1931"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              6,
+              3
+            ],
+            [
+              20,
+              3
+            ]
+          ],
+          [
+            [
+              14,
+              4
+            ],
+            [
+              24,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2593",
+          [
+            [
+              1,
+              "18137",
+              "Propietario"
+            ],
+            [
+              1,
+              "18140",
+              "Propietario"
+            ]
+          ],
+          [
+            [
+              1,
+              "18137",
+              ""
+            ],
+            [
+              1,
+              "18140",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2654",
+          [
+            [
+              1,
+              "18138",
+              "Propietario"
+            ],
+            [
+              1,
+              "18139",
+              "Propietario"
+            ]
+          ],
+          [
+            [
+              1,
+              "18138",
+              ""
+            ],
+            [
+              1,
+              "18139",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            4,
+            5,
+            4,
+            5
+          ],
+          "spark": [
+            "30"
+          ],
+          "alternative": [
+            "20"
+          ],
+          "before": [
+            "4",
+            "DIARIO",
+            "OFICIAL",
+            "Viernes"
+          ],
+          "after": [
+            "de",
+            "febrero",
+            "de",
+            "1931",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            17,
+            18,
+            17,
+            17
+          ],
+          "spark": [
+            "18137"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "Cuenta",
+            ".",
+            "Propietario",
+            "UBICACION"
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "2593",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            20,
+            20,
+            19,
+            20
+          ],
+          "spark": [],
+          "alternative": [
+            "18137"
+          ],
+          "before": [
+            "Propietario",
+            "UBICACION",
+            "18137",
+            "Ant",
+            "."
+          ],
+          "after": [
+            "2593",
+            "P",
+            ".",
+            "no",
+            "E"
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            21,
+            26,
+            21,
+            21
+          ],
+          "spark": [
+            "P",
+            ".",
+            "no",
+            "E",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "UBICACION",
+            "18137",
+            "Ant",
+            ".",
+            "2593"
+          ],
+          "after": [
+            "María",
+            "Dolores",
+            "Hernández",
+            "Privada",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            44,
+            45,
+            39,
+            40
+          ],
+          "spark": [
+            "18138"
+          ],
+          "alternative": [
+            "P"
+          ],
+          "before": [
+            "—",
+            "Renta",
+            "$",
+            "25.00",
+            "."
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "2654",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            45,
+            46,
+            40,
+            40
+          ],
+          "spark": [
+            "Ant"
+          ],
+          "alternative": [],
+          "before": [
+            "Renta",
+            "$",
+            "25.00",
+            ".",
+            "18138"
+          ],
+          "after": [
+            ".",
+            "2654",
+            "P",
+            ".",
+            "no"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            47,
+            49,
+            41,
+            43
+          ],
+          "spark": [
+            "2654",
+            "P"
+          ],
+          "alternative": [
+            "no",
+            "E"
+          ],
+          "before": [
+            "25.00",
+            ".",
+            "18138",
+            "Ant",
+            "."
+          ],
+          "after": [
+            ".",
+            "no",
+            "E",
+            ".",
+            "Darío"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            50,
+            44,
+            45
+          ],
+          "spark": [],
+          "alternative": [
+            "Ant"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "2654",
+            "P",
+            "."
+          ],
+          "after": [
+            "no",
+            "E",
+            ".",
+            "Darío",
+            "Flores"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            50,
+            54,
+            45,
+            49
+          ],
+          "spark": [
+            "no",
+            "E",
+            ".",
+            "Darío"
+          ],
+          "alternative": [
+            ".",
+            "18138",
+            "2654",
+            "Dario"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "2654",
+            "P",
+            "."
+          ],
+          "after": [
+            "Flores",
+            "Prolongación",
+            "Zaragoza",
+            ",",
+            "lote"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            70,
+            71,
+            65,
+            66
+          ],
+          "spark": [
+            "18139"
+          ],
+          "alternative": [
+            "P"
+          ],
+          "before": [
+            "—",
+            "Renta",
+            "$",
+            "8.00",
+            "."
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "2654",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            71,
+            72,
+            66,
+            66
+          ],
+          "spark": [
+            "Ant"
+          ],
+          "alternative": [],
+          "before": [
+            "Renta",
+            "$",
+            "8.00",
+            ".",
+            "18139"
+          ],
+          "after": [
+            ".",
+            "2654",
+            "P",
+            ".",
+            "no"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            73,
+            75,
+            67,
+            69
+          ],
+          "spark": [
+            "2654",
+            "P"
+          ],
+          "alternative": [
+            "no",
+            "E"
+          ],
+          "before": [
+            "8.00",
+            ".",
+            "18139",
+            "Ant",
+            "."
+          ],
+          "after": [
+            ".",
+            "no",
+            "E",
+            ".",
+            "Candelario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            76,
+            76,
+            70,
+            71
+          ],
+          "spark": [],
+          "alternative": [
+            "Ant"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "2654",
+            "P",
+            "."
+          ],
+          "after": [
+            "no",
+            "E",
+            ".",
+            "Candelario",
+            "Rojas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            76,
+            79,
+            71,
+            74
+          ],
+          "spark": [
+            "no",
+            "E",
+            "."
+          ],
+          "alternative": [
+            ".",
+            "18139",
+            "2654"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "2654",
+            "P",
+            "."
+          ],
+          "after": [
+            "Candelario",
+            "Rojas",
+            "Prolongación",
+            "Zaragoza",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            96,
+            97,
+            91,
+            92
+          ],
+          "spark": [
+            "18140"
+          ],
+          "alternative": [
+            "P"
+          ],
+          "before": [
+            "—",
+            "Renta",
+            "$",
+            "6.00",
+            "."
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "2593",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            97,
+            98,
+            92,
+            92
+          ],
+          "spark": [
+            "Ant"
+          ],
+          "alternative": [],
+          "before": [
+            "Renta",
+            "$",
+            "6.00",
+            ".",
+            "18140"
+          ],
+          "after": [
+            ".",
+            "2593",
+            "P",
+            ".",
+            "no"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            99,
+            101,
+            93,
+            95
+          ],
+          "spark": [
+            "2593",
+            "P"
+          ],
+          "alternative": [
+            "no",
+            "E"
+          ],
+          "before": [
+            "6.00",
+            ".",
+            "18140",
+            "Ant",
+            "."
+          ],
+          "after": [
+            ".",
+            "no",
+            "E",
+            ".",
+            "Cayetano"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            102,
+            96,
+            97
+          ],
+          "spark": [],
+          "alternative": [
+            "Ant"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "2593",
+            "P",
+            "."
+          ],
+          "after": [
+            "no",
+            "E",
+            ".",
+            "Cayetano",
+            "Bravo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            102,
+            105,
+            97,
+            100
+          ],
+          "spark": [
+            "no",
+            "E",
+            "."
+          ],
+          "alternative": [
+            ".",
+            "18140",
+            "2593"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "2593",
+            "P",
+            "."
+          ],
+          "after": [
+            "Cayetano",
+            "Bravo",
+            "Prolongación",
+            "Zaragoza",
+            ","
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            122,
+            122,
+            117,
+            122
+          ],
+          "spark": [],
+          "alternative": [
+            "P",
+            ".",
+            "no",
+            "E",
+            "."
+          ],
+          "before": [
+            "—",
+            "Renta",
+            "$",
+            "6.00",
+            "."
+          ],
+          "after": [
+            "2559",
+            "P",
+            ".",
+            "no",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            135,
+            136,
+            135,
+            136
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Casa",
+            "número",
+            "24",
+            "de",
+            "Tolnahuac"
+          ],
+          "after": [
+            "—",
+            "Superficie",
+            "excedente",
+            "562.00",
+            "M"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            588,
+            589,
+            588,
+            588
+          ],
+          "spark": [
+            "22024"
+          ],
+          "alternative": [],
+          "before": [
+            "—",
+            "Valor",
+            "$",
+            "2,784.00",
+            "."
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "3108",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            591,
+            591,
+            590,
+            591
+          ],
+          "spark": [],
+          "alternative": [
+            "22024"
+          ],
+          "before": [
+            "2,784.00",
+            ".",
+            "22024",
+            "Ant",
+            "."
+          ],
+          "after": [
+            "3108",
+            "P",
+            ".",
+            "no",
+            "E"
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            592,
+            597,
+            592,
+            592
+          ],
+          "spark": [
+            "P",
+            ".",
+            "no",
+            "E",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "22024",
+            "Ant",
+            ".",
+            "3108"
+          ],
+          "after": [
+            "Catarino",
+            "García",
+            "Uruguay",
+            "número",
+            "8"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            616,
+            617,
+            611,
+            612
+          ],
+          "spark": [
+            "22025"
+          ],
+          "alternative": [
+            "P"
+          ],
+          "before": [
+            "para",
+            "las",
+            "construcciones",
+            "permanentes",
+            "."
+          ],
+          "after": [
+            "Ant",
+            ".",
+            "6744",
+            "P",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            617,
+            618,
+            612,
+            612
+          ],
+          "spark": [
+            "Ant"
+          ],
+          "alternative": [],
+          "before": [
+            "las",
+            "construcciones",
+            "permanentes",
+            ".",
+            "22025"
+          ],
+          "after": [
+            ".",
+            "6744",
+            "P",
+            ".",
+            "no"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            619,
+            621,
+            613,
+            615
+          ],
+          "spark": [
+            "6744",
+            "P"
+          ],
+          "alternative": [
+            "no",
+            "E"
+          ],
+          "before": [
+            "permanentes",
+            ".",
+            "22025",
+            "Ant",
+            "."
+          ],
+          "after": [
+            ".",
+            "no",
+            "E",
+            ".",
+            "Bruno"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            622,
+            622,
+            616,
+            617
+          ],
+          "spark": [],
+          "alternative": [
+            "Ant"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "6744",
+            "P",
+            "."
+          ],
+          "after": [
+            "no",
+            "E",
+            ".",
+            "Bruno",
+            "González"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            622,
+            625,
+            617,
+            620
+          ],
+          "spark": [
+            "no",
+            "E",
+            "."
+          ],
+          "alternative": [
+            ".",
+            "22025",
+            "6744"
+          ],
+          "before": [
+            "Ant",
+            ".",
+            "6744",
+            "P",
+            "."
+          ],
+          "after": [
+            "Bruno",
+            "González",
+            "Dr",
+            ".",
+            "Durán"
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            637,
+            637,
+            632,
+            637
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "P",
+            ".",
+            "no",
+            "E"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Renta",
+            "$",
+            "15.00"
+          ],
+          "after": [
+            ".",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261226-213225-726659",
+  "plan_sha256": "3a070ad1c4544d1e972384b19eac7979be0f03d984e0662bc2f3deeb8d72f6be",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
