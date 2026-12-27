@@ -1,0 +1,432 @@
+{
+  "source": {
+    "edition_id": "23071931-MAT",
+    "year": 1931,
+    "page": 32,
+    "path": "1931/07/23071931-MAT.pdf",
+    "pdf_sha256": "fe46f464c0bbfd0b85d68175f1d43c1b861f050b00f6b56643c638fac779ae49",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23071931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-022924-104071/images/23071931-MAT-p0032.png",
+    "rendered_sha256": "047363e9450535e3aa9064cbc71143719bfe596814980b770c6cf7ffea2fc62e",
+    "input_sha256": "047363e9450535e3aa9064cbc71143719bfe596814980b770c6cf7ffea2fc62e",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2c2e70980792235e94ff742fe2db51f621baf8778d9ff44fab6522b2cc618a04",
+    "output_sha256": "7652055868462fbf7339e353b182d8b1614576578592cf889dc32378ddd756c9",
+    "finish_reason": "stop",
+    "tokens": 2251,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 10,
+      "number": 2
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            6,
+            7,
+            6,
+            7
+          ],
+          "spark": [
+            "julio"
+          ],
+          "alternative": [
+            "Julio"
+          ],
+          "before": [
+            "DIARIO",
+            "OFICIAL",
+            "Jueves",
+            "23",
+            "de"
+          ],
+          "after": [
+            "de",
+            "1931",
+            ".",
+            "Estados",
+            "Unidos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            155,
+            156,
+            155,
+            156
+          ],
+          "spark": [
+            "demandó"
+          ],
+          "alternative": [
+            "demandando"
+          ],
+          "before": [
+            "Federal",
+            "de",
+            "Procedimientos",
+            "Penales",
+            ","
+          ],
+          "after": [
+            "en",
+            "la",
+            "vía",
+            "sumaria",
+            "al"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            223,
+            223,
+            224
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            "I",
+            ".",
+            "—",
+            "El",
+            "día"
+          ],
+          "after": [
+            "19",
+            "de",
+            "noviembre",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            224,
+            224,
+            225
+          ],
+          "spark": [
+            "19"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "I",
+            ".",
+            "—",
+            "El",
+            "día"
+          ],
+          "after": [
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            726,
+            727,
+            727,
+            727
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "legales",
+            "que",
+            "siguen",
+            ":",
+            "DERECHO"
+          ],
+          "after": [
+            "1",
+            "º",
+            "—",
+            "La",
+            "responsabilidad"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            826,
+            826,
+            826,
+            827
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "302",
+            ")",
+            ".",
+            "3",
+            "º"
+          ],
+          "after": [
+            "—",
+            "Reparación",
+            "comprende",
+            ":",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1075,
+            1075,
+            1076,
+            1077
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "306",
+            ")",
+            ".",
+            "6",
+            "º"
+          ],
+          "after": [
+            "—",
+            "La",
+            "responsabilidad",
+            "civil",
+            "no"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1102,
+            1102,
+            1104,
+            1105
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "308",
+            ")",
+            ".",
+            "7",
+            "º"
+          ],
+          "after": [
+            "—",
+            "El",
+            "derecho",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1184,
+            1184,
+            1187,
+            1188
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Juez",
+            ",",
+            "pido",
+            ":",
+            "Primero"
+          ],
+          "after": [
+            "—",
+            "Correr",
+            "traslado",
+            "de",
+            "esta"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1246,
+            1246,
+            1250,
+            1251
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "demanda",
+            "y",
+            "documentos",
+            ".",
+            "Segundo"
+          ],
+          "after": [
+            "—",
+            "Seguir",
+            "este",
+            "juicio",
+            "por"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1274,
+            1274,
+            1279,
+            1280
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "de",
+            "Procedimientos",
+            "Penales",
+            ".",
+            "Tercero"
+          ],
+          "after": [
+            "—",
+            "Resolver",
+            "en",
+            "definitiva",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1365,
+            1369,
+            1371,
+            1371
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "\""
+          ],
+          "alternative": [],
+          "before": [
+            "Romero",
+            "G",
+            ".",
+            "—",
+            "Rúbrica"
+          ],
+          "after": [
+            "\"",
+            "Heroica",
+            "Veracruz",
+            ",",
+            "febrero"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-022924-104071",
+  "plan_sha256": "c8956a463ea8348dc20d882e7e5222ec2ccc252c3ec9caef8b5b81496e33601a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

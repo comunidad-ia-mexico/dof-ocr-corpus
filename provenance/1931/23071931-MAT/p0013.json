@@ -1,0 +1,442 @@
+{
+  "source": {
+    "edition_id": "23071931-MAT",
+    "year": 1931,
+    "page": 13,
+    "path": "1931/07/23071931-MAT.pdf",
+    "pdf_sha256": "fe46f464c0bbfd0b85d68175f1d43c1b861f050b00f6b56643c638fac779ae49",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23071931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-022924-104071/images/23071931-MAT-p0013.png",
+    "rendered_sha256": "9b7f7cc682fc6dc0a0a16de2207898770d498f1c094cbf4cfd80710576ca8825",
+    "input_sha256": "9b7f7cc682fc6dc0a0a16de2207898770d498f1c094cbf4cfd80710576ca8825",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "552d61eb39b70b16933b52314714beacda333f639c1db421c687d108767a1490",
+    "output_sha256": "faa6cb3b6bf7f861c53f1bb4ad451772d38ef0c09bdf6cb66e4d06e751cced1b",
+    "finish_reason": "stop",
+    "tokens": 2289,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 11,
+      "number": 1
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            33,
+            34,
+            33,
+            34
+          ],
+          "spark": [
+            "Negri"
+          ],
+          "alternative": [
+            "Nogri"
+          ],
+          "before": [
+            ".",
+            "Ramón",
+            "P",
+            ".",
+            "De"
+          ],
+          "after": [
+            ",",
+            "Secretario",
+            "de",
+            "Agricultura",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            97,
+            98,
+            97,
+            98
+          ],
+          "spark": [
+            "Guzhman"
+          ],
+          "alternative": [
+            "Guzman"
+          ],
+          "before": [
+            "y",
+            "maquinarias",
+            ":",
+            "Un",
+            "motor"
+          ],
+          "after": [
+            "de",
+            "8",
+            "H",
+            ".",
+            "P"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            130,
+            131,
+            130,
+            130
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "\"",
+            "Evirude",
+            "\"",
+            "de",
+            "1"
+          ],
+          "after": [
+            "/",
+            "2",
+            "P",
+            "H",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            134,
+            134,
+            133,
+            134
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "1",
+            "1",
+            "/",
+            "2",
+            "P"
+          ],
+          "after": [
+            "H",
+            ".",
+            ";",
+            "una",
+            "máquina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            179,
+            178,
+            179
+          ],
+          "spark": [
+            "trasquilladora"
+          ],
+          "alternative": [
+            "trasquiladora"
+          ],
+          "before": [
+            "Núm",
+            ".",
+            "177",
+            ";",
+            "una"
+          ],
+          "after": [
+            "de",
+            "ovejas",
+            "New",
+            "Model",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            224,
+            225,
+            224,
+            225
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "por",
+            "el",
+            "contrato",
+            "respectivo",
+            "que"
+          ],
+          "after": [
+            "como",
+            "anexo",
+            "número",
+            "dos",
+            "("
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            270,
+            271,
+            270,
+            271
+          ],
+          "spark": [
+            "extinguido"
+          ],
+          "alternative": [
+            "extraviado"
+          ],
+          "before": [
+            "las",
+            "fianzas",
+            "extendidas",
+            "por",
+            "haberse"
+          ],
+          "after": [
+            "los",
+            "demás",
+            "conocimientos",
+            "relativos",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            464,
+            465,
+            464,
+            465
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "verse",
+            "en",
+            "la",
+            "liquidación",
+            "que"
+          ],
+          "after": [
+            "como",
+            "anexo",
+            "número",
+            "doce",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            864,
+            866,
+            864,
+            864
+          ],
+          "spark": [
+            ".",
+            "tc"
+          ],
+          "alternative": [],
+          "before": [
+            "alterarse",
+            "sino",
+            "por",
+            "mutuo",
+            "consentimiento"
+          ],
+          "after": [
+            "de",
+            "los",
+            "contratantes",
+            ",",
+            "salvas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1137,
+            1138,
+            1135,
+            1136
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañé"
+          ],
+          "before": [
+            "documentos",
+            "y",
+            "copias",
+            "simples",
+            "que"
+          ],
+          "after": [
+            ",",
+            "demandando",
+            ",",
+            "en",
+            "juicio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1269,
+            1270,
+            1267,
+            1268
+          ],
+          "spark": [
+            "acompaño"
+          ],
+          "alternative": [
+            "acompañó"
+          ],
+          "before": [
+            "del",
+            "precitado",
+            "Código",
+            "Procesal",
+            ","
+          ],
+          "after": [
+            "copia",
+            "de",
+            "la",
+            "demanda",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1675,
+            1676,
+            1673,
+            1674
+          ],
+          "spark": [
+            "proveerá"
+          ],
+          "alternative": [
+            "provea"
+          ],
+          "before": [
+            "publicación",
+            ".",
+            "Notifíquese",
+            ".",
+            "Lo"
+          ],
+          "after": [
+            "y",
+            "firma",
+            "el",
+            "C",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-022924-104071",
+  "plan_sha256": "c8956a463ea8348dc20d882e7e5222ec2ccc252c3ec9caef8b5b81496e33601a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

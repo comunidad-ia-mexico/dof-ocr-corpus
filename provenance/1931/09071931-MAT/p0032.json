@@ -1,0 +1,251 @@
+{
+  "source": {
+    "edition_id": "09071931-MAT",
+    "year": 1931,
+    "page": 32,
+    "path": "1931/07/09071931-MAT.pdf",
+    "pdf_sha256": "7196c7c2a6384fd8a66342fc54e461db84a494419012e3de2b576d40d85c40bf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=09071931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-022924-104071/images/09071931-MAT-p0032.png",
+    "rendered_sha256": "81e773133410082efb1fab5bdf36ae7eca8c2ab97c1e4aebb6ede33fb8924480",
+    "input_sha256": "81e773133410082efb1fab5bdf36ae7eca8c2ab97c1e4aebb6ede33fb8924480",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "a8962962db37e8dfd293f332e27e37aed1e1fa323042124d608c0c11970f9a86",
+    "output_sha256": "6d06d0bc61cebc1c94626a12dfe70c69f8b2e8fc92941c53073cbfefbaa30328",
+    "finish_reason": "stop",
+    "tokens": 2278,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 3,
+      "text": 3
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            230,
+            229,
+            230
+          ],
+          "spark": [
+            "1920"
+          ],
+          "alternative": [
+            "1930"
+          ],
+          "before": [
+            "día",
+            "19",
+            "de",
+            "noviembre",
+            "de"
+          ],
+          "after": [
+            ",",
+            "a",
+            "las",
+            "diez",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            650,
+            651,
+            650,
+            650
+          ],
+          "spark": [
+            ";"
+          ],
+          "alternative": [],
+          "before": [
+            "aprehensión",
+            ",",
+            "continuando",
+            "el",
+            "proceso"
+          ],
+          "after": [
+            "por",
+            "los",
+            "delitos",
+            "ya",
+            "establecidos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            764,
+            764,
+            763,
+            764
+          ],
+          "spark": [],
+          "alternative": [
+            "3"
+          ],
+          "before": [
+            "1",
+            "º",
+            "—",
+            "La",
+            "restitución"
+          ],
+          "after": [
+            "39",
+            "—",
+            "La",
+            "indemnización",
+            "("
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            764,
+            765,
+            764,
+            765
+          ],
+          "spark": [
+            "39"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "1",
+            "º",
+            "—",
+            "La",
+            "restitución"
+          ],
+          "after": [
+            "—",
+            "La",
+            "indemnización",
+            "(",
+            "Cód"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1121,
+            1122,
+            1121,
+            1122
+          ],
+          "spark": [
+            "fijado"
+          ],
+          "alternative": [
+            "finado"
+          ],
+          "before": [
+            "parte",
+            "de",
+            "los",
+            "bienes",
+            "del"
+          ],
+          "after": [
+            "y",
+            "se",
+            "transmite",
+            "a",
+            "sus"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1194,
+            1195,
+            1194,
+            1195
+          ],
+          "spark": [
+            "Carrer"
+          ],
+          "alternative": [
+            "Correr"
+          ],
+          "before": [
+            "pido",
+            ":",
+            "Primero",
+            ".",
+            "—"
+          ],
+          "after": [
+            "traslado",
+            "de",
+            "esta",
+            "demanda",
+            "al"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-022924-104071",
+  "plan_sha256": "c8956a463ea8348dc20d882e7e5222ec2ccc252c3ec9caef8b5b81496e33601a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

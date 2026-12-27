@@ -1,0 +1,812 @@
+{
+  "source": {
+    "edition_id": "21071931-MAT",
+    "year": 1931,
+    "page": 10,
+    "path": "1931/07/21071931-MAT.pdf",
+    "pdf_sha256": "54bc58d689a832b6abb803b80843a92e0895f74265e5218244cfc58f6ad217b8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=21071931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-022924-104071/images/21071931-MAT-p0010.png",
+    "rendered_sha256": "6a7c79ef166844e73bbb0fa88ebaaf026a623742a28d5741cb6c119af6088482",
+    "input_sha256": "6a7c79ef166844e73bbb0fa88ebaaf026a623742a28d5741cb6c119af6088482",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c68696f61d1f8b41994db3b8cc32b59898858d5b7085fbac3b4b45732acf6562",
+    "output_sha256": "314d68df6c59adf8ae126da93993678b626ed93a59c883a5342f9d2ce88a7b02",
+    "finish_reason": "stop",
+    "tokens": 2271,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 4,
+      "text": 20
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            223,
+            223,
+            224
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            "I",
+            ".",
+            "—",
+            "El",
+            "día"
+          ],
+          "after": [
+            "19",
+            "de",
+            "noviembre",
+            "de",
+            "1930"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            224,
+            224,
+            225
+          ],
+          "spark": [
+            "19"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "I",
+            ".",
+            "—",
+            "El",
+            "día"
+          ],
+          "after": [
+            "de",
+            "noviembre",
+            "de",
+            "1930",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            362,
+            363,
+            363,
+            364
+          ],
+          "spark": [
+            "1,614.00"
+          ],
+          "alternative": [
+            "1.614.00"
+          ],
+          "before": [
+            "sustrajeron",
+            "la",
+            "cantidad",
+            "de",
+            "$"
+          ],
+          "after": [
+            ",",
+            "MIL",
+            "SEISCIENTOS",
+            "CATORCE",
+            "PESOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            469,
+            470,
+            470,
+            471
+          ],
+          "spark": [
+            "Cildardo"
+          ],
+          "alternative": [
+            "Galdardo"
+          ],
+          "before": [
+            "los",
+            "individuos",
+            "Máximo",
+            "Fernández",
+            ","
+          ],
+          "after": [
+            "Lovillo",
+            "y",
+            "Erasmo",
+            "Andrade",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            746,
+            746,
+            747,
+            749
+          ],
+          "spark": [],
+          "alternative": [
+            "obli",
+            "-"
+          ],
+          "before": [
+            "penal",
+            ",",
+            "consiste",
+            "en",
+            "la"
+          ],
+          "after": [
+            "obligación",
+            "que",
+            "el",
+            "responsable",
+            "tiene"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            746,
+            747,
+            749,
+            750
+          ],
+          "spark": [
+            "obligación"
+          ],
+          "alternative": [
+            "gación"
+          ],
+          "before": [
+            "penal",
+            ",",
+            "consiste",
+            "en",
+            "la"
+          ],
+          "after": [
+            "que",
+            "el",
+            "responsable",
+            "tiene",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            759,
+            760,
+            762,
+            763
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "3"
+          ],
+          "before": [
+            "1",
+            "º",
+            "—",
+            "La",
+            "restitución"
+          ],
+          "after": [
+            "º",
+            "—",
+            "La",
+            "indemnización",
+            "("
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            823,
+            823,
+            826,
+            827
+          ],
+          "spark": [],
+          "alternative": [
+            "o"
+          ],
+          "before": [
+            ".",
+            "302",
+            ")",
+            ".",
+            "3"
+          ],
+          "after": [
+            "º",
+            "—",
+            "Reparación",
+            "comprende",
+            ":"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            823,
+            824,
+            827,
+            828
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "302",
+            ")",
+            ".",
+            "3"
+          ],
+          "after": [
+            "—",
+            "Reparación",
+            "comprende",
+            ":",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            909,
+            909,
+            913,
+            914
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "al",
+            "total",
+            "valor",
+            "de",
+            "ella"
+          ],
+          "after": [
+            "(",
+            "Cód",
+            ".",
+            "Pen",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            933,
+            934,
+            938,
+            939
+          ],
+          "spark": [
+            "lucir"
+          ],
+          "alternative": [
+            "lucrar"
+          ],
+          "before": [
+            "que",
+            "el",
+            "ofendido",
+            "deja",
+            "de"
+          ],
+          "after": [
+            "como",
+            "consecuencia",
+            "inmediata",
+            "y",
+            "directa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            982,
+            982,
+            987,
+            988
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "con",
+            "arreglo",
+            "al",
+            "derecho",
+            "civil"
+          ],
+          "after": [
+            "(",
+            "Cód",
+            ".",
+            "Pen",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1058,
+            1058,
+            1064,
+            1065
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "los",
+            "daños",
+            "y",
+            "perjuicios",
+            "anteriores"
+          ],
+          "after": [
+            "(",
+            "Cód",
+            ".",
+            "Pen",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1070,
+            1070,
+            1077,
+            1078
+          ],
+          "spark": [],
+          "alternative": [
+            "o"
+          ],
+          "before": [
+            ".",
+            "306",
+            ")",
+            ".",
+            "6"
+          ],
+          "after": [
+            "º",
+            "—",
+            "La",
+            "responsabilidad",
+            "civil"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1070,
+            1071,
+            1078,
+            1079
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "306",
+            ")",
+            ".",
+            "6"
+          ],
+          "after": [
+            "—",
+            "La",
+            "responsabilidad",
+            "civil",
+            "no"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1084,
+            1084,
+            1092,
+            1093
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "a",
+            "instancia",
+            "de",
+            "parte",
+            "legítima"
+          ],
+          "after": [
+            "(",
+            "Cód",
+            ".",
+            "Pen",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1096,
+            1096,
+            1105,
+            1106
+          ],
+          "spark": [],
+          "alternative": [
+            "o"
+          ],
+          "before": [
+            ".",
+            "308",
+            ")",
+            ".",
+            "7"
+          ],
+          "after": [
+            "º",
+            "—",
+            "El",
+            "derecho",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1096,
+            1097,
+            1106,
+            1107
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "308",
+            ")",
+            ".",
+            "7"
+          ],
+          "after": [
+            "—",
+            "El",
+            "derecho",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1194,
+            1195,
+            1204,
+            1205
+          ],
+          "spark": [
+            "teniéndose"
+          ],
+          "alternative": [
+            "teniendo"
+          ],
+          "before": [
+            "general",
+            "brigadier",
+            "Ricardo",
+            "Morales",
+            ","
+          ],
+          "after": [
+            "por",
+            "presentado",
+            "en",
+            "tiempo",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1204,
+            1205,
+            1214,
+            1215
+          ],
+          "spark": [
+            "copia"
+          ],
+          "alternative": [
+            "copias"
+          ],
+          "before": [
+            "y",
+            "forma",
+            ",",
+            "no",
+            "adjuntando"
+          ],
+          "after": [
+            "de",
+            "esta",
+            "demanda",
+            "de",
+            "acuerdo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1363,
+            1366,
+            1373,
+            1373
+          ],
+          "spark": [
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Romero",
+            "G",
+            ".",
+            "—",
+            "Rúbrica"
+          ],
+          "after": [
+            "\"",
+            "\"",
+            "Heroica",
+            "Veracruz",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1367,
+            1368,
+            1374,
+            1374
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [],
+          "before": [
+            "Rúbrica",
+            ".",
+            ".",
+            ".",
+            "\""
+          ],
+          "after": [
+            "Heroica",
+            "Veracruz",
+            ",",
+            "febrero",
+            "28"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1491,
+            1492,
+            1497,
+            1498
+          ],
+          "spark": [
+            "tramítese"
+          ],
+          "alternative": [
+            "trámitese"
+          ],
+          "before": [
+            "treinta",
+            "y",
+            "cuatro",
+            "pesos",
+            ";"
+          ],
+          "after": [
+            "por",
+            "cuerda",
+            "separada",
+            "y",
+            "córrase"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1523,
+            1524,
+            1529,
+            1530
+          ],
+          "spark": [
+            "demandado"
+          ],
+          "alternative": [
+            "demandando"
+          ],
+          "before": [
+            "ignorándose",
+            "donde",
+            "se",
+            "encuentra",
+            "el"
+          ],
+          "after": [
+            "y",
+            "no",
+            "teniendo",
+            "éste",
+            "domicilio"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-022924-104071",
+  "plan_sha256": "c8956a463ea8348dc20d882e7e5222ec2ccc252c3ec9caef8b5b81496e33601a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
