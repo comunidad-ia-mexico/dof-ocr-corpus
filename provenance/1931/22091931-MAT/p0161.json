@@ -1,0 +1,927 @@
+{
+  "source": {
+    "edition_id": "22091931-MAT",
+    "year": 1931,
+    "page": 161,
+    "path": "1931/09/22091931-MAT.pdf",
+    "pdf_sha256": "494d59b11a6f9ba375311458c02ea04b1a21303d5270ab121b69c9d293f6e290",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-060001-696264/images/22091931-MAT-p0161.png",
+    "rendered_sha256": "0b45b00292b29b55725589652fb5edde63bc2144830df537181991d2fec11fd0",
+    "input_sha256": "0b45b00292b29b55725589652fb5edde63bc2144830df537181991d2fec11fd0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "40387435f82efe592883ae2b8a3059c209792bfc938fcaeb881594efb7422434",
+    "output_sha256": "3f6c65e8b50f2feab7263d4f461634250a3213155e428de8ba86db4e540bd94b",
+    "finish_reason": "stop",
+    "tokens": 5726,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 11,
+      "text": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "H."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Puebla",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "M."
+            ],
+            [
+              1,
+              "Quintana Roo",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "H."
+            ],
+            [
+              1,
+              "México",
+              "M."
+            ],
+            [
+              1,
+              "Michoacán",
+              "H."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Puebla",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "M."
+            ],
+            [
+              1,
+              "Quintana Roo",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "12",
+          [
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "19",
+          [
+            [
+              1,
+              "D. strito Federal",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "D.strito Federal",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "H."
+            ],
+            [
+              1,
+              "Durango",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "23",
+          [
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "39",
+          [
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "54",
+          [
+            [
+              1,
+              "D. strito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "D.strito Federal",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "9",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "D. strito Federal",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "D.strito Federal",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1637,
+            1638,
+            1637,
+            1638
+          ],
+          "spark": [
+            "S"
+          ],
+          "alternative": [
+            "Se"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "e",
+            "ignora",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1638,
+            1639,
+            1638,
+            1638
+          ],
+          "spark": [
+            "e"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "S"
+          ],
+          "after": [
+            "ignora",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-060001-696264",
+  "plan_sha256": "587a2eee88ff5ab87f792b4714ae2060921cc3575ba35762b279f7c5dd018750",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

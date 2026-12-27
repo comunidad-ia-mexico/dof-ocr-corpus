@@ -1,0 +1,445 @@
+{
+  "source": {
+    "edition_id": "22091931-MAT",
+    "year": 1931,
+    "page": 174,
+    "path": "1931/09/22091931-MAT.pdf",
+    "pdf_sha256": "494d59b11a6f9ba375311458c02ea04b1a21303d5270ab121b69c9d293f6e290",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-060001-696264/images/22091931-MAT-p0174.png",
+    "rendered_sha256": "56afff7ee3351ec7c1c348ebb66f99719b31921578f80434201f454fcc0877da",
+    "input_sha256": "56afff7ee3351ec7c1c348ebb66f99719b31921578f80434201f454fcc0877da",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3963da0b88949e2e01891b3970ebd9658895326c5512085476acf92fc47fe53f",
+    "output_sha256": "c1f6a5c562394e1dbcd11bf52775ccd3b937e4bc1340a6e55297a1cc5300558e",
+    "finish_reason": "stop",
+    "tokens": 4034,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 3,
+      "text": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H c"
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H c"
+            ],
+            [
+              1,
+              "Se ignora",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Distrto Federal",
+              "H."
+            ],
+            [
+              1,
+              "Distrto Federal",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H c"
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H c"
+            ],
+            [
+              1,
+              "Se ignora",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H c"
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H c"
+            ],
+            [
+              1,
+              "Distrto Federal",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Distrito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Distrto Federal",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA",
+            "DE",
+            "GOBERNACION"
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "DE",
+            "MIGRACION",
+            "SALIDA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            12,
+            13,
+            11,
+            12
+          ],
+          "spark": [
+            "MIGRACION"
+          ],
+          "alternative": [
+            "MIGRACIÓN"
+          ],
+          "before": [
+            "DE",
+            "GOBERNACION",
+            "|",
+            "DEPARTAMENTO",
+            "DE"
+          ],
+          "after": [
+            "SALIDA",
+            "DE",
+            "TURISTAS",
+            "NACIONALES",
+            "Y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            23,
+            24,
+            22,
+            23
+          ],
+          "spark": [
+            "CLASIFICACION"
+          ],
+          "alternative": [
+            "CLASIFICACIÓN"
+          ],
+          "before": [
+            "EXTRANJEROS",
+            "REGISTRADA",
+            "EN",
+            "EL",
+            "PAIS"
+          ],
+          "after": [
+            "POR",
+            "ENTIDADES",
+            "FEDERATIVAS",
+            ",",
+            "FINAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            52,
+            53,
+            51,
+            52
+          ],
+          "spark": [
+            "APROBACION"
+          ],
+          "alternative": [
+            "APROBACIÓN"
+          ],
+          "before": [
+            "NACIONAL",
+            "Y",
+            "PUBLICADOS",
+            "CON",
+            "LA"
+          ],
+          "after": [
+            "DEL",
+            "CONSEJO",
+            "NACIONAL",
+            "DE",
+            "ESTADISTICA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            581,
+            582,
+            580,
+            581
+          ],
+          "spark": [
+            "Distrito"
+          ],
+          "alternative": [
+            "Distrto"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Federal",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-060001-696264",
+  "plan_sha256": "587a2eee88ff5ab87f792b4714ae2060921cc3575ba35762b279f7c5dd018750",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

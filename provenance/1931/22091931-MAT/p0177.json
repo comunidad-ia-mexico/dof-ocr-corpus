@@ -1,0 +1,1617 @@
+{
+  "source": {
+    "edition_id": "22091931-MAT",
+    "year": 1931,
+    "page": 177,
+    "path": "1931/09/22091931-MAT.pdf",
+    "pdf_sha256": "494d59b11a6f9ba375311458c02ea04b1a21303d5270ab121b69c9d293f6e290",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-060001-696264/images/22091931-MAT-p0177.png",
+    "rendered_sha256": "8318b62940595d9df6cd8cf071ca107c6f91cee1a0716987132bfefd14e44b63",
+    "input_sha256": "8318b62940595d9df6cd8cf071ca107c6f91cee1a0716987132bfefd14e44b63",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "02710e42e8213b53d40ec41f3a5cb52b208af49b0cab1502aef3cff951f0921e",
+    "output_sha256": "de807dcc42a5e95c5c72140bb461f57b607e4b58333bd49d7661f7bde42734d4",
+    "finish_reason": "stop",
+    "tokens": 5735,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 3,
+      "text": 40,
+      "number": 1,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          68
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "Extranjeros"
+            ],
+            [
+              1,
+              "Tlaxcala",
+              "H."
+            ],
+            [
+              1,
+              "Tlaxcala",
+              "Extranjeros"
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "Tlaxcala",
+              "M."
+            ],
+            [
+              1,
+              "Tlaxcala",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "5",
+          [
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "Extranjeros"
+            ]
+          ],
+          [
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6",
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "Extranjeros"
+            ]
+          ],
+          [
+            [
+              1,
+              "E. U. MEXICANOS.",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            69,
+            68,
+            69
+          ],
+          "spark": [
+            "PÓSESIONES"
+          ],
+          "alternative": [
+            "POSESIONES"
+          ],
+          "before": [
+            "N",
+            "I",
+            "A",
+            "AUSTRALIA",
+            "FILIPINAS"
+          ],
+          "after": [
+            "BELGAS",
+            "PÓSESIONES",
+            "HOLANDESAS",
+            "SE",
+            "IGNORA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            70,
+            71,
+            70,
+            71
+          ],
+          "spark": [
+            "PÓSESIONES"
+          ],
+          "alternative": [
+            "POSESIONES"
+          ],
+          "before": [
+            "A",
+            "AUSTRALIA",
+            "FILIPINAS",
+            "PÓSESIONES",
+            "BELGAS"
+          ],
+          "after": [
+            "HOLANDESAS",
+            "SE",
+            "IGNORA",
+            "Á",
+            "QUE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            74,
+            75,
+            74,
+            75
+          ],
+          "spark": [
+            "Á"
+          ],
+          "alternative": [
+            "A"
+          ],
+          "before": [
+            "BELGAS",
+            "PÓSESIONES",
+            "HOLANDESAS",
+            "SE",
+            "IGNORA"
+          ],
+          "after": [
+            "QUE",
+            "PAIS",
+            "DE",
+            "OCEANÍA",
+            "TOTAL"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            78,
+            79,
+            78,
+            79
+          ],
+          "spark": [
+            "OCEANÍA"
+          ],
+          "alternative": [
+            "OCEANIA"
+          ],
+          "before": [
+            "IGNORA",
+            "Á",
+            "QUE",
+            "PAIS",
+            "DE"
+          ],
+          "after": [
+            "TOTAL",
+            "DE",
+            "OCEANÍA",
+            "Nacionales",
+            "Extranjeros"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            81,
+            82,
+            81,
+            82
+          ],
+          "spark": [
+            "OCEANÍA"
+          ],
+          "alternative": [
+            "OCEANIA"
+          ],
+          "before": [
+            "PAIS",
+            "DE",
+            "OCEANÍA",
+            "TOTAL",
+            "DE"
+          ],
+          "after": [
+            "Nacionales",
+            "Extranjeros",
+            "Nacionales",
+            "Extranjeros",
+            "Nacionales"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            173,
+            174,
+            173,
+            173
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            180,
+            177,
+            177
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            "6",
+            "1",
+            "Aguascalientes",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            228,
+            232,
+            225,
+            225
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Baja",
+            "California",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            278,
+            282,
+            271,
+            271
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Campeche",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            327,
+            331,
+            316,
+            316
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Coahuila",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            376,
+            380,
+            361,
+            361
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Colima",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            425,
+            429,
+            406,
+            406
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Chiapas",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            474,
+            478,
+            451,
+            451
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Chihuahua",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            523,
+            527,
+            496,
+            496
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "DISTRITO",
+            "FEDERAL",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            555,
+            557,
+            524,
+            524
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            564,
+            566,
+            531,
+            531
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            "5",
+            "1",
+            "Durango",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            614,
+            618,
+            579,
+            579
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Guanajuato",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            663,
+            667,
+            624,
+            624
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Guerrero",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            712,
+            716,
+            669,
+            669
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Hidalgo",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            761,
+            765,
+            714,
+            714
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Jalisco",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            810,
+            814,
+            759,
+            759
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "México",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            859,
+            863,
+            804,
+            804
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Michoacán",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            908,
+            912,
+            849,
+            849
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Morelos",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            957,
+            961,
+            894,
+            894
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Nayarit",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1006,
+            1010,
+            939,
+            939
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Nuevo",
+            "León",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1056,
+            1060,
+            985,
+            985
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Oaxaca",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1105,
+            1109,
+            1030,
+            1030
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Puebla",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1154,
+            1158,
+            1075,
+            1075
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Querétaro",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1203,
+            1207,
+            1120,
+            1120
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Quintana",
+            "Roo",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1253,
+            1257,
+            1166,
+            1166
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "San",
+            "Luis",
+            "Potosí",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1304,
+            1308,
+            1213,
+            1213
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Sinaloa",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1353,
+            1357,
+            1258,
+            1258
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Sonora",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1402,
+            1406,
+            1303,
+            1303
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Tabasco",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1451,
+            1455,
+            1348,
+            1348
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Tamaulipas",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1500,
+            1504,
+            1393,
+            1393
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Tlaxcala",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1531,
+            1533,
+            1420,
+            1420
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1546,
+            1548,
+            1433,
+            1433
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1",
+            ".",
+            ".",
+            "Veracruz",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1596,
+            1600,
+            1481,
+            1481
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Yucatán",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1645,
+            1649,
+            1526,
+            1526
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Zacatecas",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1694,
+            1698,
+            1571,
+            1571
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Se",
+            "ignora",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1700,
+            1704,
+            1573,
+            1573
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            "Se",
+            "ignora"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "1",
+            "6"
+          ],
+          174,
+          171
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-060001-696264",
+  "plan_sha256": "587a2eee88ff5ab87f792b4714ae2060921cc3575ba35762b279f7c5dd018750",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

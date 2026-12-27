@@ -1,0 +1,624 @@
+{
+  "source": {
+    "edition_id": "22091931-MAT",
+    "year": 1931,
+    "page": 40,
+    "path": "1931/09/22091931-MAT.pdf",
+    "pdf_sha256": "494d59b11a6f9ba375311458c02ea04b1a21303d5270ab121b69c9d293f6e290",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-060001-696264/images/22091931-MAT-p0040.png",
+    "rendered_sha256": "89c138677082f9f495eabbe07065f9ca1c5e0c45c3f642dbf43b141457a27cbf",
+    "input_sha256": "89c138677082f9f495eabbe07065f9ca1c5e0c45c3f642dbf43b141457a27cbf",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "51dd27a63145c3ff8caa030e0ae9bc96fc0bcde12a4c08191327776c6d8ae4ab",
+    "output_sha256": "8a8a157c6f3ca8f1b5f427e1ae78d08a10c5cb6c22725a8b8622889be50f67fd",
+    "finish_reason": "stop",
+    "tokens": 4040,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 6,
+      "text": 3
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H"
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "H"
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "H"
+            ],
+            [
+              1,
+              "Coahuila",
+              "M."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "M."
+            ],
+            [
+              1,
+              "Dístrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Dístrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Dístrito Federal",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "M."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H"
+            ],
+            [
+              1,
+              "Sonora",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Baja California",
+              "M."
+            ],
+            [
+              1,
+              "Baja California",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "M."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Jalisco",
+              "M."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Sonora",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "117",
+          [
+            [
+              1,
+              "Dístrito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "M."
+            ],
+            [
+              1,
+              "Dístrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Dístrito Federal",
+              "H"
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ],
+            [
+              1,
+              "Oaxaca",
+              "H."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Chiapas",
+              "H."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ],
+            [
+              1,
+              "Oaxaca",
+              "H."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Zacatecas",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              1,
+              "Dístrito Federal",
+              "M."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H"
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "6",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Dístrito Federal",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            78,
+            78,
+            78,
+            79
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "H",
+            ".",
+            "M",
+            ".",
+            "H"
+          ],
+          "after": [
+            "M",
+            ".",
+            "H",
+            ".",
+            "M"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            89,
+            89,
+            90,
+            91
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "H",
+            ".",
+            "M",
+            ".",
+            "H"
+          ],
+          "after": [
+            "M",
+            ".",
+            "H",
+            ".",
+            "M"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            347,
+            349,
+            349,
+            351
+          ],
+          "spark": [
+            "Dístrito",
+            "Federal"
+          ],
+          "alternative": [
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "117",
+            "1",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-060001-696264",
+  "plan_sha256": "587a2eee88ff5ab87f792b4714ae2060921cc3575ba35762b279f7c5dd018750",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

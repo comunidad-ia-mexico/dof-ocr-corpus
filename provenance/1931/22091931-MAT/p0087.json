@@ -1,0 +1,851 @@
+{
+  "source": {
+    "edition_id": "22091931-MAT",
+    "year": 1931,
+    "page": 87,
+    "path": "1931/09/22091931-MAT.pdf",
+    "pdf_sha256": "494d59b11a6f9ba375311458c02ea04b1a21303d5270ab121b69c9d293f6e290",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=22091931-MAT.pdf&anio=1931&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-060001-696264/images/22091931-MAT-p0087.png",
+    "rendered_sha256": "302f0b018dbd7a0f03bde17f5a0d29bec75dc8615f7d5dda746cac4f2ee37867",
+    "input_sha256": "302f0b018dbd7a0f03bde17f5a0d29bec75dc8615f7d5dda746cac4f2ee37867",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "033ff5c8924b3e6ece5a82c18898a31d188bc9c97083c968630c795a8560eb3b",
+    "output_sha256": "26e8417549b18919a760e0d9faeb302ab9eb8000106b1afc8aaaaf5128cc32ea",
+    "finish_reason": "stop",
+    "tokens": 4030,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 6,
+      "text": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Michoacán",
+              "M."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "M."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Coahuila",
+              "H."
+            ],
+            [
+              1,
+              "Colima",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "Guerrero",
+              "H."
+            ],
+            [
+              1,
+              "Michoacán",
+              "M."
+            ],
+            [
+              1,
+              "Nayarit",
+              "H."
+            ],
+            [
+              1,
+              "Nayarit",
+              "M."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "H."
+            ],
+            [
+              1,
+              "Sinaloa",
+              "M."
+            ],
+            [
+              1,
+              "Sonora",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Vera Cruz",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "M."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ],
+            [
+              1,
+              "Se ignora",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "19",
+          [
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "Vera Cruz",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Aguascalientes",
+              "M."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Aguascalientes",
+              "M."
+            ],
+            [
+              1,
+              "Chihuahua",
+              "M."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "Jalisco",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "M."
+            ],
+            [
+              1,
+              "Puebla",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Tabasco",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Vera Cruz",
+              "H."
+            ],
+            [
+              1,
+              "Yucatán",
+              "M."
+            ],
+            [
+              1,
+              "Yucatán",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Chíapas",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Veracruz",
+              "H."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "M."
+            ],
+            [
+              1,
+              "Chíapas",
+              "H."
+            ],
+            [
+              1,
+              "DISTRITO FEDERAL",
+              "M."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "H."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "H."
+            ],
+            [
+              1,
+              "Vera Cruz",
+              "H."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4",
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "ESTADOS UNIDOS MEXICANOS",
+              "H."
+            ],
+            [
+              1,
+              "Nuevo León",
+              "H."
+            ],
+            [
+              1,
+              "San Luis Potosí",
+              "M."
+            ],
+            [
+              1,
+              "Tamaulipas",
+              "M."
+            ],
+            [
+              1,
+              "Vera Cruz",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "9",
+          [
+            [
+              1,
+              "Chíapas",
+              "M."
+            ],
+            [
+              1,
+              "Veracruz",
+              "M."
+            ]
+          ],
+          [
+            [
+              1,
+              "Chíapas",
+              "M."
+            ],
+            [
+              1,
+              "Vera Cruz",
+              "M."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "71",
+            "ESTADOS",
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            10,
+            10
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "UNIDOS",
+            "MEXICANOS",
+            "SECRETARIA",
+            "DE",
+            "GOBERNACION"
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "DE",
+            "MIGRACION",
+            "SALIDA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            65,
+            66,
+            65,
+            66
+          ],
+          "spark": [
+            "CHECOSLOVAQUIA"
+          ],
+          "alternative": [
+            "CHECOESLOVAQUIA"
+          ],
+          "before": [
+            "P",
+            "A",
+            "ALEMANIA",
+            "AUSTRIA",
+            "BELGICA"
+          ],
+          "after": [
+            "Nacionales",
+            "Extranjeros",
+            "Nacionales",
+            "Extranjeros",
+            "Nacionales"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1007,
+            1007,
+            1007,
+            1008
+          ],
+          "spark": [],
+          "alternative": [
+            "Vera"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "Veracruz",
+            "3",
+            "4",
+            "19",
+            "9"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1007,
+            1008,
+            1008,
+            1009
+          ],
+          "spark": [
+            "Veracruz"
+          ],
+          "alternative": [
+            "Cruz"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "3",
+            "4",
+            "19",
+            "9",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-060001-696264",
+  "plan_sha256": "587a2eee88ff5ab87f792b4714ae2060921cc3575ba35762b279f7c5dd018750",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
