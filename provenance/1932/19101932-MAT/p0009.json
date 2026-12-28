@@ -1,0 +1,141 @@
+{
+  "source": {
+    "edition_id": "19101932-MAT",
+    "year": 1932,
+    "page": 9,
+    "path": "1932/10/19101932-MAT.pdf",
+    "pdf_sha256": "016088cf5a2b13823a6b30bb73a5dcf7b15bd8eb4cc80a0d3d043f8027a6bccb",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19101932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-205929-066464/images/19101932-MAT-p0009.png",
+    "rendered_sha256": "785de707ed710814ca507b05455eaea796e121b66d5d96f4bc51e103c08e49fc",
+    "input_sha256": "785de707ed710814ca507b05455eaea796e121b66d5d96f4bc51e103c08e49fc",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4d64e81cbfbe93c4a4ea7fe77b56533c8f08eba0ee582bb0c985b38f539a930a",
+    "output_sha256": "e6b0b8646fc9151161ef7f8df9367b7a55c7451246ed9de8dfa1778e8d6a62d1",
+    "finish_reason": "stop",
+    "tokens": 1152,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          9
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            354,
+            354,
+            354,
+            355
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "C",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "32.10.19.03",
+            "CANCELACION",
+            "del",
+            "registro",
+            "fiscal"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            355,
+            355,
+            356,
+            357
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "32.10.19.03"
+          ],
+          "after": [
+            "CANCELACION",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-205929-066464",
+  "plan_sha256": "d9d5600659fd877e214308d8678d2f8ba06185432555189672219f6beaf7f506",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

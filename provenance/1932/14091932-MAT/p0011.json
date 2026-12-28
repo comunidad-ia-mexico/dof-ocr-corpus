@@ -1,0 +1,362 @@
+{
+  "source": {
+    "edition_id": "14091932-MAT",
+    "year": 1932,
+    "page": 11,
+    "path": "1932/09/14091932-MAT.pdf",
+    "pdf_sha256": "39a65ecfbd41bda0e0ff10385112501a2ad8b1c3c8bf441a8beacb64be0482f0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14091932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-205929-066464/images/14091932-MAT-p0011.png",
+    "rendered_sha256": "d26ef64ba1c65b8f59f8a55c6f8506eed01bdd5f8bdbe8291bc20770e9c30038",
+    "input_sha256": "d26ef64ba1c65b8f59f8a55c6f8506eed01bdd5f8bdbe8291bc20770e9c30038",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "eda17c498acb788b35785911852abc7fa01542d6a0aa2bf5d7502c492e69d7d2",
+    "output_sha256": "265770a7e72a1245f0f7b770e7a8ae4d6643813fb4825af4604d2334db4e9352",
+    "finish_reason": "stop",
+    "tokens": 2599,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "legal": 1,
+      "number": 5,
+      "text": 4
+    },
+    "findings": [
+      [
+        "legal",
+        "full",
+        [
+          [
+            "Expediente 621/1.",
+            "artículo 1o."
+          ],
+          [
+            "Expediente 621/1.",
+            "artículo 10."
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            20,
+            20,
+            20,
+            22
+          ],
+          "spark": [],
+          "alternative": [
+            "3209",
+            "/"
+          ],
+          "before": [
+            "PUBLICO",
+            "!",
+            "[",
+            "signature",
+            ":"
+          ],
+          "after": [
+            "32.09.14.03",
+            "]",
+            "CIRCULAR",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            20,
+            21,
+            22,
+            23
+          ],
+          "spark": [
+            "32.09.14.03"
+          ],
+          "alternative": [
+            "14.03"
+          ],
+          "before": [
+            "PUBLICO",
+            "!",
+            "[",
+            "signature",
+            ":"
+          ],
+          "after": [
+            "]",
+            "CIRCULAR",
+            "Núm",
+            ".",
+            "23"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            117,
+            118,
+            119
+          ],
+          "spark": [
+            "NÚMERO"
+          ],
+          "alternative": [
+            "NUMERO"
+          ],
+          "before": [
+            "el",
+            "peso",
+            "mexicano",
+            ".",
+            "CIRCULAR"
+          ],
+          "after": [
+            "23",
+            "-",
+            "10",
+            "-",
+            "161"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            161,
+            162,
+            163,
+            164
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "10"
+          ],
+          "before": [
+            "lo",
+            "dispuesto",
+            "en",
+            "el",
+            "artículo"
+          ],
+          "after": [
+            "o",
+            ".",
+            "del",
+            "Decreto",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            163,
+            164,
+            164
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            "dispuesto",
+            "en",
+            "el",
+            "artículo",
+            "1"
+          ],
+          "after": [
+            ".",
+            "del",
+            "Decreto",
+            "de",
+            "30"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            252,
+            253,
+            253,
+            254
+          ],
+          "spark": [
+            "Gülden"
+          ],
+          "alternative": [
+            "Gulden"
+          ],
+          "before": [
+            "Hongkong",
+            ")",
+            "Dólar",
+            "0.7068",
+            "Danzig"
+          ],
+          "after": [
+            "0.5820",
+            "Dinamarca",
+            "Corona",
+            "0.5364",
+            "Ecuador"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            372,
+            373,
+            373,
+            374
+          ],
+          "spark": [
+            "Peso"
+          ],
+          "alternative": [
+            "Reso"
+          ],
+          "before": [
+            "Florín",
+            "1.2039",
+            "Honduras",
+            "República",
+            "de"
+          ],
+          "after": [
+            "1.5000",
+            "Hungría",
+            "Pengo",
+            "0.5241",
+            "Italia"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            493,
+            493,
+            494,
+            496
+          ],
+          "spark": [],
+          "alternative": [
+            "32.09",
+            "/"
+          ],
+          "before": [
+            "C",
+            "!",
+            "[",
+            "signature",
+            ":"
+          ],
+          "after": [
+            "32.09.14.04",
+            "]",
+            "ACUERDO",
+            "por",
+            "el"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            493,
+            494,
+            496,
+            497
+          ],
+          "spark": [
+            "32.09.14.04"
+          ],
+          "alternative": [
+            "14.04"
+          ],
+          "before": [
+            "C",
+            "!",
+            "[",
+            "signature",
+            ":"
+          ],
+          "after": [
+            "]",
+            "ACUERDO",
+            "por",
+            "el",
+            "cual"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-205929-066464",
+  "plan_sha256": "d9d5600659fd877e214308d8678d2f8ba06185432555189672219f6beaf7f506",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

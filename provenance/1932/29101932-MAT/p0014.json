@@ -1,0 +1,636 @@
+{
+  "source": {
+    "edition_id": "29101932-MAT",
+    "year": 1932,
+    "page": 14,
+    "path": "1932/10/29101932-MAT.pdf",
+    "pdf_sha256": "553cedcaf49d1201f6a60e9944cb795a3014260965f0ca8a45017c9e1932eb9b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=29101932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-205929-066464/images/29101932-MAT-p0014.png",
+    "rendered_sha256": "ebe85bde63ee9e6f26c8d8d310f2d06e3a468ea99ee81dfb6fcab1bd0b2a609e",
+    "input_sha256": "ebe85bde63ee9e6f26c8d8d310f2d06e3a468ea99ee81dfb6fcab1bd0b2a609e",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d09f304395322fdab072a6481fc0d8c9fd8d91d59eb0781ed9cf601631b805d9",
+    "output_sha256": "85dcac4069f5e8019514801b39fe0700868dd6b1c3c188f81efb043b86279508",
+    "finish_reason": "stop",
+    "tokens": 3461,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 1,
+      "text": 1,
+      "number": 15
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              30,
+              3
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              42,
+              4
+            ]
+          ],
+          [
+            [
+              30,
+              3
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              42,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 212,840.71",
+          [
+            [
+              1,
+              "SUMA DEL ACTIVO",
+              "column 3"
+            ],
+            [
+              2,
+              "SUMA DEL PASIVO",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              1,
+              "SUMA DEL ACTIVO",
+              "column 2"
+            ],
+            [
+              2,
+              "SUMA DEL PASIVO",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            344,
+            344,
+            344,
+            345
+          ],
+          "spark": [],
+          "alternative": [
+            "("
+          ],
+          "before": [
+            "52",
+            "004.52",
+            "Reservas",
+            "técnicas",
+            ","
+          ],
+          "after": [
+            "no",
+            "incluyendo",
+            "lo",
+            "correspondiente",
+            "a"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            359,
+            360,
+            360,
+            361
+          ],
+          "spark": [
+            "1.229.02"
+          ],
+          "alternative": [
+            "1,229.02"
+          ],
+          "before": [
+            "(",
+            "Transportes",
+            ")",
+            ",",
+            ","
+          ],
+          "after": [
+            "Reservas",
+            "de",
+            "previsión",
+            ".",
+            "("
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            369,
+            370,
+            370,
+            371
+          ],
+          "spark": [
+            "5.200.45"
+          ],
+          "alternative": [
+            "5,200.45"
+          ],
+          "before": [
+            "(",
+            "Incendio",
+            ")",
+            ",",
+            ","
+          ],
+          "after": [
+            "Reservas",
+            "de",
+            "previsión",
+            ".",
+            "("
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            447,
+            448,
+            448,
+            449
+          ],
+          "spark": [
+            "37.393.08"
+          ],
+          "alternative": [
+            "37,393.08"
+          ],
+          "before": [
+            "(",
+            "Incendio",
+            ")",
+            ",",
+            ","
+          ],
+          "after": [
+            "OTRAS",
+            "PARTIDAS",
+            "DEL",
+            "PASIVO",
+            "DEBIDAMENTE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            678,
+            679,
+            679,
+            680
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "2.202,229"
+          ],
+          "before": [
+            "2",
+            "Títulos",
+            "de",
+            "Gobiernos",
+            "extranjeros"
+          ],
+          "after": [
+            "002,229",
+            ".",
+            "4",
+            ".",
+            "5"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            679,
+            680,
+            680,
+            680
+          ],
+          "spark": [
+            "002,229"
+          ],
+          "alternative": [],
+          "before": [
+            "Títulos",
+            "de",
+            "Gobiernos",
+            "extranjeros",
+            "2"
+          ],
+          "after": [
+            ".",
+            "4",
+            ".",
+            "5",
+            "Títulos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            711,
+            712,
+            711,
+            712
+          ],
+          "spark": [
+            "9.299.238"
+          ],
+          "alternative": [
+            "9.299,238"
+          ],
+          "before": [
+            "de",
+            "Ferrocarriles",
+            "Ingleses",
+            "y",
+            "Extranjeros"
+          ],
+          "after": [
+            ".",
+            "7",
+            ".",
+            "9",
+            "Acciones"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            737,
+            738,
+            737,
+            738
+          ],
+          "spark": [
+            "500.153"
+          ],
+          "alternative": [
+            "500.158"
+          ],
+          "before": [
+            "y",
+            "Bonos",
+            "ordinarios",
+            "de",
+            "Ferrocarriles"
+          ],
+          "after": [
+            ".",
+            "13",
+            ".",
+            "4",
+            "Bienes"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            762,
+            763,
+            762,
+            763
+          ],
+          "spark": [
+            "310"
+          ],
+          "alternative": [
+            "340"
+          ],
+          "before": [
+            "Raíces",
+            "sentados",
+            "en",
+            "el",
+            "extranjero"
+          ],
+          "after": [
+            "471",
+            ".",
+            "0",
+            ".",
+            "5"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            807,
+            808,
+            807,
+            808
+          ],
+          "spark": [
+            "799.090"
+          ],
+          "alternative": [
+            "793,090"
+          ],
+          "before": [
+            "Compañías",
+            "por",
+            "reaseguros",
+            "y",
+            "pérdidas"
+          ],
+          "after": [
+            ".",
+            "7",
+            ".",
+            "7",
+            "Deudas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            835,
+            836,
+            835,
+            836
+          ],
+          "spark": [
+            "154.137"
+          ],
+          "alternative": [
+            "154,137"
+          ],
+          "before": [
+            "OF",
+            "ENGLAND",
+            "LIFE",
+            "FUND",
+            "\""
+          ],
+          "after": [
+            ".",
+            "6",
+            "Deudas",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            871,
+            872,
+            871,
+            872
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "2.256"
+          ],
+          "before": [
+            ".",
+            "6",
+            ".",
+            "5",
+            "Accidentes"
+          ],
+          "after": [
+            "236",
+            ".",
+            "10",
+            ".",
+            "11"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            872,
+            873,
+            872,
+            872
+          ],
+          "spark": [
+            "236"
+          ],
+          "alternative": [],
+          "before": [
+            "6",
+            ".",
+            "5",
+            "Accidentes",
+            "2"
+          ],
+          "after": [
+            ".",
+            "10",
+            ".",
+            "11",
+            "Intereses"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            883,
+            884,
+            882,
+            883
+          ],
+          "spark": [
+            "11,553"
+          ],
+          "alternative": [
+            "11,535"
+          ],
+          "before": [
+            ",",
+            "Dividendos",
+            "y",
+            "Rentas",
+            "pendientes"
+          ],
+          "after": [
+            ".",
+            "6",
+            ".",
+            "1",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            955,
+            956,
+            954,
+            955
+          ],
+          "spark": [
+            "1.786.417"
+          ],
+          "alternative": [
+            "1.786,417"
+          ],
+          "before": [
+            "HAND",
+            "IN",
+            "HAND",
+            "FUND",
+            "\""
+          ],
+          "after": [
+            ".",
+            "0",
+            ".",
+            "2",
+            "Fondo"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            969,
+            970,
+            968,
+            969
+          ],
+          "spark": [
+            "2.075"
+          ],
+          "alternative": [
+            "2.015"
+          ],
+          "before": [
+            "\"",
+            "UNION",
+            "LIFE",
+            "FUND",
+            "\""
+          ],
+          "after": [
+            "434",
+            ".",
+            "13",
+            ".",
+            "4"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-205929-066464",
+  "plan_sha256": "d9d5600659fd877e214308d8678d2f8ba06185432555189672219f6beaf7f506",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,310 @@
+{
+  "source": {
+    "edition_id": "28091932-MAT",
+    "year": 1932,
+    "page": 4,
+    "path": "1932/09/28091932-MAT.pdf",
+    "pdf_sha256": "948353d507a50ffa58bdd1d61f508aa0bb6866b3018549b4a2fac535aeae3795",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28091932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-205929-066464/images/28091932-MAT-p0004.png",
+    "rendered_sha256": "47b6aba7a541aa199e93df23fc23b82ff7cea970a5c305cafb62f1153d604a87",
+    "input_sha256": "47b6aba7a541aa199e93df23fc23b82ff7cea970a5c305cafb62f1153d604a87",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ee28b1e50d75d3e01d093710659e1777e6453f3d0ccf22ad6b3767dc56209cfd",
+    "output_sha256": "5d5dbd3370c46a537788cfbc89982afd257727afd9b84613649ce0fa1a3da6c1",
+    "finish_reason": "stop",
+    "tokens": 3663,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "text": 6,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              36,
+              10
+            ]
+          ],
+          [
+            [
+              37,
+              10
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            36,
+            37,
+            36,
+            37
+          ],
+          "spark": [
+            "núm"
+          ],
+          "alternative": [
+            "número"
+          ],
+          "before": [
+            "de",
+            "1932",
+            ",",
+            "según",
+            "Circular"
+          ],
+          "after": [
+            ".",
+            "24",
+            "-",
+            "36",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            37,
+            38,
+            37,
+            37
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "1932",
+            ",",
+            "según",
+            "Circular",
+            "núm"
+          ],
+          "after": [
+            "24",
+            "-",
+            "36",
+            "-",
+            "184"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            525,
+            526,
+            524,
+            525
+          ],
+          "spark": [
+            "Facto"
+          ],
+          "alternative": [
+            "Factor"
+          ],
+          "before": [
+            "1.988",
+            "1005",
+            "1.345",
+            "Factor",
+            ":"
+          ],
+          "after": [
+            ":",
+            "$",
+            "0.0220252",
+            "$",
+            "0.0200900"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            531,
+            542,
+            530,
+            530
+          ],
+          "spark": [
+            "México",
+            ",",
+            "D",
+            ".",
+            "F",
+            ".",
+            ",",
+            "septiembre",
+            "de",
+            "1932",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ":",
+            "$",
+            "0.0220252",
+            "$",
+            "0.0200900"
+          ],
+          "after": [
+            "32.09.28.03",
+            "DECRETO",
+            "que",
+            "destina",
+            "al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            617,
+            618,
+            605,
+            606
+          ],
+          "spark": [
+            "FASCUAL"
+          ],
+          "alternative": [
+            "PASCUAL"
+          ],
+          "before": [
+            "el",
+            "siguiente",
+            "Decreto",
+            ":",
+            "\""
+          ],
+          "after": [
+            "ORTIZ",
+            "RUBIO",
+            ",",
+            "Presidente",
+            "Constitucional"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            677,
+            678,
+            665,
+            666
+          ],
+          "spark": [
+            "ÚNICO"
+          ],
+          "alternative": [
+            "UNICO"
+          ],
+          "before": [
+            "el",
+            "siguiente",
+            "DECRETO",
+            ":",
+            "ARTICULO"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Se",
+            "destinan",
+            "al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            806,
+            807,
+            794,
+            794
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "presente",
+            "decreto",
+            "en",
+            "la",
+            "Residencia"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-205929-066464",
+  "plan_sha256": "d9d5600659fd877e214308d8678d2f8ba06185432555189672219f6beaf7f506",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
