@@ -1,0 +1,253 @@
+{
+  "source": {
+    "edition_id": "28011933-MAT",
+    "year": 1933,
+    "page": 13,
+    "path": "1933/01/28011933-MAT.pdf",
+    "pdf_sha256": "889e6c05a71dc4b66b7952240310b13e033eb5c5b0fd0282996121c6f0c711f8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28011933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-032358-402520/images/28011933-MAT-p0013.png",
+    "rendered_sha256": "e9f3ec29cfe4e0a0cd3fee70c96f63edc68ef6eeebb35fcc212976abece9279f",
+    "input_sha256": "e9f3ec29cfe4e0a0cd3fee70c96f63edc68ef6eeebb35fcc212976abece9279f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "01fcda7851229fbd54abe5f57d84f99bfaa696489fcf17c411ad1cb4a3c5462f",
+    "output_sha256": "bf7e7e15cf2ff1f54b47b895d4e427b6c4b0785929c562e78853e3846c333f0c",
+    "finish_reason": "stop",
+    "tokens": 2152,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 5,
+      "number": 1
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            280,
+            281,
+            280,
+            281
+          ],
+          "spark": [
+            "procedase"
+          ],
+          "alternative": [
+            "procédase"
+          ],
+          "before": [
+            "sea",
+            "su",
+            "actual",
+            "domicilio",
+            ","
+          ],
+          "after": [
+            "de",
+            "conformidad",
+            "con",
+            "lo",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            733,
+            734,
+            733,
+            734
+          ],
+          "spark": [
+            ":"
+          ],
+          "alternative": [
+            ";"
+          ],
+          "before": [
+            ",",
+            "quinientos",
+            "setenta",
+            "y",
+            "cinco"
+          ],
+          "after": [
+            "ambas",
+            "inscripciones",
+            "hechas",
+            "el",
+            "20"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            889,
+            890,
+            889,
+            890
+          ],
+          "spark": [
+            "12"
+          ],
+          "alternative": [
+            "13"
+          ],
+          "before": [
+            "número",
+            "tres",
+            ",",
+            "y",
+            "en"
+          ],
+          "after": [
+            ",",
+            "trece",
+            "fojas",
+            "útiles",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            905,
+            906,
+            905,
+            906
+          ],
+          "spark": [
+            "Notarias"
+          ],
+          "alternative": [
+            "Notarías"
+          ],
+          "before": [
+            "por",
+            "el",
+            "Archivo",
+            "General",
+            "de"
+          ],
+          "after": [
+            ",",
+            "de",
+            "este",
+            "Distrito",
+            "Federal"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            971,
+            972,
+            971,
+            971
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "finca",
+            "de",
+            "referencia",
+            ",",
+            "según"
+          ],
+          "after": [
+            "puede",
+            "verse",
+            "de",
+            "las",
+            "cláusulas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1544,
+            1545,
+            1543,
+            1544
+          ],
+          "spark": [
+            "suscritos"
+          ],
+          "alternative": [
+            "subscriptos"
+          ],
+          "before": [
+            "cargo",
+            "del",
+            "primero",
+            "de",
+            "los"
+          ],
+          "after": [
+            ",",
+            "se",
+            "entable",
+            "la",
+            "correspondiente"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-032358-402520",
+  "plan_sha256": "b9febfdf642e79f0c7b9b776adf2902092fc146858382193de8722522b91c207",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

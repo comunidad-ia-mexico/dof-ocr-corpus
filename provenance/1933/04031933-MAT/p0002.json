@@ -1,0 +1,1177 @@
+{
+  "source": {
+    "edition_id": "04031933-MAT",
+    "year": 1933,
+    "page": 2,
+    "path": "1933/03/04031933-MAT.pdf",
+    "pdf_sha256": "fd31d6206e89cc6846cb03425a42e139997c26ef6b9af8344721fe6af28f2733",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04031933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-032358-402520/images/04031933-MAT-p0002.png",
+    "rendered_sha256": "cb513d92f6169986a8176daea67776180d9f72a9390d1280c4cb6fbf690468cc",
+    "input_sha256": "cb513d92f6169986a8176daea67776180d9f72a9390d1280c4cb6fbf690468cc",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "f264e8dff8c55ea18233541eb2db0b97dcf07b9219ed7e2d2ffe298498d8a221",
+    "output_sha256": "6d06f0e800edf063b3f58bb6da919953309eaa049f77feb9779616ba31767bae",
+    "finish_reason": "stop",
+    "tokens": 1547,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "repeat",
+      "table"
+    ],
+    "reasons": [
+      "repeat",
+      "table"
+    ],
+    "counts": {
+      "repeat": 2,
+      "table": 2,
+      "number": 15,
+      "text": 18,
+      "order": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "repeat",
+        "full",
+        "Repeated 64-word passage"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              5,
+              5
+            ]
+          ],
+          []
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            14,
+            15,
+            14,
+            15
+          ],
+          "spark": [
+            "1.886"
+          ],
+          "alternative": [
+            "1.866"
+          ],
+          "before": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ],
+          "after": [
+            "otorgado",
+            "a",
+            "la",
+            "señora",
+            "María"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            16,
+            20,
+            16,
+            20
+          ],
+          "spark": [
+            "a",
+            "la",
+            "señora",
+            "María"
+          ],
+          "alternative": [
+            "al",
+            "señor",
+            "Gustavo",
+            "Jiménez"
+          ],
+          "before": [
+            "concesión",
+            "confirmatoria",
+            "número",
+            "1.886",
+            "otorgado"
+          ],
+          "after": [
+            "del",
+            "Carmen",
+            "Dimenez",
+            "para",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            20,
+            23,
+            20,
+            20
+          ],
+          "spark": [
+            "del",
+            "Carmen",
+            "Dimenez"
+          ],
+          "alternative": [],
+          "before": [
+            "otorgado",
+            "a",
+            "la",
+            "señora",
+            "María"
+          ],
+          "after": [
+            "para",
+            "la",
+            "exploración",
+            "y",
+            "explotación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            29,
+            29,
+            26,
+            27
+          ],
+          "spark": [],
+          "alternative": [
+            "60"
+          ],
+          "before": [
+            "la",
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras"
+          ],
+          "after": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            34,
+            35,
+            32,
+            33
+          ],
+          "spark": [
+            "1.870"
+          ],
+          "alternative": [
+            "1.867"
+          ],
+          "before": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ],
+          "after": [
+            "otorgado",
+            "a",
+            "la",
+            "señora",
+            "María"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            39,
+            39,
+            37,
+            38
+          ],
+          "spark": [],
+          "alternative": [
+            "Concepción"
+          ],
+          "before": [
+            "1.870",
+            "otorgado",
+            "a",
+            "la",
+            "señora"
+          ],
+          "after": [
+            "María",
+            "Antonia",
+            "Herrera",
+            "para",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            39,
+            42,
+            38,
+            41
+          ],
+          "spark": [
+            "María",
+            "Antonia",
+            "Herrera"
+          ],
+          "alternative": [
+            "Gilemes",
+            "de",
+            "Sobranes"
+          ],
+          "before": [
+            "1.870",
+            "otorgado",
+            "a",
+            "la",
+            "señora"
+          ],
+          "after": [
+            "para",
+            "la",
+            "exploración",
+            "y",
+            "explotación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            49,
+            50,
+            48,
+            48
+          ],
+          "spark": [
+            "62"
+          ],
+          "alternative": [],
+          "before": [
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras",
+            "60"
+          ],
+          "after": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            55,
+            56,
+            53,
+            54
+          ],
+          "spark": [
+            "1.867"
+          ],
+          "alternative": [
+            "1.868"
+          ],
+          "before": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ],
+          "after": [
+            "otorgado",
+            "a",
+            "la",
+            "señora",
+            "Concepción"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            60,
+            60,
+            58,
+            59
+          ],
+          "spark": [],
+          "alternative": [
+            "Macrina"
+          ],
+          "before": [
+            "1.867",
+            "otorgado",
+            "a",
+            "la",
+            "señora"
+          ],
+          "after": [
+            "Concepción",
+            "Gilmes",
+            "de",
+            "Sobranes",
+            "para"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            60,
+            62,
+            59,
+            61
+          ],
+          "spark": [
+            "Concepción",
+            "Gilmes"
+          ],
+          "alternative": [
+            "García",
+            "viuda"
+          ],
+          "before": [
+            "1.867",
+            "otorgado",
+            "a",
+            "la",
+            "señora"
+          ],
+          "after": [
+            "de",
+            "Sobranes",
+            "para",
+            "la",
+            "exploración"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            63,
+            63,
+            62,
+            63
+          ],
+          "spark": [],
+          "alternative": [
+            "Pérez"
+          ],
+          "before": [
+            "la",
+            "señora",
+            "Concepción",
+            "Gilmes",
+            "de"
+          ],
+          "after": [
+            "Sobranes",
+            "para",
+            "la",
+            "exploración",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            63,
+            64,
+            63,
+            64
+          ],
+          "spark": [
+            "Sobranes"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "la",
+            "señora",
+            "Concepción",
+            "Gilmes",
+            "de"
+          ],
+          "after": [
+            "para",
+            "la",
+            "exploración",
+            "y",
+            "explotación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            70,
+            70,
+            70,
+            71
+          ],
+          "spark": [],
+          "alternative": [
+            "61"
+          ],
+          "before": [
+            "la",
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras"
+          ],
+          "after": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            75,
+            76,
+            76,
+            77
+          ],
+          "spark": [
+            "1.871"
+          ],
+          "alternative": [
+            "1.869"
+          ],
+          "before": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ],
+          "after": [
+            "otorgado",
+            "al",
+            "señor",
+            "Ezequiel",
+            "Campos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            79,
+            81,
+            80,
+            82
+          ],
+          "spark": [
+            "Ezequiel",
+            "Campos"
+          ],
+          "alternative": [
+            "Antonio",
+            "Chena"
+          ],
+          "before": [
+            "número",
+            "1.871",
+            "otorgado",
+            "al",
+            "señor"
+          ],
+          "after": [
+            "Sr",
+            ".",
+            ",",
+            "para",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            81,
+            84,
+            82,
+            82
+          ],
+          "spark": [
+            "Sr",
+            ".",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "otorgado",
+            "al",
+            "señor",
+            "Ezequiel",
+            "Campos"
+          ],
+          "after": [
+            "para",
+            "la",
+            "exploración",
+            "y",
+            "explotación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            90,
+            91,
+            88,
+            89
+          ],
+          "spark": [
+            "60"
+          ],
+          "alternative": [
+            "62"
+          ],
+          "before": [
+            "la",
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras"
+          ],
+          "after": [
+            "63",
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            91,
+            92,
+            89,
+            89
+          ],
+          "spark": [
+            "63"
+          ],
+          "alternative": [],
+          "before": [
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras",
+            "60"
+          ],
+          "after": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            97,
+            98,
+            94,
+            95
+          ],
+          "spark": [
+            "1.868"
+          ],
+          "alternative": [
+            "1.870"
+          ],
+          "before": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ],
+          "after": [
+            "otorgado",
+            "a",
+            "la",
+            "señora",
+            "Macrina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            105,
+            99,
+            102
+          ],
+          "spark": [
+            "Macrina",
+            "García",
+            "viuda"
+          ],
+          "alternative": [
+            "María",
+            "Antonia",
+            "Herrera"
+          ],
+          "before": [
+            "1.868",
+            "otorgado",
+            "a",
+            "la",
+            "señora"
+          ],
+          "after": [
+            "de",
+            "Pérez",
+            ",",
+            "para",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            105,
+            108,
+            102,
+            102
+          ],
+          "spark": [
+            "de",
+            "Pérez",
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "la",
+            "señora",
+            "Macrina",
+            "García",
+            "viuda"
+          ],
+          "after": [
+            "para",
+            "la",
+            "exploración",
+            "y",
+            "explotación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            114,
+            115,
+            108,
+            109
+          ],
+          "spark": [
+            "DEPARTAMENTO"
+          ],
+          "alternative": [
+            "62"
+          ],
+          "before": [
+            "la",
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras"
+          ],
+          "after": [
+            "DEL",
+            "TRABAJO",
+            "Título",
+            "de",
+            "concesión"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            115,
+            117,
+            109,
+            109
+          ],
+          "spark": [
+            "DEL",
+            "TRABAJO"
+          ],
+          "alternative": [],
+          "before": [
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras",
+            "DEPARTAMENTO"
+          ],
+          "after": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            122,
+            123,
+            114,
+            115
+          ],
+          "spark": [
+            "1.869"
+          ],
+          "alternative": [
+            "1.871"
+          ],
+          "before": [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número"
+          ],
+          "after": [
+            "otorgado",
+            "al",
+            "señor",
+            "Antonio",
+            "Chena"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            126,
+            126,
+            118,
+            122
+          ],
+          "spark": [],
+          "alternative": [
+            "Ezequiel",
+            "Campos",
+            ",",
+            "Sr"
+          ],
+          "before": [
+            "número",
+            "1.869",
+            "otorgado",
+            "al",
+            "señor"
+          ],
+          "after": [
+            "Antonio",
+            "Chena",
+            "para",
+            "la",
+            "exploración"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            126,
+            128,
+            122,
+            124
+          ],
+          "spark": [
+            "Antonio",
+            "Chena"
+          ],
+          "alternative": [
+            ".",
+            ","
+          ],
+          "before": [
+            "número",
+            "1.869",
+            "otorgado",
+            "al",
+            "señor"
+          ],
+          "after": [
+            "para",
+            "la",
+            "exploración",
+            "y",
+            "explotación"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            134,
+            134,
+            130,
+            134
+          ],
+          "spark": [],
+          "alternative": [
+            "63",
+            "DEPARTAMENTO",
+            "DEL",
+            "TRABAJO"
+          ],
+          "before": [
+            "la",
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras"
+          ],
+          "after": [
+            "Fe",
+            "de",
+            "erratas",
+            "del",
+            "Decreto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            134,
+            135,
+            134,
+            135
+          ],
+          "spark": [
+            "Fe"
+          ],
+          "alternative": [
+            "Ley"
+          ],
+          "before": [
+            "la",
+            "exploración",
+            "y",
+            "explotación",
+            "petroleras"
+          ],
+          "after": [
+            "de",
+            "erratas",
+            "del",
+            "Decreto",
+            "que"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            168,
+            169,
+            168,
+            168
+          ],
+          "spark": [
+            "61"
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "obreros",
+            "del",
+            "ramo",
+            "textil"
+          ],
+          "after": [
+            "64",
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            174,
+            175,
+            173,
+            173
+          ],
+          "spark": [
+            "62"
+          ],
+          "alternative": [],
+          "before": [
+            "64",
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales"
+          ],
+          "after": [
+            "64",
+            "a",
+            "72",
+            "PODER",
+            "EJECUTIVO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            457,
+            458,
+            455,
+            456
+          ],
+          "spark": [
+            "Rodriguez"
+          ],
+          "alternative": [
+            "Rodríguez"
+          ],
+          "before": [
+            "—",
+            "A",
+            ".",
+            "L",
+            "."
+          ],
+          "after": [
+            ".",
+            "—",
+            "Rúbrica",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            807,
+            808,
+            805,
+            806
+          ],
+          "spark": [
+            "Rodriguez"
+          ],
+          "alternative": [
+            "Rodríguez"
+          ],
+          "before": [
+            "—",
+            "A",
+            ".",
+            "L",
+            "."
+          ],
+          "after": [
+            ".",
+            "—",
+            "Rúbrica",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "Título",
+            "de",
+            "concesión",
+            "confirmatoria",
+            "número",
+            "1.867",
+            "otorgado",
+            "a"
+          ],
+          50,
+          27
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-032358-402520",
+  "plan_sha256": "b9febfdf642e79f0c7b9b776adf2902092fc146858382193de8722522b91c207",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
