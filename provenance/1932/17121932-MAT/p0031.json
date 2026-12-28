@@ -1,0 +1,167 @@
+{
+  "source": {
+    "edition_id": "17121932-MAT",
+    "year": 1932,
+    "page": 31,
+    "path": "1932/12/17121932-MAT.pdf",
+    "pdf_sha256": "2f8c09527e60626087c0367c692ad53d164a767db2eb2af86c3d68dedf09560f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=17121932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-000026-906057/images/17121932-MAT-p0031.png",
+    "rendered_sha256": "6ed4d3aaa694ac168318de758335e5564bc41e9e2446474322eb2b5e9aa3b4fc",
+    "input_sha256": "6ed4d3aaa694ac168318de758335e5564bc41e9e2446474322eb2b5e9aa3b4fc",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "5905c9d6eff0de0187e9e1ccddc637e379f023a14188223bf37a75ed3af512f9",
+    "output_sha256": "552ec99d6b79df3420869a9f18a0f0f25973d776bddcaa3c307c1e8fcbc2b91d",
+    "finish_reason": "stop",
+    "tokens": 1521,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          38
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          38
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 12.00",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "column 5"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-000026-906057",
+  "plan_sha256": "21bd00b3102ba22763cbd060dd51eff39e88a3a2a9d4c4125029595e878c53ab",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,449 @@
+{
+  "source": {
+    "edition_id": "21121932-MAT",
+    "year": 1932,
+    "page": 55,
+    "path": "1932/12/21121932-MAT.pdf",
+    "pdf_sha256": "e129b80b79aff6e5c0b1c8fa220749c20e1cdc180619fa99c6b8cc8aead0a28d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=21121932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-000026-906057/images/21121932-MAT-p0055.png",
+    "rendered_sha256": "0ac840b83c9e39b31797ba3a505aeeb05043f586abb0ac51f0844793de6d3e5c",
+    "input_sha256": "0ac840b83c9e39b31797ba3a505aeeb05043f586abb0ac51f0844793de6d3e5c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7adef95a5f3a638331e74ccc91bf7a1141227a246cd8fc21785e1abc9f537235",
+    "output_sha256": "d7c58cf28c844b66f195e28c57c7f511c54484977a4ff1cc55c8aa7fc7dc1d1f",
+    "finish_reason": "stop",
+    "tokens": 1490,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 5,
+      "number": 2,
+      "text": 6
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          40
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              39,
+              5
+            ]
+          ],
+          [
+            [
+              38,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 15.62",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "11004",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 24.28",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "10966",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Emilio Ruiz.—Plaza Wagner núm. 33",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "10966",
+              "Casante y ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $61.50",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "11004",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $95.58",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "10966",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            8,
+            9,
+            8,
+            9
+          ],
+          "spark": [
+            "30"
+          ],
+          "alternative": [
+            "39"
+          ],
+          "before": [
+            "diciembre",
+            "de",
+            "1932",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Cuenta",
+            "Casante",
+            "y",
+            "ubicación",
+            "Base"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            16,
+            17,
+            16,
+            17
+          ],
+          "spark": [
+            "Sociedad"
+          ],
+          "alternative": [
+            "Soledad"
+          ],
+          "before": [
+            "y",
+            "ubicación",
+            "Base",
+            "Cuota",
+            "10959"
+          ],
+          "after": [
+            "García",
+            "o",
+            "Sociedad",
+            "E",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            19,
+            20,
+            19,
+            20
+          ],
+          "spark": [
+            "Sociedad"
+          ],
+          "alternative": [
+            "Solidad"
+          ],
+          "before": [
+            "Cuota",
+            "10959",
+            "Sociedad",
+            "García",
+            "o"
+          ],
+          "after": [
+            "E",
+            ".",
+            "de",
+            "Frutos",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            23,
+            24,
+            23,
+            24
+          ],
+          "spark": [
+            "Frutos"
+          ],
+          "alternative": [
+            "Farcoso"
+          ],
+          "before": [
+            "o",
+            "Sociedad",
+            "E",
+            ".",
+            "de"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Ricardo",
+            "Castro",
+            "núm"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            33,
+            34,
+            33,
+            34
+          ],
+          "spark": [
+            "116.58"
+          ],
+          "alternative": [
+            "116.55"
+          ],
+          "before": [
+            "núm",
+            ".",
+            "22",
+            "Renta",
+            "$"
+          ],
+          "after": [
+            "$",
+            "29.61",
+            "Agua",
+            "12.00",
+            "Federal"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            125,
+            125,
+            125,
+            126
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Juventino",
+            "Rosas",
+            "núm",
+            ".",
+            "25"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "105.00",
+            "$",
+            "26.67"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            183,
+            184,
+            184,
+            185
+          ],
+          "spark": [
+            "Luceo"
+          ],
+          "alternative": [
+            "Lucio"
+          ],
+          "before": [
+            "4.95",
+            "1.00",
+            "$",
+            "5.95",
+            "11004"
+          ],
+          "after": [
+            "Laguna",
+            ".",
+            "—",
+            "F",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            220,
+            220,
+            221,
+            222
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Felipe",
+            "Villanueva",
+            "núm",
+            ".",
+            "26"
+          ],
+          "after": [
+            "Renta",
+            "$",
+            "87.17",
+            "$",
+            "22.14"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-000026-906057",
+  "plan_sha256": "21bd00b3102ba22763cbd060dd51eff39e88a3a2a9d4c4125029595e878c53ab",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

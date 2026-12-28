@@ -1,0 +1,262 @@
+{
+  "source": {
+    "edition_id": "23121932-MAT",
+    "year": 1932,
+    "page": 68,
+    "path": "1932/12/23121932-MAT.pdf",
+    "pdf_sha256": "da772329d7000923f8deab422a0a4dd7fc5cb6743cdc786089296803cb3530b2",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23121932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-000026-906057/images/23121932-MAT-p0068.png",
+    "rendered_sha256": "9f82f9826268e9bcbc198dd2865c99a95db90997516716b8bfaffad4ba5501f0",
+    "input_sha256": "9f82f9826268e9bcbc198dd2865c99a95db90997516716b8bfaffad4ba5501f0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "cadc20030a826886047b067aea81a18dd3c21c42aa58cb1cd015fd48e65615f5",
+    "output_sha256": "e5c33e5b4d92396ab88b21cdc964965efee57bca2b5fb654a96285fa048a626c",
+    "finish_reason": "stop",
+    "tokens": 1437,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 7,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          4
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1.55",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 10.15",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 12.00",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ],
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 2.40",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Federal sobre $11.99",
+          [
+            [
+              1,
+              "",
+              "Causante y ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Federal sobre $50.75",
+          [
+            [
+              1,
+              "",
+              "Causante y ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Federal sobre $7.58",
+          [
+            [
+              1,
+              "",
+              "Causante y ubicación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            106,
+            107,
+            106,
+            107
+          ],
+          "spark": [
+            "1.95"
+          ],
+          "alternative": [
+            "4.95"
+          ],
+          "before": [
+            "sobre",
+            "$",
+            "24.54",
+            ",",
+            ","
+          ],
+          "after": [
+            "$",
+            "29.59",
+            "13960",
+            "Julián",
+            "García"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-000026-906057",
+  "plan_sha256": "21bd00b3102ba22763cbd060dd51eff39e88a3a2a9d4c4125029595e878c53ab",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
