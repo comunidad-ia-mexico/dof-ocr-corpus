@@ -1,0 +1,827 @@
+{
+  "source": {
+    "edition_id": "26081932-MAT",
+    "year": 1932,
+    "page": 23,
+    "path": "1932/08/26081932-MAT.pdf",
+    "pdf_sha256": "e5074ac6e08fb24aa34b02c88b222a94115c41d5802c365c15f184bb09d486db",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=26081932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-191737-906633/images/26081932-MAT-p0023.png",
+    "rendered_sha256": "b08d78cc983b08ed3fb9693544b67bdac122834fa6a1132480310b1bf655bf75",
+    "input_sha256": "b08d78cc983b08ed3fb9693544b67bdac122834fa6a1132480310b1bf655bf75",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "42151f2f3312254f9c8fe165ed4d39dc8f6580c60c84351b611fc1f5e625ee35",
+    "output_sha256": "2b6feb9814695f7d7216cab17986d5ffea5cd8d20e6372f90c02781ebfd44055",
+    "finish_reason": "stop",
+    "tokens": 1569,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 3,
+      "text": 21
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          21
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          2,
+          [],
+          21
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 19,770.72",
+          [
+            [
+              2,
+              "A la vuelta",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 46,461.80",
+          [
+            [
+              2,
+              "A la vuelta",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 9,000.00",
+          [
+            [
+              1,
+              "6350145",
+              "column 4"
+            ],
+            [
+              2,
+              "A la vuelta",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "6350145",
+              "column 4"
+            ],
+            [
+              2,
+              "",
+              "column 5"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            46,
+            47,
+            46,
+            47
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,000.00",
+            "6340114",
+            "Materiales",
+            "de",
+            "construcción"
+          ],
+          "after": [
+            "2,000.00",
+            "6350114",
+            "Extraordinarias",
+            "„",
+            "500.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            51,
+            50,
+            51
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "construcción",
+            "„",
+            "2,000.00",
+            "6350114",
+            "Extraordinarias"
+          ],
+          "after": [
+            "500.00",
+            "6310545",
+            "Jornales",
+            "„",
+            "2,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            54,
+            55
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Extraordinarias",
+            "„",
+            "500.00",
+            "6310545",
+            "Jornales"
+          ],
+          "after": [
+            "2,000.00",
+            "6320345",
+            "Fletes",
+            "y",
+            "maniobras"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            60,
+            61,
+            60,
+            61
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "2,000.00",
+            "6320345",
+            "Fletes",
+            "y",
+            "maniobras"
+          ],
+          "after": [
+            "1,500.00",
+            "6340145",
+            "Materiales",
+            "de",
+            "construcción"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            66,
+            67,
+            66,
+            67
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,500.00",
+            "6340145",
+            "Materiales",
+            "de",
+            "construcción"
+          ],
+          "after": [
+            "1,000.00",
+            "6350145",
+            "Extraordinarias",
+            "„",
+            "1,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            70,
+            71,
+            70,
+            71
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "construcción",
+            "„",
+            "1,000.00",
+            "6350145",
+            "Extraordinarias"
+          ],
+          "after": [
+            "1,000.00",
+            "$",
+            "9,000.00",
+            "RAMO",
+            "IX"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            124,
+            125,
+            124,
+            125
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "570.30",
+            "mensuales"
+          ],
+          "after": [
+            "4,562.40",
+            "A",
+            "-",
+            "22",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            140,
+            141,
+            140,
+            141
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "471.46",
+            "mensuales"
+          ],
+          "after": [
+            "3,771.68",
+            "A",
+            "-",
+            "26",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            156,
+            157,
+            156,
+            157
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "243.34",
+            "mensuales"
+          ],
+          "after": [
+            "1,946.72",
+            "A",
+            "-",
+            "26",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            173,
+            174,
+            173,
+            174
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "219.00",
+            "mensuales",
+            "cada",
+            "uno"
+          ],
+          "after": [
+            "3,504.00",
+            "A",
+            "-",
+            "26",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            188,
+            189,
+            188,
+            189
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "194.66",
+            "mensuales"
+          ],
+          "after": [
+            "1,557.28",
+            "A",
+            "-",
+            "26",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            204,
+            203,
+            204
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "146.00",
+            "mensuales"
+          ],
+          "after": [
+            "1,168.00",
+            "A",
+            "-",
+            "32",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            217,
+            218,
+            217,
+            218
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "146.00",
+            "mensuales"
+          ],
+          "after": [
+            "1,168.00",
+            "S",
+            "-",
+            "9",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            233,
+            234,
+            233,
+            234
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "146.00",
+            "mensuales"
+          ],
+          "after": [
+            "1,168.00",
+            "S",
+            "-",
+            "16",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            251,
+            252,
+            251,
+            252
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "97.34",
+            "mensuales",
+            "cada",
+            "uno"
+          ],
+          "after": [
+            "2,336.16",
+            "S",
+            "-",
+            "16",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            269,
+            270,
+            269,
+            270
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "89.42",
+            "mensuales",
+            "cada",
+            "uno"
+          ],
+          "after": [
+            "4,292.16",
+            "„",
+            "32,774.40",
+            "9310961",
+            "Sueldos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            271,
+            272,
+            271,
+            272
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "mensuales",
+            "cada",
+            "uno",
+            "„",
+            "4,292.16"
+          ],
+          "after": [
+            "32,774.40",
+            "9310961",
+            "Sueldos",
+            ".",
+            "Del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            312,
+            313,
+            312,
+            313
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "424.30",
+            "mensuales"
+          ],
+          "after": [
+            "3,394.40",
+            "Sp",
+            "-",
+            "12",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            332,
+            333,
+            332,
+            333
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "353.60",
+            "mensuales",
+            "cada",
+            "uno"
+          ],
+          "after": [
+            "5,657.60",
+            "Sp",
+            "-",
+            "12",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            350,
+            351,
+            350,
+            351
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "a",
+            "$",
+            "282.86",
+            "mensuales"
+          ],
+          "after": [
+            "2,262.88",
+            "Sp",
+            "-",
+            "12",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            370,
+            371,
+            370,
+            371
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "243.34",
+            "mensuales",
+            "cada",
+            "uno"
+          ],
+          "after": [
+            "3,893.44",
+            "A",
+            "la",
+            "vuelta",
+            "$"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-191737-906633",
+  "plan_sha256": "63cfe7acd9c5391643580f525b8d21b91170ce01dce67d47c1aead559d0595a9",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

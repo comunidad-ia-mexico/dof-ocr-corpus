@@ -1,0 +1,192 @@
+{
+  "source": {
+    "edition_id": "26071932-MAT",
+    "year": 1932,
+    "page": 18,
+    "path": "1932/07/26071932-MAT.pdf",
+    "pdf_sha256": "b1b14efe20db1ba3fa2c5f6cb648d1338d89f14aad18f7999efcdcd67bfffe1b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=26071932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-191737-906633/images/26071932-MAT-p0018.png",
+    "rendered_sha256": "e1f37cda1f88f8747c9d93ac767454e731465161ed991c424325a58be6a9fefa",
+    "input_sha256": "e1f37cda1f88f8747c9d93ac767454e731465161ed991c424325a58be6a9fefa",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "55d78bf90e2e598a3d9bd7948e22989de1b070446713001888e5d094a58785ae",
+    "output_sha256": "857eda4195cb5d4078077019b2d0a4218c174edeed4b6713bf9d0469e7e5547f",
+    "finish_reason": "stop",
+    "tokens": 1168,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 4,
+      "text": 2,
+      "legal": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          20
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          24
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          20
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          2,
+          [],
+          24
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            98,
+            98,
+            99
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "2511",
+            "En",
+            "hojas",
+            "combinadas",
+            "."
+          ],
+          "after": [
+            "2.51.10",
+            "Madera",
+            "fina",
+            "en",
+            "hojas"
+          ]
+        }
+      ],
+      [
+        "legal",
+        "full",
+        {
+          "tokens": [
+            326,
+            327,
+            327,
+            328
+          ],
+          "spark": [
+            "pas"
+          ],
+          "alternative": [
+            "pasta"
+          ],
+          "before": [
+            ";",
+            "aunque",
+            "estén",
+            "cubiertas",
+            "con"
+          ],
+          "after": [
+            "a",
+            "de",
+            "aceite",
+            ",",
+            "celulosa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            327,
+            328,
+            328,
+            328
+          ],
+          "spark": [
+            "a"
+          ],
+          "alternative": [],
+          "before": [
+            "aunque",
+            "estén",
+            "cubiertas",
+            "con",
+            "pas"
+          ],
+          "after": [
+            "de",
+            "aceite",
+            ",",
+            "celulosa",
+            "o"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-191737-906633",
+  "plan_sha256": "63cfe7acd9c5391643580f525b8d21b91170ce01dce67d47c1aead559d0595a9",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

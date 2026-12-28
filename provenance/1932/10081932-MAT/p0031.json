@@ -1,0 +1,1657 @@
+{
+  "source": {
+    "edition_id": "10081932-MAT",
+    "year": 1932,
+    "page": 31,
+    "path": "1932/08/10081932-MAT.pdf",
+    "pdf_sha256": "7a8f7d2198d38943c5aaef91c8d91a8fb1b3eb7f2a3afdd73ff7faf9304d0e83",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10081932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-191737-906633/images/10081932-MAT-p0031.png",
+    "rendered_sha256": "8680e4d335d2d374d44f97e834de03d44ede1c0011d718e4f45b1982f5b28101",
+    "input_sha256": "8680e4d335d2d374d44f97e834de03d44ede1c0011d718e4f45b1982f5b28101",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4abd8bb964fd0afe319593ed917597508bca912602fce25559c48d682796037e",
+    "output_sha256": "2a93b792cbec069c28d651f0a6f228aef1b90cd2874e99bdc9af7be88781b25d",
+    "finish_reason": "stop",
+    "tokens": 2816,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 2,
+      "text": 47,
+      "number": 1
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "$ 54,000.00",
+          [
+            [
+              2,
+              "Egresos del al de",
+              "CREDITO"
+            ]
+          ],
+          [
+            [
+              2,
+              "Egresos del ... al ... de",
+              "CREDITO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 56,000.00",
+          [
+            [
+              2,
+              "Ingresos del al de",
+              "DEBITO"
+            ]
+          ],
+          [
+            [
+              2,
+              "Ingresos del ... al ... de",
+              "DEBITO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            26,
+            26,
+            26,
+            29
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "EN",
+            "DURANTE",
+            "LOS",
+            "DIAS",
+            "DEL"
+          ],
+          "after": [
+            "AL",
+            "DE",
+            "DE",
+            "19",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            27,
+            27,
+            30,
+            32
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "DURANTE",
+            "LOS",
+            "DIAS",
+            "DEL",
+            "AL"
+          ],
+          "after": [
+            "DE",
+            "DE",
+            "19",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            27,
+            28,
+            32,
+            33
+          ],
+          "spark": [
+            "DE"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "DURANTE",
+            "LOS",
+            "DIAS",
+            "DEL",
+            "AL"
+          ],
+          "after": [
+            "DE",
+            "19",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            33,
+            33,
+            38,
+            45
+          ],
+          "spark": [],
+          "alternative": [
+            "E",
+            "N",
+            "T",
+            "R",
+            "A",
+            "D",
+            "A"
+          ],
+          "before": [
+            "DE",
+            "19",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "ENTRADAS",
+            "MOVIMIENTO",
+            "DE",
+            "ESTAMPILLAS",
+            "SALIDAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            33,
+            34,
+            45,
+            46
+          ],
+          "spark": [
+            "ENTRADAS"
+          ],
+          "alternative": [
+            "S"
+          ],
+          "before": [
+            "DE",
+            "19",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "MOVIMIENTO",
+            "DE",
+            "ESTAMPILLAS",
+            "SALIDAS",
+            "CLASE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            37,
+            37,
+            49,
+            55
+          ],
+          "spark": [],
+          "alternative": [
+            "S",
+            "A",
+            "L",
+            "I",
+            "D",
+            "A"
+          ],
+          "before": [
+            ".",
+            "ENTRADAS",
+            "MOVIMIENTO",
+            "DE",
+            "ESTAMPILLAS"
+          ],
+          "after": [
+            "SALIDAS",
+            "CLASE",
+            "DE",
+            "ESTAMPILLAS",
+            "Existencia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            37,
+            38,
+            55,
+            56
+          ],
+          "spark": [
+            "SALIDAS"
+          ],
+          "alternative": [
+            "S"
+          ],
+          "before": [
+            ".",
+            "ENTRADAS",
+            "MOVIMIENTO",
+            "DE",
+            "ESTAMPILLAS"
+          ],
+          "after": [
+            "CLASE",
+            "DE",
+            "ESTAMPILLAS",
+            "Existencia",
+            "anterior"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            69,
+            73,
+            87,
+            87
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "500.00",
+            "1,000.00",
+            "Puros",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            87,
+            99,
+            99
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "300.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            101,
+            105,
+            113,
+            113
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "200.00",
+            "500.00",
+            "Cigarros",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            117,
+            119,
+            125,
+            125
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "6,000.00",
+            "2,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            127,
+            129,
+            133,
+            133
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            "1,000.00",
+            "1,000.00",
+            "Hilados",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            150,
+            152,
+            152
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,500.00",
+            "2,000.00",
+            "Alcoholes",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            164,
+            164,
+            164
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "6,000.00",
+            "3,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            172,
+            174,
+            172,
+            172
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "1,000.00",
+            "1,000.00",
+            "Vinos",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            204,
+            210,
+            202,
+            202
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "400.00",
+            "Cervezas",
+            ",",
+            ",",
+            "8,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            236,
+            242,
+            228,
+            228
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "3,000.00",
+            "Cédula",
+            "I",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            256,
+            240,
+            240
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            "1,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            270,
+            274,
+            254,
+            254
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "600.00",
+            "400.00",
+            "Cédula",
+            "II",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            296,
+            300,
+            276,
+            276
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "1,000.00",
+            "Cédula",
+            "III",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            313,
+            315,
+            289,
+            289
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "4,000.00",
+            "1,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            323,
+            325,
+            297,
+            297
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "1,000.00",
+            "1,000.00",
+            "Cédula",
+            "IV"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            348,
+            352,
+            320,
+            320
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,500.00",
+            "500.00",
+            "Cédula",
+            "V",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            365,
+            367,
+            333,
+            333
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "400.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            381,
+            385,
+            347,
+            347
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "400.00",
+            "200.00",
+            "Cédula",
+            "VI",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            398,
+            400,
+            360,
+            360
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "6,000.00",
+            "4,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            414,
+            418,
+            374,
+            374
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "1,000.00",
+            "Cédula",
+            "VII",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            440,
+            444,
+            396,
+            396
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "800.00",
+            "1,200.00",
+            "Sucesiones",
+            "y",
+            "Donaciones"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            467,
+            471,
+            419,
+            419
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "1,000.00",
+            "Loterías",
+            "y",
+            "Rifas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            485,
+            487,
+            433,
+            433
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            512,
+            520,
+            458,
+            458
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            "Comunes",
+            ",",
+            ",",
+            "4,500.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            531,
+            533,
+            469,
+            469
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "4,500.00",
+            "2,500.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            547,
+            551,
+            483,
+            483
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,500.00",
+            "500.00",
+            "Ventas",
+            "Mayoréo",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            573,
+            577,
+            505,
+            505
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "1,000.00",
+            "1,000.00",
+            "Contribución",
+            "Federal",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            590,
+            592,
+            518,
+            518
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "7,000.00",
+            "4,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            600,
+            602,
+            526,
+            526
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            "500.00",
+            "500.00",
+            "Deuda",
+            "Pública"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            620,
+            622,
+            544,
+            544
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "950.00",
+            "1,000.00",
+            "Salubridad",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            634,
+            636,
+            556,
+            556
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "5,000.00",
+            "1,000.00",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            644,
+            646,
+            564,
+            564
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "3,000.00",
+            "500.00",
+            "500.00",
+            "Pesas",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            661,
+            663,
+            579,
+            579
+          ],
+          "spark": [
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            676,
+            680,
+            592,
+            592
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "2,000.00",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            693,
+            697,
+            605,
+            605
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "after": [
+            "SUMAS",
+            "$",
+            "86,700.00",
+            "16,800.00",
+            "103,500.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            718,
+            718,
+            626,
+            629
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "anterior",
+            "$",
+            "1,400.00",
+            "Ingresos",
+            "del"
+          ],
+          "after": [
+            "al",
+            "de",
+            ",",
+            ",",
+            "56,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            719,
+            719,
+            630,
+            633
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "$",
+            "1,400.00",
+            "Ingresos",
+            "del",
+            "al"
+          ],
+          "after": [
+            "de",
+            ",",
+            ",",
+            "56,000.00",
+            "Egresos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            725,
+            725,
+            639,
+            642
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ",",
+            ",",
+            "56,000.00",
+            "Egresos",
+            "del"
+          ],
+          "after": [
+            "al",
+            "de",
+            "$",
+            "54,000.00",
+            "Fondos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            726,
+            726,
+            643,
+            646
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ",",
+            "56,000.00",
+            "Egresos",
+            "del",
+            "al"
+          ],
+          "after": [
+            "de",
+            "$",
+            "54,000.00",
+            "Fondos",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            741,
+            741,
+            661,
+            664
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            ",",
+            "1,400.00",
+            "Existencia",
+            "para",
+            "el"
+          ],
+          "after": [
+            "de",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            784,
+            791,
+            707,
+            707
+          ],
+          "spark": [
+            "a",
+            "de",
+            "de",
+            "19",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "IGUALES",
+            "$",
+            "57,400.00",
+            "$",
+            "57,400.00"
+          ],
+          "after": [
+            "El",
+            "Jefe",
+            "Subalterno",
+            "Federal",
+            "de"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-191737-906633",
+  "plan_sha256": "63cfe7acd9c5391643580f525b8d21b91170ce01dce67d47c1aead559d0595a9",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

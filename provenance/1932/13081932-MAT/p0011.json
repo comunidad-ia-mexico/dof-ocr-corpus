@@ -1,0 +1,3107 @@
+{
+  "source": {
+    "edition_id": "13081932-MAT",
+    "year": 1932,
+    "page": 11,
+    "path": "1932/08/13081932-MAT.pdf",
+    "pdf_sha256": "2f840b35d743e46498889faf6e90bfec5211e6aba3e40f33c54c113a38c5e216",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13081932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-191737-906633/images/13081932-MAT-p0011.png",
+    "rendered_sha256": "14a512754e6bfa7c9a6ceceb100d3d1cc2a5de77117906711179512a056927e8",
+    "input_sha256": "14a512754e6bfa7c9a6ceceb100d3d1cc2a5de77117906711179512a056927e8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "40b66fa9fc944f401393c14777018d5277e18a570d63760a06d84377e750b4a4",
+    "output_sha256": "98b454188e7736ae0f371e2a800cdab57d67439f89c0c9734bc772e8ebd49d72",
+    "finish_reason": "stop",
+    "tokens": 3029,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 1,
+      "placement": 4,
+      "text": 83,
+      "number": 10
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.050,000.00",
+          "1.157,821.84",
+          "1.574,369.20",
+          "1.675,874.57",
+          "11.219,973.68"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.050,000.00",
+          "1.157,821.84",
+          "1.296,301.37",
+          "1.574,369.20",
+          "1.675,874.57"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              28,
+              4
+            ],
+            [
+              30,
+              4
+            ]
+          ],
+          [
+            [
+              27,
+              4
+            ],
+            [
+              30,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1.296.301.37",
+          [
+            [
+              2,
+              "Suma",
+              "column 4"
+            ],
+            [
+              2,
+              "Suma",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "Suma",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 13,547.64",
+          [
+            [
+              2,
+              "Caja. Existencia en efectivo..",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "Caja. Existencia en efectivo. .",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 4.515,041.19",
+          [
+            [
+              1,
+              "Depósitos",
+              "column 2"
+            ]
+          ],
+          [
+            [
+              1,
+              "Bonos de Caja en circulación. Depósitos",
+              "column 2"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 964,728.40",
+          [
+            [
+              1,
+              "Bonos de Caja en circulación",
+              "column 3"
+            ]
+          ],
+          [
+            [
+              1,
+              "Bonos de Caja en circulación. Depósitos",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            44,
+            44,
+            44,
+            45
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Bancos",
+            "y",
+            "Establecimientos",
+            "Bancarios"
+          ],
+          "after": [
+            "„",
+            "11,748.85",
+            "Préstamos",
+            "$",
+            "7.203,097.86"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            44,
+            45,
+            45,
+            46
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Bancos",
+            "y",
+            "Establecimientos",
+            "Bancarios"
+          ],
+          "after": [
+            "11,748.85",
+            "Préstamos",
+            "$",
+            "7.203,097.86",
+            "Menos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            51,
+            51,
+            52,
+            53
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Préstamos",
+            "$",
+            "7.203,097.86",
+            "Menos",
+            "redescuentos"
+          ],
+          "after": [
+            "„",
+            "5.112,466.68",
+            "„",
+            "2.090,631.18",
+            "Acciones"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            51,
+            52,
+            53,
+            54
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Préstamos",
+            "$",
+            "7.203,097.86",
+            "Menos",
+            "redescuentos"
+          ],
+          "after": [
+            "5.112,466.68",
+            "„",
+            "2.090,631.18",
+            "Acciones",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            53,
+            53,
+            55,
+            56
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "7.203,097.86",
+            "Menos",
+            "redescuentos",
+            "„",
+            "5.112,466.68"
+          ],
+          "after": [
+            "„",
+            "2.090,631.18",
+            "Acciones",
+            ",",
+            "Bonos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            53,
+            54,
+            56,
+            57
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "7.203,097.86",
+            "Menos",
+            "redescuentos",
+            "„",
+            "5.112,466.68"
+          ],
+          "after": [
+            "2.090,631.18",
+            "Acciones",
+            ",",
+            "Bonos",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            61,
+            61,
+            64,
+            65
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "Bonos",
+            "y",
+            "Valores",
+            "Aprobados"
+          ],
+          "after": [
+            "„",
+            "1.050,000.00",
+            "Existencias",
+            "en",
+            "Bancos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            61,
+            62,
+            65,
+            66
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "Bonos",
+            "y",
+            "Valores",
+            "Aprobados"
+          ],
+          "after": [
+            "1.050,000.00",
+            "Existencias",
+            "en",
+            "Bancos",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            68,
+            72,
+            73
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Existencias",
+            "en",
+            "Bancos",
+            "del",
+            "Extranjero"
+          ],
+          "after": [
+            "„",
+            "719,045.06",
+            "Ajuste",
+            "de",
+            "Saldos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            69,
+            73,
+            74
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Existencias",
+            "en",
+            "Bancos",
+            "del",
+            "Extranjero"
+          ],
+          "after": [
+            "719,045.06",
+            "Ajuste",
+            "de",
+            "Saldos",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            76,
+            76,
+            81,
+            82
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "Saldos",
+            "en",
+            "Moneda",
+            "Extranjera"
+          ],
+          "after": [
+            "„",
+            "113,693.42",
+            "$",
+            "5.559,487.71",
+            "Deudores"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            76,
+            77,
+            82,
+            83
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "Saldos",
+            "en",
+            "Moneda",
+            "Extranjera"
+          ],
+          "after": [
+            "113,693.42",
+            "$",
+            "5.559,487.71",
+            "Deudores",
+            "Diversos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            90,
+            90,
+            96,
+            97
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "el",
+            "Departamento",
+            "de",
+            "Fideicomiso"
+          ],
+          "after": [
+            "„",
+            "200,000.00",
+            "Préstamos",
+            "Hipotecarios",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            90,
+            91,
+            97,
+            98
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "el",
+            "Departamento",
+            "de",
+            "Fideicomiso"
+          ],
+          "after": [
+            "200,000.00",
+            "Préstamos",
+            "Hipotecarios",
+            "„",
+            "1.675,874.57"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            94,
+            94,
+            101,
+            102
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Fideicomiso",
+            "„",
+            "200,000.00",
+            "Préstamos",
+            "Hipotecarios"
+          ],
+          "after": [
+            "„",
+            "1.675,874.57",
+            "Préstamos",
+            "Refaccionarios",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            94,
+            95,
+            102,
+            103
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Fideicomiso",
+            "„",
+            "200,000.00",
+            "Préstamos",
+            "Hipotecarios"
+          ],
+          "after": [
+            "1.675,874.57",
+            "Préstamos",
+            "Refaccionarios",
+            "„",
+            "1.157,821.84"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            98,
+            106,
+            107
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Hipotecarios",
+            "„",
+            "1.675,874.57",
+            "Préstamos",
+            "Refaccionarios"
+          ],
+          "after": [
+            "„",
+            "1.157,821.84",
+            "Cuentas",
+            "Antiguas",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            99,
+            107,
+            108
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Hipotecarios",
+            "„",
+            "1.675,874.57",
+            "Préstamos",
+            "Refaccionarios"
+          ],
+          "after": [
+            "1.157,821.84",
+            "Cuentas",
+            "Antiguas",
+            "del",
+            "Activo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            104,
+            104,
+            113,
+            115
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "1.157,821.84",
+            "Cuentas",
+            "Antiguas",
+            "del",
+            "Activo"
+          ],
+          "after": [
+            "„",
+            "566.520.19",
+            "Inversiones",
+            ",",
+            "Inmuebles"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            104,
+            106,
+            115,
+            117
+          ],
+          "spark": [
+            "„",
+            "566.520.19"
+          ],
+          "alternative": [
+            "566",
+            "520.19"
+          ],
+          "before": [
+            "1.157,821.84",
+            "Cuentas",
+            "Antiguas",
+            "del",
+            "Activo"
+          ],
+          "after": [
+            "Inversiones",
+            ",",
+            "Inmuebles",
+            "y",
+            "Muebles"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            111,
+            111,
+            122,
+            123
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Inversiones",
+            ",",
+            "Inmuebles",
+            "y",
+            "Muebles"
+          ],
+          "after": [
+            "„",
+            "8.735,598.09",
+            "„",
+            "15.187,207.35",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            111,
+            112,
+            123,
+            124
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Inversiones",
+            ",",
+            "Inmuebles",
+            "y",
+            "Muebles"
+          ],
+          "after": [
+            "8.735,598.09",
+            "„",
+            "15.187,207.35",
+            "Cuentas",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            113,
+            113,
+            125,
+            126
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Inmuebles",
+            "y",
+            "Muebles",
+            "„",
+            "8.735,598.09"
+          ],
+          "after": [
+            "„",
+            "15.187,207.35",
+            "Cuentas",
+            "de",
+            "Resultados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            113,
+            114,
+            126,
+            127
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Inmuebles",
+            "y",
+            "Muebles",
+            "„",
+            "8.735,598.09"
+          ],
+          "after": [
+            "15.187,207.35",
+            "Cuentas",
+            "de",
+            "Resultados",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            118,
+            118,
+            131,
+            132
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "15.187,207.35",
+            "Cuentas",
+            "de",
+            "Resultados"
+          ],
+          "after": [
+            "„",
+            "558,138.97",
+            "$",
+            "21.304,834.03",
+            "CUENTAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            118,
+            119,
+            132,
+            133
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "15.187,207.35",
+            "Cuentas",
+            "de",
+            "Resultados"
+          ],
+          "after": [
+            "558,138.97",
+            "$",
+            "21.304,834.03",
+            "CUENTAS",
+            "ACREEDORAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            130,
+            131,
+            144,
+            145
+          ],
+          "spark": [
+            "$"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Bonos",
+            "de",
+            "Caja",
+            "en",
+            "circulación"
+          ],
+          "after": [
+            "964,728.40",
+            "Depósitos",
+            "$",
+            "4.515,041.19",
+            "Acreedores"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            131,
+            132,
+            145,
+            145
+          ],
+          "spark": [
+            "964,728.40"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "Caja",
+            "en",
+            "circulación",
+            "$"
+          ],
+          "after": [
+            "Depósitos",
+            "$",
+            "4.515,041.19",
+            "Acreedores",
+            "Diversos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            135,
+            135,
+            148,
+            150
+          ],
+          "spark": [],
+          "alternative": [
+            "$",
+            "964,728.40"
+          ],
+          "before": [
+            "$",
+            "964,728.40",
+            "Depósitos",
+            "$",
+            "4.515,041.19"
+          ],
+          "after": [
+            "Acreedores",
+            "Diversos",
+            "„",
+            "261,244.46",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            137,
+            137,
+            152,
+            153
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Depósitos",
+            "$",
+            "4.515,041.19",
+            "Acreedores",
+            "Diversos"
+          ],
+          "after": [
+            "„",
+            "261,244.46",
+            "Cuentas",
+            "en",
+            "Mohedas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            137,
+            138,
+            153,
+            154
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Depósitos",
+            "$",
+            "4.515,041.19",
+            "Acreedores",
+            "Diversos"
+          ],
+          "after": [
+            "261,244.46",
+            "Cuentas",
+            "en",
+            "Mohedas",
+            "Extranjeras"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            143,
+            143,
+            159,
+            160
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "261,244.46",
+            "Cuentas",
+            "en",
+            "Mohedas",
+            "Extranjeras"
+          ],
+          "after": [
+            "„",
+            "550,610.36",
+            "„",
+            "5.326,896.00",
+            "Depósitos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            143,
+            144,
+            160,
+            161
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "261,244.46",
+            "Cuentas",
+            "en",
+            "Mohedas",
+            "Extranjeras"
+          ],
+          "after": [
+            "550,610.36",
+            "„",
+            "5.326,896.00",
+            "Depósitos",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            145,
+            145,
+            162,
+            163
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Mohedas",
+            "Extranjeras",
+            "„",
+            "550,610.36"
+          ],
+          "after": [
+            "„",
+            "5.326,896.00",
+            "Depósitos",
+            "a",
+            "Plazo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            145,
+            146,
+            163,
+            164
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Mohedas",
+            "Extranjeras",
+            "„",
+            "550,610.36"
+          ],
+          "after": [
+            "5.326,896.00",
+            "Depósitos",
+            "a",
+            "Plazo",
+            "Mayor"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            162,
+            180,
+            181
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "Saldos",
+            "en",
+            "Moneda",
+            "Extranjera"
+          ],
+          "after": [
+            "„",
+            "173,956.07",
+            "„",
+            "2.392",
+            "272.22"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            163,
+            181,
+            182
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "Saldos",
+            "en",
+            "Moneda",
+            "Extranjera"
+          ],
+          "after": [
+            "173,956.07",
+            "„",
+            "2.392",
+            "272.22",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            164,
+            164,
+            183,
+            184
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Moneda",
+            "Extranjera",
+            "„",
+            "173,956.07"
+          ],
+          "after": [
+            "„",
+            "2.392",
+            "272.22",
+            "Cuentas",
+            "Antiguas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            164,
+            165,
+            184,
+            185
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Moneda",
+            "Extranjera",
+            "„",
+            "173,956.07"
+          ],
+          "after": [
+            "2.392",
+            "272.22",
+            "Cuentas",
+            "Antiguas",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            175,
+            176,
+            195,
+            196
+          ],
+          "spark": [
+            "“"
+          ],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "Pasivo",
+            "$",
+            "80,192.49",
+            "Certificados",
+            "Series"
+          ],
+          "after": [
+            "B",
+            ",",
+            "”",
+            "“",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            180,
+            198,
+            200
+          ],
+          "spark": [
+            "”",
+            "“"
+          ],
+          "alternative": [
+            "\"",
+            "\""
+          ],
+          "before": [
+            "Certificados",
+            "Series",
+            "“",
+            "B",
+            ","
+          ],
+          "after": [
+            "C",
+            "”",
+            "y",
+            "“",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            181,
+            182,
+            201,
+            202
+          ],
+          "spark": [
+            "”"
+          ],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "B",
+            ",",
+            "”",
+            "“",
+            "C"
+          ],
+          "after": [
+            "y",
+            "“",
+            "E",
+            "”",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            183,
+            184,
+            203,
+            204
+          ],
+          "spark": [
+            "“"
+          ],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "”",
+            "“",
+            "C",
+            "”",
+            "y"
+          ],
+          "after": [
+            "E",
+            "”",
+            "„",
+            "406,162.44",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            185,
+            185,
+            205,
+            206
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "C",
+            "”",
+            "y",
+            "“",
+            "E"
+          ],
+          "after": [
+            "”",
+            "„",
+            "406,162.44",
+            "„",
+            "486,354.93"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            185,
+            187,
+            206,
+            208
+          ],
+          "spark": [
+            "”",
+            "„"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "C",
+            "”",
+            "y",
+            "“",
+            "E"
+          ],
+          "after": [
+            "406,162.44",
+            "„",
+            "486,354.93",
+            "Cuentas",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            188,
+            188,
+            209,
+            210
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "“",
+            "E",
+            "”",
+            "„",
+            "406,162.44"
+          ],
+          "after": [
+            "„",
+            "486,354.93",
+            "Cuentas",
+            "de",
+            "Resultados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            188,
+            189,
+            210,
+            211
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "“",
+            "E",
+            "”",
+            "„",
+            "406,162.44"
+          ],
+          "after": [
+            "486,354.93",
+            "Cuentas",
+            "de",
+            "Resultados",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            200,
+            200,
+            222,
+            223
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Capital",
+            "y",
+            "Fondos",
+            "de",
+            "Reserva"
+          ],
+          "after": [
+            "„",
+            "11.219,973.68",
+            "„",
+            "12.134,582.47",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            200,
+            201,
+            223,
+            224
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Capital",
+            "y",
+            "Fondos",
+            "de",
+            "Reserva"
+          ],
+          "after": [
+            "11.219,973.68",
+            "„",
+            "12.134,582.47",
+            "$",
+            "21.304,834.03"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            202,
+            202,
+            225,
+            226
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Fondos",
+            "de",
+            "Reserva",
+            "„",
+            "11.219,973.68"
+          ],
+          "after": [
+            "„",
+            "12.134,582.47",
+            "$",
+            "21.304,834.03",
+            "Autorizado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            202,
+            203,
+            226,
+            227
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Fondos",
+            "de",
+            "Reserva",
+            "„",
+            "11.219,973.68"
+          ],
+          "after": [
+            "12.134,582.47",
+            "$",
+            "21.304,834.03",
+            "Autorizado",
+            "para"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            246,
+            247
+          ],
+          "spark": [
+            "Sfiliceo"
+          ],
+          "alternative": [
+            "Síliceo"
+          ],
+          "before": [
+            ".",
+            "Subgerente",
+            ",",
+            "P",
+            "."
+          ],
+          "after": [
+            "Paner",
+            ".",
+            "Contador",
+            ",",
+            "M"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            249,
+            250,
+            273,
+            274
+          ],
+          "spark": [
+            "1095"
+          ],
+          "alternative": [
+            "1695"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "TESORERIA",
+            "DE",
+            "LA",
+            "FEDERACION"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            451,
+            452,
+            475,
+            476
+          ],
+          "spark": [
+            "1089"
+          ],
+          "alternative": [
+            "1690"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "ESTADO",
+            "DE",
+            "CONTABILIDAD",
+            "concentrado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            456,
+            457,
+            480,
+            481
+          ],
+          "spark": [
+            "concentrado"
+          ],
+          "alternative": [
+            "concnetro"
+          ],
+          "before": [
+            "1089",
+            ")",
+            "ESTADO",
+            "DE",
+            "CONTABILIDAD"
+          ],
+          "after": [
+            "de",
+            "los",
+            "ALMACENES",
+            "GENERALES",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            499,
+            499,
+            523,
+            524
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Bancos",
+            "del",
+            "país",
+            ".",
+            "."
+          ],
+          "after": [
+            "„",
+            "124,696.56",
+            "Préstamos",
+            "sobre",
+            "bonos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            499,
+            500,
+            524,
+            525
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Bancos",
+            "del",
+            "país",
+            ".",
+            "."
+          ],
+          "after": [
+            "124,696.56",
+            "Préstamos",
+            "sobre",
+            "bonos",
+            "mercantiles"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            510,
+            510,
+            535,
+            536
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "nacionales",
+            "$",
+            "256,198.00",
+            "Menos",
+            "redescuentos"
+          ],
+          "after": [
+            "„",
+            "20,375.00",
+            "„",
+            "235,823.00",
+            "Documentos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            510,
+            511,
+            536,
+            537
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "nacionales",
+            "$",
+            "256,198.00",
+            "Menos",
+            "redescuentos"
+          ],
+          "after": [
+            "20,375.00",
+            "„",
+            "235,823.00",
+            "Documentos",
+            "al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            512,
+            512,
+            538,
+            539
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "256,198.00",
+            "Menos",
+            "redescuentos",
+            "„",
+            "20,375.00"
+          ],
+          "after": [
+            "„",
+            "235,823.00",
+            "Documentos",
+            "al",
+            "cobro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            512,
+            513,
+            539,
+            540
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "256,198.00",
+            "Menos",
+            "redescuentos",
+            "„",
+            "20,375.00"
+          ],
+          "after": [
+            "235,823.00",
+            "Documentos",
+            "al",
+            "cobro",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            517,
+            517,
+            544,
+            545
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "235,823.00",
+            "Documentos",
+            "al",
+            "cobro"
+          ],
+          "after": [
+            "„",
+            "14,790.78",
+            "Deudores",
+            "diversos",
+            ":"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            517,
+            518,
+            545,
+            546
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "235,823.00",
+            "Documentos",
+            "al",
+            "cobro"
+          ],
+          "after": [
+            "14,790.78",
+            "Deudores",
+            "diversos",
+            ":",
+            "Varios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            531,
+            531,
+            559,
+            560
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "y",
+            "gastos",
+            "pendientes",
+            "de",
+            "cobro"
+          ],
+          "after": [
+            "„",
+            "85,906.58",
+            "„",
+            "109,835.93",
+            "Inmuebles"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            531,
+            532,
+            560,
+            561
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "y",
+            "gastos",
+            "pendientes",
+            "de",
+            "cobro"
+          ],
+          "after": [
+            "85,906.58",
+            "„",
+            "109,835.93",
+            "Inmuebles",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            533,
+            533,
+            562,
+            563
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "pendientes",
+            "de",
+            "cobro",
+            "„",
+            "85,906.58"
+          ],
+          "after": [
+            "„",
+            "109,835.93",
+            "Inmuebles",
+            "y",
+            "mobiliario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            533,
+            534,
+            563,
+            564
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "pendientes",
+            "de",
+            "cobro",
+            "„",
+            "85,906.58"
+          ],
+          "after": [
+            "109,835.93",
+            "Inmuebles",
+            "y",
+            "mobiliario",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            538,
+            538,
+            568,
+            569
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "109,835.93",
+            "Inmuebles",
+            "y",
+            "mobiliario"
+          ],
+          "after": [
+            "„",
+            "719,934.93",
+            "Cuentas",
+            "de",
+            "resultados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            538,
+            539,
+            569,
+            570
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "109,835.93",
+            "Inmuebles",
+            "y",
+            "mobiliario"
+          ],
+          "after": [
+            "719,934.93",
+            "Cuentas",
+            "de",
+            "resultados",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            543,
+            543,
+            574,
+            575
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "719,934.93",
+            "Cuentas",
+            "de",
+            "resultados"
+          ],
+          "after": [
+            "„",
+            "77,672.53",
+            "Suma",
+            "$",
+            "1.296.301.37"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            543,
+            544,
+            575,
+            576
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "719,934.93",
+            "Cuentas",
+            "de",
+            "resultados"
+          ],
+          "after": [
+            "77,672.53",
+            "Suma",
+            "$",
+            "1.296.301.37",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            560,
+            560,
+            592,
+            593
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "3.091.102.86",
+            "Mercancías",
+            "extranjeras",
+            "depositadas"
+          ],
+          "after": [
+            "„",
+            "599,046.00",
+            "Derechos",
+            "sobre",
+            "mercancías"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            560,
+            561,
+            593,
+            594
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "$",
+            "3.091.102.86",
+            "Mercancías",
+            "extranjeras",
+            "depositadas"
+          ],
+          "after": [
+            "599,046.00",
+            "Derechos",
+            "sobre",
+            "mercancías",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            568,
+            568,
+            601,
+            602
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "sobre",
+            "mercancías",
+            "en",
+            "Depósito",
+            "Fiscal"
+          ],
+          "after": [
+            "„",
+            "286,186.96",
+            "„",
+            "3.976.335.82",
+            "Total"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            568,
+            569,
+            602,
+            603
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "sobre",
+            "mercancías",
+            "en",
+            "Depósito",
+            "Fiscal"
+          ],
+          "after": [
+            "286,186.96",
+            "„",
+            "3.976.335.82",
+            "Total",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            570,
+            570,
+            604,
+            605
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "en",
+            "Depósito",
+            "Fiscal",
+            "„",
+            "286,186.96"
+          ],
+          "after": [
+            "„",
+            "3.976.335.82",
+            "Total",
+            "$",
+            "5.272,637.19"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            570,
+            572,
+            605,
+            607
+          ],
+          "spark": [
+            "„",
+            "3.976.335.82"
+          ],
+          "alternative": [
+            ",",
+            "3.976,335.82"
+          ],
+          "before": [
+            "en",
+            "Depósito",
+            "Fiscal",
+            "„",
+            "286,186.96"
+          ],
+          "after": [
+            "Total",
+            "$",
+            "5.272,637.19",
+            "CUENTAS",
+            "ACREEDORAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            588,
+            588,
+            623,
+            624
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "reserva",
+            "y",
+            "previsión",
+            ".",
+            "."
+          ],
+          "after": [
+            "„",
+            "57,283.91",
+            "Acreedores",
+            "diversos",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            588,
+            589,
+            624,
+            625
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "reserva",
+            "y",
+            "previsión",
+            ".",
+            "."
+          ],
+          "after": [
+            "57,283.91",
+            "Acreedores",
+            "diversos",
+            "„",
+            "21,998.57"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            592,
+            592,
+            628,
+            629
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "„",
+            "57,283.91",
+            "Acreedores",
+            "diversos"
+          ],
+          "after": [
+            "„",
+            "21,998.57",
+            "Sucursales",
+            "„",
+            "564.92"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            592,
+            593,
+            629,
+            630
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ".",
+            "„",
+            "57,283.91",
+            "Acreedores",
+            "diversos"
+          ],
+          "after": [
+            "21,998.57",
+            "Sucursales",
+            "„",
+            "564.92",
+            "Pérdidas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            595,
+            595,
+            632,
+            633
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Acreedores",
+            "diversos",
+            "„",
+            "21,998.57",
+            "Sucursales"
+          ],
+          "after": [
+            "„",
+            "564.92",
+            "Pérdidas",
+            "y",
+            "ganancias"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            595,
+            596,
+            633,
+            634
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Acreedores",
+            "diversos",
+            "„",
+            "21,998.57",
+            "Sucursales"
+          ],
+          "after": [
+            "564.92",
+            "Pérdidas",
+            "y",
+            "ganancias",
+            ":"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            608,
+            609,
+            646,
+            647
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            "6,480.75"
+          ],
+          "before": [
+            "ejercicio",
+            "de",
+            "1931",
+            ".",
+            "."
+          ],
+          "after": [
+            "6,380.75",
+            "Cuentas",
+            "de",
+            "resultados",
+            "„"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            609,
+            610,
+            647,
+            647
+          ],
+          "spark": [
+            "6,380.75"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "1931",
+            ".",
+            ".",
+            "„"
+          ],
+          "after": [
+            "Cuentas",
+            "de",
+            "resultados",
+            "„",
+            "109,973.22"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            613,
+            613,
+            650,
+            651
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "6,380.75",
+            "Cuentas",
+            "de",
+            "resultados"
+          ],
+          "after": [
+            "„",
+            "109,973.22",
+            "Suma",
+            "$",
+            "1.296.301.37"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            613,
+            614,
+            651,
+            652
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "6,380.75",
+            "Cuentas",
+            "de",
+            "resultados"
+          ],
+          "after": [
+            "109,973.22",
+            "Suma",
+            "$",
+            "1.296.301.37",
+            "Cuentas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            617,
+            618,
+            655,
+            656
+          ],
+          "spark": [
+            "1.296.301.37"
+          ],
+          "alternative": [
+            "1.296,301.37"
+          ],
+          "before": [
+            "resultados",
+            "„",
+            "109,973.22",
+            "Suma",
+            "$"
+          ],
+          "after": [
+            "Cuentas",
+            "de",
+            "orden",
+            ":",
+            "Certificados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            632,
+            632,
+            670,
+            671
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3.091,102.86",
+            "Certificados",
+            "de",
+            "mercancías",
+            "extranjeras"
+          ],
+          "after": [
+            "„",
+            "599,046.00",
+            "Aduana",
+            "de",
+            "Importación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            632,
+            633,
+            671,
+            672
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3.091,102.86",
+            "Certificados",
+            "de",
+            "mercancías",
+            "extranjeras"
+          ],
+          "after": [
+            "599,046.00",
+            "Aduana",
+            "de",
+            "Importación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            639,
+            639,
+            678,
+            679
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Aduana",
+            "de",
+            "Importación",
+            "de",
+            "México"
+          ],
+          "after": [
+            "„",
+            "286,186.96",
+            "$",
+            "3.976,335.82",
+            "Total"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            639,
+            640,
+            679,
+            680
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Aduana",
+            "de",
+            "Importación",
+            "de",
+            "México"
+          ],
+          "after": [
+            "286,186.96",
+            "$",
+            "3.976,335.82",
+            "Total",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            691,
+            692,
+            731,
+            732
+          ],
+          "spark": [
+            "1091"
+          ],
+          "alternative": [
+            "1691"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-191737-906633",
+  "plan_sha256": "63cfe7acd9c5391643580f525b8d21b91170ce01dce67d47c1aead559d0595a9",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

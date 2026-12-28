@@ -1,0 +1,254 @@
+{
+  "source": {
+    "edition_id": "19081932-MAT",
+    "year": 1932,
+    "page": 4,
+    "path": "1932/08/19081932-MAT.pdf",
+    "pdf_sha256": "ff117b8a33579eb9e351b616a680e0d89b275fc7e222ead39b07f8d70f1b9041",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19081932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-191737-906633/images/19081932-MAT-p0004.png",
+    "rendered_sha256": "a4a58d59545bd71e92501d69c2c3f4587424815058cb749e0a6c7735283e70eb",
+    "input_sha256": "a4a58d59545bd71e92501d69c2c3f4587424815058cb749e0a6c7735283e70eb",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8ce1bd590767a1f929c1cf2f410daefba6166b8133fb788cf5dc8abd7f9e6f31",
+    "output_sha256": "a08f2b8db0983a0b340fcc42fe711e678d820dcd9f2b98bdea817871c151f657",
+    "finish_reason": "stop",
+    "tokens": 2794,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 1,
+      "legal": 1,
+      "number": 3,
+      "text": 2
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          ",, 1.6750",
+          [
+            [
+              1,
+              "Honduras. República de",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ],
+          [
+            [
+              1,
+              "Honduras República de",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ]
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 1º"
+          ],
+          [
+            "artículo 19"
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            12,
+            13,
+            12,
+            13
+          ],
+          "spark": [
+            "29"
+          ],
+          "alternative": [
+            "23"
+          ],
+          "before": [
+            "de",
+            "1932",
+            "CIRCULAR",
+            "NUM",
+            "."
+          ],
+          "after": [
+            "-",
+            "8",
+            "-",
+            "145",
+            "Para"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            14,
+            15,
+            14,
+            15
+          ],
+          "spark": [
+            "8"
+          ],
+          "alternative": [
+            "9"
+          ],
+          "before": [
+            "CIRCULAR",
+            "NUM",
+            ".",
+            "29",
+            "-"
+          ],
+          "after": [
+            "-",
+            "145",
+            "Para",
+            "el",
+            "pago"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            56,
+            57,
+            56,
+            57
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "19"
+          ],
+          "before": [
+            "lo",
+            "dispuesto",
+            "en",
+            "el",
+            "artículo"
+          ],
+          "after": [
+            "º",
+            "del",
+            "Decreto",
+            "de",
+            "30"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            57,
+            58,
+            57,
+            57
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [],
+          "before": [
+            "dispuesto",
+            "en",
+            "el",
+            "artículo",
+            "1"
+          ],
+          "after": [
+            "del",
+            "Decreto",
+            "de",
+            "30",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            339,
+            340,
+            338,
+            338
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "Florín",
+            ",",
+            ",",
+            "1.3450",
+            "Honduras"
+          ],
+          "after": [
+            "República",
+            "de",
+            "Peso",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-191737-906633",
+  "plan_sha256": "63cfe7acd9c5391643580f525b8d21b91170ce01dce67d47c1aead559d0595a9",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
