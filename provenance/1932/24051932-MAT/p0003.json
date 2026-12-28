@@ -1,0 +1,242 @@
+{
+  "source": {
+    "edition_id": "24051932-MAT",
+    "year": 1932,
+    "page": 3,
+    "path": "1932/05/24051932-MAT.pdf",
+    "pdf_sha256": "c1e6b12081cbd5deee2e7475b83ffff818628d6aeea7575b0dd6c86fa922e164",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24051932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-171513-657645/images/24051932-MAT-p0003.png",
+    "rendered_sha256": "d29447ab0e36cd3189b691e32d4d9b25b670139bbf90d3a6969f222f566e464c",
+    "input_sha256": "d29447ab0e36cd3189b691e32d4d9b25b670139bbf90d3a6969f222f566e464c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "780b65899f281b7589957007a5fd0f6f2c908486a00da81f1810d217ab70bf61",
+    "output_sha256": "a4b46392ed160b146dbafc16fed41ae0da17de58ab8e9ed261d1c447320b8502",
+    "finish_reason": "stop",
+    "tokens": 1555,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 1,
+      "legal": 1,
+      "number": 4,
+      "text": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "34 de mayo de 1932"
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "inciso II",
+            "artículo 80.",
+            "artículo 70."
+          ],
+          [
+            "inciso II",
+            "artículo 50.",
+            "artículo 70."
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "spark": [
+            "34"
+          ],
+          "alternative": [
+            "24"
+          ],
+          "before": [
+            "Martes"
+          ],
+          "after": [
+            "de",
+            "mayo",
+            "de",
+            "1932",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            147,
+            148,
+            147,
+            148
+          ],
+          "spark": [
+            "mangas"
+          ],
+          "alternative": [
+            "manas"
+          ],
+          "before": [
+            "derechos",
+            "para",
+            "utilizar",
+            "las",
+            "aguas"
+          ],
+          "after": [
+            "del",
+            "manantial",
+            "Los",
+            "Cuartos",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            186,
+            187,
+            186,
+            187
+          ],
+          "spark": [
+            "0.8"
+          ],
+          "alternative": [
+            "0.6"
+          ],
+          "before": [
+            ",",
+            "en",
+            "la",
+            "cantidad",
+            "de"
+          ],
+          "after": [
+            "(",
+            "seis",
+            "decilitros",
+            ")",
+            "por"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            476,
+            477,
+            476,
+            477
+          ],
+          "spark": [
+            "80"
+          ],
+          "alternative": [
+            "50"
+          ],
+          "before": [
+            "el",
+            "inciso",
+            "II",
+            "del",
+            "artículo"
+          ],
+          "after": [
+            ".",
+            "de",
+            "la",
+            "Ley",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            823,
+            824,
+            823,
+            824
+          ],
+          "spark": [
+            "26,000"
+          ],
+          "alternative": [
+            "20,000"
+          ],
+          "before": [
+            "hasta",
+            "un",
+            "gasto",
+            "máximo",
+            "de"
+          ],
+          "after": [
+            "l",
+            ".",
+            "p",
+            ".",
+            "s"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-171513-657645",
+  "plan_sha256": "862e6ae05d281f9af56642e36c76a0b2760175efe7bb7b6cb71d828400a6cc17",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

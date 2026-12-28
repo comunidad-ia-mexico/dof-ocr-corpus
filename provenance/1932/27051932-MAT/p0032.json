@@ -1,0 +1,81 @@
+{
+  "source": {
+    "edition_id": "27051932-MAT",
+    "year": 1932,
+    "page": 32,
+    "path": "1932/05/27051932-MAT.pdf",
+    "pdf_sha256": "ab35c8188156bd9c20e2bd962f34801acaba37f887ab03bf949733dbeaf578aa",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27051932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-171513-657645/images/27051932-MAT-p0032.png",
+    "rendered_sha256": "d0eaaa12c883c48dc608947675590309f8715dcb36525e6b604c5e8c6d03ce9b",
+    "input_sha256": "d0eaaa12c883c48dc608947675590309f8715dcb36525e6b604c5e8c6d03ce9b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0b0df79c32df8183c22fd7d33fca6cff1145c4f76d6ecfe23450c790d09fde0a",
+    "output_sha256": "d3d6e9262b9cdcc55bf0bd70fc1797b294a552101dcd8e31a540cc331dd47550",
+    "finish_reason": "stop",
+    "tokens": 3168,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format",
+      "repeat"
+    ],
+    "reasons": [
+      "number-format",
+      "repeat"
+    ],
+    "counts": {
+      "repeat": 1,
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "number-format",
+        "spark",
+        [
+          "1.001,533.16",
+          "1.026,767.05",
+          "1.249,943.39",
+          "1.277,171.28",
+          "1.389,751.72"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20261227-171513-657645",
+  "plan_sha256": "862e6ae05d281f9af56642e36c76a0b2760175efe7bb7b6cb71d828400a6cc17",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
