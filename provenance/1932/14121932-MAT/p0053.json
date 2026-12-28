@@ -1,0 +1,252 @@
+{
+  "source": {
+    "edition_id": "14121932-MAT",
+    "year": 1932,
+    "page": 53,
+    "path": "1932/12/14121932-MAT.pdf",
+    "pdf_sha256": "d3492bab3ed1fc5317e713d3062bfef68557ee45c7c5b1056b4f7e525ea8dd59",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14121932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-222956-327774/images/14121932-MAT-p0053.png",
+    "rendered_sha256": "394f1a886938fb0bbe1396319f91c1051ab9f50d21fcd58a82956f13c8f24bab",
+    "input_sha256": "394f1a886938fb0bbe1396319f91c1051ab9f50d21fcd58a82956f13c8f24bab",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "067637c4666d183c2792d5fc876fed14efe23c899001f31b61800f60c57f8d08",
+    "output_sha256": "d8754e45f3bd638461325b50d08dbbe976c6833c66709d256b049272b44913b2",
+    "finish_reason": "stop",
+    "tokens": 1427,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 3,
+      "text": 2,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          38
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              39,
+              5
+            ]
+          ],
+          [
+            [
+              39,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.54",
+          [
+            [
+              1,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              1,
+              "4222",
+              "Cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "J. María y Rito Rivas.—Cairo número 10",
+          [
+            [
+              1,
+              "",
+              "Base"
+            ]
+          ],
+          [
+            [
+              1,
+              "4222",
+              "Causante y ubicación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Renta $ 10.00",
+          [
+            [
+              1,
+              "",
+              "Cuota"
+            ]
+          ],
+          [
+            [
+              1,
+              "4222",
+              "Base"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            63,
+            63,
+            63,
+            64
+          ],
+          "spark": [],
+          "alternative": [
+            "Ferrocarri"
+          ],
+          "before": [
+            "Obregón",
+            "de",
+            "Araiza",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Ferrocarril",
+            "de",
+            "Cintura",
+            "número",
+            "236"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            63,
+            64,
+            64,
+            65
+          ],
+          "spark": [
+            "Ferrocarril"
+          ],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "Obregón",
+            "de",
+            "Araiza",
+            ".",
+            "—"
+          ],
+          "after": [
+            "de",
+            "Cintura",
+            "número",
+            "236",
+            "Renta"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            280,
+            286,
+            281,
+            281
+          ],
+          "spark": [
+            "Copia",
+            "DOF",
+            "37",
+            "-",
+            "48",
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            "0.25",
+            "$",
+            "1.40"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-222956-327774",
+  "plan_sha256": "efc3abe4849783092b2d3c5b307b83f5764bc153657b79a0b6dc6e069fdb4953",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

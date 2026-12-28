@@ -1,0 +1,535 @@
+{
+  "source": {
+    "edition_id": "10111932-MAT",
+    "year": 1932,
+    "page": 1,
+    "path": "1932/11/10111932-MAT.pdf",
+    "pdf_sha256": "1439d14e398f7d9075ef890ccebdf6158bf2dec47c1bc5845909b301e2ac63f7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10111932-MAT.pdf&anio=1932&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261227-222956-327774/images/10111932-MAT-p0001.png",
+    "rendered_sha256": "9a1ad32fefae998c07588c980d701d92353b32071d6df87e8b7b5d1e6c63c39e",
+    "input_sha256": "9a1ad32fefae998c07588c980d701d92353b32071d6df87e8b7b5d1e6c63c39e",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8d91853b5b484eeb821cbd0ab97238c998875e824e59b78a05e73b70ce4faeb1",
+    "output_sha256": "dc2357d2fa3129811df92279aea4d523803769a17e56441c3f08c183e6e17cdb",
+    "finish_reason": "stop",
+    "tokens": 1024,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 4,
+      "number": 3,
+      "text": 3,
+      "block": 2,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              5,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              1,
+              "SECRETARIA DE RELACIONES EXTERIORES Exequatur número 39 concedido al señor Erich Clemenz para ejercer las funciones de Cónsul Honorario de Alemania, en Guadalajara, Jalisco.",
+              "PODER EJECUTIVO"
+            ]
+          ],
+          [
+            [
+              1,
+              "SECRETARIA DE RELACIONES EXTERIORES 32.11.10.01 Exequátur número 39 concedido al señor Erich Clemenz para ejercer las funciones de Cónsul Honorario de Alemania, en Guadalajara, Jalisco.",
+              "PODER EJECUTIVO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2",
+          [
+            [
+              1,
+              "SECRETARIA DE HACIENDA Y CREDITO PUBLICO Decreto que modifica las partidas 9412223 y 9412523 del Presupuesto de Egresos para 1932",
+              "PODER EJECUTIVO"
+            ],
+            [
+              1,
+              "SECRETARIA DE GUERRA Y MARINA Circular número 44 por la cual se reforma la número 34, relativa a la forma en que elevarán sus instancias los miembros del Ejército",
+              "PODER EJECUTIVO"
+            ]
+          ],
+          [
+            [
+              1,
+              "SECRETARIA DE HACIENDA Y CREDITO PUBLICO 32.11.10.02 Decreto que modifica las partidas 9412223 y 9412523 del Presupuesto de Egresos para 1932",
+              "PODER EJECUTIVO"
+            ],
+            [
+              1,
+              "",
+              "PODER EJECUTIVO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3",
+          [
+            [
+              1,
+              "SECRETARIA DE RELACIONES EXTERIORES Exequatur número 39 concedido al señor Erich Clemenz para ejercer las funciones de Cónsul Honorario de Alemania, en Guadalajara, Jalisco.",
+              "column 4"
+            ],
+            [
+              1,
+              "SECRETARIA DE HACIENDA Y CREDITO PUBLICO Decreto que modifica las partidas 9412223 y 9412523 del Presupuesto de Egresos para 1932",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "SECRETARIA DE RELACIONES EXTERIORES 32.11.10.01 Exequátur número 39 concedido al señor Erich Clemenz para ejercer las funciones de Cónsul Honorario de Alemania, en Guadalajara, Jalisco.",
+              "column 4"
+            ],
+            [
+              1,
+              "SECRETARIA DE GUERRA Y MARINA 32.11.10.03 Circular número 44 por la cual se reforma la número 34, relativa a la forma en que elevarán sus instancias los miembros del Ejército",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4 a 8",
+          [
+            [
+              1,
+              "SECRETARIA DE GUERRA Y MARINA Circular número 44 por la cual se reforma la número 34, relativa a la forma en que elevarán sus instancias los miembros del Ejército",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            70,
+            70,
+            70,
+            71
+          ],
+          "spark": [],
+          "alternative": [
+            "32.11.10.01"
+          ],
+          "before": [
+            "FOMENTO",
+            "SECRETARIA",
+            "DE",
+            "RELACIONES",
+            "EXTERIORES"
+          ],
+          "after": [
+            "Exequatur",
+            "número",
+            "39",
+            "concedido",
+            "al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            70,
+            71,
+            71,
+            72
+          ],
+          "spark": [
+            "Exequatur"
+          ],
+          "alternative": [
+            "Exequátur"
+          ],
+          "before": [
+            "FOMENTO",
+            "SECRETARIA",
+            "DE",
+            "RELACIONES",
+            "EXTERIORES"
+          ],
+          "after": [
+            "número",
+            "39",
+            "concedido",
+            "al",
+            "señor"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            101,
+            102,
+            102,
+            103
+          ],
+          "spark": [
+            "Goteira"
+          ],
+          "alternative": [
+            "Goteera"
+          ],
+          "before": [
+            "propiedad",
+            "nacional",
+            "del",
+            "arroyo",
+            "La"
+          ],
+          "after": [
+            "y",
+            "sus",
+            "afluentes",
+            ",",
+            "en"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            119,
+            119,
+            120,
+            121
+          ],
+          "spark": [],
+          "alternative": [
+            "32.11.10.02"
+          ],
+          "before": [
+            "DE",
+            "HACIENDA",
+            "Y",
+            "CREDITO",
+            "PUBLICO"
+          ],
+          "after": [
+            "Decreto",
+            "que",
+            "modifica",
+            "las",
+            "partidas"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            140,
+            140,
+            142,
+            173
+          ],
+          "spark": [],
+          "alternative": [
+            "SECRETARIA",
+            "DE",
+            "GUERRA",
+            "Y",
+            "MARINA",
+            "32.11.10.03",
+            "Circular",
+            "número",
+            "44",
+            "por",
+            "la",
+            "cual",
+            "se",
+            "reforma",
+            "la",
+            "número",
+            "34",
+            ",",
+            "relativa",
+            "a",
+            "la",
+            "forma",
+            "en",
+            "que",
+            "elevarán",
+            "sus",
+            "instancias",
+            "los",
+            "miembros",
+            "del",
+            "Ejército"
+          ],
+          "before": [
+            "DE",
+            "COMUNICACIONES",
+            "Y",
+            "OBRAS",
+            "PUBLICAS"
+          ],
+          "after": [
+            "Permiso",
+            "concedido",
+            "a",
+            "The",
+            "Suchi"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            172,
+            202,
+            205,
+            205
+          ],
+          "spark": [
+            "SECRETARIA",
+            "DE",
+            "GUERRA",
+            "Y",
+            "MARINA",
+            "Circular",
+            "número",
+            "44",
+            "por",
+            "la",
+            "cual",
+            "se",
+            "reforma",
+            "la",
+            "número",
+            "34",
+            ",",
+            "relativa",
+            "a",
+            "la",
+            "forma",
+            "en",
+            "que",
+            "elevarán",
+            "sus",
+            "instancias",
+            "los",
+            "miembros",
+            "del",
+            "Ejército"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "Estado",
+            "de",
+            "México",
+            "3"
+          ],
+          "after": [
+            "2",
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            468,
+            469,
+            471,
+            472
+          ],
+          "spark": [
+            "Rodríguez"
+          ],
+          "alternative": [
+            "Rodriguez"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Abelardo",
+            "L",
+            "."
+          ],
+          "after": [
+            ".",
+            "—",
+            "Firmado",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            499,
+            505,
+            502,
+            502
+          ],
+          "spark": [
+            "Copia",
+            "DOF",
+            "1",
+            "-",
+            "8",
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "EL",
+            "INDICE",
+            "DEL",
+            "TOMO",
+            "LXXIV"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "Circular",
+            "número",
+            "44",
+            "por",
+            "la",
+            "cual",
+            "se",
+            "reforma"
+          ],
+          177,
+          148
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261227-222956-327774",
+  "plan_sha256": "efc3abe4849783092b2d3c5b307b83f5764bc153657b79a0b6dc6e069fdb4953",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
