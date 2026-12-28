@@ -1,0 +1,383 @@
+{
+  "source": {
+    "edition_id": "14011933-MAT",
+    "year": 1933,
+    "page": 30,
+    "path": "1933/01/14011933-MAT.pdf",
+    "pdf_sha256": "a5a8dd4b95954f13c7b2991c65eba7d2fbc7c73834865b4efaa4e4e9d4b5bc66",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14011933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-014302-837715/images/14011933-MAT-p0030.png",
+    "rendered_sha256": "0728ca507e22612a8bdf9308204a90face5043d9f97b1b271c26da9f334b091c",
+    "input_sha256": "0728ca507e22612a8bdf9308204a90face5043d9f97b1b271c26da9f334b091c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "07b85486773b4c53a52978f692bd4d57008c65602507c79b98da8252db5fceb4",
+    "output_sha256": "e7cb10f4294c3a544659bbaccb6ece3f92d3d376b3e4f3660a8a2a543b30ae30",
+    "finish_reason": "stop",
+    "tokens": 2358,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 7,
+      "text": 3
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            320,
+            321,
+            320,
+            321
+          ],
+          "spark": [
+            "22.90"
+          ],
+          "alternative": [
+            "21.90"
+          ],
+          "before": [
+            "3.85",
+            ".",
+            "—",
+            "Total",
+            "$"
+          ],
+          "after": [
+            ".",
+            "73248",
+            "Enrique",
+            "F",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            465,
+            466,
+            465,
+            466
+          ],
+          "spark": [
+            "390.00"
+          ],
+          "alternative": [
+            "890.00"
+          ],
+          "before": [
+            "6.36",
+            ".",
+            "—",
+            "Excedencia",
+            "$"
+          ],
+          "after": [
+            ",",
+            "$",
+            "1.48",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            516,
+            517,
+            516,
+            517
+          ],
+          "spark": [
+            "12.70"
+          ],
+          "alternative": [
+            "12.73"
+          ],
+          "before": [
+            "50.00",
+            ".",
+            "—",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Menos",
+            "terreno",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            621,
+            622,
+            621,
+            622
+          ],
+          "spark": [
+            "23.95"
+          ],
+          "alternative": [
+            "20.95"
+          ],
+          "before": [
+            "82.50",
+            ".",
+            "—",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Federal",
+            "sobre",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            955,
+            956,
+            955,
+            956
+          ],
+          "spark": [
+            "Eloisa"
+          ],
+          "alternative": [
+            "Eloísa"
+          ],
+          "before": [
+            "Total",
+            "$",
+            "6.13",
+            ".",
+            "73339"
+          ],
+          "after": [
+            "Uribe",
+            "de",
+            "García",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            962,
+            963,
+            962,
+            963
+          ],
+          "spark": [
+            "ª"
+          ],
+          "alternative": [
+            "o"
+          ],
+          "before": [
+            "de",
+            "García",
+            ".",
+            "—",
+            "1"
+          ],
+          "after": [
+            "calle",
+            "de",
+            "Rayón",
+            "número",
+            "10"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1061,
+            1062,
+            1061,
+            1062
+          ],
+          "spark": [
+            "75.00"
+          ],
+          "alternative": [
+            "75.60"
+          ],
+          "before": [
+            "Valle",
+            ".",
+            "—",
+            "Renta",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Cuota",
+            "$",
+            "19.05"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1066,
+            1067,
+            1066,
+            1067
+          ],
+          "spark": [
+            "19.05"
+          ],
+          "alternative": [
+            "19.06"
+          ],
+          "before": [
+            "75.00",
+            ".",
+            "—",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Federal",
+            "sobre",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1072,
+            1073,
+            1072,
+            1073
+          ],
+          "spark": [
+            "19.05"
+          ],
+          "alternative": [
+            "19.06"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Federal",
+            "sobre",
+            "$"
+          ],
+          "after": [
+            ",",
+            "$",
+            "3.85",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1091,
+            1092,
+            1091,
+            1092
+          ],
+          "spark": [
+            "Amorós"
+          ],
+          "alternative": [
+            "Amores"
+          ],
+          "before": [
+            "viuda",
+            "de",
+            "Perton",
+            ".",
+            "—"
+          ],
+          "after": [
+            "número",
+            "706",
+            ",",
+            "esquina",
+            "Xola"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-014302-837715",
+  "plan_sha256": "124f1e7a3dc13f45139b0ef52e00306c992bd53eea3ca11215f648a585578fa1",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

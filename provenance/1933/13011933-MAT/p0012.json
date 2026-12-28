@@ -1,0 +1,525 @@
+{
+  "source": {
+    "edition_id": "13011933-MAT",
+    "year": 1933,
+    "page": 12,
+    "path": "1933/01/13011933-MAT.pdf",
+    "pdf_sha256": "13ef53e5c72691beee3f4b8e700ffd712a64099e7346388d4de398dd8517e6b0",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13011933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-014302-837715/images/13011933-MAT-p0012.png",
+    "rendered_sha256": "49684017f7860d2a2222a11255f15d6f70b36855befcd2b9ae765d37dcb9b21f",
+    "input_sha256": "49684017f7860d2a2222a11255f15d6f70b36855befcd2b9ae765d37dcb9b21f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d54a3d70f5a231ece4e698b78188f4ad58475cab2bb44fbb9315990c71866e8a",
+    "output_sha256": "8f30a9cbae704f411c8ef0e216165bc8b7cf5dc9e9e1d5073f948f23cbc99535",
+    "finish_reason": "stop",
+    "tokens": 1806,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 1,
+      "number": 1,
+      "block": 1,
+      "text": 12
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "43 de enero de 1933"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            4,
+            5,
+            4,
+            5
+          ],
+          "spark": [
+            "43"
+          ],
+          "alternative": [
+            "13"
+          ],
+          "before": [
+            "12",
+            "DIARIO",
+            "OFICIAL",
+            "Viernes"
+          ],
+          "after": [
+            "de",
+            "enero",
+            "de",
+            "1933",
+            "día"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            9,
+            24,
+            9,
+            9
+          ],
+          "spark": [
+            "día",
+            "siguiente",
+            "al",
+            "de",
+            "la",
+            "última",
+            "publicación",
+            ",",
+            "se",
+            "presente",
+            "a",
+            "contestar",
+            "la",
+            "demanda",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "43",
+            "de",
+            "enero",
+            "de",
+            "1933"
+          ],
+          "after": [
+            "TERCERO",
+            ".",
+            "—",
+            "Ordenar",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            40,
+            41,
+            25,
+            26
+          ],
+          "spark": [
+            "acompañó"
+          ],
+          "alternative": [
+            "acompañé"
+          ],
+          "before": [
+            ",",
+            "la",
+            "copia",
+            "certificada",
+            "que"
+          ],
+          "after": [
+            ",",
+            "por",
+            "necesitarla",
+            "para",
+            "otros"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            139,
+            139,
+            124,
+            125
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "que",
+            "se",
+            "publicará",
+            "en",
+            "el"
+          ],
+          "after": [
+            "Diario",
+            "Oficial",
+            "de",
+            "la",
+            "Federación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            141,
+            141,
+            127,
+            128
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "publicará",
+            "en",
+            "el",
+            "Diario",
+            "Oficial"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Federación",
+            "durante",
+            "60"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            370,
+            371,
+            357,
+            358
+          ],
+          "spark": [
+            ";"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "el",
+            "día",
+            "de",
+            "hoy"
+          ],
+          "after": [
+            "a",
+            "las",
+            "diecisiete",
+            "horas",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            498,
+            499,
+            485,
+            486
+          ],
+          "spark": [
+            "Librese"
+          ],
+          "alternative": [
+            "Líbrese"
+          ],
+          "before": [
+            "conceptuado",
+            "culpable",
+            "de",
+            "ocultación",
+            "."
+          ],
+          "after": [
+            "oficio",
+            "a",
+            "la",
+            "Oficina",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            530,
+            531,
+            517,
+            518
+          ],
+          "spark": [
+            "inscribbase"
+          ],
+          "alternative": [
+            "inscríbase"
+          ],
+          "before": [
+            "Diario",
+            "Oficial",
+            ",",
+            "\"",
+            "e"
+          ],
+          "after": [
+            "en",
+            "el",
+            "Registro",
+            "Público",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            598,
+            599,
+            585,
+            586
+          ],
+          "spark": [
+            "librese"
+          ],
+          "alternative": [
+            "líbrese"
+          ],
+          "before": [
+            "existen",
+            "pertenencias",
+            "del",
+            "fallido",
+            ","
+          ],
+          "after": [
+            "exhorto",
+            "al",
+            "Juez",
+            "de",
+            "lo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            871,
+            873,
+            858,
+            860
+          ],
+          "spark": [
+            "en",
+            "la"
+          ],
+          "alternative": [
+            "con",
+            "lo"
+          ],
+          "before": [
+            "otro",
+            "asunto",
+            "que",
+            "se",
+            "relacione"
+          ],
+          "after": [
+            "arriba",
+            "indicado",
+            ".",
+            "México",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            894,
+            895,
+            881,
+            882
+          ],
+          "spark": [
+            "Ringe"
+          ],
+          "alternative": [
+            "Ringo"
+          ],
+          "before": [
+            ".",
+            "Secretario",
+            "H",
+            ".",
+            "Ralph"
+          ],
+          "after": [
+            ".",
+            "13",
+            "ene",
+            ".",
+            "("
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1135,
+            1135,
+            1122,
+            1123
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Se",
+            "recuerda",
+            "a",
+            "los",
+            "accionistas"
+          ],
+          "after": [
+            "que",
+            "según",
+            "lo",
+            "previene",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1245,
+            1246,
+            1233,
+            1234
+          ],
+          "spark": [
+            "Caliato"
+          ],
+          "alternative": [
+            "Calixto"
+          ],
+          "before": [
+            "1933",
+            ".",
+            "El",
+            "Secretario",
+            ","
+          ],
+          "after": [
+            "M",
+            ".",
+            "Carro",
+            ".",
+            "13"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1248,
+            1249,
+            1236,
+            1237
+          ],
+          "spark": [
+            "Carro"
+          ],
+          "alternative": [
+            "Corro"
+          ],
+          "before": [
+            "Secretario",
+            ",",
+            "Caliato",
+            "M",
+            "."
+          ],
+          "after": [
+            ".",
+            "13",
+            "ene",
+            ".",
+            "("
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-014302-837715",
+  "plan_sha256": "124f1e7a3dc13f45139b0ef52e00306c992bd53eea3ca11215f648a585578fa1",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

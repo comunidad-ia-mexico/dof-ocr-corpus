@@ -1,0 +1,659 @@
+{
+  "source": {
+    "edition_id": "16011933-MAT",
+    "year": 1933,
+    "page": 26,
+    "path": "1933/01/16011933-MAT.pdf",
+    "pdf_sha256": "579e6d869dad6fb1292b555c8cd9409423cfb0893ecca604f67f3b49090260c5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=16011933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20261228-014302-837715/images/16011933-MAT-p0026.png",
+    "rendered_sha256": "0396c8cc59afcf9210a6949644e0fe77692c2e010b3c6129fb0bd9dca3abd088",
+    "input_sha256": "0396c8cc59afcf9210a6949644e0fe77692c2e010b3c6129fb0bd9dca3abd088",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "fd9fb46c085308050c0a45bda32fc7bf6ffbca28cc09bde29b36b33e978ed857",
+    "output_sha256": "3736157082fd40f2d2ee57b60cdf0b58bf7ad4f475d0ad5a44af3194b0da9f1e",
+    "finish_reason": "stop",
+    "tokens": 2516,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 1,
+      "number": 14,
+      "text": 4
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "Maria Bustamante.—Lote sin número, manzana 79, L. Chapultepec.—Renta $78.75.—Cuota $20.00.—Agua $12.00.—Federal sobre $20.00, $4.00.—Total $36.00.",
+          [
+            [
+              2,
+              "5617",
+              "Causante y ubicación.—Base y cuota"
+            ]
+          ],
+          [
+            [
+              2,
+              "5517",
+              "Causante y ubicación.—Base y cuota"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            28,
+            29,
+            28,
+            29
+          ],
+          "spark": [
+            "6"
+          ],
+          "alternative": [
+            "63"
+          ],
+          "before": [
+            "—",
+            "Camino",
+            "a",
+            "Toluca",
+            "número"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Renta",
+            "$",
+            "39.17"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            125,
+            126,
+            125,
+            126
+          ],
+          "spark": [
+            "29.97"
+          ],
+          "alternative": [
+            "25.97"
+          ],
+          "before": [
+            "3.35",
+            ".",
+            "—",
+            "Total",
+            "$"
+          ],
+          "after": [
+            ".",
+            "5576",
+            "Ma",
+            ".",
+            "V"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            138,
+            139,
+            138,
+            139
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "10"
+          ],
+          "before": [
+            "Avilez",
+            ".",
+            "—",
+            "Av",
+            "."
+          ],
+          "after": [
+            "o",
+            ".",
+            "de",
+            "Mayo",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            139,
+            140,
+            139,
+            139
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "Av",
+            ".",
+            "1"
+          ],
+          "after": [
+            ".",
+            "de",
+            "Mayo",
+            "número",
+            "76"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            642,
+            643,
+            641,
+            642
+          ],
+          "spark": [
+            "5617"
+          ],
+          "alternative": [
+            "5517"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Base",
+            "y",
+            "cuota"
+          ],
+          "after": [
+            "Maria",
+            "Bustamante",
+            ".",
+            "—",
+            "Lote"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            742,
+            743,
+            741,
+            742
+          ],
+          "spark": [
+            "128.67"
+          ],
+          "alternative": [
+            "158.67"
+          ],
+          "before": [
+            "30",
+            ".",
+            "—",
+            "Renta",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Cuota",
+            "$",
+            "33.22"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            747,
+            748,
+            746,
+            747
+          ],
+          "spark": [
+            "33.22"
+          ],
+          "alternative": [
+            "35.22"
+          ],
+          "before": [
+            "128.67",
+            ".",
+            "—",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Federal",
+            "sobre",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            753,
+            754,
+            752,
+            753
+          ],
+          "spark": [
+            "33.22"
+          ],
+          "alternative": [
+            "35.22"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Federal",
+            "sobre",
+            "$"
+          ],
+          "after": [
+            ",",
+            "$",
+            "7.65",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            756,
+            757,
+            755,
+            756
+          ],
+          "spark": [
+            "7.65"
+          ],
+          "alternative": [
+            "7.05"
+          ],
+          "before": [
+            "sobre",
+            "$",
+            "33.22",
+            ",",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Total",
+            "$",
+            "42.27"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            886,
+            887,
+            885,
+            886
+          ],
+          "spark": [
+            "Díores"
+          ],
+          "alternative": [
+            "Dolores"
+          ],
+          "before": [
+            "Total",
+            "$",
+            "16.69",
+            ".",
+            "5658"
+          ],
+          "after": [
+            "Ll",
+            ".",
+            "Rivera",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            934,
+            936,
+            933,
+            935
+          ],
+          "spark": [
+            "5678",
+            "Coracijo"
+          ],
+          "alternative": [
+            "5676",
+            "Coraclio"
+          ],
+          "before": [
+            "—",
+            "Total",
+            "$",
+            "30.16",
+            "."
+          ],
+          "after": [
+            "Ramos",
+            ".",
+            "—",
+            "Lote",
+            "14"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            974,
+            975,
+            973,
+            974
+          ],
+          "spark": [
+            "Portillo"
+          ],
+          "alternative": [
+            "Tortillo"
+          ],
+          "before": [
+            "$",
+            "10.39",
+            ".",
+            "5689",
+            "Elena"
+          ],
+          "after": [
+            "Vda",
+            ".",
+            "de",
+            "Trueba",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1025,
+            1026,
+            1024,
+            1025
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "10"
+          ],
+          "before": [
+            "Santos",
+            ".",
+            "—",
+            "Av",
+            "."
+          ],
+          "after": [
+            "o",
+            ".",
+            "de",
+            "Mayo",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1026,
+            1027,
+            1025,
+            1025
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "Av",
+            ".",
+            "1"
+          ],
+          "after": [
+            ".",
+            "de",
+            "Mayo",
+            "número",
+            "205"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1055,
+            1056,
+            1053,
+            1054
+          ],
+          "spark": [
+            "21.42"
+          ],
+          "alternative": [
+            "24.42"
+          ],
+          "before": [
+            "4.10",
+            ".",
+            "—",
+            "Total",
+            "$"
+          ],
+          "after": [
+            ".",
+            "5704",
+            "Alejandro",
+            "J",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1152,
+            1153,
+            1150,
+            1151
+          ],
+          "spark": [
+            "30.00"
+          ],
+          "alternative": [
+            "80.00"
+          ],
+          "before": [
+            "63",
+            ".",
+            "—",
+            "Renta",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Cuota",
+            "$",
+            "20.52"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1157,
+            1158,
+            1155,
+            1156
+          ],
+          "spark": [
+            "20.52"
+          ],
+          "alternative": [
+            "20.32"
+          ],
+          "before": [
+            "30.00",
+            ".",
+            "—",
+            "Cuota",
+            "$"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Agua",
+            "$",
+            "6.00"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1168,
+            1169,
+            1166,
+            1167
+          ],
+          "spark": [
+            "20.52"
+          ],
+          "alternative": [
+            "20.32"
+          ],
+          "before": [
+            ".",
+            "—",
+            "Federal",
+            "sobre",
+            "$"
+          ],
+          "after": [
+            ",",
+            "$",
+            "4.10",
+            ".",
+            "—"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20261228-014302-837715",
+  "plan_sha256": "124f1e7a3dc13f45139b0ef52e00306c992bd53eea3ca11215f648a585578fa1",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
