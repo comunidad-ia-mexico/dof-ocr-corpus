@@ -1,0 +1,1562 @@
+{
+  "source": {
+    "edition_id": "15121933-MAT",
+    "year": 1933,
+    "page": 1,
+    "path": "1933/12/15121933-MAT.pdf",
+    "pdf_sha256": "c5767d6e4ee289170b83687fd30eb03fbf6af852652512671779fbb8daf2682f",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15121933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-120211-282691/images/15121933-MAT-p0001.png",
+    "rendered_sha256": "62f9de177b5619fb4488f3db398706ba4179c7188e43dd6f5b756a61bf4e5b84",
+    "input_sha256": "62f9de177b5619fb4488f3db398706ba4179c7188e43dd6f5b756a61bf4e5b84",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "8fd632be0b249b78835f7792427173619a8dba941442635a70657381e9316200",
+    "output_sha256": "9e9d5115fba2e67d66994f122e852afb2af9479ff324eb19b288b14ba0f2ed36",
+    "finish_reason": "stop",
+    "tokens": 2306,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 15,
+      "number": 33,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              44,
+              3
+            ]
+          ],
+          []
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            44,
+            45,
+            44,
+            44
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "el",
+            "año",
+            "de",
+            "1884",
+            "."
+          ],
+          "after": [
+            "MEXICO",
+            ",",
+            "VIERNES",
+            "15",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            52,
+            53,
+            51,
+            52
+          ],
+          "spark": [
+            "1921"
+          ],
+          "alternative": [
+            "1933"
+          ],
+          "before": [
+            "VIERNES",
+            "15",
+            "DE",
+            "DICIEMBRE",
+            "DE"
+          ],
+          "after": [
+            "|",
+            "Tomo",
+            "LXXXI",
+            "|",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            53,
+            54,
+            52,
+            52
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "15",
+            "DE",
+            "DICIEMBRE",
+            "DE",
+            "1921"
+          ],
+          "after": [
+            "Tomo",
+            "LXXXI",
+            "|",
+            "Núm",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            56,
+            57,
+            54,
+            54
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "DE",
+            "1921",
+            "|",
+            "Tomo",
+            "LXXXI"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "38",
+            "SUMARIO",
+            "PODER"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            75,
+            76,
+            72,
+            73
+          ],
+          "spark": [
+            "Noviembre"
+          ],
+          "alternative": [
+            "noviembre"
+          ],
+          "before": [
+            "celebrada",
+            "el",
+            "día",
+            "veintinueve",
+            "de"
+          ],
+          "after": [
+            "de",
+            "mil",
+            "novecientos",
+            "treinta",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            82,
+            82,
+            79,
+            80
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "mil",
+            "novecientos",
+            "treinta",
+            "y",
+            "tres"
+          ],
+          "after": [
+            "PODER",
+            "EJECUTIVO",
+            "SECRETARIA",
+            "DE",
+            "HACIENDA"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            129,
+            130,
+            127,
+            127
+          ],
+          "spark": [
+            "787"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "los",
+            "adeudos",
+            "que",
+            "especifica"
+          ],
+          "after": [
+            "Circular",
+            "número",
+            "35",
+            "-",
+            "15"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            156,
+            157,
+            153,
+            154
+          ],
+          "spark": [
+            "1924"
+          ],
+          "alternative": [
+            "1934"
+          ],
+          "before": [
+            "el",
+            "mes",
+            "de",
+            "enero",
+            "de"
+          ],
+          "after": [
+            "787",
+            "Declaración",
+            "de",
+            "insubsistencia",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            157,
+            158,
+            154,
+            154
+          ],
+          "spark": [
+            "787"
+          ],
+          "alternative": [],
+          "before": [
+            "mes",
+            "de",
+            "enero",
+            "de",
+            "1924"
+          ],
+          "after": [
+            "Declaración",
+            "de",
+            "insubsistencia",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            167,
+            168,
+            163,
+            164
+          ],
+          "spark": [
+            "Retacollonario"
+          ],
+          "alternative": [
+            "Retacolonario"
+          ],
+          "before": [
+            "la",
+            "concesión",
+            "otorgada",
+            "al",
+            "Banco"
+          ],
+          "after": [
+            "de",
+            "Occidente",
+            ",",
+            "S",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            175,
+            176,
+            171,
+            171
+          ],
+          "spark": [
+            "788"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            191,
+            192,
+            186,
+            186
+          ],
+          "spark": [
+            "789"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            207,
+            208,
+            201,
+            201
+          ],
+          "spark": [
+            "789"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Guanajuato"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            223,
+            224,
+            216,
+            216
+          ],
+          "spark": [
+            "789"
+          ],
+          "alternative": [],
+          "before": [
+            "el",
+            "Estado",
+            "de",
+            "Nuevo",
+            "León"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            240,
+            241,
+            232,
+            232
+          ],
+          "spark": [
+            "789"
+          ],
+          "alternative": [],
+          "before": [
+            "el",
+            "Estado",
+            "de",
+            "Nuevo",
+            "León"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            248,
+            248,
+            239,
+            240
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "registro",
+            "fiscal",
+            "del",
+            "lote",
+            "minero"
+          ],
+          "after": [
+            "Continuación",
+            "de",
+            "Santa",
+            "María",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            252,
+            252,
+            244,
+            245
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "minero",
+            "Continuación",
+            "de",
+            "Santa",
+            "María"
+          ],
+          "after": [
+            "en",
+            "el",
+            "Territorio",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            259,
+            260,
+            252,
+            252
+          ],
+          "spark": [
+            "789"
+          ],
+          "alternative": [],
+          "before": [
+            "Territorio",
+            "de",
+            "la",
+            "Baja",
+            "California"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            275,
+            276,
+            267,
+            267
+          ],
+          "spark": [
+            "790"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Zacatecas"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            291,
+            292,
+            282,
+            282
+          ],
+          "spark": [
+            "790"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Zacatecas"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            306,
+            307,
+            296,
+            296
+          ],
+          "spark": [
+            "790"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Zacatecas"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            321,
+            322,
+            310,
+            310
+          ],
+          "spark": [
+            "790"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Zacatecas"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            339,
+            340,
+            327,
+            327
+          ],
+          "spark": [
+            "790"
+          ],
+          "alternative": [],
+          "before": [
+            "Territorio",
+            "de",
+            "la",
+            "Baja",
+            "California"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            356,
+            357,
+            343,
+            343
+          ],
+          "spark": [
+            "791"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            374,
+            375,
+            360,
+            360
+          ],
+          "spark": [
+            "791"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Guanajuato"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            390,
+            391,
+            375,
+            375
+          ],
+          "spark": [
+            "791"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Guanajuato"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            405,
+            406,
+            389,
+            389
+          ],
+          "spark": [
+            "791"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            421,
+            422,
+            404,
+            404
+          ],
+          "spark": [
+            "791"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            430,
+            431,
+            412,
+            413
+          ],
+          "spark": [
+            "Zénit"
+          ],
+          "alternative": [
+            "Zenit"
+          ],
+          "before": [
+            "fiscal",
+            "del",
+            "lote",
+            "minero",
+            "El"
+          ],
+          "after": [
+            ",",
+            "en",
+            "el",
+            "Estado",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            437,
+            438,
+            419,
+            419
+          ],
+          "spark": [
+            "792"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            453,
+            454,
+            434,
+            434
+          ],
+          "spark": [
+            "792"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            476,
+            476,
+            456,
+            457
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "registro",
+            "fiscal",
+            "del",
+            "lote",
+            "minero"
+          ],
+          "after": [
+            "Cuña",
+            "Tercera",
+            ",",
+            "en",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            478,
+            478,
+            459,
+            460
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "del",
+            "lote",
+            "minero",
+            "Cuña",
+            "Tercera"
+          ],
+          "after": [
+            ",",
+            "en",
+            "el",
+            "Estado",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            485,
+            485,
+            467,
+            468
+          ],
+          "spark": [],
+          "alternative": [
+            "786"
+          ],
+          "before": [
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca",
+            "792"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            539,
+            539,
+            522,
+            523
+          ],
+          "spark": [],
+          "alternative": [
+            "787"
+          ],
+          "before": [
+            "el",
+            "Estado",
+            "de",
+            "Oaxaca",
+            "793"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            558,
+            558,
+            542,
+            543
+          ],
+          "spark": [],
+          "alternative": [
+            "787"
+          ],
+          "before": [
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "793"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            565,
+            565,
+            550,
+            551
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "registro",
+            "fiscal",
+            "del",
+            "lote",
+            "minero"
+          ],
+          "after": [
+            "Continuación",
+            "de",
+            "Alejandra",
+            ",",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            568,
+            568,
+            554,
+            555
+          ],
+          "spark": [],
+          "alternative": [
+            "\""
+          ],
+          "before": [
+            "lote",
+            "minero",
+            "Continuación",
+            "de",
+            "Alejandra"
+          ],
+          "after": [
+            ",",
+            "en",
+            "el",
+            "Territorio",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            577,
+            577,
+            564,
+            565
+          ],
+          "spark": [],
+          "alternative": [
+            "788"
+          ],
+          "before": [
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "793"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            594,
+            594,
+            582,
+            583
+          ],
+          "spark": [],
+          "alternative": [
+            "789"
+          ],
+          "before": [
+            "el",
+            "Estado",
+            "de",
+            "Zacatecas",
+            "793"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            611,
+            611,
+            600,
+            601
+          ],
+          "spark": [],
+          "alternative": [
+            "789"
+          ],
+          "before": [
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "794"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            628,
+            628,
+            618,
+            619
+          ],
+          "spark": [],
+          "alternative": [
+            "789"
+          ],
+          "before": [
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "794"
+          ],
+          "after": [
+            "Cancelación",
+            "del",
+            "registro",
+            "fiscal",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            645,
+            645,
+            636,
+            637
+          ],
+          "spark": [],
+          "alternative": [
+            "790"
+          ],
+          "before": [
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "794"
+          ],
+          "after": [
+            "SECRETARIA",
+            "DE",
+            "AGRICULTURA",
+            "Y",
+            "FOMENTO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            659,
+            660,
+            651,
+            652
+          ],
+          "spark": [
+            "Partimonio"
+          ],
+          "alternative": [
+            "Patrimonio"
+          ],
+          "before": [
+            "aplicación",
+            "de",
+            "la",
+            "Ley",
+            "del"
+          ],
+          "after": [
+            "Parcelario",
+            "Ejidal",
+            ",",
+            "en",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            742,
+            743,
+            734,
+            735
+          ],
+          "spark": [
+            "Alvaro"
+          ],
+          "alternative": [
+            "Álvaro"
+          ],
+          "before": [
+            "nombrado",
+            "Notario",
+            "Público",
+            "de",
+            "Villa"
+          ],
+          "after": [
+            "Obregón",
+            "D",
+            ".",
+            "F",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            757,
+            757,
+            749,
+            750
+          ],
+          "spark": [],
+          "alternative": [
+            "797"
+          ],
+          "before": [
+            "Luis",
+            "B",
+            ".",
+            "Varela",
+            "796"
+          ],
+          "after": [
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales",
+            "797"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            761,
+            762,
+            754,
+            755
+          ],
+          "spark": [
+            "797"
+          ],
+          "alternative": [
+            "805"
+          ],
+          "before": [
+            "796",
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales"
+          ],
+          "after": [
+            "a",
+            "808",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            762,
+            764,
+            755,
+            755
+          ],
+          "spark": [
+            "a",
+            "808"
+          ],
+          "alternative": [],
+          "before": [
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales",
+            "797"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "del",
+            "registro",
+            "fiscal",
+            "del",
+            "lote",
+            "minero",
+            "La",
+            "Ventanilla"
+          ],
+          177,
+          172
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-120211-282691",
+  "plan_sha256": "5809575c93706cc7a7d86c64e8ab2b2e99bf91032c010c2f9cd6113e13c12b16",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

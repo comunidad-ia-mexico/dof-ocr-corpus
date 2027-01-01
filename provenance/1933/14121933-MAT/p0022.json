@@ -1,0 +1,73 @@
+{
+  "source": {
+    "edition_id": "14121933-MAT",
+    "year": 1933,
+    "page": 22,
+    "path": "1933/12/14121933-MAT.pdf",
+    "pdf_sha256": "3e9b6e9f038c626e4f4a7738e1f48ac90e9c2beaa8dc4055542d953c093ef4f5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14121933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-120211-282691/images/14121933-MAT-p0022.png",
+    "rendered_sha256": "2e5575fd18f82dd003d2f807076ae13e28e39e46fa198ab141a48766d6f6026b",
+    "input_sha256": "2e5575fd18f82dd003d2f807076ae13e28e39e46fa198ab141a48766d6f6026b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6e216866bcdbc60986eb03bd7a36aa0133d4d2faa30cc141f8e075760a24a2c3",
+    "output_sha256": "bdf406924de541ae7454f66839015808a553e62aa6ddbf9f156254e229d2879d",
+    "finish_reason": "stop",
+    "tokens": 2070,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 1,
+    "flags": [
+      "number-format"
+    ],
+    "reasons": [
+      "number-format"
+    ],
+    "counts": {
+      "number-format": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.142,988.86",
+          "1.160,563.80",
+          "1.262,451.63",
+          "1.288,415.48",
+          "1.320,805.07"
+        ]
+      ]
+    ],
+    "retry": false
+  },
+  "attempt": "production-20270101-120211-282691",
+  "plan_sha256": "5809575c93706cc7a7d86c64e8ab2b2e99bf91032c010c2f9cd6113e13c12b16",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

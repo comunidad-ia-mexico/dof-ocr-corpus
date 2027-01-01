@@ -1,0 +1,565 @@
+{
+  "source": {
+    "edition_id": "08121933-MAT",
+    "year": 1933,
+    "page": 3,
+    "path": "1933/12/08121933-MAT.pdf",
+    "pdf_sha256": "1b32a3915b4f045d4f9385934f963278be6e18cbfc23eeb6a92cec985128af88",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08121933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-120211-282691/images/08121933-MAT-p0003.png",
+    "rendered_sha256": "cd9bcca9cb3353f1d9475bf98f80439c3339a341c0e91f5e430bdcbf991b4b7d",
+    "input_sha256": "cd9bcca9cb3353f1d9475bf98f80439c3339a341c0e91f5e430bdcbf991b4b7d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6209f112666b9c2e7a230fd36536c86a98ba9cab2fc0c13b44226572c8cbb50e",
+    "output_sha256": "537d21045d4114399462f37c434676ee529c450f17f3a30153644f78416c97f2",
+    "finish_reason": "stop",
+    "tokens": 1932,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "number": 12,
+      "text": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          48
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              51,
+              6
+            ]
+          ],
+          [
+            [
+              51,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "121",
+          [
+            [
+              1,
+              "65.",
+              ""
+            ]
+          ],
+          [
+            [
+              1,
+              "40.",
+              ""
+            ],
+            [
+              1,
+              "65.",
+              ""
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            5,
+            6,
+            5,
+            6
+          ],
+          "spark": [
+            "1905"
+          ],
+          "alternative": [
+            "1933"
+          ],
+          "before": [
+            "Viernes",
+            "8",
+            "de",
+            "diciembre",
+            "de"
+          ],
+          "after": [
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "688",
+            "Numeración"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            10
+          ],
+          "spark": [
+            "688"
+          ],
+          "alternative": [
+            "683"
+          ],
+          "before": [
+            "de",
+            "1905",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Numeración",
+            "ordenada",
+            "por",
+            "este",
+            "Decreto"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            28,
+            29,
+            28,
+            29
+          ],
+          "spark": [
+            "1883"
+          ],
+          "alternative": [
+            "1889"
+          ],
+          "before": [
+            ".",
+            "Orozco",
+            "(",
+            "1856",
+            "-"
+          ],
+          "after": [
+            ")",
+            "Proyecto",
+            "Gobi",
+            ".",
+            "Corb"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            31,
+            32,
+            31,
+            32
+          ],
+          "spark": [
+            "Gobi"
+          ],
+          "alternative": [
+            "Gob"
+          ],
+          "before": [
+            "1856",
+            "-",
+            "1883",
+            ")",
+            "Proyecto"
+          ],
+          "after": [
+            ".",
+            "Corb",
+            ".",
+            "Est",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            33,
+            34,
+            33,
+            34
+          ],
+          "spark": [
+            "Corb"
+          ],
+          "alternative": [
+            "Crl"
+          ],
+          "before": [
+            "1883",
+            ")",
+            "Proyecto",
+            "Gobi",
+            "."
+          ],
+          "after": [
+            ".",
+            "Est",
+            ".",
+            "Cantú",
+            "1917"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            63,
+            64,
+            63,
+            64
+          ],
+          "spark": [
+            "5"
+          ],
+          "alternative": [
+            "x"
+          ],
+          "before": [
+            "Quinta",
+            ".",
+            "37",
+            ".",
+            "58"
+          ],
+          "after": [
+            "173",
+            "38",
+            ".",
+            "57",
+            "x"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            79,
+            80,
+            79,
+            80
+          ],
+          "spark": [
+            "124"
+          ],
+          "alternative": [
+            "121"
+          ],
+          "before": [
+            "139",
+            "40",
+            ".",
+            "55",
+            "7"
+          ],
+          "after": [
+            "41",
+            ".",
+            "54",
+            "13",
+            "107"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            163,
+            164,
+            163,
+            164
+          ],
+          "spark": [
+            "174"
+          ],
+          "alternative": [
+            "171"
+          ],
+          "before": [
+            "56",
+            ".",
+            "64",
+            "65",
+            "x"
+          ],
+          "after": [
+            "Entre",
+            "Calles",
+            "Sexta",
+            "y",
+            "Séptima"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            200,
+            201,
+            200,
+            201
+          ],
+          "spark": [
+            "90"
+          ],
+          "alternative": [
+            "99"
+          ],
+          "before": [
+            "109",
+            "62",
+            ".",
+            "66",
+            "21"
+          ],
+          "after": [
+            "63",
+            ".",
+            "110",
+            "111",
+            "27"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            222,
+            223
+          ],
+          "spark": [
+            "44"
+          ],
+          "alternative": [
+            "41"
+          ],
+          "before": [
+            "45",
+            "110",
+            "65",
+            ".",
+            "76"
+          ],
+          "after": [
+            "121",
+            "66",
+            ".",
+            "77",
+            "77"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            235,
+            236,
+            235,
+            235
+          ],
+          "spark": [
+            "155"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "78",
+            "79",
+            "78",
+            "79"
+          ],
+          "after": [
+            "68",
+            ".",
+            "80",
+            "x",
+            "176"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            263,
+            264,
+            262,
+            262
+          ],
+          "spark": [
+            "143"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "85",
+            "86",
+            "85",
+            "86"
+          ],
+          "after": [
+            "72",
+            ".",
+            "83",
+            "83",
+            "83"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            270,
+            271,
+            268,
+            268
+          ],
+          "spark": [
+            "120"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "83",
+            "83",
+            "83",
+            "84"
+          ],
+          "after": [
+            "Entre",
+            "Calles",
+            "Novena",
+            "y",
+            "Décima"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            301,
+            307,
+            298,
+            298
+          ],
+          "spark": [
+            "Copia",
+            "DOF",
+            "3",
+            "-",
+            "16",
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "95",
+            "96",
+            "x",
+            "178"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-120211-282691",
+  "plan_sha256": "5809575c93706cc7a7d86c64e8ab2b2e99bf91032c010c2f9cd6113e13c12b16",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,229 @@
+{
+  "source": {
+    "edition_id": "27121933-MAT",
+    "year": 1933,
+    "page": 5,
+    "path": "1933/12/27121933-MAT.pdf",
+    "pdf_sha256": "7a14aa1ea8fd983e76509d6d6a4422ac2a4a6db5a9b1a30ccec25c0935da0bcf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27121933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-120211-282691/images/27121933-MAT-p0005.png",
+    "rendered_sha256": "a29b2419aa229aaafc911ebf69979db0a4387f0e6834a51bee793d632fa0bb3f",
+    "input_sha256": "a29b2419aa229aaafc911ebf69979db0a4387f0e6834a51bee793d632fa0bb3f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3a0cb442ab36d8468c9bd0856faed6e8173e6b51caf152e3aa3d91e91e2d48dc",
+    "output_sha256": "26b718725b88ff6964c5f1260716b0e30a3ea2c548e789f4143887356d36cbfc",
+    "finish_reason": "stop",
+    "tokens": 3602,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 1,
+      "number": 4
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              38,
+              10
+            ]
+          ],
+          [
+            [
+              37,
+              10
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 0.0211806",
+          [
+            [
+              1,
+              "$ 0.0228042",
+              "Dens."
+            ]
+          ],
+          [
+            [
+              1,
+              "Factor: $ 0.0228042",
+              "Dens."
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            233,
+            234,
+            233,
+            234
+          ],
+          "spark": [
+            "3.986"
+          ],
+          "alternative": [
+            "2.986"
+          ],
+          "before": [
+            ".",
+            "988",
+            "1.778",
+            ".",
+            "921"
+          ],
+          "after": [
+            ".",
+            "955",
+            "2.211",
+            ".",
+            "921"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            478,
+            479,
+            478,
+            479
+          ],
+          "spark": [
+            "2.578"
+          ],
+          "alternative": [
+            "2.576"
+          ],
+          "before": [
+            ".",
+            "972",
+            "2.117",
+            ".",
+            "939"
+          ],
+          "after": [
+            ".",
+            "939",
+            "2.816",
+            ".",
+            "973"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            523,
+            523,
+            523,
+            525
+          ],
+          "spark": [],
+          "alternative": [
+            "$",
+            "0.0228042"
+          ],
+          "before": [
+            ".",
+            "977",
+            "2.011",
+            "Factor",
+            ":"
+          ],
+          "after": [
+            "Factor",
+            ":",
+            "$",
+            "0.0228042",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            525,
+            527,
+            527,
+            527
+          ],
+          "spark": [
+            "$",
+            "0.0228042"
+          ],
+          "alternative": [],
+          "before": [
+            "2.011",
+            "Factor",
+            ":",
+            "Factor",
+            ":"
+          ],
+          "after": [
+            "$",
+            "0.0211806",
+            "México",
+            ",",
+            "D"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-120211-282691",
+  "plan_sha256": "5809575c93706cc7a7d86c64e8ab2b2e99bf91032c010c2f9cd6113e13c12b16",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

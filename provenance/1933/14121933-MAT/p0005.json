@@ -1,0 +1,332 @@
+{
+  "source": {
+    "edition_id": "14121933-MAT",
+    "year": 1933,
+    "page": 5,
+    "path": "1933/12/14121933-MAT.pdf",
+    "pdf_sha256": "3e9b6e9f038c626e4f4a7738e1f48ac90e9c2beaa8dc4055542d953c093ef4f5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14121933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-120211-282691/images/14121933-MAT-p0005.png",
+    "rendered_sha256": "ded16abdade8aa11908ed4005e1f1f21c8a453782a42abce304e797c9a5747b5",
+    "input_sha256": "ded16abdade8aa11908ed4005e1f1f21c8a453782a42abce304e797c9a5747b5",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3e0722b923bdf31fdbba8c7d66e3d48d40191e4e32106454adb32f0285bb6a11",
+    "output_sha256": "378a98b97bef143200ecb3cddf7f44dcb690331029ef6810077102c76edc39c5",
+    "finish_reason": "stop",
+    "tokens": 2373,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 3,
+      "number": 1,
+      "text": 4
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              50,
+              3
+            ],
+            [
+              19,
+              3
+            ]
+          ],
+          [
+            [
+              50,
+              3
+            ],
+            [
+              7,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 0.07",
+          [
+            [
+              1,
+              "Grafito amorfo.",
+              "Valor oficial por kgmo."
+            ],
+            [
+              1,
+              "Manganeso.",
+              "Valor oficial por kgmo."
+            ]
+          ],
+          [
+            [
+              1,
+              "Grafito amorfó.",
+              "Valor oficial por kgmo."
+            ],
+            [
+              1,
+              "Manganeso.",
+              "Valor oficial por kgmo."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 4.13",
+          [
+            [
+              1,
+              "Estaño.",
+              "Valor oficial por kgmo."
+            ]
+          ],
+          [
+            [
+              1,
+              "Estanio.",
+              "Valor oficial por kgmo."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "0.9",
+          [
+            [
+              1,
+              "Impuro",
+              "Cuotas %"
+            ],
+            [
+              2,
+              "Atinado",
+              "Cuotas %"
+            ]
+          ],
+          [
+            [
+              1,
+              "Impuro",
+              "Cuotas %"
+            ],
+            [
+              2,
+              "Afinado",
+              "Cuotas %"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            56,
+            57,
+            56,
+            57
+          ],
+          "spark": [
+            "0.32"
+          ],
+          "alternative": [
+            "0.82"
+          ],
+          "before": [
+            "Arsénico",
+            "blanco",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "Impuro",
+            "0.9",
+            "Refinado",
+            "0.8",
+            "Bismuto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            105,
+            106,
+            105,
+            106
+          ],
+          "spark": [
+            "Estaño"
+          ],
+          "alternative": [
+            "Estanio"
+          ],
+          "before": [
+            "naturales",
+            "1.5",
+            "En",
+            "concentrados",
+            "1.4"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "4.13",
+            "En"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            119,
+            120,
+            119,
+            120
+          ],
+          "spark": [
+            "amorfo"
+          ],
+          "alternative": [
+            "amorfó"
+          ],
+          "before": [
+            "concentrados",
+            "2.0",
+            "Metálico",
+            "1.5",
+            "Grafito"
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "0.07",
+            "En"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            246,
+            245,
+            246
+          ],
+          "spark": [
+            "Atinado"
+          ],
+          "alternative": [
+            "Afinado"
+          ],
+          "before": [
+            "%",
+            "En",
+            "barras",
+            "impuras",
+            "1.1"
+          ],
+          "after": [
+            "0.9",
+            "El",
+            "carbón",
+            "mineral",
+            "pagará"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            379,
+            380,
+            379,
+            379
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "108",
+            "\"",
+            "28",
+            "\""
+          ],
+          "after": [
+            "225",
+            ".",
+            "ACUERDO",
+            "En",
+            "virtud"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-120211-282691",
+  "plan_sha256": "5809575c93706cc7a7d86c64e8ab2b2e99bf91032c010c2f9cd6113e13c12b16",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
