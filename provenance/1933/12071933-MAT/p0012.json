@@ -1,0 +1,190 @@
+{
+  "source": {
+    "edition_id": "12071933-MAT",
+    "year": 1933,
+    "page": 12,
+    "path": "1933/07/12071933-MAT.pdf",
+    "pdf_sha256": "1c3828bac5de8eb829e22a480bb943897273d6f0157f8cfd95b7395def52f4da",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12071933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-090707-994866/images/12071933-MAT-p0012.png",
+    "rendered_sha256": "1e15b6e54692be86fe6a150948cf01fdb41f5c645d261a2ffecda564f793c1a7",
+    "input_sha256": "1e15b6e54692be86fe6a150948cf01fdb41f5c645d261a2ffecda564f793c1a7",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4f441075959b5b806b1cbc97c6ad571aaed6012c54cb413d664b8fd6eb3e4baf",
+    "output_sha256": "ee4448855de0c1595a095c9a1662d1c5ac6b2b0b69312e2ef740996f9734021e",
+    "finish_reason": "stop",
+    "tokens": 2050,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 4
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            71,
+            72,
+            71,
+            72
+          ],
+          "spark": [
+            "constitúan"
+          ],
+          "alternative": [
+            "constituían"
+          ],
+          "before": [
+            "comunicadas",
+            "las",
+            "tres",
+            "casas",
+            "que"
+          ],
+          "after": [
+            "parte",
+            "del",
+            "convento",
+            "y",
+            "sus"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            242,
+            243,
+            242,
+            243
+          ],
+          "spark": [
+            "caen"
+          ],
+          "alternative": [
+            "caían"
+          ],
+          "before": [
+            "tienen",
+            "varias",
+            "comunicaciones",
+            "tapadas",
+            "que"
+          ],
+          "after": [
+            "a",
+            "algún",
+            "lugar",
+            "que",
+            "no"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            759,
+            760,
+            759,
+            760
+          ],
+          "spark": [
+            "construido"
+          ],
+          "alternative": [
+            "construído"
+          ],
+          "before": [
+            "otro",
+            "edificio",
+            "que",
+            "hubiere",
+            "sido"
+          ],
+          "after": [
+            "o",
+            "destinado",
+            "a",
+            "la",
+            "administración"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1527,
+            1528,
+            1527,
+            1528
+          ],
+          "spark": [
+            "solicitando"
+          ],
+          "alternative": [
+            "suplicando"
+          ],
+          "before": [
+            "Código",
+            "Federal",
+            "de",
+            "Procedimientos",
+            "Civiles"
+          ],
+          "after": [
+            "que",
+            "el",
+            "término",
+            "de",
+            "la"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-090707-994866",
+  "plan_sha256": "5f1cc100f68eebb0bfddef1ac8357332b37cfbeed3e9a6b4997748c990a6c37b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

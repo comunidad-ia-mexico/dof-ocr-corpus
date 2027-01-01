@@ -1,0 +1,544 @@
+{
+  "source": {
+    "edition_id": "27061933-MAT",
+    "year": 1933,
+    "page": 8,
+    "path": "1933/06/27061933-MAT.pdf",
+    "pdf_sha256": "810f05185ddac01ae22a1f02ee79541cd6cf41c50cbd40efc855da0b7df8c61a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27061933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-090707-994866/images/27061933-MAT-p0008.png",
+    "rendered_sha256": "96ed1960a77572ffd26d9d885877e64f72b2a7046ad5465dadd2ad70bbc5cae3",
+    "input_sha256": "96ed1960a77572ffd26d9d885877e64f72b2a7046ad5465dadd2ad70bbc5cae3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "21d39b81094f84553ff831462f201e34f152a16a7ea7ac40ea6af4450ba8e0b6",
+    "output_sha256": "9c2b4dbd6395223f084e0f769861e9961a8ff10113128f48925e7f54de09ca05",
+    "finish_reason": "stop",
+    "tokens": 2690,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 10,
+      "number": 2,
+      "block": 1
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          82
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              43,
+              7
+            ]
+          ],
+          [
+            [
+              42,
+              9
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1,600.00",
+          [
+            [
+              1,
+              "(725.2)",
+              "Cuotas asignadas"
+            ],
+            [
+              1,
+              "(727.2)",
+              "Cuotas asignadas"
+            ]
+          ],
+          [
+            [
+              1,
+              "(725.2)",
+              "column 9"
+            ],
+            [
+              1,
+              "(727.2)",
+              "Cuotas asignadas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            32,
+            33,
+            32,
+            33
+          ],
+          "spark": [
+            "Paris"
+          ],
+          "alternative": [
+            "París"
+          ],
+          "before": [
+            "$",
+            "50.00",
+            ",",
+            ",",
+            "15"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Trujillo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            345,
+            346,
+            345,
+            346
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [
+            "Colmena"
+          ],
+          "before": [
+            ",",
+            ",",
+            "9",
+            "{",
+            "Barrón"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            346,
+            356,
+            346,
+            346
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "}"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "9",
+            "{",
+            "Barrón",
+            "."
+          ],
+          "after": [
+            "V",
+            ".",
+            "Iturbide",
+            ",",
+            "Barrón"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            360,
+            350,
+            351
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "}",
+            "V",
+            ".",
+            "Iturbide",
+            ","
+          ],
+          "after": [
+            "Barrón",
+            "Colmena",
+            ",",
+            "S",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            368,
+            369,
+            359,
+            359
+          ],
+          "spark": [
+            "9,000.00"
+          ],
+          "alternative": [],
+          "before": [
+            "S",
+            ".",
+            "A",
+            ".",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "Colmena",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            370,
+            371,
+            360,
+            361
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            "9,000.00"
+          ],
+          "before": [
+            "A",
+            ".",
+            ",",
+            "9,000.00",
+            ","
+          ],
+          "after": [
+            "Colmena",
+            ".",
+            ".",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            371,
+            383,
+            361,
+            361
+          ],
+          "spark": [
+            "Colmena",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "}"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ",",
+            "9,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "(",
+            "725.2",
+            ")",
+            "10",
+            "Miraflores"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            451,
+            451,
+            429,
+            430
+          ],
+          "spark": [],
+          "alternative": [
+            "Jauja"
+          ],
+          "before": [
+            "(",
+            "723.2",
+            ")",
+            "1",
+            "Bellavista"
+          ],
+          "after": [
+            "Tepic",
+            "Nayarit",
+            "Sucesores",
+            "de",
+            "Aguirre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            457,
+            457,
+            436,
+            437
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Nayarit",
+            "Sucesores",
+            "de",
+            "Aguirre",
+            ","
+          ],
+          "after": [
+            "4,500.00",
+            ",",
+            ",",
+            "2",
+            "Jauja"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            461,
+            462,
+            441,
+            441
+          ],
+          "spark": [
+            "Jauja"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "4,500.00",
+            ",",
+            ",",
+            "2"
+          ],
+          "after": [
+            "(",
+            "721.2",
+            ")",
+            "1",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            477,
+            477,
+            456,
+            457
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "León",
+            "V",
+            ".",
+            "Rivero",
+            "Sucrs"
+          ],
+          "after": [
+            ",",
+            ",",
+            "5,500.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            495,
+            496,
+            475,
+            476
+          ],
+          "spark": [
+            "Suces"
+          ],
+          "alternative": [
+            "Sucs"
+          ],
+          "before": [
+            ".",
+            "Cantú",
+            "Treviño",
+            "Hnos",
+            "."
+          ],
+          "after": [
+            ".",
+            ",",
+            ",",
+            "700.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            715,
+            716,
+            695,
+            696
+          ],
+          "spark": [
+            "Iridin"
+          ],
+          "alternative": [
+            "Iridín"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Pablo"
+          ],
+          "after": [
+            ",",
+            ",",
+            "100.00",
+            "La",
+            "imagen"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-090707-994866",
+  "plan_sha256": "5f1cc100f68eebb0bfddef1ac8357332b37cfbeed3e9a6b4997748c990a6c37b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

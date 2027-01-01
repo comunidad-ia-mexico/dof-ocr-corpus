@@ -1,0 +1,220 @@
+{
+  "source": {
+    "edition_id": "24061933-MAT",
+    "year": 1933,
+    "page": 4,
+    "path": "1933/06/24061933-MAT.pdf",
+    "pdf_sha256": "6c6061e03d7f294744a26dc3195fdb96f3646cc391db9b9e462fab879be5385e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24061933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-090707-994866/images/24061933-MAT-p0004.png",
+    "rendered_sha256": "751a6caba126a9ccfd364bece6708c749fb5606ddae30823bf7648151561e895",
+    "input_sha256": "751a6caba126a9ccfd364bece6708c749fb5606ddae30823bf7648151561e895",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ac39b6269f6a88eac231d369d00a71f3e6148a1d9883bf4d26b1d11b7cbdf530",
+    "output_sha256": "bd2a1e25f9260ff749796580c0b34a4dbff0f6e65a0a0ea531e4267137c3cda1",
+    "finish_reason": "stop",
+    "tokens": 1677,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 5
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de junio de 1931"
+      ],
+      [
+        "date",
+        "full",
+        "31 de junio de 1931"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [],
+          "before": [],
+          "after": [
+            "740",
+            "\"",
+            "DIARIO",
+            "OFICIAL",
+            "Sábado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2,
+            3,
+            1,
+            1
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [],
+          "before": [
+            "\"",
+            "740"
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Sábado",
+            "24",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            179,
+            176,
+            177
+          ],
+          "spark": [
+            "denuncio"
+          ],
+          "alternative": [
+            "denuncia"
+          ],
+          "before": [
+            "se",
+            "trata",
+            ",",
+            "para",
+            "nuevo"
+          ],
+          "after": [
+            ",",
+            "en",
+            "el",
+            "tramo",
+            "indicado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            704,
+            705,
+            702,
+            703
+          ],
+          "spark": [
+            "Cuyamaloya"
+          ],
+          "alternative": [
+            "Cuyamaloja"
+          ],
+          "before": [
+            "y",
+            "señaló",
+            "la",
+            "hacienda",
+            "de"
+          ],
+          "after": [
+            "como",
+            "única",
+            "finca",
+            "afectable",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            971,
+            972,
+            969,
+            970
+          ],
+          "spark": [
+            "presumé"
+          ],
+          "alternative": [
+            "presume"
+          ],
+          "before": [
+            "no",
+            "lo",
+            "fueron",
+            "y",
+            "se"
+          ],
+          "after": [
+            "integradas",
+            "por",
+            "terrenos",
+            "de",
+            "monte"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-090707-994866",
+  "plan_sha256": "5f1cc100f68eebb0bfddef1ac8357332b37cfbeed3e9a6b4997748c990a6c37b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

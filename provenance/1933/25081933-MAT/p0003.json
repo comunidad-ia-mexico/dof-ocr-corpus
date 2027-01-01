@@ -1,0 +1,304 @@
+{
+  "source": {
+    "edition_id": "25081933-MAT",
+    "year": 1933,
+    "page": 3,
+    "path": "1933/08/25081933-MAT.pdf",
+    "pdf_sha256": "2ac9249ca08a4b0a8cc8be5e5bd6ca2c0c6cd4e2ceb9de04ffdb64897da64ed2",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25081933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-090707-994866/images/25081933-MAT-p0003.png",
+    "rendered_sha256": "bcfd86a908c47fe631dedac7091d252fd6855a0e1dc4629b12b842c1e4aff279",
+    "input_sha256": "bcfd86a908c47fe631dedac7091d252fd6855a0e1dc4629b12b842c1e4aff279",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9ac354dc6111c069862b82c7eb989161c4638d289f3bbdfcbb1426dff748c03f",
+    "output_sha256": "78088d181aeb2ff2b0af4cc51169b9ad5b6a0a15341af481838d3b8f83ed7d8b",
+    "finish_reason": "stop",
+    "tokens": 3739,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 2,
+      "text": 2,
+      "number": 1,
+      "block": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              39,
+              10
+            ]
+          ],
+          [
+            [
+              38,
+              10
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 0.0163098",
+          [
+            [
+              1,
+              "$ 0.0178678",
+              "Dens."
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Dens."
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ".935",
+          [
+            [
+              1,
+              ".917",
+              "Dens."
+            ],
+            [
+              1,
+              ".935",
+              "Dens."
+            ]
+          ],
+          [
+            [
+              1,
+              ".935",
+              "Dens."
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            82,
+            92,
+            82,
+            82
+          ],
+          "spark": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Cuota",
+            "Dens",
+            ".",
+            "Cuota"
+          ],
+          "after": [
+            ".",
+            "910",
+            "2.536",
+            ".",
+            "944"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            210,
+            211,
+            200,
+            201
+          ],
+          "spark": [
+            "935"
+          ],
+          "alternative": [
+            "985"
+          ],
+          "before": [
+            "2.527",
+            ".",
+            "951",
+            "1.973",
+            "."
+          ],
+          "after": [
+            "1.418",
+            ".",
+            "918",
+            "2.393",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            555,
+            556,
+            545,
+            546
+          ],
+          "spark": [
+            "México"
+          ],
+          "alternative": [
+            "CANCELACION"
+          ],
+          "before": [
+            ":",
+            "$",
+            "0.0178678",
+            "$",
+            "0.0163098"
+          ],
+          "after": [
+            ",",
+            "D",
+            ".",
+            "F",
+            "."
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            556,
+            577,
+            546,
+            546
+          ],
+          "spark": [
+            ",",
+            "D",
+            ".",
+            "F",
+            ".",
+            ",",
+            "agosto",
+            "de",
+            "1933",
+            ".",
+            "C",
+            "A",
+            "N",
+            "C",
+            "E",
+            "L",
+            "A",
+            "C",
+            "I",
+            "O",
+            "N"
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "0.0178678",
+            "$",
+            "0.0163098",
+            "México"
+          ],
+          "after": [
+            "del",
+            "registro",
+            "fiscal",
+            "del",
+            "lote"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-090707-994866",
+  "plan_sha256": "5f1cc100f68eebb0bfddef1ac8357332b37cfbeed3e9a6b4997748c990a6c37b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

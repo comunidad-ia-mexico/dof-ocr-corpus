@@ -1,0 +1,286 @@
+{
+  "source": {
+    "edition_id": "15061933-MAT",
+    "year": 1933,
+    "page": 6,
+    "path": "1933/06/15061933-MAT.pdf",
+    "pdf_sha256": "0d1ea3b3c7a3ee900191d79ad5e19cb9b903afcb9e8f01f57015091dde874389",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15061933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-090707-994866/images/15061933-MAT-p0006.png",
+    "rendered_sha256": "271e2533091deec784beca1b0f0b4499bf4ccb4545ee7424fdff8dd1131f25c0",
+    "input_sha256": "271e2533091deec784beca1b0f0b4499bf4ccb4545ee7424fdff8dd1131f25c0",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d605fb464e0d646719fa223361f697bf819e8d99415f8a9bd87d9f2c3cf4fc15",
+    "output_sha256": "1f0223e939a506d46b8a76f6f3af4b0afbf005fdf246aa28893b91b5f94e0bb9",
+    "finish_reason": "stop",
+    "tokens": 3372,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 1,
+      "legal": 1,
+      "number": 5,
+      "text": 1
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          ",, 0.0231",
+          [
+            [
+              2,
+              "Rumanía",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ],
+          [
+            [
+              2,
+              "Rumania",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ]
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "fracción I",
+            "artículo 89",
+            "Expediente 621/1.",
+            "artículo 19"
+          ],
+          [
+            "fracción I",
+            "artículo 89",
+            "Expediente 621/1.",
+            "artículo 1º"
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "spark": [],
+          "alternative": [
+            "638"
+          ],
+          "before": [],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Jueves",
+            "15",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            301,
+            301,
+            302,
+            303
+          ],
+          "spark": [],
+          "alternative": [
+            "1"
+          ],
+          "before": [
+            "lo",
+            "dispuesto",
+            "en",
+            "el",
+            "artículo"
+          ],
+          "after": [
+            "19",
+            "del",
+            "Decreto",
+            "de",
+            "30"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            301,
+            302,
+            303,
+            304
+          ],
+          "spark": [
+            "19"
+          ],
+          "alternative": [
+            "º"
+          ],
+          "before": [
+            "lo",
+            "dispuesto",
+            "en",
+            "el",
+            "artículo"
+          ],
+          "after": [
+            "del",
+            "Decreto",
+            "de",
+            "30",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            422,
+            423,
+            424,
+            425
+          ],
+          "spark": [
+            "0.9074"
+          ],
+          "alternative": [
+            "0.9071"
+          ],
+          "before": [
+            "Hongkong",
+            ")",
+            "Dólar",
+            ",",
+            ","
+          ],
+          "after": [
+            "China",
+            "(",
+            "Shanghai",
+            ")",
+            "Yuan"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            482,
+            483,
+            484,
+            485
+          ],
+          "spark": [
+            "0.6572"
+          ],
+          "alternative": [
+            "0.0572"
+          ],
+          "before": [
+            "0.9506",
+            "Finlandia",
+            "Markka",
+            ",",
+            ","
+          ],
+          "after": [
+            "Francia",
+            "Franco",
+            ",",
+            ",",
+            "0.1560"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            677,
+            678,
+            679,
+            680
+          ],
+          "spark": [
+            "Rumanía"
+          ],
+          "alternative": [
+            "Rumania"
+          ],
+          "before": [
+            "Dominicana",
+            "Dólar",
+            ",",
+            ",",
+            "3.2500"
+          ],
+          "after": [
+            "Leu",
+            ",",
+            ",",
+            "0.0231",
+            "Rusia"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-090707-994866",
+  "plan_sha256": "5f1cc100f68eebb0bfddef1ac8357332b37cfbeed3e9a6b4997748c990a6c37b",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
