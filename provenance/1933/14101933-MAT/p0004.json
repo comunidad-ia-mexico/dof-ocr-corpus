@@ -1,0 +1,348 @@
+{
+  "source": {
+    "edition_id": "14101933-MAT",
+    "year": 1933,
+    "page": 4,
+    "path": "1933/10/14101933-MAT.pdf",
+    "pdf_sha256": "870b3496c5aa4e734cc7bdfba386f29ea955de6d5ee2aa400d34be4fab19fcfb",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=14101933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-103412-958282/images/14101933-MAT-p0004.png",
+    "rendered_sha256": "15e16f47f2e89129efac79ede8f39178334d091276920a7bafe55304e8af0631",
+    "input_sha256": "15e16f47f2e89129efac79ede8f39178334d091276920a7bafe55304e8af0631",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "cb1adf70b3eb896bd1db71e620c0cce0dbe1958b38a67e7e04b5163cb4db305e",
+    "output_sha256": "61c6883da08afb987302ab6c9a477d62afd628193a9047d83e8fe2a9e1197644",
+    "finish_reason": "stop",
+    "tokens": 2731,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 6,
+      "text": 3
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            38,
+            39,
+            38,
+            39
+          ],
+          "spark": [
+            "9.07"
+          ],
+          "alternative": [
+            "0.07"
+          ],
+          "before": [
+            "2.0",
+            "Manganeso",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "En",
+            "minerales",
+            "naturales",
+            "1.5",
+            "En"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            187,
+            191,
+            187,
+            187
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "—",
+            "Rúbrica",
+            ".",
+            "Al",
+            "C"
+          ],
+          "after": [
+            "!",
+            "[",
+            "icon",
+            ":",
+            "arrow"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            195,
+            195,
+            191,
+            192
+          ],
+          "spark": [],
+          "alternative": [
+            "decorative"
+          ],
+          "before": [
+            ".",
+            "!",
+            "[",
+            "icon",
+            ":"
+          ],
+          "after": [
+            "arrow",
+            "]",
+            "*",
+            "33",
+            "/"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            195,
+            196,
+            192,
+            193
+          ],
+          "spark": [
+            "arrow"
+          ],
+          "alternative": [
+            "separator"
+          ],
+          "before": [
+            ".",
+            "!",
+            "[",
+            "icon",
+            ":"
+          ],
+          "after": [
+            "]",
+            "*",
+            "33",
+            "/",
+            "0"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            197,
+            198,
+            194,
+            195
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [
+            "33.10"
+          ],
+          "before": [
+            "[",
+            "icon",
+            ":",
+            "arrow",
+            "]"
+          ],
+          "after": [
+            "33",
+            "/",
+            "0",
+            "/",
+            "4.07"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            198,
+            199,
+            195,
+            195
+          ],
+          "spark": [
+            "33"
+          ],
+          "alternative": [],
+          "before": [
+            "icon",
+            ":",
+            "arrow",
+            "]",
+            "*"
+          ],
+          "after": [
+            "/",
+            "0",
+            "/",
+            "4.07",
+            "*"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            200,
+            201,
+            196,
+            197
+          ],
+          "spark": [
+            "0"
+          ],
+          "alternative": [
+            "14.07"
+          ],
+          "before": [
+            "arrow",
+            "]",
+            "*",
+            "33",
+            "/"
+          ],
+          "after": [
+            "/",
+            "4.07",
+            "*",
+            "CIRCULAR",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            201,
+            204,
+            197,
+            197
+          ],
+          "spark": [
+            "/",
+            "4.07",
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            "]",
+            "*",
+            "33",
+            "/",
+            "0"
+          ],
+          "after": [
+            "CIRCULAR",
+            "número",
+            "35",
+            "-",
+            "12"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            440,
+            441,
+            433,
+            434
+          ],
+          "spark": [
+            "0.1585"
+          ],
+          "alternative": [
+            "0.1586"
+          ],
+          "before": [
+            "3.4976",
+            "Checoeslovaquia",
+            "Corona",
+            ",",
+            ","
+          ],
+          "after": [
+            "Chile",
+            "Peso",
+            ",",
+            ",",
+            "0.3112"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-103412-958282",
+  "plan_sha256": "509637285267c63bf552974facbb4050b937878b0c621b9ddcbe748d49ce2d01",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
