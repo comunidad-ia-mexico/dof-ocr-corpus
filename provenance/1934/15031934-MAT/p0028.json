@@ -1,0 +1,381 @@
+{
+  "source": {
+    "edition_id": "15031934-MAT",
+    "year": 1934,
+    "page": 28,
+    "path": "1934/03/15031934-MAT.pdf",
+    "pdf_sha256": "382acfb83144ca45f90f26799c2eb93e368b99f329c172c1413a202c5297d62b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15031934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-152240-177771/images/15031934-MAT-p0028.png",
+    "rendered_sha256": "6199a43fc54f61e9263fbf979cd6bc8f6da653d6f832a97214dde317fbaf6207",
+    "input_sha256": "6199a43fc54f61e9263fbf979cd6bc8f6da653d6f832a97214dde317fbaf6207",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9fbb2c7f00c29f3d9b544f935f4fc6ad5cb6e7dd4a54392df295c5a93efba758",
+    "output_sha256": "8daa34fba198b5d33edf127731af6359679b39a891d6ca9b1d398bd8e1add3a1",
+    "finish_reason": "stop",
+    "tokens": 1630,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 4,
+      "number": 5,
+      "order": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "30 de febrero de 1934"
+      ],
+      [
+        "date",
+        "full",
+        "30 de febrero de 1934"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            121,
+            122,
+            121,
+            122
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            ";"
+          ],
+          "before": [
+            "en",
+            "el",
+            "\"",
+            "Diario",
+            "Oficial"
+          ],
+          "after": [
+            "\"",
+            "apercibido",
+            "de",
+            "que",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            560,
+            561,
+            560,
+            561
+          ],
+          "spark": [
+            "532"
+          ],
+          "alternative": [
+            "535"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "TESORERÍA",
+            "DE",
+            "LA",
+            "FEDERACIÓN"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            569,
+            570,
+            569,
+            570
+          ],
+          "spark": [
+            "Cirilaco"
+          ],
+          "alternative": [
+            "Ciriacco"
+          ],
+          "before": [
+            "LA",
+            "FEDERACIÓN",
+            "EDICTO",
+            "C",
+            "."
+          ],
+          "after": [
+            "Reyes",
+            ":",
+            "Con",
+            "fundamento",
+            "en"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            633,
+            634,
+            633,
+            634
+          ],
+          "spark": [
+            "331"
+          ],
+          "alternative": [
+            "381"
+          ],
+          "before": [
+            "según",
+            "cuenta",
+            "por",
+            "cobrar",
+            "número"
+          ],
+          "after": [
+            ",",
+            "para",
+            "que",
+            "lo",
+            "verifique"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            665,
+            666,
+            665,
+            666
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            ";"
+          ],
+          "before": [
+            "en",
+            "el",
+            "\"",
+            "Diario",
+            "Oficial"
+          ],
+          "after": [
+            "\"",
+            "apercibido",
+            "de",
+            "que",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            722,
+            723,
+            722,
+            723
+          ],
+          "spark": [
+            "530"
+          ],
+          "alternative": [
+            "536"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "TESORERÍA",
+            "DE",
+            "LA",
+            "FEDERACIÓN"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            855,
+            856,
+            855,
+            856
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            ";"
+          ],
+          "before": [
+            "en",
+            "el",
+            "\"",
+            "Diario",
+            "Oficial"
+          ],
+          "after": [
+            "\"",
+            "apercibido",
+            "de",
+            "que",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            911,
+            912,
+            911,
+            912
+          ],
+          "spark": [
+            "535"
+          ],
+          "alternative": [
+            "537"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "ROJO",
+            "MINES",
+            ",",
+            "S"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1076,
+            1077,
+            1076,
+            1077
+          ],
+          "spark": [
+            "536"
+          ],
+          "alternative": [
+            "538"
+          ],
+          "before": [
+            ".",
+            "(",
+            "R",
+            ".",
+            "—"
+          ],
+          "after": [
+            ")",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "17",
+            "marzo",
+            ".",
+            "(",
+            "R",
+            ".",
+            "—",
+            "535"
+          ],
+          904,
+          553
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-152240-177771",
+  "plan_sha256": "d6ca36dc809fb0082cceb2cf2ff7d4acafbaf0ee186519392e6f071b004ebf90",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
