@@ -1,0 +1,984 @@
+{
+  "source": {
+    "edition_id": "23011934-MAT",
+    "year": 1934,
+    "page": 14,
+    "path": "1934/01/23011934-MAT.pdf",
+    "pdf_sha256": "d6b2c4f5d1d4ecaef358c780aaff752a4eece7cfe31eba87e089b1205783e33a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23011934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-133332-226241/images/23011934-MAT-p0014.png",
+    "rendered_sha256": "776aeafc16ff0e519b32a5a305f6fbf0164fed88f82403bfa03c9a9240f63635",
+    "input_sha256": "776aeafc16ff0e519b32a5a305f6fbf0164fed88f82403bfa03c9a9240f63635",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9d8a7976b2b923f02f810fa0170ffb324e4a19e687284df2221927178fbc9ba5",
+    "output_sha256": "c096bef461f9b21ef56cd1b6412b891a03f4db8a73729ceb498cc99da716f3bd",
+    "finish_reason": "stop",
+    "tokens": 1805,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 30
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            58,
+            58,
+            58,
+            59
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "-",
+            "1",
+            "Dos",
+            "mecanógrafos",
+            ","
+          ],
+          "after": [
+            "97.34",
+            "$",
+            "1,168.08",
+            ",",
+            "2,336.16"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            62,
+            62,
+            63,
+            64
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "97.34",
+            "$",
+            "1,168.08",
+            ","
+          ],
+          "after": [
+            "2,336.16",
+            "A",
+            "-",
+            "31",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            72,
+            72,
+            74,
+            75
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3",
+            "Dos",
+            "oficiales",
+            "segundos",
+            ","
+          ],
+          "after": [
+            "194.66",
+            ",",
+            "2,335.92",
+            ",",
+            "4,671.84"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            74,
+            74,
+            77,
+            78
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "oficiales",
+            "segundos",
+            ",",
+            "194.66",
+            ","
+          ],
+          "after": [
+            "2,335.92",
+            ",",
+            "4,671.84",
+            "A",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            76,
+            76,
+            80,
+            81
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "194.66",
+            ",",
+            "2,335.92",
+            ","
+          ],
+          "after": [
+            "4,671.84",
+            "A",
+            "-",
+            "38",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            87,
+            87,
+            92,
+            93
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Un",
+            "taquígrafo",
+            "de",
+            "primera",
+            ","
+          ],
+          "after": [
+            "146.00",
+            ",",
+            "1,752.00",
+            "P",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            89,
+            89,
+            95,
+            96
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "primera",
+            ",",
+            "146.00",
+            ","
+          ],
+          "after": [
+            "1,752.00",
+            "P",
+            "-",
+            "10",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            98,
+            105,
+            106
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "-",
+            "3",
+            "Un",
+            "ingeniero",
+            ","
+          ],
+          "after": [
+            "424.30",
+            ",",
+            "5,091.60",
+            "P",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            100,
+            100,
+            108,
+            109
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Un",
+            "ingeniero",
+            ",",
+            "424.30",
+            ","
+          ],
+          "after": [
+            "5,091.60",
+            "P",
+            "-",
+            "10",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            110,
+            119,
+            120
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "4",
+            "Seis",
+            "ingenieros",
+            "auxiliares",
+            ","
+          ],
+          "after": [
+            "353.60",
+            ",",
+            "4,243.20",
+            ",",
+            "25,459.20"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            112,
+            112,
+            122,
+            123
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "ingenieros",
+            "auxiliares",
+            ",",
+            "353.60",
+            ","
+          ],
+          "after": [
+            "4,243.20",
+            ",",
+            "25,459.20",
+            "$",
+            "46,154.40"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            114,
+            114,
+            125,
+            126
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "353.60",
+            ",",
+            "4,243.20",
+            ","
+          ],
+          "after": [
+            "25,459.20",
+            "$",
+            "46,154.40",
+            "$",
+            "46,154.40"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            162,
+            174,
+            175
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "-",
+            "1",
+            "Seis",
+            "mecanógrafos",
+            ","
+          ],
+          "after": [
+            "97.34",
+            "$",
+            "1,168.08",
+            ",",
+            "7,008.48"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            166,
+            166,
+            179,
+            180
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "97.34",
+            "$",
+            "1,168.08",
+            ","
+          ],
+          "after": [
+            "7,008.48",
+            "A",
+            "-",
+            "31",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            176,
+            176,
+            190,
+            191
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "2",
+            "Un",
+            "oficial",
+            "primero",
+            ","
+          ],
+          "after": [
+            "219.00",
+            ",",
+            "2,628.00",
+            "A",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            178,
+            193,
+            194
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "oficial",
+            "primero",
+            ",",
+            "219.00",
+            ","
+          ],
+          "after": [
+            "2,628.00",
+            "A",
+            "-",
+            "31",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            188,
+            188,
+            204,
+            205
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3",
+            "Un",
+            "oficial",
+            "segundo",
+            ","
+          ],
+          "after": [
+            "194.66",
+            ",",
+            "2,335.92",
+            "A",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            190,
+            190,
+            207,
+            208
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "oficial",
+            "segundo",
+            ",",
+            "194.66",
+            ","
+          ],
+          "after": [
+            "2,335.92",
+            "A",
+            "-",
+            "38",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            201,
+            201,
+            219,
+            220
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Cuatro",
+            "taquígrafos",
+            "de",
+            "primera",
+            ","
+          ],
+          "after": [
+            "146.00",
+            ",",
+            "1,752.00",
+            ",",
+            "7,008.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            203,
+            222,
+            223
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "primera",
+            ",",
+            "146.00",
+            ","
+          ],
+          "after": [
+            "1,752.00",
+            ",",
+            "7,008.00",
+            "P",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            205,
+            205,
+            225,
+            226
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "146.00",
+            ",",
+            "1,752.00",
+            ","
+          ],
+          "after": [
+            "7,008.00",
+            "P",
+            "-",
+            "1",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            214,
+            235,
+            236
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "-",
+            "3",
+            "Cuatro",
+            "abogados",
+            ","
+          ],
+          "after": [
+            "424.30",
+            ",",
+            "5,091.60",
+            ",",
+            "20,366.40"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            216,
+            216,
+            238,
+            239
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Cuatro",
+            "abogados",
+            ",",
+            "424.30",
+            ","
+          ],
+          "after": [
+            "5,091.60",
+            ",",
+            "20,366.40",
+            "Paleografía",
+            "Sp"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            218,
+            218,
+            241,
+            242
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "424.30",
+            ",",
+            "5,091.60",
+            ","
+          ],
+          "after": [
+            "20,366.40",
+            "Paleografía",
+            "Sp",
+            "-",
+            "33"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            229,
+            229,
+            253,
+            255
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "1",
+            "Un",
+            "jefe",
+            "de",
+            "paleógrafos"
+          ],
+          "after": [
+            ",",
+            "353.60",
+            ",",
+            "4,243.20",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            230,
+            230,
+            256,
+            257
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Un",
+            "jefe",
+            "de",
+            "paleógrafos",
+            ","
+          ],
+          "after": [
+            "353.60",
+            ",",
+            "4,243.20",
+            "A",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            232,
+            232,
+            259,
+            260
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "de",
+            "paleógrafos",
+            ",",
+            "353.60",
+            ","
+          ],
+          "after": [
+            "4,243.20",
+            "A",
+            "-",
+            "29",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            241,
+            241,
+            269,
+            270
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "-",
+            "1",
+            "Dos",
+            "mecanógrafos",
+            ","
+          ],
+          "after": [
+            "97.34",
+            ",",
+            "1,168.08",
+            ",",
+            "2,336.16"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            243,
+            243,
+            272,
+            273
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Dos",
+            "mecanógrafos",
+            ",",
+            "97.34",
+            ","
+          ],
+          "after": [
+            "1,168.08",
+            ",",
+            "2,336.16",
+            "Al",
+            "frente"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            244,
+            244,
+            274,
+            275
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "mecanógrafos",
+            ",",
+            "97.34",
+            ",",
+            "1,168.08"
+          ],
+          "after": [
+            ",",
+            "2,336.16",
+            "Al",
+            "frente",
+            "$"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-133332-226241",
+  "plan_sha256": "ce933d78cb8e4a7ab35a5b57a792a0ac3a4d07dfd787b4ea85295928fc706196",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

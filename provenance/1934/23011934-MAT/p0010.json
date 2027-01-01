@@ -1,0 +1,276 @@
+{
+  "source": {
+    "edition_id": "23011934-MAT",
+    "year": 1934,
+    "page": 10,
+    "path": "1934/01/23011934-MAT.pdf",
+    "pdf_sha256": "d6b2c4f5d1d4ecaef358c780aaff752a4eece7cfe31eba87e089b1205783e33a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23011934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-133332-226241/images/23011934-MAT-p0010.png",
+    "rendered_sha256": "8198eb3ff80693e7451827054daa61d798ca32f2fe7ab2dc5e88716442c3c5c9",
+    "input_sha256": "8198eb3ff80693e7451827054daa61d798ca32f2fe7ab2dc5e88716442c3c5c9",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "03b0337ce98a660d289961a11565447b5fcb611b7ffcdc4ede4a01a78973e236",
+    "output_sha256": "fc1b7f3de3fd05fb8cd492d93bb51db0ba56adba778afc0103a2304649a2c680",
+    "finish_reason": "stop",
+    "tokens": 1747,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "number": 1,
+      "text": 4
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              24,
+              9
+            ]
+          ],
+          [
+            [
+              24,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 782,547.44",
+          [
+            [
+              1,
+              "16122910",
+              "De los capitulos"
+            ],
+            [
+              1,
+              "16122910",
+              "SUMAS"
+            ]
+          ],
+          [
+            [
+              1,
+              "16122910",
+              "De los capitulos"
+            ],
+            [
+              1,
+              "16122910",
+              "Total por oficinas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "3092"
+          ],
+          "alternative": [
+            "302"
+          ],
+          "before": [],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "clasificación",
+            "ASIGNACIONES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            5,
+            5,
+            5,
+            7
+          ],
+          "spark": [],
+          "alternative": [
+            "Cuota",
+            "mensual"
+          ],
+          "before": [
+            "3092",
+            "Núm",
+            ".",
+            "de",
+            "clasificación"
+          ],
+          "after": [
+            "ASIGNACIONES",
+            "ANUALES",
+            "SUMAS",
+            "Total",
+            "por"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            8,
+            13,
+            10,
+            10
+          ],
+          "spark": [
+            "Total",
+            "por",
+            "oficinas",
+            "Cuota",
+            "mensual"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "clasificación",
+            "ASIGNACIONES",
+            "ANUALES",
+            "SUMAS"
+          ],
+          "after": [
+            "Parcial",
+            "Total",
+            "De",
+            "la",
+            "subdivisión"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            23,
+            23,
+            20,
+            23
+          ],
+          "spark": [],
+          "alternative": [
+            "Total",
+            "por",
+            "oficinas"
+          ],
+          "before": [
+            "Del",
+            "concepto",
+            "De",
+            "los",
+            "capitulos"
+          ],
+          "after": [
+            "De",
+            "la",
+            "vuelta",
+            "$",
+            "52,861.92"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            51,
+            50,
+            50
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "-",
+            "5",
+            "Cuatro",
+            "oficiales",
+            "cuartos"
+          ],
+          "after": [
+            ",",
+            ",",
+            "146.00",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-133332-226241",
+  "plan_sha256": "ce933d78cb8e4a7ab35a5b57a792a0ac3a4d07dfd787b4ea85295928fc706196",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,5801 @@
+{
+  "source": {
+    "edition_id": "28121933-MAT",
+    "year": 1933,
+    "page": 25,
+    "path": "1933/12/28121933-MAT.pdf",
+    "pdf_sha256": "e89e85a45aa7d1a8d0725eabb897bd4ecdbfcc0d8e5f62de152f7e1dc2ce91d7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28121933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-133332-226241/images/28121933-MAT-p0025.png",
+    "rendered_sha256": "2f63be06e6105c818e9a6cc88a6994ba50cb716423ad15b0d0afc935bbc387a3",
+    "input_sha256": "2f63be06e6105c818e9a6cc88a6994ba50cb716423ad15b0d0afc935bbc387a3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ed5f6aef46c25cf8cb0bf621162844a34d59a2d8cc2949ac3ec99dea0b8b9e3d",
+    "output_sha256": "da1a8e40c12e19f914942da59e8e0532f94cd4aff367f963d96a99eaa6db5e3a",
+    "finish_reason": "stop",
+    "tokens": 3065,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 181,
+      "number": 3
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            10,
+            10,
+            16
+          ],
+          "spark": [],
+          "alternative": [
+            "N",
+            "O",
+            "M",
+            "B",
+            "R",
+            "E"
+          ],
+          "before": [
+            "1933",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "9"
+          ],
+          "after": [
+            "NOMBRES",
+            "Efectivo",
+            "Justificación",
+            "Comprobación",
+            "Justificantes"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            16,
+            17
+          ],
+          "spark": [
+            "NOMBRES"
+          ],
+          "alternative": [
+            "S"
+          ],
+          "before": [
+            "1933",
+            ".",
+            "DIARIO",
+            "OFICIAL",
+            "9"
+          ],
+          "after": [
+            "Efectivo",
+            "Justificación",
+            "Comprobación",
+            "Justificantes",
+            "definitivos"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            20,
+            22,
+            26,
+            28
+          ],
+          "spark": [
+            "„",
+            "140.42"
+          ],
+          "alternative": [
+            "$",
+            "140.12"
+          ],
+          "before": [
+            "definitivos",
+            "Vallejo",
+            "Teófilo",
+            "$",
+            "1.00"
+          ],
+          "after": [
+            "Valle",
+            "Brasio",
+            "„",
+            "42.00",
+            "Vallejo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            23,
+            23,
+            29,
+            30
+          ],
+          "spark": [],
+          "alternative": [
+            "Ernesto"
+          ],
+          "before": [
+            "$",
+            "1.00",
+            "„",
+            "140.42",
+            "Valle"
+          ],
+          "after": [
+            "Brasio",
+            "„",
+            "42.00",
+            "Vallejo",
+            "Rajardo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            23,
+            25,
+            30,
+            32
+          ],
+          "spark": [
+            "Brasio",
+            "„"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "$",
+            "1.00",
+            "„",
+            "140.42",
+            "Valle"
+          ],
+          "after": [
+            "42.00",
+            "Vallejo",
+            "Rajardo",
+            "Felix",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            28,
+            28,
+            35,
+            36
+          ],
+          "spark": [],
+          "alternative": [
+            "Félix"
+          ],
+          "before": [
+            "Brasio",
+            "„",
+            "42.00",
+            "Vallejo",
+            "Rajardo"
+          ],
+          "after": [
+            "Felix",
+            "„",
+            "192.00",
+            "Vázquez",
+            "Juan"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            28,
+            30,
+            36,
+            38
+          ],
+          "spark": [
+            "Felix",
+            "„"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Brasio",
+            "„",
+            "42.00",
+            "Vallejo",
+            "Rajardo"
+          ],
+          "after": [
+            "192.00",
+            "Vázquez",
+            "Juan",
+            "B",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            34,
+            34,
+            42,
+            43
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "192.00",
+            "Vázquez",
+            "Juan",
+            "B"
+          ],
+          "after": [
+            "„",
+            "89.26",
+            "„",
+            "2.00",
+            "Veia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            34,
+            35,
+            43,
+            44
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "192.00",
+            "Vázquez",
+            "Juan",
+            "B"
+          ],
+          "after": [
+            "89.26",
+            "„",
+            "2.00",
+            "Veia",
+            "Juan"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            36,
+            36,
+            45,
+            46
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Vázquez",
+            "Juan",
+            "B",
+            "„",
+            "89.26"
+          ],
+          "after": [
+            "„",
+            "2.00",
+            "Veia",
+            "Juan",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            36,
+            37,
+            46,
+            47
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Vázquez",
+            "Juan",
+            "B",
+            "„",
+            "89.26"
+          ],
+          "after": [
+            "2.00",
+            "Veia",
+            "Juan",
+            "„",
+            "65.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            40,
+            40,
+            50,
+            51
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "89.26",
+            "„",
+            "2.00",
+            "Veia",
+            "Juan"
+          ],
+          "after": [
+            "„",
+            "65.00",
+            "$",
+            "560.00",
+            "Velázquez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            40,
+            41,
+            51,
+            52
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "89.26",
+            "„",
+            "2.00",
+            "Veia",
+            "Juan"
+          ],
+          "after": [
+            "65.00",
+            "$",
+            "560.00",
+            "Velázquez",
+            "Antonio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            46,
+            46,
+            57,
+            58
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "65.00",
+            "$",
+            "560.00",
+            "Velázquez",
+            "Antonio"
+          ],
+          "after": [
+            "„",
+            "80.00",
+            "Velázquez",
+            "Fidel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            46,
+            47,
+            58,
+            59
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "65.00",
+            "$",
+            "560.00",
+            "Velázquez",
+            "Antonio"
+          ],
+          "after": [
+            "80.00",
+            "Velázquez",
+            "Fidel",
+            "„",
+            "12.49"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            50,
+            62,
+            64
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Antonio",
+            "„",
+            "80.00",
+            "Velázquez",
+            "Fidel"
+          ],
+          "after": [
+            "„",
+            "12.49",
+            "„",
+            "676.75",
+            "Velázquez"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            50,
+            53,
+            64,
+            67
+          ],
+          "spark": [
+            "„",
+            "12.49",
+            "„"
+          ],
+          "alternative": [
+            "12.40",
+            ",",
+            ","
+          ],
+          "before": [
+            "Antonio",
+            "„",
+            "80.00",
+            "Velázquez",
+            "Fidel"
+          ],
+          "after": [
+            "676.75",
+            "Velázquez",
+            "Francisco",
+            "„",
+            "1,132.25"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            56,
+            56,
+            70,
+            71
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "12.49",
+            "„",
+            "676.75",
+            "Velázquez",
+            "Francisco"
+          ],
+          "after": [
+            "„",
+            "1,132.25",
+            "„",
+            "38.00",
+            "Verdía"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            56,
+            57,
+            71,
+            72
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "12.49",
+            "„",
+            "676.75",
+            "Velázquez",
+            "Francisco"
+          ],
+          "after": [
+            "1,132.25",
+            "„",
+            "38.00",
+            "Verdía",
+            "Manuel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            58,
+            58,
+            73,
+            74
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "676.75",
+            "Velázquez",
+            "Francisco",
+            "„",
+            "1,132.25"
+          ],
+          "after": [
+            "„",
+            "38.00",
+            "Verdía",
+            "Manuel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            58,
+            59,
+            74,
+            75
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "676.75",
+            "Velázquez",
+            "Francisco",
+            "„",
+            "1,132.25"
+          ],
+          "after": [
+            "38.00",
+            "Verdía",
+            "Manuel",
+            "„",
+            "34.20"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            62,
+            62,
+            78,
+            79
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,132.25",
+            "„",
+            "38.00",
+            "Verdía",
+            "Manuel"
+          ],
+          "after": [
+            "„",
+            "34.20",
+            "Villareal",
+            "Juan",
+            "D"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            62,
+            63,
+            79,
+            80
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,132.25",
+            "„",
+            "38.00",
+            "Verdía",
+            "Manuel"
+          ],
+          "after": [
+            "34.20",
+            "Villareal",
+            "Juan",
+            "D",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            64,
+            65,
+            81,
+            82
+          ],
+          "spark": [
+            "Villareal"
+          ],
+          "alternative": [
+            "Villarelio"
+          ],
+          "before": [
+            "38.00",
+            "Verdía",
+            "Manuel",
+            "„",
+            "34.20"
+          ],
+          "after": [
+            "Juan",
+            "D",
+            "„",
+            "10.00",
+            "Villarreal"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            67,
+            67,
+            84,
+            86
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ","
+          ],
+          "before": [
+            "„",
+            "34.20",
+            "Villareal",
+            "Juan",
+            "D"
+          ],
+          "after": [
+            "„",
+            "10.00",
+            "Villarreal",
+            "Flores",
+            "Arturo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            67,
+            68,
+            86,
+            87
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "34.20",
+            "Villareal",
+            "Juan",
+            "D"
+          ],
+          "after": [
+            "10.00",
+            "Villarreal",
+            "Flores",
+            "Arturo",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            72,
+            72,
+            91,
+            92
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "10.00",
+            "Villarreal",
+            "Flores",
+            "Arturo"
+          ],
+          "after": [
+            "„",
+            "12.73",
+            "Villaseñor",
+            "Benjamín",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            72,
+            73,
+            92,
+            93
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "10.00",
+            "Villarreal",
+            "Flores",
+            "Arturo"
+          ],
+          "after": [
+            "12.73",
+            "Villaseñor",
+            "Benjamín",
+            "„",
+            "5.80"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            76,
+            76,
+            96,
+            97
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Arturo",
+            "„",
+            "12.73",
+            "Villaseñor",
+            "Benjamín"
+          ],
+          "after": [
+            "„",
+            "5.80",
+            "Villela",
+            "Rafael",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            76,
+            77,
+            97,
+            98
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Arturo",
+            "„",
+            "12.73",
+            "Villaseñor",
+            "Benjamín"
+          ],
+          "after": [
+            "5.80",
+            "Villela",
+            "Rafael",
+            "„",
+            "3.59"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            80,
+            80,
+            101,
+            102
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Benjamín",
+            "„",
+            "5.80",
+            "Villela",
+            "Rafael"
+          ],
+          "after": [
+            "„",
+            "3.59",
+            "Villegas",
+            "Federico",
+            "B"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            80,
+            81,
+            102,
+            103
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Benjamín",
+            "„",
+            "5.80",
+            "Villela",
+            "Rafael"
+          ],
+          "after": [
+            "3.59",
+            "Villegas",
+            "Federico",
+            "B",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            85,
+            107,
+            109
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ","
+          ],
+          "before": [
+            "„",
+            "3.59",
+            "Villegas",
+            "Federico",
+            "B"
+          ],
+          "after": [
+            "„",
+            "124.00",
+            "Villela",
+            "Rafael",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            86,
+            109,
+            110
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "3.59",
+            "Villegas",
+            "Federico",
+            "B"
+          ],
+          "after": [
+            "124.00",
+            "Villela",
+            "Rafael",
+            "„",
+            "24.84"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            89,
+            89,
+            113,
+            114
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "B",
+            "„",
+            "124.00",
+            "Villela",
+            "Rafael"
+          ],
+          "after": [
+            "„",
+            "24.84",
+            "Villena",
+            "Aquiles",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            89,
+            90,
+            114,
+            115
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "B",
+            "„",
+            "124.00",
+            "Villela",
+            "Rafael"
+          ],
+          "after": [
+            "24.84",
+            "Villena",
+            "Aquiles",
+            "E",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            94,
+            94,
+            119,
+            121
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ","
+          ],
+          "before": [
+            "„",
+            "24.84",
+            "Villena",
+            "Aquiles",
+            "E"
+          ],
+          "after": [
+            "„",
+            "171.10",
+            "Vendhausen",
+            "Vladimir",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            94,
+            95,
+            121,
+            122
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "24.84",
+            "Villena",
+            "Aquiles",
+            "E"
+          ],
+          "after": [
+            "171.10",
+            "Vendhausen",
+            "Vladimir",
+            "„",
+            "144.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            98,
+            125,
+            126
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "E",
+            "„",
+            "171.10",
+            "Vendhausen",
+            "Vladimir"
+          ],
+          "after": [
+            "„",
+            "144.00",
+            "Yáñez",
+            "Antonio",
+            "M"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            98,
+            99,
+            126,
+            127
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "E",
+            "„",
+            "171.10",
+            "Vendhausen",
+            "Vladimir"
+          ],
+          "after": [
+            "144.00",
+            "Yáñez",
+            "Antonio",
+            "M",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            103,
+            103,
+            131,
+            133
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ","
+          ],
+          "before": [
+            "„",
+            "144.00",
+            "Yáñez",
+            "Antonio",
+            "M"
+          ],
+          "after": [
+            "„",
+            "736.00",
+            "„",
+            "120.00",
+            "Zamora"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            103,
+            104,
+            133,
+            134
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "144.00",
+            "Yáñez",
+            "Antonio",
+            "M"
+          ],
+          "after": [
+            "736.00",
+            "„",
+            "120.00",
+            "Zamora",
+            "Alfonso"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            105,
+            105,
+            135,
+            136
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Yáñez",
+            "Antonio",
+            "M",
+            "„",
+            "736.00"
+          ],
+          "after": [
+            "„",
+            "120.00",
+            "Zamora",
+            "Alfonso",
+            "D"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            105,
+            106,
+            136,
+            137
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Yáñez",
+            "Antonio",
+            "M",
+            "„",
+            "736.00"
+          ],
+          "after": [
+            "120.00",
+            "Zamora",
+            "Alfonso",
+            "D",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            110,
+            141,
+            143
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ","
+          ],
+          "before": [
+            "„",
+            "120.00",
+            "Zamora",
+            "Alfonso",
+            "D"
+          ],
+          "after": [
+            "„",
+            "33.80",
+            "Zapata",
+            "Severo",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            111,
+            143,
+            144
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "120.00",
+            "Zamora",
+            "Alfonso",
+            "D"
+          ],
+          "after": [
+            "33.80",
+            "Zapata",
+            "Severo",
+            "„",
+            "7.25"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            114,
+            114,
+            147,
+            148
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "D",
+            "„",
+            "33.80",
+            "Zapata",
+            "Severo"
+          ],
+          "after": [
+            "„",
+            "7.25",
+            "„",
+            "75.00",
+            "Zabadúa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            114,
+            115,
+            148,
+            149
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "D",
+            "„",
+            "33.80",
+            "Zapata",
+            "Severo"
+          ],
+          "after": [
+            "7.25",
+            "„",
+            "75.00",
+            "Zabadúa",
+            "Marcial"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            116,
+            150,
+            151
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "33.80",
+            "Zapata",
+            "Severo",
+            "„",
+            "7.25"
+          ],
+          "after": [
+            "„",
+            "75.00",
+            "Zabadúa",
+            "Marcial",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            117,
+            151,
+            152
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "33.80",
+            "Zapata",
+            "Severo",
+            "„",
+            "7.25"
+          ],
+          "after": [
+            "75.00",
+            "Zabadúa",
+            "Marcial",
+            "„",
+            "24.70"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            120,
+            120,
+            155,
+            156
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "7.25",
+            "„",
+            "75.00",
+            "Zabadúa",
+            "Marcial"
+          ],
+          "after": [
+            "„",
+            "24.70",
+            "Zendejas",
+            "Andrés",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            120,
+            121,
+            156,
+            157
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "7.25",
+            "„",
+            "75.00",
+            "Zabadúa",
+            "Marcial"
+          ],
+          "after": [
+            "24.70",
+            "Zendejas",
+            "Andrés",
+            "„",
+            "58.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            124,
+            124,
+            160,
+            161
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Marcial",
+            "„",
+            "24.70",
+            "Zendejas",
+            "Andrés"
+          ],
+          "after": [
+            "„",
+            "58.00",
+            "„",
+            "61.92",
+            "Zentella"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            124,
+            125,
+            161,
+            162
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Marcial",
+            "„",
+            "24.70",
+            "Zendejas",
+            "Andrés"
+          ],
+          "after": [
+            "58.00",
+            "„",
+            "61.92",
+            "Zentella",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            126,
+            126,
+            163,
+            164
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "24.70",
+            "Zendejas",
+            "Andrés",
+            "„",
+            "58.00"
+          ],
+          "after": [
+            "„",
+            "61.92",
+            "Zentella",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            126,
+            127,
+            164,
+            165
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "24.70",
+            "Zendejas",
+            "Andrés",
+            "„",
+            "58.00"
+          ],
+          "after": [
+            "61.92",
+            "Zentella",
+            "A",
+            ".",
+            "Francisco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            132,
+            132,
+            170,
+            171
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "61.92",
+            "Zentella",
+            "A",
+            ".",
+            "Francisco"
+          ],
+          "after": [
+            "„",
+            "34.00",
+            "Zertuche",
+            "C",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            132,
+            133,
+            171,
+            172
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "61.92",
+            "Zentella",
+            "A",
+            ".",
+            "Francisco"
+          ],
+          "after": [
+            "34.00",
+            "Zertuche",
+            "C",
+            ".",
+            "Faustino"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            138,
+            177,
+            178
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "34.00",
+            "Zertuche",
+            "C",
+            ".",
+            "Faustino"
+          ],
+          "after": [
+            "„",
+            "0.05",
+            "„",
+            "1.21",
+            "Zires"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            138,
+            139,
+            178,
+            179
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "34.00",
+            "Zertuche",
+            "C",
+            ".",
+            "Faustino"
+          ],
+          "after": [
+            "0.05",
+            "„",
+            "1.21",
+            "Zires",
+            "Alfredo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            140,
+            140,
+            180,
+            181
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "C",
+            ".",
+            "Faustino",
+            "„",
+            "0.05"
+          ],
+          "after": [
+            "„",
+            "1.21",
+            "Zires",
+            "Alfredo",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            140,
+            141,
+            181,
+            182
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "C",
+            ".",
+            "Faustino",
+            "„",
+            "0.05"
+          ],
+          "after": [
+            "1.21",
+            "Zires",
+            "Alfredo",
+            "„",
+            "39.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            144,
+            185,
+            186
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "0.05",
+            "„",
+            "1.21",
+            "Zires",
+            "Alfredo"
+          ],
+          "after": [
+            "„",
+            "39.00",
+            "Zires",
+            "Samuel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            144,
+            145,
+            186,
+            187
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "0.05",
+            "„",
+            "1.21",
+            "Zires",
+            "Alfredo"
+          ],
+          "after": [
+            "39.00",
+            "Zires",
+            "Samuel",
+            "„",
+            "501.92"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            148,
+            190,
+            191
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Alfredo",
+            "„",
+            "39.00",
+            "Zires",
+            "Samuel"
+          ],
+          "after": [
+            "„",
+            "501.92",
+            "„",
+            "500.00",
+            "M"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            149,
+            191,
+            192
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Alfredo",
+            "„",
+            "39.00",
+            "Zires",
+            "Samuel"
+          ],
+          "after": [
+            "501.92",
+            "„",
+            "500.00",
+            "M",
+            "I"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            150,
+            150,
+            193,
+            194
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "39.00",
+            "Zires",
+            "Samuel",
+            "„",
+            "501.92"
+          ],
+          "after": [
+            "„",
+            "500.00",
+            "M",
+            "I",
+            "L"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            150,
+            151,
+            194,
+            195
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "39.00",
+            "Zires",
+            "Samuel",
+            "„",
+            "501.92"
+          ],
+          "after": [
+            "500.00",
+            "M",
+            "I",
+            "L",
+            "I"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            159,
+            159,
+            203,
+            209
+          ],
+          "spark": [],
+          "alternative": [
+            "N",
+            "O",
+            "M",
+            "B",
+            "R",
+            "E"
+          ],
+          "before": [
+            "L",
+            "I",
+            "T",
+            "A",
+            "R"
+          ],
+          "after": [
+            "NOMBRES",
+            "Efectivo",
+            "Justificación",
+            "Comprobación",
+            "Justificantes"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            159,
+            160,
+            209,
+            210
+          ],
+          "spark": [
+            "NOMBRES"
+          ],
+          "alternative": [
+            "S"
+          ],
+          "before": [
+            "L",
+            "I",
+            "T",
+            "A",
+            "R"
+          ],
+          "after": [
+            "Efectivo",
+            "Justificación",
+            "Comprobación",
+            "Justificantes",
+            "definitivos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            178,
+            228,
+            229
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "138.00",
+            "$",
+            "539.30",
+            "Aguilar",
+            "Antonio"
+          ],
+          "after": [
+            "„",
+            "13.72",
+            "Aguilar",
+            "David",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            178,
+            179,
+            229,
+            230
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "138.00",
+            "$",
+            "539.30",
+            "Aguilar",
+            "Antonio"
+          ],
+          "after": [
+            "13.72",
+            "Aguilar",
+            "David",
+            "„",
+            "5.81"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            182,
+            182,
+            233,
+            234
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Antonio",
+            "„",
+            "13.72",
+            "Aguilar",
+            "David"
+          ],
+          "after": [
+            "„",
+            "5.81",
+            "Adalid",
+            "Carlos",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            182,
+            183,
+            234,
+            235
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Antonio",
+            "„",
+            "13.72",
+            "Aguilar",
+            "David"
+          ],
+          "after": [
+            "5.81",
+            "Adalid",
+            "Carlos",
+            "„",
+            "215.50"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            186,
+            186,
+            238,
+            239
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "David",
+            "„",
+            "5.81",
+            "Adalid",
+            "Carlos"
+          ],
+          "after": [
+            "„",
+            "215.50",
+            "Aguayo",
+            "Miguel",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            186,
+            187,
+            239,
+            240
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "David",
+            "„",
+            "5.81",
+            "Adalid",
+            "Carlos"
+          ],
+          "after": [
+            "215.50",
+            "Aguayo",
+            "Miguel",
+            "C",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            190,
+            190,
+            243,
+            244
+          ],
+          "spark": [],
+          "alternative": [
+            "G"
+          ],
+          "before": [
+            "Carlos",
+            "„",
+            "215.50",
+            "Aguayo",
+            "Miguel"
+          ],
+          "after": [
+            "C",
+            "„",
+            "1,824.55",
+            "Aguilar",
+            "Leandro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            190,
+            192,
+            244,
+            246
+          ],
+          "spark": [
+            "C",
+            "„"
+          ],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Carlos",
+            "„",
+            "215.50",
+            "Aguayo",
+            "Miguel"
+          ],
+          "after": [
+            "1,824.55",
+            "Aguilar",
+            "Leandro",
+            "„",
+            "2,053.50"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            195,
+            195,
+            249,
+            250
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "C",
+            "„",
+            "1,824.55",
+            "Aguilar",
+            "Leandro"
+          ],
+          "after": [
+            "„",
+            "2,053.50",
+            "„",
+            "2,165.50",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            195,
+            196,
+            250,
+            251
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "C",
+            "„",
+            "1,824.55",
+            "Aguilar",
+            "Leandro"
+          ],
+          "after": [
+            "2,053.50",
+            "„",
+            "2,165.50",
+            "„",
+            "100.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            197,
+            197,
+            252,
+            253
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,824.55",
+            "Aguilar",
+            "Leandro",
+            "„",
+            "2,053.50"
+          ],
+          "after": [
+            "„",
+            "2,165.50",
+            "„",
+            "100.00",
+            "Aguilera"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            197,
+            198,
+            253,
+            254
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,824.55",
+            "Aguilar",
+            "Leandro",
+            "„",
+            "2,053.50"
+          ],
+          "after": [
+            "2,165.50",
+            "„",
+            "100.00",
+            "Aguilera",
+            "Agustín"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            199,
+            199,
+            255,
+            256
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Leandro",
+            "„",
+            "2,053.50",
+            "„",
+            "2,165.50"
+          ],
+          "after": [
+            "„",
+            "100.00",
+            "Aguilera",
+            "Agustín",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            199,
+            200,
+            256,
+            257
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Leandro",
+            "„",
+            "2,053.50",
+            "„",
+            "2,165.50"
+          ],
+          "after": [
+            "100.00",
+            "Aguilera",
+            "Agustín",
+            "„",
+            "490.75"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            203,
+            260,
+            261
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "2,165.50",
+            "„",
+            "100.00",
+            "Aguilera",
+            "Agustín"
+          ],
+          "after": [
+            "„",
+            "490.75",
+            "Aguilera",
+            "O",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            204,
+            261,
+            262
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "2,165.50",
+            "„",
+            "100.00",
+            "Aguilera",
+            "Agustín"
+          ],
+          "after": [
+            "490.75",
+            "Aguilera",
+            "O",
+            ".",
+            "Agustín"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            209,
+            209,
+            267,
+            268
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "490.75",
+            "Aguilera",
+            "O",
+            ".",
+            "Agustín"
+          ],
+          "after": [
+            "„",
+            "12.10",
+            "Aguirre",
+            "Betancourt",
+            "Luis"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            209,
+            210,
+            268,
+            269
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "490.75",
+            "Aguilera",
+            "O",
+            ".",
+            "Agustín"
+          ],
+          "after": [
+            "12.10",
+            "Aguirre",
+            "Betancourt",
+            "Luis",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            214,
+            273,
+            274
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "12.10",
+            "Aguirre",
+            "Betancourt",
+            "Luis"
+          ],
+          "after": [
+            "„",
+            "39.50",
+            "Alavez",
+            "Ramón",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            215,
+            274,
+            275
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "12.10",
+            "Aguirre",
+            "Betancourt",
+            "Luis"
+          ],
+          "after": [
+            "39.50",
+            "Alavez",
+            "Ramón",
+            "„",
+            "204.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            218,
+            218,
+            278,
+            279
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Luis",
+            "„",
+            "39.50",
+            "Alavez",
+            "Ramón"
+          ],
+          "after": [
+            "„",
+            "204.00",
+            "Alcocer",
+            "Alfonso",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            218,
+            219,
+            279,
+            280
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Luis",
+            "„",
+            "39.50",
+            "Alavez",
+            "Ramón"
+          ],
+          "after": [
+            "204.00",
+            "Alcocer",
+            "Alfonso",
+            "S",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            223,
+            223,
+            284,
+            285
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "204.00",
+            "Alcocer",
+            "Alfonso",
+            "S"
+          ],
+          "after": [
+            "„",
+            "81.60",
+            "Alizaí",
+            "Agustín",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            223,
+            224,
+            285,
+            286
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "204.00",
+            "Alcocer",
+            "Alfonso",
+            "S"
+          ],
+          "after": [
+            "81.60",
+            "Alizaí",
+            "Agustín",
+            "del",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            225,
+            226,
+            287,
+            288
+          ],
+          "spark": [
+            "Alizaí"
+          ],
+          "alternative": [
+            "Alizal"
+          ],
+          "before": [
+            "Alcocer",
+            "Alfonso",
+            "S",
+            "„",
+            "81.60"
+          ],
+          "after": [
+            "Agustín",
+            "del",
+            "„",
+            "213.55",
+            "Alva"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            228,
+            228,
+            290,
+            291
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "81.60",
+            "Alizaí",
+            "Agustín",
+            "del"
+          ],
+          "after": [
+            "„",
+            "213.55",
+            "Alva",
+            "Felipe",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            228,
+            229,
+            291,
+            292
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "81.60",
+            "Alizaí",
+            "Agustín",
+            "del"
+          ],
+          "after": [
+            "213.55",
+            "Alva",
+            "Felipe",
+            "de",
+            "J"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            234,
+            234,
+            297,
+            298
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "213.55",
+            "Alva",
+            "Felipe",
+            "de",
+            "J"
+          ],
+          "after": [
+            "„",
+            "9.90",
+            "Alvarado",
+            "Alfonso",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            234,
+            235,
+            298,
+            299
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "213.55",
+            "Alva",
+            "Felipe",
+            "de",
+            "J"
+          ],
+          "after": [
+            "9.90",
+            "Alvarado",
+            "Alfonso",
+            "„",
+            "828.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            238,
+            302,
+            303
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "J",
+            "„",
+            "9.90",
+            "Alvarado",
+            "Alfonso"
+          ],
+          "after": [
+            "„",
+            "828.00",
+            "„",
+            "4.00",
+            "Alvarez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            238,
+            239,
+            303,
+            304
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "J",
+            "„",
+            "9.90",
+            "Alvarado",
+            "Alfonso"
+          ],
+          "after": [
+            "828.00",
+            "„",
+            "4.00",
+            "Alvarez",
+            "Manuel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            240,
+            240,
+            305,
+            306
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "9.90",
+            "Alvarado",
+            "Alfonso",
+            "„",
+            "828.00"
+          ],
+          "after": [
+            "„",
+            "4.00",
+            "Alvarez",
+            "Manuel",
+            "W"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            240,
+            241,
+            306,
+            307
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "9.90",
+            "Alvarado",
+            "Alfonso",
+            "„",
+            "828.00"
+          ],
+          "after": [
+            "4.00",
+            "Alvarez",
+            "Manuel",
+            "W",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            245,
+            311,
+            312
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "4.00",
+            "Alvarez",
+            "Manuel",
+            "W"
+          ],
+          "after": [
+            "„",
+            "35.00",
+            "Amabile",
+            "César",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            246,
+            312,
+            313
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "4.00",
+            "Alvarez",
+            "Manuel",
+            "W"
+          ],
+          "after": [
+            "35.00",
+            "Amabile",
+            "César",
+            "„",
+            "67.50"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            249,
+            249,
+            316,
+            317
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "W",
+            "„",
+            "35.00",
+            "Amabile",
+            "César"
+          ],
+          "after": [
+            "„",
+            "67.50",
+            "Amaya",
+            "Alfonso",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            249,
+            250,
+            317,
+            318
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "W",
+            "„",
+            "35.00",
+            "Amabile",
+            "César"
+          ],
+          "after": [
+            "67.50",
+            "Amaya",
+            "Alfonso",
+            "„",
+            "115.20"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            253,
+            253,
+            321,
+            322
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "César",
+            "„",
+            "67.50",
+            "Amaya",
+            "Alfonso"
+          ],
+          "after": [
+            "„",
+            "115.20",
+            "Anaya",
+            "Roberto",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            253,
+            254,
+            322,
+            323
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "César",
+            "„",
+            "67.50",
+            "Amaya",
+            "Alfonso"
+          ],
+          "after": [
+            "115.20",
+            "Anaya",
+            "Roberto",
+            "„",
+            "566.11"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            257,
+            257,
+            326,
+            327
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Alfonso",
+            "„",
+            "115.20",
+            "Anaya",
+            "Roberto"
+          ],
+          "after": [
+            "„",
+            "566.11",
+            "Araujo",
+            "Leonides",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            257,
+            258,
+            327,
+            328
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Alfonso",
+            "„",
+            "115.20",
+            "Anaya",
+            "Roberto"
+          ],
+          "after": [
+            "566.11",
+            "Araujo",
+            "Leonides",
+            "„",
+            "41.70"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            261,
+            261,
+            331,
+            332
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Roberto",
+            "„",
+            "566.11",
+            "Araujo",
+            "Leonides"
+          ],
+          "after": [
+            "„",
+            "41.70",
+            "Angeles",
+            "Luis",
+            "E"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            261,
+            262,
+            332,
+            333
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Roberto",
+            "„",
+            "566.11",
+            "Araujo",
+            "Leonides"
+          ],
+          "after": [
+            "41.70",
+            "Angeles",
+            "Luis",
+            "E",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            266,
+            266,
+            337,
+            338
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "41.70",
+            "Angeles",
+            "Luis",
+            "E"
+          ],
+          "after": [
+            "„",
+            "350.00",
+            "Argüelles",
+            "Eustaquio",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            266,
+            267,
+            338,
+            339
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "41.70",
+            "Angeles",
+            "Luis",
+            "E"
+          ],
+          "after": [
+            "350.00",
+            "Argüelles",
+            "Eustaquio",
+            "„",
+            "7.70"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            270,
+            270,
+            342,
+            343
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "E",
+            "„",
+            "350.00",
+            "Argüelles",
+            "Eustaquio"
+          ],
+          "after": [
+            "„",
+            "7.70",
+            "„",
+            "86.80",
+            "Arteaga"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            270,
+            271,
+            343,
+            344
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "E",
+            "„",
+            "350.00",
+            "Argüelles",
+            "Eustaquio"
+          ],
+          "after": [
+            "7.70",
+            "„",
+            "86.80",
+            "Arteaga",
+            "Manuel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            272,
+            272,
+            345,
+            346
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "350.00",
+            "Argüelles",
+            "Eustaquio",
+            "„",
+            "7.70"
+          ],
+          "after": [
+            "„",
+            "86.80",
+            "Arteaga",
+            "Manuel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            272,
+            273,
+            346,
+            347
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "350.00",
+            "Argüelles",
+            "Eustaquio",
+            "„",
+            "7.70"
+          ],
+          "after": [
+            "86.80",
+            "Arteaga",
+            "Manuel",
+            "„",
+            "20.25"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            276,
+            276,
+            350,
+            351
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "7.70",
+            "„",
+            "86.80",
+            "Arteaga",
+            "Manuel"
+          ],
+          "after": [
+            "„",
+            "20.25",
+            "Arreaga",
+            "Emilio",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            276,
+            277,
+            351,
+            352
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "7.70",
+            "„",
+            "86.80",
+            "Arteaga",
+            "Manuel"
+          ],
+          "after": [
+            "20.25",
+            "Arreaga",
+            "Emilio",
+            "C",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            281,
+            281,
+            356,
+            357
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "20.25",
+            "Arreaga",
+            "Emilio",
+            "C"
+          ],
+          "after": [
+            "„",
+            "35.00",
+            "Avila",
+            "Norberto",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            281,
+            282,
+            357,
+            358
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "20.25",
+            "Arreaga",
+            "Emilio",
+            "C"
+          ],
+          "after": [
+            "35.00",
+            "Avila",
+            "Norberto",
+            "„",
+            "223.20"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            285,
+            285,
+            361,
+            362
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "C",
+            "„",
+            "35.00",
+            "Avila",
+            "Norberto"
+          ],
+          "after": [
+            "„",
+            "223.20",
+            "Avila",
+            "Goñina",
+            "Rubén"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            285,
+            286,
+            362,
+            363
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "C",
+            "„",
+            "35.00",
+            "Avila",
+            "Norberto"
+          ],
+          "after": [
+            "223.20",
+            "Avila",
+            "Goñina",
+            "Rubén",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            288,
+            289,
+            365,
+            366
+          ],
+          "spark": [
+            "Goñina"
+          ],
+          "alternative": [
+            "Goñna"
+          ],
+          "before": [
+            "Avila",
+            "Norberto",
+            "„",
+            "223.20",
+            "Avila"
+          ],
+          "after": [
+            "Rubén",
+            "„",
+            "28.10",
+            "„",
+            "3,409.42"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            290,
+            367,
+            368
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "223.20",
+            "Avila",
+            "Goñina",
+            "Rubén"
+          ],
+          "after": [
+            "„",
+            "28.10",
+            "„",
+            "3,409.42",
+            "Avilés"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            291,
+            368,
+            369
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "223.20",
+            "Avila",
+            "Goñina",
+            "Rubén"
+          ],
+          "after": [
+            "28.10",
+            "„",
+            "3,409.42",
+            "Avilés",
+            "Ramón"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            292,
+            292,
+            370,
+            371
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Avila",
+            "Goñina",
+            "Rubén",
+            "„",
+            "28.10"
+          ],
+          "after": [
+            "„",
+            "3,409.42",
+            "Avilés",
+            "Ramón",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            292,
+            293,
+            371,
+            372
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Avila",
+            "Goñina",
+            "Rubén",
+            "„",
+            "28.10"
+          ],
+          "after": [
+            "3,409.42",
+            "Avilés",
+            "Ramón",
+            "„",
+            "113.35"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            296,
+            296,
+            375,
+            376
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "28.10",
+            "„",
+            "3,409.42",
+            "Avilés",
+            "Ramón"
+          ],
+          "after": [
+            "„",
+            "113.35",
+            "„",
+            "100.00",
+            "Ayala"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            296,
+            297,
+            376,
+            377
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "28.10",
+            "„",
+            "3,409.42",
+            "Avilés",
+            "Ramón"
+          ],
+          "after": [
+            "113.35",
+            "„",
+            "100.00",
+            "Ayala",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            298,
+            298,
+            378,
+            379
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3,409.42",
+            "Avilés",
+            "Ramón",
+            "„",
+            "113.35"
+          ],
+          "after": [
+            "„",
+            "100.00",
+            "Ayala",
+            "y",
+            "Silva"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            298,
+            299,
+            379,
+            380
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "3,409.42",
+            "Avilés",
+            "Ramón",
+            "„",
+            "113.35"
+          ],
+          "after": [
+            "100.00",
+            "Ayala",
+            "y",
+            "Silva",
+            "José"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            304,
+            304,
+            385,
+            386
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "100.00",
+            "Ayala",
+            "y",
+            "Silva",
+            "José"
+          ],
+          "after": [
+            "„",
+            "103.50",
+            "Aguilar",
+            "Rodríguez",
+            "José"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            304,
+            305,
+            386,
+            387
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "100.00",
+            "Ayala",
+            "y",
+            "Silva",
+            "José"
+          ],
+          "after": [
+            "103.50",
+            "Aguilar",
+            "Rodríguez",
+            "José",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            309,
+            309,
+            391,
+            392
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "103.50",
+            "Aguilar",
+            "Rodríguez",
+            "José"
+          ],
+          "after": [
+            "„",
+            "172.00",
+            "Badiola",
+            "Manuel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            309,
+            310,
+            392,
+            393
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "103.50",
+            "Aguilar",
+            "Rodríguez",
+            "José"
+          ],
+          "after": [
+            "172.00",
+            "Badiola",
+            "Manuel",
+            "„",
+            "1,545.10"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            313,
+            313,
+            396,
+            397
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "José",
+            "„",
+            "172.00",
+            "Badiola",
+            "Manuel"
+          ],
+          "after": [
+            "„",
+            "1,545.10",
+            "Banuet",
+            "Adolfo",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            313,
+            314,
+            397,
+            398
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "José",
+            "„",
+            "172.00",
+            "Badiola",
+            "Manuel"
+          ],
+          "after": [
+            "1,545.10",
+            "Banuet",
+            "Adolfo",
+            "„",
+            "729.44"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            317,
+            317,
+            401,
+            402
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Manuel",
+            "„",
+            "1,545.10",
+            "Banuet",
+            "Adolfo"
+          ],
+          "after": [
+            "„",
+            "729.44",
+            "„",
+            "604.55",
+            "1,042.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            317,
+            318,
+            402,
+            403
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Manuel",
+            "„",
+            "1,545.10",
+            "Banuet",
+            "Adolfo"
+          ],
+          "after": [
+            "729.44",
+            "„",
+            "604.55",
+            "1,042.00",
+            "Barrios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            319,
+            319,
+            404,
+            405
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,545.10",
+            "Banuet",
+            "Adolfo",
+            "„",
+            "729.44"
+          ],
+          "after": [
+            "„",
+            "604.55",
+            "1,042.00",
+            "Barrios",
+            "Vega"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            319,
+            320,
+            405,
+            406
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "1,545.10",
+            "Banuet",
+            "Adolfo",
+            "„",
+            "729.44"
+          ],
+          "after": [
+            "604.55",
+            "1,042.00",
+            "Barrios",
+            "Vega",
+            "Fernando"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            325,
+            325,
+            411,
+            412
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "604.55",
+            "1,042.00",
+            "Barrios",
+            "Vega",
+            "Fernando"
+          ],
+          "after": [
+            "„",
+            "982.75",
+            "Batista",
+            "Ontiveros",
+            "Ignacio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            325,
+            326,
+            412,
+            413
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "604.55",
+            "1,042.00",
+            "Barrios",
+            "Vega",
+            "Fernando"
+          ],
+          "after": [
+            "982.75",
+            "Batista",
+            "Ontiveros",
+            "Ignacio",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            330,
+            330,
+            417,
+            418
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "982.75",
+            "Batista",
+            "Ontiveros",
+            "Ignacio"
+          ],
+          "after": [
+            "„",
+            "674.25",
+            "Bátiz",
+            "Juan",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            330,
+            331,
+            418,
+            419
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "982.75",
+            "Batista",
+            "Ontiveros",
+            "Ignacio"
+          ],
+          "after": [
+            "674.25",
+            "Bátiz",
+            "Juan",
+            "de",
+            "Dios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            336,
+            336,
+            424,
+            425
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "674.25",
+            "Bátiz",
+            "Juan",
+            "de",
+            "Dios"
+          ],
+          "after": [
+            "„",
+            "279.00",
+            "„",
+            "22.50",
+            "Berlanga"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            336,
+            337,
+            425,
+            426
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "674.25",
+            "Bátiz",
+            "Juan",
+            "de",
+            "Dios"
+          ],
+          "after": [
+            "279.00",
+            "„",
+            "22.50",
+            "Berlanga",
+            "José"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            338,
+            338,
+            427,
+            428
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Juan",
+            "de",
+            "Dios",
+            "„",
+            "279.00"
+          ],
+          "after": [
+            "„",
+            "22.50",
+            "Berlanga",
+            "José",
+            "R"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            338,
+            339,
+            428,
+            429
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Juan",
+            "de",
+            "Dios",
+            "„",
+            "279.00"
+          ],
+          "after": [
+            "22.50",
+            "Berlanga",
+            "José",
+            "R",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            343,
+            343,
+            433,
+            434
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "22.50",
+            "Berlanga",
+            "José",
+            "R"
+          ],
+          "after": [
+            "„",
+            "371.70",
+            "Bernal",
+            "Enrique",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            343,
+            344,
+            434,
+            435
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "22.50",
+            "Berlanga",
+            "José",
+            "R"
+          ],
+          "after": [
+            "371.70",
+            "Bernal",
+            "Enrique",
+            "„",
+            "198.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            347,
+            347,
+            438,
+            439
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "R",
+            "„",
+            "371.70",
+            "Bernal",
+            "Enrique"
+          ],
+          "after": [
+            "„",
+            "198.00",
+            "Bonilla",
+            "José",
+            "Manuel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            347,
+            348,
+            439,
+            440
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "R",
+            "„",
+            "371.70",
+            "Bernal",
+            "Enrique"
+          ],
+          "after": [
+            "198.00",
+            "Bonilla",
+            "José",
+            "Manuel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            352,
+            352,
+            444,
+            445
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "198.00",
+            "Bonilla",
+            "José",
+            "Manuel"
+          ],
+          "after": [
+            "„",
+            "241.10",
+            "„",
+            "225.45",
+            "Burgos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            352,
+            353,
+            445,
+            446
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "198.00",
+            "Bonilla",
+            "José",
+            "Manuel"
+          ],
+          "after": [
+            "241.10",
+            "„",
+            "225.45",
+            "Burgos",
+            "Alfredo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            354,
+            354,
+            447,
+            448
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Bonilla",
+            "José",
+            "Manuel",
+            "„",
+            "241.10"
+          ],
+          "after": [
+            "„",
+            "225.45",
+            "Burgos",
+            "Alfredo",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            354,
+            355,
+            448,
+            449
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Bonilla",
+            "José",
+            "Manuel",
+            "„",
+            "241.10"
+          ],
+          "after": [
+            "225.45",
+            "Burgos",
+            "Alfredo",
+            "„",
+            "5.98"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            358,
+            358,
+            452,
+            453
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "241.10",
+            "„",
+            "225.45",
+            "Burgos",
+            "Alfredo"
+          ],
+          "after": [
+            "„",
+            "5.98",
+            "„",
+            "37.80",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            358,
+            359,
+            453,
+            454
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "241.10",
+            "„",
+            "225.45",
+            "Burgos",
+            "Alfredo"
+          ],
+          "after": [
+            "5.98",
+            "„",
+            "37.80",
+            "„",
+            "133.70"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            360,
+            455,
+            456
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "225.45",
+            "Burgos",
+            "Alfredo",
+            "„",
+            "5.98"
+          ],
+          "after": [
+            "„",
+            "37.80",
+            "„",
+            "133.70",
+            "Cadena"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            360,
+            361,
+            456,
+            457
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "225.45",
+            "Burgos",
+            "Alfredo",
+            "„",
+            "5.98"
+          ],
+          "after": [
+            "37.80",
+            "„",
+            "133.70",
+            "Cadena",
+            "Ramón"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            362,
+            362,
+            458,
+            459
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Alfredo",
+            "„",
+            "5.98",
+            "„",
+            "37.80"
+          ],
+          "after": [
+            "„",
+            "133.70",
+            "Cadena",
+            "Ramón",
+            "M"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            362,
+            363,
+            459,
+            460
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Alfredo",
+            "„",
+            "5.98",
+            "„",
+            "37.80"
+          ],
+          "after": [
+            "133.70",
+            "Cadena",
+            "Ramón",
+            "M",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            367,
+            367,
+            464,
+            465
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "133.70",
+            "Cadena",
+            "Ramón",
+            "M"
+          ],
+          "after": [
+            "„",
+            "1,006.40",
+            "Calapiz",
+            "Román",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            367,
+            368,
+            465,
+            466
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "133.70",
+            "Cadena",
+            "Ramón",
+            "M"
+          ],
+          "after": [
+            "1,006.40",
+            "Calapiz",
+            "Román",
+            "„",
+            "14.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            371,
+            371,
+            469,
+            470
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "M",
+            "„",
+            "1,006.40",
+            "Calapiz",
+            "Román"
+          ],
+          "after": [
+            "„",
+            "14.00",
+            "Calderón",
+            "Constantino",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            371,
+            372,
+            470,
+            471
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "M",
+            "„",
+            "1,006.40",
+            "Calapiz",
+            "Román"
+          ],
+          "after": [
+            "14.00",
+            "Calderón",
+            "Constantino",
+            "„",
+            "2,534.33"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            375,
+            375,
+            474,
+            475
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Román",
+            "„",
+            "14.00",
+            "Calderón",
+            "Constantino"
+          ],
+          "after": [
+            "„",
+            "2,534.33",
+            "Calderón",
+            "Luis",
+            "G"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            375,
+            377,
+            475,
+            477
+          ],
+          "spark": [
+            "„",
+            "2,534.33"
+          ],
+          "alternative": [
+            ",",
+            "2,534.83"
+          ],
+          "before": [
+            "Román",
+            "„",
+            "14.00",
+            "Calderón",
+            "Constantino"
+          ],
+          "after": [
+            "Calderón",
+            "Luis",
+            "G",
+            "„",
+            "66.65"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            380,
+            380,
+            480,
+            481
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "2,534.33",
+            "Calderón",
+            "Luis",
+            "G"
+          ],
+          "after": [
+            "„",
+            "66.65",
+            "Calvillo",
+            "Alva",
+            "Manuel"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            380,
+            381,
+            481,
+            482
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "2,534.33",
+            "Calderón",
+            "Luis",
+            "G"
+          ],
+          "after": [
+            "66.65",
+            "Calvillo",
+            "Alva",
+            "Manuel",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            385,
+            385,
+            486,
+            487
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "66.65",
+            "Calvillo",
+            "Alva",
+            "Manuel"
+          ],
+          "after": [
+            "„",
+            "161.00",
+            "„",
+            "13.50",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            385,
+            386,
+            487,
+            488
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "66.65",
+            "Calvillo",
+            "Alva",
+            "Manuel"
+          ],
+          "after": [
+            "161.00",
+            "„",
+            "13.50",
+            "„",
+            "34.63"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            387,
+            387,
+            489,
+            490
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Calvillo",
+            "Alva",
+            "Manuel",
+            "„",
+            "161.00"
+          ],
+          "after": [
+            "„",
+            "13.50",
+            "„",
+            "34.63",
+            "Cano"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            387,
+            388,
+            490,
+            491
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Calvillo",
+            "Alva",
+            "Manuel",
+            "„",
+            "161.00"
+          ],
+          "after": [
+            "13.50",
+            "„",
+            "34.63",
+            "Cano",
+            "Ramírez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            389,
+            389,
+            492,
+            493
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Manuel",
+            "„",
+            "161.00",
+            "„",
+            "13.50"
+          ],
+          "after": [
+            "„",
+            "34.63",
+            "Cano",
+            "Ramírez",
+            "Jesús"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            389,
+            390,
+            493,
+            494
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Manuel",
+            "„",
+            "161.00",
+            "„",
+            "13.50"
+          ],
+          "after": [
+            "34.63",
+            "Cano",
+            "Ramírez",
+            "Jesús",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            394,
+            394,
+            498,
+            499
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "34.63",
+            "Cano",
+            "Ramírez",
+            "Jesús"
+          ],
+          "after": [
+            "„",
+            "4.20",
+            "Cármona",
+            "Lince",
+            "Vicente"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            394,
+            395,
+            499,
+            500
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "34.63",
+            "Cano",
+            "Ramírez",
+            "Jesús"
+          ],
+          "after": [
+            "4.20",
+            "Cármona",
+            "Lince",
+            "Vicente",
+            "„"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            399,
+            399,
+            504,
+            505
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "4.20",
+            "Cármona",
+            "Lince",
+            "Vicente"
+          ],
+          "after": [
+            "„",
+            "42.00",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            399,
+            400,
+            505,
+            506
+          ],
+          "spark": [
+            "„"
+          ],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "„",
+            "4.20",
+            "Cármona",
+            "Lince",
+            "Vicente"
+          ],
+          "after": [
+            "42.00",
+            "La",
+            "imagen",
+            "que",
+            "se"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-133332-226241",
+  "plan_sha256": "ce933d78cb8e4a7ab35a5b57a792a0ac3a4d07dfd787b4ea85295928fc706196",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

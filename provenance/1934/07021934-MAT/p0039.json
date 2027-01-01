@@ -1,0 +1,492 @@
+{
+  "source": {
+    "edition_id": "07021934-MAT",
+    "year": 1934,
+    "page": 39,
+    "path": "1934/02/07021934-MAT.pdf",
+    "pdf_sha256": "15644aa1480ed4fdd344267411784203c621aa507c321beac25a48269f3c8c46",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07021934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-133332-226241/images/07021934-MAT-p0039.png",
+    "rendered_sha256": "ae455903196da8ae53c33c69cfb1082b8ccc892bd52e913acc2bd83a04f2a995",
+    "input_sha256": "ae455903196da8ae53c33c69cfb1082b8ccc892bd52e913acc2bd83a04f2a995",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "9841c1df9d34f30df92659f8e6058d62b706440bfc342220cec07962f96f6b4d",
+    "output_sha256": "1a9fe25160707b24368b4c917c6b193999fab372cd5ca148334af06b55330e43",
+    "finish_reason": "stop",
+    "tokens": 1407,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "table"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "text": 9,
+      "number": 3,
+      "order": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.718,827.00",
+          "2.330,532.52"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.718,827.00",
+          "2.330,532.52"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            325,
+            326,
+            325,
+            325
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            "L",
+            ".",
+            "Rodríguez",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "—",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            328,
+            329,
+            327,
+            327
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "—",
+            "El",
+            "Secretario",
+            "de",
+            "Estado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            349,
+            350,
+            347,
+            347
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            "R",
+            ".",
+            "Gómez",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "—",
+            "Al"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            352,
+            353,
+            349,
+            349
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "—",
+            "Al",
+            "C",
+            ".",
+            "Secretario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            407,
+            408,
+            403,
+            403
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "Eduardo",
+            "Vasconcelos",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "Al",
+            "C"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            410,
+            411,
+            405,
+            405
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "Al",
+            "C",
+            "34",
+            "-",
+            "02"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            413,
+            413,
+            407,
+            410
+          ],
+          "spark": [],
+          "alternative": [
+            "340207",
+            "-",
+            "02"
+          ],
+          "before": [
+            "Rúbrica",
+            ".",
+            "*",
+            "Al",
+            "C"
+          ],
+          "after": [
+            "34",
+            "-",
+            "02",
+            "-",
+            "07"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            420,
+            420,
+            417,
+            419
+          ],
+          "spark": [],
+          "alternative": [
+            "-",
+            "03"
+          ],
+          "before": [
+            "02",
+            "-",
+            "07",
+            "-",
+            "02"
+          ],
+          "after": [
+            "REVOCACIÓN",
+            "de",
+            "la",
+            "cancelación",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            592,
+            593,
+            591,
+            591
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "Ulises",
+            "Irigoyen",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "34",
+            "-"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            595,
+            605,
+            593,
+            593
+          ],
+          "spark": [
+            "*",
+            "34",
+            "-",
+            "02",
+            "-",
+            "07",
+            "-",
+            "02",
+            "-",
+            "03"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "REVOCACIÓN",
+            "de",
+            "la",
+            "cancelación",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            775,
+            776,
+            763,
+            763
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "Ulises",
+            "Irigoyen",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "La",
+            "imagen"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            778,
+            779,
+            765,
+            765
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "34",
+            "-",
+            "02",
+            "-",
+            "07",
+            "-",
+            "02",
+            "-"
+          ],
+          596,
+          410
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-133332-226241",
+  "plan_sha256": "ce933d78cb8e4a7ab35a5b57a792a0ac3a4d07dfd787b4ea85295928fc706196",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

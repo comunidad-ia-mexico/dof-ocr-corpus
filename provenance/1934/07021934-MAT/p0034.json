@@ -1,0 +1,690 @@
+{
+  "source": {
+    "edition_id": "07021934-MAT",
+    "year": 1934,
+    "page": 34,
+    "path": "1934/02/07021934-MAT.pdf",
+    "pdf_sha256": "15644aa1480ed4fdd344267411784203c621aa507c321beac25a48269f3c8c46",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07021934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-133332-226241/images/07021934-MAT-p0034.png",
+    "rendered_sha256": "d407389e1c8dfce8b1e0ee017afdd1c7b2f6a121e4fa81ba0d60fe9959400af3",
+    "input_sha256": "d407389e1c8dfce8b1e0ee017afdd1c7b2f6a121e4fa81ba0d60fe9959400af3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c114760b81d2181f66fb8ef8ecc2ed610c43000452d03498a14f076fffc2f097",
+    "output_sha256": "528eac4d198fe925ab6bc16afb3eaa5ebb2d3a9b052773fe14175b3f6e70d6e3",
+    "finish_reason": "stop",
+    "tokens": 2398,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "text": 17,
+      "number": 3
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "11.362,373.12",
+          "4.708,041.18",
+          "5.178,159.64"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "11.302,373.12",
+          "4.708,041.18",
+          "5.176,159.04"
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "7",
+            "de",
+            "febrero",
+            "de",
+            "1934"
+          ],
+          "after": [
+            "De",
+            "la",
+            "vuelta",
+            "$",
+            "4.708,041.18"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            16,
+            17,
+            15,
+            16
+          ],
+          "spark": [
+            "11.362,373.12"
+          ],
+          "alternative": [
+            "11.302,373.12"
+          ],
+          "before": [
+            "la",
+            "vuelta",
+            "$",
+            "4.708,041.18",
+            "$"
+          ],
+          "after": [
+            "9330156",
+            "Obras",
+            "conforme",
+            "a",
+            "contrato"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            23,
+            23,
+            22,
+            23
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "Obras",
+            "conforme",
+            "a",
+            "contrato",
+            ","
+          ],
+          "after": [
+            "189,000.00",
+            "9340156",
+            "Materiales",
+            ",",
+            "20,000.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            27,
+            27,
+            27,
+            28
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "189,000.00",
+            "9340156",
+            "Materiales",
+            ","
+          ],
+          "after": [
+            "20,000.00",
+            "9410656",
+            "Gasolina",
+            ",",
+            "30,250.50"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            31,
+            31,
+            32,
+            33
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "20,000.00",
+            "9410656",
+            "Gasolina",
+            ","
+          ],
+          "after": [
+            "30,250.50",
+            "9350157",
+            "Alquileres",
+            ",",
+            "401.95"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            31,
+            32,
+            33,
+            34
+          ],
+          "spark": [
+            "30,250.50"
+          ],
+          "alternative": [
+            "30,250.30"
+          ],
+          "before": [
+            ",",
+            "20,000.00",
+            "9410656",
+            "Gasolina",
+            ","
+          ],
+          "after": [
+            "9350157",
+            "Alquileres",
+            ",",
+            "401.95",
+            "9350557"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            35,
+            35,
+            37,
+            38
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "30,250.50",
+            "9350157",
+            "Alquileres",
+            ","
+          ],
+          "after": [
+            "401.95",
+            "9350557",
+            "Jornales",
+            ",",
+            "120,775.79"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            39,
+            39,
+            42,
+            43
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "401.95",
+            "9350557",
+            "Jornales",
+            ","
+          ],
+          "after": [
+            "120,775.79",
+            "9410657",
+            "Gasolina",
+            ",",
+            "8,101.29"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            43,
+            43,
+            47,
+            48
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "120,775.79",
+            "9410657",
+            "Gasolina",
+            ","
+          ],
+          "after": [
+            "8,101.29",
+            "9410757",
+            "Lubricantes",
+            ",",
+            "1,598.18"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            47,
+            47,
+            52,
+            53
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "8,101.29",
+            "9410757",
+            "Lubricantes",
+            ","
+          ],
+          "after": [
+            "1,598.18",
+            "9412657",
+            "Refacciones",
+            ",",
+            "742.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            51,
+            51,
+            57,
+            58
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "1,598.18",
+            "9412657",
+            "Refacciones",
+            ","
+          ],
+          "after": [
+            "742.00",
+            "9310259",
+            "Compensación",
+            "de",
+            "servicios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            57,
+            57,
+            64,
+            65
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "9310259",
+            "Compensación",
+            "de",
+            "servicios",
+            ","
+          ],
+          "after": [
+            "561.79",
+            "9310759",
+            "Pasajes",
+            ",",
+            "4,179.37"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            61,
+            61,
+            69,
+            70
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "561.79",
+            "9310759",
+            "Pasajes",
+            ","
+          ],
+          "after": [
+            "4,179.37",
+            "9311059",
+            "Viáticos",
+            ",",
+            "11,562.80"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            65,
+            65,
+            74,
+            75
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "4,179.37",
+            "9311059",
+            "Viáticos",
+            ","
+          ],
+          "after": [
+            "11,562.80",
+            "9410159",
+            "Alimentación",
+            "de",
+            "animales"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            71,
+            71,
+            81,
+            82
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "9410159",
+            "Alimentación",
+            "de",
+            "animales",
+            ","
+          ],
+          "after": [
+            "1,072.71",
+            "9410659",
+            "Gasolina",
+            ",",
+            "8,160.55"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            75,
+            75,
+            86,
+            87
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "1,072.71",
+            "9410659",
+            "Gasolina",
+            ","
+          ],
+          "after": [
+            "8,160.55",
+            "9420559",
+            "Autotransportes",
+            ",",
+            "19,751.13"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            79,
+            79,
+            91,
+            92
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "8,160.55",
+            "9420559",
+            "Autotransportes",
+            ","
+          ],
+          "after": [
+            "19,751.13",
+            "9720259",
+            "Imprevistas",
+            ",",
+            "51,960.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            83,
+            83,
+            96,
+            97
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            ",",
+            "19,751.13",
+            "9720259",
+            "Imprevistas",
+            ","
+          ],
+          "after": [
+            "51,960.00",
+            ",",
+            "5.178,159.64",
+            "RAMO",
+            "X"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            85,
+            85,
+            99,
+            100
+          ],
+          "spark": [],
+          "alternative": [
+            ","
+          ],
+          "before": [
+            "9720259",
+            "Imprevistas",
+            ",",
+            "51,960.00",
+            ","
+          ],
+          "after": [
+            "5.178,159.64",
+            "RAMO",
+            "X",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            85,
+            86,
+            100,
+            101
+          ],
+          "spark": [
+            "5.178,159.64"
+          ],
+          "alternative": [
+            "5.176,159.04"
+          ],
+          "before": [
+            "9720259",
+            "Imprevistas",
+            ",",
+            "51,960.00",
+            ","
+          ],
+          "after": [
+            "RAMO",
+            "X",
+            ".",
+            "—",
+            "INDUSTRIA"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-133332-226241",
+  "plan_sha256": "ce933d78cb8e4a7ab35a5b57a792a0ac3a4d07dfd787b4ea85295928fc706196",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

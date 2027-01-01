@@ -1,0 +1,431 @@
+{
+  "source": {
+    "edition_id": "23011934-MAT",
+    "year": 1934,
+    "page": 9,
+    "path": "1934/01/23011934-MAT.pdf",
+    "pdf_sha256": "d6b2c4f5d1d4ecaef358c780aaff752a4eece7cfe31eba87e089b1205783e33a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23011934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-133332-226241/images/23011934-MAT-p0009.png",
+    "rendered_sha256": "b5bf0f45215d597cd6a71fc1f130494221f7655ff3476e299984f6891b20a8af",
+    "input_sha256": "b5bf0f45215d597cd6a71fc1f130494221f7655ff3476e299984f6891b20a8af",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4da9c00faddd3ef1050241b4720b1fb2a78dcafeca44bbae24ddda6c5c8fb517",
+    "output_sha256": "39c85180517a048048bfdd1ad6d3a2c74b0994af494ca0babbfa7f0116637c91",
+    "finish_reason": "stop",
+    "tokens": 1893,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 5,
+      "number": 2,
+      "block": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              27,
+              9
+            ]
+          ],
+          [
+            [
+              27,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 91,744.32",
+          [
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "De la subdivisión"
+            ],
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "Del concepto"
+            ],
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "De los capitales"
+            ],
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "SUMAS"
+            ]
+          ],
+          [
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "De la subdivisión"
+            ],
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "Del concepto"
+            ],
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "De los capitulos"
+            ],
+            [
+              1,
+              "Sp-16-5 Diez estadísticos de cuartas",
+              "Total por oficinas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "enero",
+            "de",
+            "1934",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            14,
+            14,
+            13,
+            15
+          ],
+          "spark": [],
+          "alternative": [
+            "Cuota",
+            "mensual"
+          ],
+          "before": [
+            "OFICIAL",
+            "Núm",
+            ".",
+            "de",
+            "clasificación"
+          ],
+          "after": [
+            "ASIGNACIONES",
+            "ANUALES",
+            "SUMAS",
+            "Total",
+            "por"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            22,
+            18,
+            18
+          ],
+          "spark": [
+            "Total",
+            "por",
+            "oficinas",
+            "Cuota",
+            "mensual"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "clasificación",
+            "ASIGNACIONES",
+            "ANUALES",
+            "SUMAS"
+          ],
+          "after": [
+            "Parcial",
+            "Total",
+            "De",
+            "la",
+            "subdivisión"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            31,
+            31,
+            27,
+            30
+          ],
+          "spark": [],
+          "alternative": [
+            "capitulos",
+            "Total",
+            "por"
+          ],
+          "before": [
+            "subdivisión",
+            "Del",
+            "concepto",
+            "De",
+            "los"
+          ],
+          "after": [
+            "capitales",
+            "Del",
+            "frente",
+            "$",
+            "11,515.92"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            31,
+            32,
+            30,
+            31
+          ],
+          "spark": [
+            "capitales"
+          ],
+          "alternative": [
+            "oficinas"
+          ],
+          "before": [
+            "subdivisión",
+            "Del",
+            "concepto",
+            "De",
+            "los"
+          ],
+          "after": [
+            "Del",
+            "frente",
+            "$",
+            "11,515.92",
+            "A"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            193,
+            194,
+            192,
+            193
+          ],
+          "spark": [
+            "5,840.49"
+          ],
+          "alternative": [
+            "5,840.40"
+          ],
+          "before": [
+            "97.34",
+            "$",
+            "1,168.08",
+            ",",
+            ","
+          ],
+          "after": [
+            "A",
+            "-",
+            "31",
+            "-",
+            "5"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            306,
+            311,
+            305,
+            310
+          ],
+          "spark": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "9",
+            "-",
+            "32"
+          ],
+          "before": [
+            "A",
+            "la",
+            "vuelta",
+            "$",
+            "52,861.92"
+          ],
+          "after": [
+            "se",
+            "originó",
+            "de",
+            "un",
+            "proceso"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            311,
+            339,
+            310,
+            310
+          ],
+          "spark": [
+            "se",
+            "originó",
+            "de",
+            "un",
+            "proceso",
+            "de",
+            "digitalización",
+            "a",
+            "partir",
+            "del",
+            "original",
+            "que",
+            "refleja",
+            "el",
+            "estado",
+            "en",
+            "que",
+            "se",
+            "encuentra",
+            ".",
+            "Estamos",
+            "trabajando",
+            "para",
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ],
+          "after": [
+            "|",
+            "301"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-133332-226241",
+  "plan_sha256": "ce933d78cb8e4a7ab35a5b57a792a0ac3a4d07dfd787b4ea85295928fc706196",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
