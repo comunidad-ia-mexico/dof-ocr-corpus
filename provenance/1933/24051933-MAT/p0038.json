@@ -1,0 +1,325 @@
+{
+  "source": {
+    "edition_id": "24051933-MAT",
+    "year": 1933,
+    "page": 38,
+    "path": "1933/05/24051933-MAT.pdf",
+    "pdf_sha256": "9e7cfd54c6a1b4096cc7b01f7164ae69f00022f4611352e99da31fdfc6f3078a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/24051933-MAT-p0038.png",
+    "rendered_sha256": "a075fb95e73c4c812c69cfa1af398cf7fbe1beb2ab82d450c9be587ee6582e71",
+    "input_sha256": "a075fb95e73c4c812c69cfa1af398cf7fbe1beb2ab82d450c9be587ee6582e71",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7345c42d16db7ab5c5638702b797be7957e927e173509aa0d554e79916030743",
+    "output_sha256": "fbd6838a8ac08c9f0bbea2ff9b3f6216c7f8696a28b249d2f709445ecb0f90a2",
+    "finish_reason": "stop",
+    "tokens": 1854,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 2,
+      "text": 4,
+      "number": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 1,578,183.84",
+          [
+            [
+              1,
+              "",
+              "Total — por oficiales"
+            ],
+            [
+              1,
+              "Al frente",
+              "Total — por oficiales"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Total por oficiales"
+            ],
+            [
+              1,
+              "Al frente",
+              "Total por oficiales"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 282.86",
+          [
+            [
+              1,
+              "A-27-3",
+              "Cuota mensual"
+            ]
+          ],
+          [
+            [
+              1,
+              "A-27-3",
+              "Cuota mensual"
+            ],
+            [
+              1,
+              "A-37-5",
+              "Cuota mensual"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            17,
+            20,
+            17,
+            17
+          ],
+          "spark": [
+            "—",
+            "Del",
+            "concepto"
+          ],
+          "alternative": [],
+          "before": [
+            "S",
+            "U",
+            "M",
+            "A",
+            "S"
+          ],
+          "after": [
+            "De",
+            "los",
+            "capitulos",
+            "Total",
+            "—"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            24,
+            25,
+            21,
+            21
+          ],
+          "spark": [
+            "—"
+          ],
+          "alternative": [],
+          "before": [
+            "concepto",
+            "De",
+            "los",
+            "capitulos",
+            "Total"
+          ],
+          "after": [
+            "por",
+            "oficiales",
+            "Parcial",
+            "Total",
+            "De"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            29,
+            29,
+            25,
+            27
+          ],
+          "spark": [],
+          "alternative": [
+            "Del",
+            "concepto"
+          ],
+          "before": [
+            "—",
+            "por",
+            "oficiales",
+            "Parcial",
+            "Total"
+          ],
+          "after": [
+            "De",
+            "la",
+            "vuelta",
+            "$",
+            "41,856.12"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            148,
+            146,
+            149
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "-",
+            "4",
+            "Un",
+            "oficial",
+            "tercero"
+          ],
+          "after": [
+            ",",
+            ",",
+            "170.32",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            184,
+            185,
+            185,
+            186
+          ],
+          "spark": [
+            "232.86"
+          ],
+          "alternative": [
+            "282.86"
+          ],
+          "before": [
+            "quinta",
+            ".",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "2,545.74",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            357,
+            365,
+            358,
+            358
+          ],
+          "spark": [
+            "DISTRIBUCION",
+            "POR",
+            "CAMPAÑA",
+            "Intervención",
+            "de",
+            "mayo",
+            "de",
+            "1931"
+          ],
+          "alternative": [],
+          "before": [
+            "frente",
+            "$",
+            "154,637.82",
+            "$",
+            "1,578,183.84"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

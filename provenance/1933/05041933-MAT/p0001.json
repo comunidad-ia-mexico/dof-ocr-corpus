@@ -1,0 +1,306 @@
+{
+  "source": {
+    "edition_id": "05041933-MAT",
+    "year": 1933,
+    "page": 1,
+    "path": "1933/04/05041933-MAT.pdf",
+    "pdf_sha256": "9e5edd192b0532d8d1aa3aa0fe087c9e09ea5c460b90ac950e305c9a2185d721",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=05041933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/05041933-MAT-p0001.png",
+    "rendered_sha256": "d502b6141370cc296d003af489cff984e7ae8c94c75f97276f82e783614cabb2",
+    "input_sha256": "d502b6141370cc296d003af489cff984e7ae8c94c75f97276f82e783614cabb2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "67db231d368568dc1c974762878789ff3f9c5bad6cbfd0f1afbf0c54995ba047",
+    "output_sha256": "e63805cad3e6f13bff25a2573b296a2326001feafd4f0651832060e1fc2618ac",
+    "finish_reason": "stop",
+    "tokens": 1205,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 6
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "470",
+          [
+            [
+              1,
+              "Declaración de propiedad nacional del río Tonintán y sus afluentes, en el Estado de Chiapas",
+              "PODER EJECUTIVO"
+            ],
+            [
+              1,
+              "Solicitud presentada por los Ferrocarriles Nacionales de México, para aprovechar en usos industriales aguas del río San Francisco, en el Estado de Puebla",
+              "PODER EJECUTIVO"
+            ]
+          ],
+          [
+            [
+              1,
+              "Declaración de propiedad nacional del río Tonintaná y sus afluentes, en el Estado de Chiapas",
+              "PODER EJECUTIVO"
+            ],
+            [
+              1,
+              "Solicitud presentada por los Ferrocarriles Nacionales de México, para aprovechar en usos industriales aguas del río San Francisco, en el Estado de Puebla",
+              "PODER EJECUTIVO"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            60,
+            60,
+            60,
+            66
+          ],
+          "spark": [],
+          "alternative": [
+            "S",
+            "U",
+            "M",
+            "A",
+            "R",
+            "I"
+          ],
+          "before": [
+            "LXXVII",
+            "|",
+            "Núm",
+            ".",
+            "31"
+          ],
+          "after": [
+            "SUMARIO",
+            "PODER",
+            "EJECUTIVO",
+            "SECRETARIA",
+            "DE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            60,
+            61,
+            66,
+            67
+          ],
+          "spark": [
+            "SUMARIO"
+          ],
+          "alternative": [
+            "O"
+          ],
+          "before": [
+            "LXXVII",
+            "|",
+            "Núm",
+            ".",
+            "31"
+          ],
+          "after": [
+            "PODER",
+            "EJECUTIVO",
+            "SECRETARIA",
+            "DE",
+            "COMUNICACIONES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            171,
+            172,
+            177,
+            178
+          ],
+          "spark": [
+            "Testamentaria"
+          ],
+          "alternative": [
+            "Testamentaría"
+          ],
+          "before": [
+            "número",
+            "1,890",
+            "otorgado",
+            "a",
+            "la"
+          ],
+          "after": [
+            "del",
+            "señor",
+            "licenciado",
+            "Rodulfo",
+            "Brito"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            191,
+            192,
+            197,
+            198
+          ],
+          "spark": [
+            "Tonintán"
+          ],
+          "alternative": [
+            "Tonintaná"
+          ],
+          "before": [
+            "de",
+            "propiedad",
+            "nacional",
+            "del",
+            "río"
+          ],
+          "after": [
+            "y",
+            "sus",
+            "afluentes",
+            ",",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            309,
+            310,
+            315,
+            315
+          ],
+          "spark": [
+            "°"
+          ],
+          "alternative": [],
+          "before": [
+            "Aduanas",
+            ".",
+            "—",
+            "Expediente",
+            "311.1"
+          ],
+          "after": [
+            "\"",
+            "33",
+            "\"",
+            "/",
+            "22"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            376,
+            377,
+            381,
+            382
+          ],
+          "spark": [
+            "Comunícelo"
+          ],
+          "alternative": [
+            "Comunícale"
+          ],
+          "before": [
+            "durante",
+            "mes",
+            "abril",
+            "próximo",
+            "."
+          ],
+          "after": [
+            "sus",
+            "efectos",
+            ".",
+            "Director",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

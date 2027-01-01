@@ -1,0 +1,180 @@
+{
+  "source": {
+    "edition_id": "15051933-MAT",
+    "year": 1933,
+    "page": 5,
+    "path": "1933/05/15051933-MAT.pdf",
+    "pdf_sha256": "c0edf64699ab0371882bf0ee40dd7bc9a19f6f04298b58a1da473e20d72486d7",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=15051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/15051933-MAT-p0005.png",
+    "rendered_sha256": "371a0785626d55340b59063276d9992ff2fec596debdaa39fa1067cdd848d7f4",
+    "input_sha256": "371a0785626d55340b59063276d9992ff2fec596debdaa39fa1067cdd848d7f4",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c357472fb845ef10ba57c118b3644e36fb3b1158f54dacd81400f544d96e2db3",
+    "output_sha256": "c7c4d15d1cffc244929da7005474624d251e1aa8efb98127ff11c0bc56b75b12",
+    "finish_reason": "stop",
+    "tokens": 2716,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "placement": 1,
+      "text": 3
+    },
+    "findings": [
+      [
+        "placement",
+        "full",
+        [
+          "0.8008",
+          [
+            [
+              1,
+              ",, (Shangai)",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ],
+          [
+            [
+              1,
+              ",, (Shanghai)",
+              "Valor de la moneda extranjera en pesos mexicanos"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            128,
+            128,
+            128,
+            131
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "—",
+            "Rúbrica",
+            ".",
+            "Al",
+            "C"
+          ],
+          "after": [
+            "CIRCULAR",
+            "Núm",
+            ".",
+            "35",
+            "-"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            366,
+            367,
+            369,
+            370
+          ],
+          "spark": [
+            "Shangai"
+          ],
+          "alternative": [
+            "Shanghai"
+          ],
+          "before": [
+            "Dólar",
+            "0.8847",
+            ",",
+            ",",
+            "("
+          ],
+          "after": [
+            ")",
+            "Yuan",
+            "0.8008",
+            "Danzig",
+            "Gulden"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            683,
+            683,
+            686,
+            689
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            ".",
+            "."
+          ],
+          "before": [
+            "—",
+            "Rúbrica",
+            ".",
+            "Al",
+            "C"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

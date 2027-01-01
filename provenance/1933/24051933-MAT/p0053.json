@@ -1,0 +1,459 @@
+{
+  "source": {
+    "edition_id": "24051933-MAT",
+    "year": 1933,
+    "page": 53,
+    "path": "1933/05/24051933-MAT.pdf",
+    "pdf_sha256": "9e7cfd54c6a1b4096cc7b01f7164ae69f00022f4611352e99da31fdfc6f3078a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/24051933-MAT-p0053.png",
+    "rendered_sha256": "cd7e8d365f8acbf58c41482cdd27c658de1e6d625cae32ecad9e2208589603ea",
+    "input_sha256": "cd7e8d365f8acbf58c41482cdd27c658de1e6d625cae32ecad9e2208589603ea",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "3d1a46dc3cd1c13a32c4c3abbdd6db31fe3bd89397cb80d8f2c664a33646f0e1",
+    "output_sha256": "4f82e6229fbe7e1880be5a5299ade6c1dde9ba934d8a25df8771d2a6b1b8f27e",
+    "finish_reason": "stop",
+    "tokens": 1362,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "table"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "placement": 6,
+      "number": 5,
+      "text": 2
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "7.898,209.38"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          15
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.170,000.00",
+          "7.898,209.38"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              7,
+              8
+            ],
+            [
+              16,
+              5
+            ]
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              17,
+              4
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 7.898,209.38",
+          [
+            [
+              2,
+              "",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 4"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1,000.00",
+          [
+            [
+              2,
+              "9121171",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "9121171",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 30,000.00",
+          [
+            [
+              2,
+              "9122171",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "9122171",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 37,913.09",
+          [
+            [
+              2,
+              "9120971",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "9120971",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 40,000.00",
+          [
+            [
+              2,
+              "9121871",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "9121871",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 45,000.00",
+          [
+            [
+              2,
+              "9122571",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              2,
+              "9122571",
+              "column 3"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            5,
+            6,
+            5,
+            6
+          ],
+          "spark": [
+            "1933"
+          ],
+          "alternative": [
+            "1930"
+          ],
+          "before": [
+            "Miércoles",
+            "24",
+            "de",
+            "mayo",
+            "de"
+          ],
+          "after": [
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "|"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "mayo",
+            "de",
+            "1933",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "317",
+            "Número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            10,
+            12,
+            9,
+            9
+          ],
+          "spark": [
+            "|",
+            "317"
+          ],
+          "alternative": [],
+          "before": [
+            "1933",
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Número",
+            "de",
+            "clasificación",
+            "Cuota",
+            "mensual"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            43,
+            43,
+            40,
+            41
+          ],
+          "spark": [],
+          "alternative": [
+            "$"
+          ],
+          "before": [
+            "concepto",
+            "Del",
+            "frente",
+            "$",
+            "101,379.14"
+          ],
+          "after": [
+            "7,784,858.52",
+            "S",
+            "-",
+            "16",
+            "-"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            201,
+            202,
+            199,
+            200
+          ],
+          "spark": [
+            "1,170,000.00"
+          ],
+          "alternative": [
+            "1.170,000.00"
+          ],
+          "before": [
+            ",",
+            ",",
+            "420,000.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "9120971",
+            "Derechos",
+            "de",
+            "tránsito",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            244,
+            244,
+            242,
+            248
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "53",
+            "-",
+            "64",
+            "|"
+          ],
+          "before": [
+            "1.523.913.09",
+            "$",
+            "346,450.00",
+            "$",
+            "7.898,209.38"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            277,
+            277,
+            281,
+            283
+          ],
+          "spark": [],
+          "alternative": [
+            "|",
+            "317"
+          ],
+          "before": [
+            "mejorar",
+            "su",
+            "calidad",
+            "visual",
+            "."
+          ],
+          "after": []
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

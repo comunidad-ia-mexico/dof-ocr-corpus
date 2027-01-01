@@ -1,0 +1,385 @@
+{
+  "source": {
+    "edition_id": "24051933-MAT",
+    "year": 1933,
+    "page": 55,
+    "path": "1933/05/24051933-MAT.pdf",
+    "pdf_sha256": "9e7cfd54c6a1b4096cc7b01f7164ae69f00022f4611352e99da31fdfc6f3078a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/24051933-MAT-p0055.png",
+    "rendered_sha256": "97d11203efbf441f67cd6779a42828325efe18a9ab0f771135ba6b8fa1dc69f5",
+    "input_sha256": "97d11203efbf441f67cd6779a42828325efe18a9ab0f771135ba6b8fa1dc69f5",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "da36f2e94be2df488319554912b6f2a06b1c4b410fbbb4387046b66641224ab6",
+    "output_sha256": "44a56d138596b6cebdea156c3a0fbea4121999b509b45c52b6fda045a45b87be",
+    "finish_reason": "stop",
+    "tokens": 1813,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "placement": 2,
+      "text": 6,
+      "number": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "2.194,603.09",
+          "7.898,209.38"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "2.194,603.09",
+          "7.898,209.38"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.194,603.09",
+          [
+            [
+              1,
+              "",
+              "Total por oficinas"
+            ],
+            [
+              1,
+              "",
+              "Total por oficinas"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "De los capítulos"
+            ],
+            [
+              1,
+              "",
+              "De los capítulos"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 7.898,209.38",
+          [
+            [
+              1,
+              "",
+              "De los capitulos"
+            ],
+            [
+              1,
+              "",
+              "De los capitulos"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Total por oficinas"
+            ],
+            [
+              1,
+              "",
+              "Total por oficinas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "Microcortes"
+          ],
+          "alternative": [
+            "Miércoles"
+          ],
+          "before": [],
+          "after": [
+            "24",
+            "de",
+            "mayo",
+            "de",
+            "1983"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            7,
+            8,
+            7,
+            7
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "mayo",
+            "de",
+            "1983",
+            "."
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Número",
+            "de",
+            "clasificación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            20,
+            23,
+            19,
+            19
+          ],
+          "spark": [
+            "Total",
+            "por",
+            "oficinas"
+          ],
+          "alternative": [],
+          "before": [
+            "ASIGNACIONES",
+            "PARA",
+            "9",
+            "MESES",
+            "SUMAS"
+          ],
+          "after": [
+            "Parcial",
+            "Total",
+            "De",
+            "la",
+            "subdivisión"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            32,
+            32,
+            28,
+            31
+          ],
+          "spark": [],
+          "alternative": [
+            "capítulos",
+            "Total",
+            "por"
+          ],
+          "before": [
+            "subdivisión",
+            "Del",
+            "concepto",
+            "De",
+            "los"
+          ],
+          "after": [
+            "capitulos",
+            "Del",
+            "frente",
+            "$",
+            "58,600.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            32,
+            33,
+            31,
+            32
+          ],
+          "spark": [
+            "capitulos"
+          ],
+          "alternative": [
+            "oficinas"
+          ],
+          "before": [
+            "subdivisión",
+            "Del",
+            "concepto",
+            "De",
+            "los"
+          ],
+          "after": [
+            "Del",
+            "frente",
+            "$",
+            "58,600.00",
+            "$"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            174,
+            175,
+            173,
+            174
+          ],
+          "spark": [
+            "máchamos"
+          ],
+          "alternative": [
+            "márchamos"
+          ],
+          "before": [
+            "de",
+            "una",
+            "máquina",
+            "para",
+            "fabricar"
+          ],
+          "after": [
+            "$",
+            "1,500.00",
+            "2",
+            ".",
+            "—"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            229,
+            228,
+            234
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "55",
+            "-",
+            "64",
+            "|"
+          ],
+          "before": [
+            "311,610.00",
+            "$",
+            "2.194,603.09",
+            "$",
+            "7.898,209.38"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

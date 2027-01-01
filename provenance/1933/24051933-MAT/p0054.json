@@ -1,0 +1,1031 @@
+{
+  "source": {
+    "edition_id": "24051933-MAT",
+    "year": 1933,
+    "page": 54,
+    "path": "1933/05/24051933-MAT.pdf",
+    "pdf_sha256": "9e7cfd54c6a1b4096cc7b01f7164ae69f00022f4611352e99da31fdfc6f3078a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/24051933-MAT-p0054.png",
+    "rendered_sha256": "36162d18fb9f47506c7722d6a86381c11769c08e429e6fbe0efaa2aee8d53088",
+    "input_sha256": "36162d18fb9f47506c7722d6a86381c11769c08e429e6fbe0efaa2aee8d53088",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "bd92b5e7cd51e9e59c543fcb86abba96453a0b5d27f9a293037eadf761dbe8e8",
+    "output_sha256": "db48e696714b671d48894a158e0491bd87abc34e0011e3056dd8bd4fc4e0c794",
+    "finish_reason": "stop",
+    "tokens": 2039,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "number-format",
+      "dense"
+    ],
+    "reasons": [
+      "number-format",
+      "dense"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "placement": 10,
+      "block": 1,
+      "text": 16,
+      "number": 4
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "1.523,913.00",
+          "1.616,653.09",
+          "2.183,103.09",
+          "2.194,603.09",
+          "7.898,209.38"
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "1.523,913.00",
+          "1.616,653.09",
+          "2.183,103.09",
+          "2.194,603.09",
+          "7.898,209.38"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          32
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              32,
+              8
+            ]
+          ],
+          [
+            [
+              33,
+              8
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.183,103.09",
+          [
+            [
+              1,
+              "9140571",
+              "De los capítulos"
+            ]
+          ],
+          [
+            [
+              1,
+              "9140571",
+              "Total por oficinas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 2.194,603.09",
+          [
+            [
+              1,
+              "",
+              "De los capítulos"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Del concepto"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 3,000.00",
+          [
+            [
+              1,
+              "9310571",
+              "De la subdivisión"
+            ],
+            [
+              1,
+              "9310571",
+              "S U M A S Del concepto"
+            ],
+            [
+              1,
+              "0410371",
+              "De la subdivisión"
+            ]
+          ],
+          [
+            [
+              1,
+              "9310571",
+              "De la subdivisión"
+            ],
+            [
+              1,
+              "9310571",
+              "Del concepto"
+            ],
+            [
+              1,
+              "9410371",
+              "De la subdivisión"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 346,450.00",
+          [
+            [
+              1,
+              "",
+              "S U M A S Del concepto"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Del concepto"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 8,500.00",
+          [
+            [
+              1,
+              "9230171",
+              "De la subdivisión"
+            ],
+            [
+              1,
+              "9230171",
+              "S U M A S Del concepto"
+            ]
+          ],
+          [
+            [
+              1,
+              "9230171",
+              "De la subdivisión"
+            ],
+            [
+              1,
+              "9230171",
+              "Del concepto"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1.616,653.09",
+          [
+            [
+              1,
+              "9124171",
+              "S U M A S Del concepto"
+            ]
+          ],
+          [
+            [
+              1,
+              "9124171",
+              "Del concepto"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 212,700.00",
+          [
+            [
+              1,
+              "9140571",
+              "S U M A S Del concepto"
+            ]
+          ],
+          [
+            [
+              1,
+              "9140571",
+              "Del concepto"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 3,000.00",
+          [
+            [
+              1,
+              "9310571",
+              "De los capítulos"
+            ]
+          ],
+          [
+            [
+              1,
+              "9310571",
+              "Total por oficinas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 7,300.00",
+          [
+            [
+              1,
+              "9130271",
+              "S U M A S Del concepto"
+            ]
+          ],
+          [
+            [
+              1,
+              "9130271",
+              "Del concepto"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 8,500.00",
+          [
+            [
+              1,
+              "9230171",
+              "De los capítulos"
+            ]
+          ],
+          [
+            [
+              1,
+              "9230171",
+              "Total por oficinas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            1,
+            1,
+            1,
+            13
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "Montevideo",
+            "24",
+            "de",
+            "mayo",
+            "de",
+            "1983",
+            "."
+          ],
+          "before": [
+            "318"
+          ],
+          "after": [
+            "ASIGNACIONES",
+            "PARA",
+            "9",
+            "MESES",
+            "Número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            8,
+            9,
+            20,
+            21
+          ],
+          "spark": [
+            "Quota"
+          ],
+          "alternative": [
+            "Cuota"
+          ],
+          "before": [
+            "9",
+            "MESES",
+            "Número",
+            "de",
+            "clasificación"
+          ],
+          "after": [
+            "mensual",
+            "Parcial",
+            "Total",
+            "De",
+            "la"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            10,
+            14,
+            22,
+            26
+          ],
+          "spark": [
+            "Parcial",
+            "Total",
+            "De",
+            "la"
+          ],
+          "alternative": [
+            "ASIGNACIONES",
+            "PARA",
+            "9",
+            "MESES"
+          ],
+          "before": [
+            "Número",
+            "de",
+            "clasificación",
+            "Quota",
+            "mensual"
+          ],
+          "after": [
+            "subdivisión",
+            "S",
+            "U",
+            "M",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            14,
+            15,
+            26,
+            26
+          ],
+          "spark": [
+            "subdivisión"
+          ],
+          "alternative": [],
+          "before": [
+            "mensual",
+            "Parcial",
+            "Total",
+            "De",
+            "la"
+          ],
+          "after": [
+            "S",
+            "U",
+            "M",
+            "A",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            20,
+            20,
+            31,
+            39
+          ],
+          "spark": [],
+          "alternative": [
+            "Total",
+            "por",
+            "oficinas",
+            "Parcial",
+            "Total",
+            "De",
+            "la",
+            "subdivisión"
+          ],
+          "before": [
+            "S",
+            "U",
+            "M",
+            "A",
+            "S"
+          ],
+          "after": [
+            "Del",
+            "concepto",
+            "De",
+            "los",
+            "capítulos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            25,
+            28,
+            44,
+            44
+          ],
+          "spark": [
+            "Total",
+            "por",
+            "oficinas"
+          ],
+          "alternative": [],
+          "before": [
+            "Del",
+            "concepto",
+            "De",
+            "los",
+            "capítulos"
+          ],
+          "after": [
+            "De",
+            "la",
+            "vuelta",
+            "$",
+            "1.523,913.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            40,
+            41,
+            56,
+            56
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "7.898,209.38",
+            "9122771",
+            "Impuestos",
+            ","
+          ],
+          "after": [
+            "10,000.00",
+            "9122871",
+            "Indemnizaciones",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            45,
+            46,
+            60,
+            60
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "10,000.00",
+            "9122871",
+            "Indemnizaciones",
+            ","
+          ],
+          "after": [
+            "200.00",
+            "9122971",
+            "Pasajes",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            50,
+            51,
+            64,
+            64
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "200.00",
+            "9122971",
+            "Pasajes",
+            ","
+          ],
+          "after": [
+            "6,000.00",
+            "9123571",
+            "Reparación",
+            "de",
+            "muebles"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            57,
+            58,
+            70,
+            70
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "9123571",
+            "Reparación",
+            "de",
+            "muebles",
+            ","
+          ],
+          "after": [
+            "7,000.00",
+            "9123771",
+            "Servicio",
+            "de",
+            "agua"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            64,
+            65,
+            76,
+            76
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "9123771",
+            "Servicio",
+            "de",
+            "agua",
+            ","
+          ],
+          "after": [
+            "1,800.00",
+            "9123871",
+            "Servicios",
+            "de",
+            "alumbrado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            73,
+            74,
+            84,
+            84
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "alumbrado",
+            "y",
+            "calefacción",
+            ","
+          ],
+          "after": [
+            "58,000.00",
+            "9124071",
+            "Servicios",
+            "postal",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            81,
+            82,
+            91,
+            91
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "Servicios",
+            "postal",
+            "y",
+            "telegráfico",
+            ","
+          ],
+          "after": [
+            "450.00",
+            "9124171",
+            "Servicio",
+            "telefónico",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            87,
+            88,
+            96,
+            96
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "450.00",
+            "9124171",
+            "Servicio",
+            "telefónico",
+            ","
+          ],
+          "after": [
+            "7,400.00",
+            "9124271",
+            "Situación",
+            "y",
+            "traslado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            96,
+            97,
+            104,
+            104
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "traslado",
+            "de",
+            "fondos",
+            ","
+          ],
+          "after": [
+            "1,850.00",
+            "9124171",
+            "Servicio",
+            "de",
+            "desinfección"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            103,
+            104,
+            110,
+            110
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "9124171",
+            "Servicio",
+            "de",
+            "desinfección",
+            ","
+          ],
+          "after": [
+            "40.00",
+            ",",
+            ",",
+            "1.616,653.09",
+            "Gastos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            116,
+            122,
+            124
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "9130271",
+            "Cuotas",
+            "conforme",
+            "a",
+            "tratados"
+          ],
+          "after": [
+            "$",
+            "7,300.00",
+            ",",
+            ",",
+            "7,300.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            155,
+            155,
+            163,
+            164
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "9230171",
+            "Materias",
+            "primas",
+            "y",
+            "materiales"
+          ],
+          "after": [
+            "$",
+            "8,500.00",
+            "$",
+            "8,500.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            182,
+            183,
+            191,
+            192
+          ],
+          "spark": [
+            "0410371"
+          ],
+          "alternative": [
+            "9410371"
+          ],
+          "before": [
+            ".",
+            "Artículos",
+            "de",
+            "consumo",
+            "."
+          ],
+          "after": [
+            "Combustibles",
+            "$",
+            "3,000.00",
+            "9410471",
+            "Desinfectantes"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            214,
+            220,
+            223,
+            229
+          ],
+          "spark": [
+            "DIARIO",
+            "OFICIAL",
+            "Martes",
+            "24",
+            "de",
+            "Mayo"
+          ],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "54",
+            "-",
+            "64",
+            "|"
+          ],
+          "before": [
+            "58,600.00",
+            "$",
+            "2.194,603.09",
+            "$",
+            "7.898,209.38"
+          ],
+          "after": [
+            "de",
+            "1933",
+            ".",
+            "La",
+            "imagen"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            220,
+            223,
+            229,
+            229
+          ],
+          "spark": [
+            "de",
+            "1933",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "OFICIAL",
+            "Martes",
+            "24",
+            "de",
+            "Mayo"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

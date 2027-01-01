@@ -1,0 +1,193 @@
+{
+  "source": {
+    "edition_id": "10051933-MAT",
+    "year": 1933,
+    "page": 5,
+    "path": "1933/05/10051933-MAT.pdf",
+    "pdf_sha256": "8e3577d87ca7671da2e3c572ca1bf2ab3e860c83f883bb28b4e1454862cbbe78",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=10051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/10051933-MAT-p0005.png",
+    "rendered_sha256": "e4ee059501b2aa353d398b19e0fc5369d9d5552fb524739fb209108994b29eba",
+    "input_sha256": "e4ee059501b2aa353d398b19e0fc5369d9d5552fb524739fb209108994b29eba",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "bdf21254a6a57a74a4b21c2f0e54d8fa992754268402cd0cf1e5f853d65597a1",
+    "output_sha256": "b7ebf3788d283dfc1f102fb9279b1b949b3af558a475e802bf643b112d378645",
+    "finish_reason": "stop",
+    "tokens": 1249,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 1,
+      "number": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de junio de 1931"
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            522,
+            523,
+            522,
+            523
+          ],
+          "spark": [
+            "31"
+          ],
+          "alternative": [
+            "11"
+          ],
+          "before": [
+            ".",
+            "F",
+            ".",
+            ",",
+            "a"
+          ],
+          "after": [
+            "de",
+            "junio",
+            "de",
+            "1931",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            727,
+            728,
+            727,
+            728
+          ],
+          "spark": [
+            "13"
+          ],
+          "alternative": [
+            "15"
+          ],
+          "before": [
+            "entrará",
+            "en",
+            "vigor",
+            "el",
+            "día"
+          ],
+          "after": [
+            "del",
+            "mes",
+            "de",
+            "junio",
+            "del"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            798,
+            799,
+            798,
+            798
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "mil",
+            "novecientos",
+            "treinta",
+            "y",
+            "tres"
+          ],
+          "after": [
+            "—",
+            "A",
+            ".",
+            "L",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            890,
+            890,
+            889,
+            890
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "—",
+            "Rúbrica",
+            ".",
+            "Al",
+            "C"
+          ],
+          "after": [
+            ".",
+            ".",
+            ".",
+            "La",
+            "imagen"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

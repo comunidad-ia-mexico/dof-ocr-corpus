@@ -1,0 +1,543 @@
+{
+  "source": {
+    "edition_id": "18041933-MAT",
+    "year": 1933,
+    "page": 13,
+    "path": "1933/04/18041933-MAT.pdf",
+    "pdf_sha256": "7ebe45208ef8aa9472a5d8a9d505e4efe1f5bc26ab275981c42fe9d47d67035d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=18041933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/18041933-MAT-p0013.png",
+    "rendered_sha256": "7a2a2deb8de79d52f252f2c885e7811de9df12b409ea50fcc904cc8db9f59c27",
+    "input_sha256": "7a2a2deb8de79d52f252f2c885e7811de9df12b409ea50fcc904cc8db9f59c27",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "434790b58b511760bbab21937f1ab1dfa6f849d2557adf1efa3c6a09eb1ca6d0",
+    "output_sha256": "e46bb2791eae6c56a0e0f5193812cbb3931f6b01ec3eb2527da3667398e702ff",
+    "finish_reason": "stop",
+    "tokens": 2303,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 12,
+      "number": 3
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "1938",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "!",
+            "[",
+            "logo",
+            ":",
+            "520"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            14,
+            15,
+            13,
+            14
+          ],
+          "spark": [
+            "520"
+          ],
+          "alternative": [
+            "1930"
+          ],
+          "before": [
+            "|",
+            "!",
+            "[",
+            "logo",
+            ":"
+          ],
+          "after": [
+            "]",
+            "Núm",
+            ".",
+            "de",
+            "registro"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            16,
+            16,
+            15,
+            21
+          ],
+          "spark": [],
+          "alternative": [
+            "!",
+            "[",
+            "signature",
+            ":",
+            "1007",
+            "]"
+          ],
+          "before": [
+            "[",
+            "logo",
+            ":",
+            "520",
+            "]"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "registro",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            72,
+            73,
+            77,
+            78
+          ],
+          "spark": [
+            "Flemon"
+          ],
+          "alternative": [
+            "Flegmon"
+          ],
+          "before": [
+            "9033",
+            "Suero",
+            "Antitóxico",
+            "contra",
+            "el"
+          ],
+          "after": [
+            "Gaseoso",
+            ".",
+            "Frascos",
+            "de",
+            "10"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            209,
+            210,
+            214,
+            215
+          ],
+          "spark": [
+            "Flúido"
+          ],
+          "alternative": [
+            "Fluido"
+          ],
+          "before": [
+            ".",
+            "Merck",
+            ".",
+            "9042",
+            "Extracto"
+          ],
+          "after": [
+            "de",
+            "Dessesarts",
+            ".",
+            ".",
+            "Nacional"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            240,
+            241,
+            245,
+            246
+          ],
+          "spark": [
+            "Flúido"
+          ],
+          "alternative": [
+            "Fluido"
+          ],
+          "before": [
+            "3",
+            "a",
+            ".",
+            "9044",
+            "Extracto"
+          ],
+          "after": [
+            "de",
+            "Viburno",
+            "Nacional",
+            ".",
+            "Cía"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            243,
+            243,
+            248,
+            250
+          ],
+          "spark": [],
+          "alternative": [
+            ".",
+            "."
+          ],
+          "before": [
+            "9044",
+            "Extracto",
+            "Flúido",
+            "de",
+            "Viburno"
+          ],
+          "after": [
+            "Nacional",
+            ".",
+            "Cía",
+            ".",
+            "Química"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            328,
+            329,
+            335,
+            336
+          ],
+          "spark": [
+            "Diaustos"
+          ],
+          "alternative": [
+            "Diastos"
+          ],
+          "before": [
+            "S",
+            ".",
+            "A",
+            ".",
+            "9050"
+          ],
+          "after": [
+            ".",
+            "Jarabe",
+            "Extranjero",
+            ".",
+            "H"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            361,
+            362,
+            368,
+            369
+          ],
+          "spark": [
+            "Flúido"
+          ],
+          "alternative": [
+            "Fluido"
+          ],
+          "before": [
+            ".",
+            "A",
+            ".",
+            "9052",
+            "Extracto"
+          ],
+          "after": [
+            "de",
+            "Copalchi",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            403,
+            403,
+            410,
+            411
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Etilo",
+            "Q",
+            ".",
+            "P",
+            "."
+          ],
+          "after": [
+            "Extranjero",
+            ".",
+            "Société",
+            "Parisienne",
+            "d"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            417,
+            418,
+            425,
+            426
+          ],
+          "spark": [
+            "Flúido"
+          ],
+          "alternative": [
+            "Fluido"
+          ],
+          "before": [
+            "Specia",
+            ".",
+            "\"",
+            "9055",
+            "Extracto"
+          ],
+          "after": [
+            "de",
+            "Cuernecillo",
+            "de",
+            "Centeno",
+            "Nacional"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            488,
+            489,
+            496,
+            497
+          ],
+          "spark": [
+            "Flúido"
+          ],
+          "alternative": [
+            "Fluido"
+          ],
+          "before": [
+            ".",
+            "A",
+            ".",
+            "9060",
+            "Extracto"
+          ],
+          "after": [
+            "de",
+            "Polígala",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            538,
+            539,
+            546,
+            547
+          ],
+          "spark": [
+            "Flúido"
+          ],
+          "alternative": [
+            "Fluido"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "9063",
+            "Extracto"
+          ],
+          "after": [
+            "de",
+            "Belladona",
+            ".",
+            ".",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            647,
+            647,
+            655,
+            657
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "9069",
+            "Boisson",
+            "Blanche",
+            "\"",
+            "Bebida"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            713,
+            719,
+            723,
+            723
+          ],
+          "spark": [
+            "Copia",
+            "DOF",
+            "13",
+            "-",
+            "48",
+            "|"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "Roma",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,2310 @@
+{
+  "source": {
+    "edition_id": "01041933-MAT",
+    "year": 1933,
+    "page": 5,
+    "path": "1933/04/01041933-MAT.pdf",
+    "pdf_sha256": "5e9ab4f5b028a222086491d8b285d852929236914a351f2d960132b47581ab42",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01041933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/01041933-MAT-p0005.png",
+    "rendered_sha256": "cdf33f15e7b82c0a6e812a211ed4939fb13daaab9123bf3369748f25d5b5c512",
+    "input_sha256": "cdf33f15e7b82c0a6e812a211ed4939fb13daaab9123bf3369748f25d5b5c512",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1453821b339dd95295484987d58b54469a3b6ee551c1cb536c90a617915ac530",
+    "output_sha256": "4129923a7bff0c2479aceba578975df8e3e824cae1d6732c397781552d439308",
+    "finish_reason": "stop",
+    "tokens": 2749,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "legal": 1,
+      "number": 2,
+      "text": 69
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              40,
+              3
+            ],
+            [
+              31,
+              3
+            ]
+          ],
+          [
+            [
+              40,
+              3
+            ],
+            [
+              33,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "Expediente 621/1.",
+            "artículo 1o.",
+            "Expediente 382.1/17937."
+          ],
+          [
+            "Expediente 621/1.",
+            "artículo 10.",
+            "Expediente 382.1/17937."
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            10,
+            11
+          ],
+          "spark": [
+            "453"
+          ],
+          "alternative": [
+            "433"
+          ],
+          "before": [
+            "de",
+            "1933",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "CIRCULAR",
+            "Núm",
+            ".",
+            "35",
+            "-"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            148,
+            149,
+            148,
+            149
+          ],
+          "spark": [
+            "1"
+          ],
+          "alternative": [
+            "10"
+          ],
+          "before": [
+            "lo",
+            "dispuesto",
+            "en",
+            "el",
+            "artículo"
+          ],
+          "after": [
+            "o",
+            ".",
+            "del",
+            "Decreto",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            149,
+            150,
+            149,
+            149
+          ],
+          "spark": [
+            "o"
+          ],
+          "alternative": [],
+          "before": [
+            "dispuesto",
+            "en",
+            "el",
+            "artículo",
+            "1"
+          ],
+          "after": [
+            ".",
+            "del",
+            "Decreto",
+            "de",
+            "30"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            200,
+            200,
+            199,
+            201
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Argentina",
+            "Peso",
+            "(",
+            "Papel",
+            ")"
+          ],
+          "after": [
+            "0.8799",
+            "Austria",
+            "Schilling",
+            "0.4763",
+            "Bélgica"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            203,
+            203,
+            204,
+            206
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Papel",
+            ")",
+            "0.8799",
+            "Austria",
+            "Schilling"
+          ],
+          "after": [
+            "0.4763",
+            "Bélgica",
+            "Belga",
+            "0.4740",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            206,
+            206,
+            209,
+            211
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Austria",
+            "Schilling",
+            "0.4763",
+            "Bélgica",
+            "Belga"
+          ],
+          "after": [
+            "0.4740",
+            ",",
+            ",",
+            "Franco",
+            "0.0948"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            210,
+            210,
+            215,
+            217
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Belga",
+            "0.4740",
+            ",",
+            ",",
+            "Franco"
+          ],
+          "after": [
+            "0.0948",
+            "Bolivia",
+            "Boliviano",
+            "0.6460",
+            "Brasil"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            213,
+            213,
+            220,
+            222
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "Franco",
+            "0.0948",
+            "Bolivia",
+            "Boliviano"
+          ],
+          "after": [
+            "0.6460",
+            "Brasil",
+            "Milreis",
+            "0.2494",
+            "Bulgaria"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            216,
+            216,
+            225,
+            227
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Bolivia",
+            "Boliviano",
+            "0.6460",
+            "Brasil",
+            "Milreis"
+          ],
+          "after": [
+            "0.2494",
+            "Bulgaria",
+            "Lev",
+            "0.0245",
+            "Colombia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            219,
+            219,
+            230,
+            232
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Brasil",
+            "Milreis",
+            "0.2494",
+            "Bulgaria",
+            "Lev"
+          ],
+          "after": [
+            "0.0245",
+            "Colombia",
+            "Peso",
+            "2.9311",
+            "Costa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            222,
+            222,
+            235,
+            237
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Bulgaria",
+            "Lev",
+            "0.0245",
+            "Colombia",
+            "Peso"
+          ],
+          "after": [
+            "2.9311",
+            "Costa",
+            "Rica",
+            "Colón",
+            "0.7902"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            226,
+            226,
+            241,
+            243
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Peso",
+            "2.9311",
+            "Costa",
+            "Rica",
+            "Colón"
+          ],
+          "after": [
+            "0.7902",
+            "Cuba",
+            "Peso",
+            "3.4000",
+            "Checoeslovaquia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            229,
+            229,
+            246,
+            248
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Rica",
+            "Colón",
+            "0.7902",
+            "Cuba",
+            "Peso"
+          ],
+          "after": [
+            "3.4000",
+            "Checoeslovaquia",
+            "Corona",
+            "0.1010",
+            "Chile"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            232,
+            232,
+            251,
+            253
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Cuba",
+            "Peso",
+            "3.4000",
+            "Checoeslovaquia",
+            "Corona"
+          ],
+          "after": [
+            "0.1010",
+            "Chile",
+            "Peso",
+            "0.2047",
+            "China"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            235,
+            235,
+            256,
+            258
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Checoeslovaquia",
+            "Corona",
+            "0.1010",
+            "Chile",
+            "Peso"
+          ],
+          "after": [
+            "0.2047",
+            "China",
+            "(",
+            "Hongkong",
+            ")"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            241,
+            241,
+            264,
+            266
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "China",
+            "(",
+            "Hongkong",
+            ")",
+            "Dólar"
+          ],
+          "after": [
+            "0.7630",
+            ",",
+            ",",
+            "(",
+            "Shanghai"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            248,
+            248,
+            273,
+            275
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            "(",
+            "Shanghai",
+            ")",
+            "Tael"
+          ],
+          "after": [
+            "0.9840",
+            "Danzig",
+            "Gulden",
+            "0.6606",
+            "Dinamarca"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            251,
+            251,
+            278,
+            280
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ")",
+            "Tael",
+            "0.9840",
+            "Danzig",
+            "Gulden"
+          ],
+          "after": [
+            "0.6606",
+            "Dinamarca",
+            "Corona",
+            "0.5195",
+            "Ecuador"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            254,
+            283,
+            285
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Danzig",
+            "Gulden",
+            "0.6606",
+            "Dinamarca",
+            "Corona"
+          ],
+          "after": [
+            "0.5195",
+            "Ecuador",
+            "Sucre",
+            "0.5780",
+            "Egipto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            257,
+            257,
+            288,
+            290
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Dinamarca",
+            "Corona",
+            "0.5195",
+            "Ecuador",
+            "Sucre"
+          ],
+          "after": [
+            "0.5780",
+            "Egipto",
+            "Piastra",
+            "0.1190",
+            "España"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            260,
+            260,
+            293,
+            295
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Ecuador",
+            "Sucre",
+            "0.5780",
+            "Egipto",
+            "Piastra"
+          ],
+          "after": [
+            "0.1190",
+            "España",
+            "Peseta",
+            "0.2873",
+            "Estados"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            263,
+            263,
+            298,
+            300
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Egipto",
+            "Piastra",
+            "0.1190",
+            "España",
+            "Peseta"
+          ],
+          "after": [
+            "0.2873",
+            "Estados",
+            "Unidos",
+            "Dólar",
+            "3.4000"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            267,
+            267,
+            304,
+            306
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Peseta",
+            "0.2873",
+            "Estados",
+            "Unidos",
+            "Dólar"
+          ],
+          "after": [
+            "3.4000",
+            "Filipinas",
+            "Peso",
+            "1.6932",
+            "Puerto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            270,
+            270,
+            309,
+            311
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Unidos",
+            "Dólar",
+            "3.4000",
+            "Filipinas",
+            "Peso"
+          ],
+          "after": [
+            "1.6932",
+            "Puerto",
+            "Rico",
+            "Dólar",
+            "3.4000"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            274,
+            274,
+            315,
+            317
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Peso",
+            "1.6932",
+            "Puerto",
+            "Rico",
+            "Dólar"
+          ],
+          "after": [
+            "3.4000",
+            "Estonia",
+            "Corona",
+            "0.9068",
+            "Finlandia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            277,
+            277,
+            320,
+            322
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Rico",
+            "Dólar",
+            "3.4000",
+            "Estonia",
+            "Corona"
+          ],
+          "after": [
+            "0.9068",
+            "Finlandia",
+            "Markka",
+            "0.0513",
+            "Francia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            280,
+            280,
+            325,
+            327
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Estonia",
+            "Corona",
+            "0.9068",
+            "Finlandia",
+            "Markka"
+          ],
+          "after": [
+            "0.0513",
+            "Francia",
+            "Franco",
+            "0.1336",
+            "Gran"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            283,
+            283,
+            330,
+            332
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Finlandia",
+            "Markka",
+            "0.0513",
+            "Francia",
+            "Franco"
+          ],
+          "after": [
+            "0.1336",
+            "Gran",
+            "Bretaña",
+            "Libra",
+            "11.6545"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            287,
+            287,
+            336,
+            338
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Franco",
+            "0.1336",
+            "Gran",
+            "Bretaña",
+            "Libra"
+          ],
+          "after": [
+            "11.6545",
+            "Antillas",
+            "Libra",
+            "11.6545",
+            "Australia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            290,
+            341,
+            343
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Bretaña",
+            "Libra",
+            "11.6545",
+            "Antillas",
+            "Libra"
+          ],
+          "after": [
+            "11.6545",
+            "Australia",
+            "Libra",
+            "9.2623",
+            "Borneo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            293,
+            293,
+            346,
+            348
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Antillas",
+            "Libra",
+            "11.6545",
+            "Australia",
+            "Libra"
+          ],
+          "after": [
+            "9.2623",
+            "Borneo",
+            "Dólar",
+            "1.3515",
+            "Canadá"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            296,
+            296,
+            351,
+            353
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Australia",
+            "Libra",
+            "9.2623",
+            "Borneo",
+            "Dólar"
+          ],
+          "after": [
+            "1.3515",
+            "Canadá",
+            "Dólar",
+            "2.8281",
+            "Ceilán"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            299,
+            299,
+            356,
+            358
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Borneo",
+            "Dólar",
+            "1.3515",
+            "Canadá",
+            "Dólar"
+          ],
+          "after": [
+            "2.8281",
+            "Ceilán",
+            "Rupia",
+            "0.8860",
+            "Costa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            302,
+            302,
+            361,
+            363
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Canadá",
+            "Dólar",
+            "2.8281",
+            "Ceilán",
+            "Rupia"
+          ],
+          "after": [
+            "0.8860",
+            "Costa",
+            "Occ",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            309,
+            309,
+            370,
+            372
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Occ",
+            ".",
+            "de",
+            "Africa",
+            "Libra"
+          ],
+          "after": [
+            "11.6756",
+            "E",
+            ".",
+            "de",
+            "los"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            316,
+            316,
+            379,
+            381
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ".",
+            "de",
+            "los",
+            "Estrechos",
+            "Dólar"
+          ],
+          "after": [
+            "1.3450",
+            "Honduras",
+            "Británica",
+            "Dólar",
+            "2.8281"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            320,
+            320,
+            385,
+            387
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Dólar",
+            "1.3450",
+            "Honduras",
+            "Británica",
+            "Dólar"
+          ],
+          "after": [
+            "2.8281",
+            "India",
+            "Rupia",
+            "0.8772",
+            "Nueva"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            323,
+            323,
+            390,
+            392
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Británica",
+            "Dólar",
+            "2.8281",
+            "India",
+            "Rupia"
+          ],
+          "after": [
+            "0.8772",
+            "Nueva",
+            "Zelandia",
+            "Libra",
+            "9.2874"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            327,
+            327,
+            396,
+            398
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Rupia",
+            "0.8772",
+            "Nueva",
+            "Zelandia",
+            "Libra"
+          ],
+          "after": [
+            "9.2874",
+            "Terranova",
+            "Dólar",
+            "2.8196",
+            "Grecia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            330,
+            330,
+            401,
+            403
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Zelandia",
+            "Libra",
+            "9.2874",
+            "Terranova",
+            "Dólar"
+          ],
+          "after": [
+            "2.8196",
+            "Grecia",
+            "Dracma",
+            "0.0194",
+            "PAISES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            333,
+            333,
+            406,
+            408
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Terranova",
+            "Dólar",
+            "2.8196",
+            "Grecia",
+            "Dracma"
+          ],
+          "after": [
+            "0.0194",
+            "PAISES",
+            "Monedas",
+            "Valor",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            350,
+            350,
+            425,
+            427
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Quetzal",
+            "$",
+            "3.4000",
+            "Haití",
+            "Gourde"
+          ],
+          "after": [
+            "0.6800",
+            "Holanda",
+            "Florín",
+            "1.3692",
+            "Indias"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            353,
+            353,
+            430,
+            432
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Haití",
+            "Gourde",
+            "0.6800",
+            "Holanda",
+            "Florín"
+          ],
+          "after": [
+            "1.3692",
+            "Indias",
+            "Orientales",
+            "Florín",
+            "1.3719"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            357,
+            357,
+            436,
+            438
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Florín",
+            "1.3692",
+            "Indias",
+            "Orientales",
+            "Florín"
+          ],
+          "after": [
+            "1.3719",
+            "Honduras",
+            ".",
+            "República",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            365,
+            365,
+            446,
+            448
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "República",
+            "de",
+            ".",
+            ".",
+            "Peso"
+          ],
+          "after": [
+            "1.7000",
+            "Hungría",
+            "Pengo",
+            "0.5926",
+            "Italia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            368,
+            368,
+            451,
+            453
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ".",
+            "Peso",
+            "1.7000",
+            "Hungría",
+            "Pengo"
+          ],
+          "after": [
+            "0.5926",
+            "Italia",
+            "Lira",
+            "0.1751",
+            "Japón"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            371,
+            371,
+            456,
+            458
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Hungría",
+            "Pengo",
+            "0.5926",
+            "Italia",
+            "Lira"
+          ],
+          "after": [
+            "0.1751",
+            "Japón",
+            "Yen",
+            "0.7259",
+            "Letonia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            374,
+            374,
+            461,
+            463
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Italia",
+            "Lira",
+            "0.1751",
+            "Japón",
+            "Yen"
+          ],
+          "after": [
+            "0.7259",
+            "Letonia",
+            "Lat",
+            "0.6500",
+            "Lituania"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            377,
+            377,
+            466,
+            468
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Japón",
+            "Yen",
+            "0.7259",
+            "Letonia",
+            "Lat"
+          ],
+          "after": [
+            "0.6500",
+            "Lituania",
+            "Lita",
+            "0.3400",
+            "Nicaragua"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            380,
+            380,
+            471,
+            473
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Letonia",
+            "Lat",
+            "0.6500",
+            "Lituania",
+            "Lita"
+          ],
+          "after": [
+            "0.3400",
+            "Nicaragua",
+            "Córdoba",
+            "3.4000",
+            "Noruega"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            383,
+            383,
+            476,
+            478
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Lituania",
+            "Lita",
+            "0.3400",
+            "Nicaragua",
+            "Córdoba"
+          ],
+          "after": [
+            "3.4000",
+            "Noruega",
+            "Corona",
+            "0.5960",
+            "Panamá"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            386,
+            386,
+            481,
+            483
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Nicaragua",
+            "Córdoba",
+            "3.4000",
+            "Noruega",
+            "Corona"
+          ],
+          "after": [
+            "0.5960",
+            "Panamá",
+            "Balboa",
+            "3.4000",
+            "Paraguay"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            389,
+            389,
+            486,
+            488
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Noruega",
+            "Corona",
+            "0.5960",
+            "Panamá",
+            "Balboa"
+          ],
+          "after": [
+            "3.4000",
+            "Paraguay",
+            "Peso",
+            "Argentino",
+            "("
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            396,
+            396,
+            495,
+            497
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Peso",
+            "Argentino",
+            "(",
+            "oro",
+            ")"
+          ],
+          "after": [
+            "1.9890",
+            "Persia",
+            "Kran",
+            "1.1645",
+            "Perú"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            399,
+            399,
+            500,
+            502
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "oro",
+            ")",
+            "1.9890",
+            "Persia",
+            "Kran"
+          ],
+          "after": [
+            "1.1645",
+            "Perú",
+            "Sol",
+            "0.5525",
+            "Polonia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            402,
+            402,
+            505,
+            507
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Persia",
+            "Kran",
+            "1.1645",
+            "Perú",
+            "Sol"
+          ],
+          "after": [
+            "0.5525",
+            "Polonia",
+            "Zloty",
+            "0.3801",
+            "Portugal"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            405,
+            405,
+            510,
+            512
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Perú",
+            "Sol",
+            "0.5525",
+            "Polonia",
+            "Zloty"
+          ],
+          "after": [
+            "0.3801",
+            "Portugal",
+            "Escudo",
+            "0.1064",
+            "República"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            408,
+            408,
+            515,
+            517
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Polonia",
+            "Zloty",
+            "0.3801",
+            "Portugal",
+            "Escudo"
+          ],
+          "after": [
+            "0.1064",
+            "República",
+            "Dominicana",
+            ".",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            414,
+            414,
+            523,
+            525
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "República",
+            "Dominicana",
+            ".",
+            ".",
+            "Dólar"
+          ],
+          "after": [
+            "3.4000",
+            "Rumanía",
+            "Leu",
+            "0.0204",
+            "Rusia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            417,
+            417,
+            528,
+            530
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ".",
+            "Dólar",
+            "3.4000",
+            "Rumanía",
+            "Leu"
+          ],
+          "after": [
+            "0.0204",
+            "Rusia",
+            "Chervonetz",
+            "17.5100",
+            "Salvador"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            420,
+            420,
+            533,
+            535
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Rumanía",
+            "Leu",
+            "0.0204",
+            "Rusia",
+            "Chervonetz"
+          ],
+          "after": [
+            "17.5100",
+            "Salvador",
+            "Colón",
+            "1.3341",
+            "Siam"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            423,
+            423,
+            538,
+            540
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Rusia",
+            "Chervonetz",
+            "17.5100",
+            "Salvador",
+            "Colón"
+          ],
+          "after": [
+            "1.3341",
+            "Siam",
+            "Baht",
+            "1.1135",
+            "Suecia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            426,
+            426,
+            543,
+            545
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Salvador",
+            "Colón",
+            "1.3341",
+            "Siam",
+            "Baht"
+          ],
+          "after": [
+            "1.1135",
+            "Suecia",
+            "Corona",
+            "0.6171",
+            "Suiza"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            429,
+            429,
+            548,
+            550
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Siam",
+            "Baht",
+            "1.1135",
+            "Suecia",
+            "Corona"
+          ],
+          "after": [
+            "0.6171",
+            "Suiza",
+            "Franco",
+            "0.6559",
+            "Turquía"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            432,
+            432,
+            553,
+            555
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Suecia",
+            "Corona",
+            "0.6171",
+            "Suiza",
+            "Franco"
+          ],
+          "after": [
+            "0.6559",
+            "Turquía",
+            "Libra",
+            "1.6167",
+            "Unión"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            435,
+            558,
+            560
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Suiza",
+            "Franco",
+            "0.6559",
+            "Turquía",
+            "Libra"
+          ],
+          "after": [
+            "1.6167",
+            "Unión",
+            "Sud",
+            "-",
+            "Africana"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            443,
+            443,
+            568,
+            570
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "-",
+            "Africana",
+            ".",
+            ".",
+            "Libra"
+          ],
+          "after": [
+            "11.5365",
+            "Uruguay",
+            "Peso",
+            "1.6092",
+            "Venezuela"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            446,
+            446,
+            573,
+            575
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            ".",
+            "Libra",
+            "11.5365",
+            "Uruguay",
+            "Peso"
+          ],
+          "after": [
+            "1.6092",
+            "Venezuela",
+            "Bolívar",
+            "0.5270",
+            "Yugoslavia"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            449,
+            449,
+            578,
+            580
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Uruguay",
+            "Peso",
+            "1.6092",
+            "Venezuela",
+            "Bolívar"
+          ],
+          "after": [
+            "0.5270",
+            "Yugoslavia",
+            "Dinar",
+            "0.0469",
+            "Sufragio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            450,
+            451,
+            581,
+            582
+          ],
+          "spark": [
+            "Yugoslavia"
+          ],
+          "alternative": [
+            "Yugoeslavia"
+          ],
+          "before": [
+            "Peso",
+            "1.6092",
+            "Venezuela",
+            "Bolívar",
+            "0.5270"
+          ],
+          "after": [
+            "Dinar",
+            "0.0469",
+            "Sufragio",
+            "Efectivo",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            452,
+            452,
+            583,
+            585
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ","
+          ],
+          "before": [
+            "Venezuela",
+            "Bolívar",
+            "0.5270",
+            "Yugoslavia",
+            "Dinar"
+          ],
+          "after": [
+            "0.0469",
+            "Sufragio",
+            "Efectivo",
+            ".",
+            "No"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,257 @@
+{
+  "source": {
+    "edition_id": "24051933-MAT",
+    "year": 1933,
+    "page": 44,
+    "path": "1933/05/24051933-MAT.pdf",
+    "pdf_sha256": "9e7cfd54c6a1b4096cc7b01f7164ae69f00022f4611352e99da31fdfc6f3078a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24051933-MAT.pdf&anio=1933&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-073603-415701/images/24051933-MAT-p0044.png",
+    "rendered_sha256": "b51261119d0ce203a359559a5695ba7ecc1303cd5a9ee94e0a7d410d387ad455",
+    "input_sha256": "b51261119d0ce203a359559a5695ba7ecc1303cd5a9ee94e0a7d410d387ad455",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2b0de41e7141b8b4e71fd6a6e8c8b2b82ecb10d4bd8d24c819dfbc45ca0435b4",
+    "output_sha256": "973839ce2a60d69ff7bdd4bd7d39d9cb0089c4320c410d89e606bdf137683cff",
+    "finish_reason": "stop",
+    "tokens": 1448,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 3,
+      "placement": 1,
+      "number": 2,
+      "text": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          8
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              10,
+              9
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          [
+            [
+              10,
+              9
+            ],
+            [
+              8,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "$ 31,282.20",
+          [
+            [
+              2,
+              "Al frente",
+              "column 5"
+            ]
+          ],
+          [
+            [
+              2,
+              "",
+              "column 5"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            302,
+            302,
+            302,
+            306
+          ],
+          "spark": [],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "44",
+            "-"
+          ],
+          "before": [
+            "2,846.88",
+            "Al",
+            "frente",
+            "$",
+            "31,282.20"
+          ],
+          "after": [
+            "$",
+            "3,250,124.46",
+            "DIARIO",
+            "OFICIAL",
+            "Miércoles"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            302,
+            304,
+            306,
+            308
+          ],
+          "spark": [
+            "$",
+            "3,250,124.46"
+          ],
+          "alternative": [
+            "64",
+            "|"
+          ],
+          "before": [
+            "2,846.88",
+            "Al",
+            "frente",
+            "$",
+            "31,282.20"
+          ],
+          "after": [
+            "DIARIO",
+            "OFICIAL",
+            "Miércoles",
+            "24",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            306,
+            306,
+            310,
+            311
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "31,282.20",
+            "$",
+            "3,250,124.46",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Miércoles",
+            "24",
+            "de",
+            "mayo",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            313,
+            313,
+            318,
+            319
+          ],
+          "spark": [],
+          "alternative": [
+            "|"
+          ],
+          "before": [
+            "de",
+            "mayo",
+            "de",
+            "1933",
+            "."
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-073603-415701",
+  "plan_sha256": "5b369a44183e2e17ab786ebb85e9c6ddcd2b89535e03f55d4ee9244111235b76",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
