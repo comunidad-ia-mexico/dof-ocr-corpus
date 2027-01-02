@@ -1,0 +1,168 @@
+{
+  "source": {
+    "edition_id": "07091934-MAT",
+    "year": 1934,
+    "page": 14,
+    "path": "1934/09/07091934-MAT.pdf",
+    "pdf_sha256": "71ba43d6fb9b91d088c47841502c31791d07094e790d9a4de94c0ff097be2a0a",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=07091934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-195514-860656/images/07091934-MAT-p0014.png",
+    "rendered_sha256": "02ddc2edc9061988c2a2c5a82dc65ea8b790e448713d7f085d290f89186bdd29",
+    "input_sha256": "02ddc2edc9061988c2a2c5a82dc65ea8b790e448713d7f085d290f89186bdd29",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "4101ad2974da7e450ec19e0db89633e672cad8889e2e5acd4c3e8e97cfa42bcb",
+    "output_sha256": "bc9ce7e96b7aa0070506a279a9277970c2336bbc4c414c81234a711b9f57f7b4",
+    "finish_reason": "stop",
+    "tokens": 1483,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de junio de 1931"
+      ],
+      [
+        "date",
+        "full",
+        "31 de junio de 1931"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            290,
+            290,
+            292
+          ],
+          "spark": [],
+          "alternative": [
+            "C",
+            "."
+          ],
+          "before": [
+            "el",
+            "fallo",
+            "dictado",
+            "por",
+            "el"
+          ],
+          "after": [
+            "Gobernador",
+            "del",
+            "Estado",
+            "de",
+            "Veracruz"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            913,
+            914,
+            915,
+            916
+          ],
+          "spark": [
+            "I"
+          ],
+          "alternative": [
+            "L"
+          ],
+          "before": [
+            "cuatro",
+            ".",
+            "—",
+            "A",
+            "."
+          ],
+          "after": [
+            ".",
+            "Rodríguez",
+            ".",
+            "—",
+            "Rúbrica"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            963,
+            964,
+            965,
+            966
+          ],
+          "spark": [
+            "Moilet"
+          ],
+          "alternative": [
+            "Moiict"
+          ],
+          "before": [
+            "Col",
+            ".",
+            "EDICTO",
+            "Señor",
+            "Miguel"
+          ],
+          "after": [
+            ":",
+            "En",
+            "el",
+            "juicio",
+            "civil"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-195514-860656",
+  "plan_sha256": "e37c7e17a927a9ace51fb7ea06f83ea62ad497356b2b9c6a08a37b70b52087dd",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

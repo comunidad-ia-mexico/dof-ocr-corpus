@@ -1,0 +1,169 @@
+{
+  "source": {
+    "edition_id": "12091934-MAT",
+    "year": 1934,
+    "page": 25,
+    "path": "1934/09/12091934-MAT.pdf",
+    "pdf_sha256": "23cfa0e4dbb6f9016fd731c304ec4d6a3b329593d56f5b30dfbd5e0b65461ecf",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=12091934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-195514-860656/images/12091934-MAT-p0025.png",
+    "rendered_sha256": "421b547116367fec1277f1a4a52916da930192af342f71ba5eb9d0c469e28b4a",
+    "input_sha256": "421b547116367fec1277f1a4a52916da930192af342f71ba5eb9d0c469e28b4a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "c5185aae2528cc92b003a3779f7fa4c01124714abe07de57c01194426cf131cf",
+    "output_sha256": "ebcbc9cd0cf1b9d82cf7296987a4e09ea63259111d3638d50e3d2fecc2597197",
+    "finish_reason": "stop",
+    "tokens": 1560,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de noviembre de 1931"
+      ],
+      [
+        "date",
+        "full",
+        "31 de noviembre de 1931"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            254,
+            255,
+            254,
+            255
+          ],
+          "spark": [
+            "concierne"
+          ],
+          "alternative": [
+            "concierna"
+          ],
+          "before": [
+            "en",
+            "la",
+            "parte",
+            "que",
+            "les"
+          ],
+          "after": [
+            ",",
+            "y",
+            "a",
+            "sujetarse",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            279,
+            280,
+            279,
+            280
+          ],
+          "spark": [
+            "Inscribase"
+          ],
+          "alternative": [
+            "Inscríbase"
+          ],
+          "before": [
+            "Federal",
+            ".",
+            "SEXTO",
+            ".",
+            "—"
+          ],
+          "after": [
+            "esta",
+            "resolución",
+            "en",
+            "el",
+            "Registro"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1068,
+            1069,
+            1068,
+            1069
+          ],
+          "spark": [
+            "Atendiendo"
+          ],
+          "alternative": [
+            "Atendido"
+          ],
+          "before": [
+            ".",
+            "CONSIDERANDO",
+            "SEGUNDO",
+            ".",
+            "—"
+          ],
+          "after": [
+            "a",
+            "que",
+            "los",
+            "vecinos",
+            "del"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-195514-860656",
+  "plan_sha256": "e37c7e17a927a9ace51fb7ea06f83ea62ad497356b2b9c6a08a37b70b52087dd",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
