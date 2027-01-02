@@ -1,0 +1,190 @@
+{
+  "source": {
+    "edition_id": "01081935-MAT",
+    "year": 1935,
+    "page": 11,
+    "path": "1935/08/01081935-MAT.pdf",
+    "pdf_sha256": "cf1f0a8ee5de26e5bc90c30d38991bef2f8e9c1be7a2cd1af8f2bd8c53a30006",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01081935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-030902-047399/images/01081935-MAT-p0011.png",
+    "rendered_sha256": "ecf5a098c0191261799ee6c57dd291bb89416853a2c64b9aaa042304f57cb3d8",
+    "input_sha256": "ecf5a098c0191261799ee6c57dd291bb89416853a2c64b9aaa042304f57cb3d8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "1a6de67e1b1b471d9c06134bb3463bb2f99e5a77640c09ade99f0cd55576feae",
+    "output_sha256": "96f9eb51531a8800c5846d66e56c64aedcfcba253afe3ba3cd9b7b6e6e47f4ee",
+    "finish_reason": "stop",
+    "tokens": 3358,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 4
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            391,
+            392,
+            391,
+            392
+          ],
+          "spark": [
+            "Sitlapcoca"
+          ],
+          "alternative": [
+            "Sitlapccoca"
+          ],
+          "before": [
+            "Rivas",
+            "42",
+            ".",
+            "340",
+            "Ortega"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Jesús",
+            "Valenzuela",
+            "número"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            517,
+            518,
+            517,
+            518
+          ],
+          "spark": [
+            "Palomeros"
+          ],
+          "alternative": [
+            "Palomcros"
+          ],
+          "before": [
+            ".",
+            "Bustillos",
+            "2",
+            ".",
+            "352"
+          ],
+          "after": [
+            "Emilio",
+            ".",
+            "—",
+            "Calzada",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            642,
+            643,
+            642,
+            643
+          ],
+          "spark": [
+            "Peñaloza"
+          ],
+          "alternative": [
+            "Poñaloza"
+          ],
+          "before": [
+            "Claudio",
+            "Bernard",
+            "74",
+            ".",
+            "365"
+          ],
+          "after": [
+            "Cándido",
+            ".",
+            "—",
+            "Manuel",
+            "Navarrete"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            838,
+            839,
+            838,
+            839
+          ],
+          "spark": [
+            "Pliego"
+          ],
+          "alternative": [
+            "Plicgo"
+          ],
+          "before": [
+            "San",
+            "Simón",
+            "6",
+            ".",
+            "386"
+          ],
+          "after": [
+            "Moisés",
+            ".",
+            "—",
+            "Marcelino",
+            "Dávalos"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-030902-047399",
+  "plan_sha256": "eee11ce116217ee08ed290e74ebbc22d6136ca9581bf1961ffbc66c15a5fc81e",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
