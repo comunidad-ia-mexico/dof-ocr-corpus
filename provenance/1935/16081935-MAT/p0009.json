@@ -1,0 +1,94 @@
+{
+  "source": {
+    "edition_id": "16081935-MAT",
+    "year": 1935,
+    "page": 9,
+    "path": "1935/08/16081935-MAT.pdf",
+    "pdf_sha256": "6beef89496ca9dc2f1a4759b2680301eca0bfc1668ad6279f1f03e643be9cfe1",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=16081935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-041557-504767/images/16081935-MAT-p0009.png",
+    "rendered_sha256": "cd0d88b40d797997b1be2e76e31cead8410e22526a9e0f153f0e60b9154d7514",
+    "input_sha256": "cd0d88b40d797997b1be2e76e31cead8410e22526a9e0f153f0e60b9154d7514",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "989beba555142587685df8264cece2269d7ae8b29944a892e21bcbebf30d61a3",
+    "output_sha256": "c358984a57aff64d7f8bc7ef33dbcc40cb74acc12dd8bcab891c2c3a5886ec58",
+    "finish_reason": "stop",
+    "tokens": 2365,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 1
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            486,
+            487,
+            486,
+            487
+          ],
+          "spark": [
+            "Muñoz"
+          ],
+          "alternative": [
+            "Muñiz"
+          ],
+          "before": [
+            ",",
+            ",",
+            "González",
+            "Colubi",
+            "y"
+          ],
+          "after": [
+            ",",
+            ",",
+            "300.00",
+            "(",
+            "724.4"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-041557-504767",
+  "plan_sha256": "ccaa55f7b148cb86f7ece19b0c9bdee7ded6dcd8ea7009b6d84e33735f638e83",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
