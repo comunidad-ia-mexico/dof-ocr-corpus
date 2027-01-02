@@ -1,0 +1,713 @@
+{
+  "source": {
+    "edition_id": "28061934-MAT",
+    "year": 1934,
+    "page": 12,
+    "path": "1934/06/28061934-MAT.pdf",
+    "pdf_sha256": "1cb7b8ef2ad5acec7ae397896eba615f8f6ce9ad45c89fc85e00eab976adae9e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=28061934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-164058-213486/images/28061934-MAT-p0012.png",
+    "rendered_sha256": "4585c439c39160bea59da9081155049acb01811bb38395c7e308a9945bbe28bb",
+    "input_sha256": "4585c439c39160bea59da9081155049acb01811bb38395c7e308a9945bbe28bb",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d0c1a2ac7238d130c3fe1d17738f13c3e81607e8d86ff41e84d4819d1cbee6fe",
+    "output_sha256": "562a96b3c6b5141be13be77cd253074551e0ac1b9ffc90c6556996ec0726043c",
+    "finish_reason": "stop",
+    "tokens": 2473,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "table": 1,
+      "text": 13,
+      "number": 6,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              42,
+              6
+            ]
+          ],
+          [
+            [
+              42,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            29,
+            30,
+            29,
+            30
+          ],
+          "spark": [
+            "Manufacturera"
+          ],
+          "alternative": [
+            "Manufacturer"
+          ],
+          "before": [
+            "Querétaro",
+            "Cía",
+            ".",
+            "Ind",
+            "."
+          ],
+          "after": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            61,
+            62,
+            61,
+            62
+          ],
+          "spark": [
+            "Sanabrais"
+          ],
+          "alternative": [
+            "Sanabria"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            "Ana",
+            "María"
+          ],
+          "after": [
+            ",",
+            ",",
+            "30.00",
+            "(",
+            "724.2"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            103,
+            102,
+            103
+          ],
+          "spark": [
+            "Padrón"
+          ],
+          "alternative": [
+            "Pedrón"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Pedro"
+          ],
+          "after": [
+            "Puyou",
+            ",",
+            ",",
+            "50.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            125,
+            126,
+            125,
+            126
+          ],
+          "spark": [
+            "Ieisarri"
+          ],
+          "alternative": [
+            "Ilesarri"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Joaquín"
+          ],
+          "after": [
+            "Sucs",
+            ".",
+            ",",
+            ",",
+            "80.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            127,
+            128,
+            127,
+            127
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            ",",
+            "Joaquín",
+            "Ieisarri",
+            "Sucs"
+          ],
+          "after": [
+            ",",
+            ",",
+            "80.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            200,
+            200,
+            199,
+            200
+          ],
+          "spark": [],
+          "alternative": [
+            "Xicotécatl"
+          ],
+          "before": [
+            "724.8",
+            ")",
+            "1",
+            "El",
+            "Valor"
+          ],
+          "after": [
+            "Xicoténcatl",
+            "Texcala",
+            "Comercial",
+            "y",
+            "Textil"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            200,
+            202,
+            200,
+            202
+          ],
+          "spark": [
+            "Xicoténcatl",
+            "Texcala"
+          ],
+          "alternative": [
+            "Tlaxcala",
+            "}"
+          ],
+          "before": [
+            "724.8",
+            ")",
+            "1",
+            "El",
+            "Valor"
+          ],
+          "after": [
+            "Comercial",
+            "y",
+            "Textil",
+            "de",
+            "México"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            233,
+            239,
+            233,
+            239
+          ],
+          "spark": [
+            "Ramón",
+            "C",
+            ".",
+            "Sacada",
+            ",",
+            ","
+          ],
+          "alternative": [
+            ",",
+            ",",
+            "2",
+            "La",
+            "Estrella",
+            "Chiautémpan"
+          ],
+          "before": [
+            "Josefina",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "3,800.00",
+            ",",
+            ",",
+            "2",
+            "La"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            239,
+            240,
+            239,
+            239
+          ],
+          "spark": [
+            "3,800.00"
+          ],
+          "alternative": [],
+          "before": [
+            "C",
+            ".",
+            "Sacada",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "2",
+            "La",
+            "Estrella"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            242,
+            246,
+            241,
+            245
+          ],
+          "spark": [
+            "2",
+            "La",
+            "Estrella",
+            "Chiautémpan"
+          ],
+          "alternative": [
+            "Ramón",
+            "C",
+            ".",
+            "Sacada"
+          ],
+          "before": [
+            ",",
+            ",",
+            "3,800.00",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "3"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            248,
+            248,
+            247,
+            248
+          ],
+          "spark": [],
+          "alternative": [
+            "3,800.00"
+          ],
+          "before": [
+            "La",
+            "Estrella",
+            "Chiautémpan",
+            ",",
+            ","
+          ],
+          "after": [
+            ",",
+            ",",
+            "3",
+            "San",
+            "Luis"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            295,
+            295,
+            295,
+            296
+          ],
+          "spark": [],
+          "alternative": [
+            "}"
+          ],
+          "before": [
+            "Sta",
+            ".",
+            "Cruz",
+            ",",
+            ","
+          ],
+          "after": [
+            "Manuel",
+            "M",
+            ".",
+            "Conde",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            371,
+            371,
+            372,
+            373
+          ],
+          "spark": [],
+          "alternative": [
+            "}"
+          ],
+          "before": [
+            "Bruno",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Zaldo",
+            "Hnos",
+            ".",
+            "y",
+            "Cía"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            423,
+            423,
+            425,
+            426
+          ],
+          "spark": [],
+          "alternative": [
+            "}"
+          ],
+          "before": [
+            "Lorenzo",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Cía",
+            ".",
+            "Ind",
+            ".",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            470,
+            470,
+            473,
+            474
+          ],
+          "spark": [],
+          "alternative": [
+            "}"
+          ],
+          "before": [
+            "Rosa",
+            "Santa",
+            "Rosa",
+            ",",
+            ","
+          ],
+          "after": [
+            "Cía",
+            ".",
+            "Ind",
+            ".",
+            "Veracruzana"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            510,
+            510,
+            514,
+            515
+          ],
+          "spark": [],
+          "alternative": [
+            "Distr"
+          ],
+          "before": [
+            ")",
+            "378",
+            "Sin",
+            "nombre",
+            "México"
+          ],
+          "after": [
+            "Districto",
+            "Federal",
+            "Cía",
+            ".",
+            "Industrial"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            510,
+            511,
+            515,
+            516
+          ],
+          "spark": [
+            "Districto"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ")",
+            "378",
+            "Sin",
+            "nombre",
+            "México"
+          ],
+          "after": [
+            "Federal",
+            "Cía",
+            ".",
+            "Industrial",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            680,
+            681,
+            685,
+            686
+          ],
+          "spark": [
+            "787,940.00"
+          ],
+          "alternative": [
+            "737,940.00"
+          ],
+          "before": [
+            ",",
+            ",",
+            "30.00",
+            "SUMA",
+            "$"
+          ],
+          "after": [
+            "Lo",
+            "que",
+            "se",
+            "comunica",
+            "a"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            759,
+            770,
+            764,
+            764
+          ],
+          "spark": [
+            ".",
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "Jueves",
+            "28",
+            "de",
+            "junio",
+            "de",
+            "1934"
+          ],
+          "alternative": [],
+          "before": [
+            "para",
+            "mejorar",
+            "su",
+            "calidad",
+            "visual"
+          ],
+          "after": [
+            "."
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            ",",
+            ",",
+            "2",
+            "La",
+            "Estrella",
+            "Chiautémpan",
+            ",",
+            ","
+          ],
+          240,
+          233
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-164058-213486",
+  "plan_sha256": "c6a938ed1ad808ef3fd4197287e0eec2fcbc93323fab9ea1e150ee08b52362e3",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
