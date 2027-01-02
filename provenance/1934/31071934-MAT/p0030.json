@@ -1,0 +1,494 @@
+{
+  "source": {
+    "edition_id": "31071934-MAT",
+    "year": 1934,
+    "page": 30,
+    "path": "1934/07/31071934-MAT.pdf",
+    "pdf_sha256": "04442b6879fa82747250f55f86173434dc0a70a6ea3d46a63dcf2561982e064c",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=31071934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-182633-531088/images/31071934-MAT-p0030.png",
+    "rendered_sha256": "7f1e719ff791486921b395ff883b05749f981596c5f48fdfcf1aa26829b3618f",
+    "input_sha256": "7f1e719ff791486921b395ff883b05749f981596c5f48fdfcf1aa26829b3618f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "0860f5f56a01f3a44a6aad25be8c1ef32ba8126bf86bc8c4c8e7ef9ef6521e33",
+    "output_sha256": "8dcad8ea7827d811bbf4293d40493b16833eae08711b3d1dcc88fd86546c2e59",
+    "finish_reason": "stop",
+    "tokens": 1612,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "legal": 1,
+      "text": 11,
+      "number": 2
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "29 de febrero de 1926"
+      ],
+      [
+        "date",
+        "full",
+        "29 de febrero de 1926"
+      ],
+      [
+        "legal",
+        "full",
+        [
+          [
+            "artículo 2º",
+            "artículo 1º",
+            "artículos 3º.",
+            "artículo 27"
+          ],
+          [
+            "artículo 2º",
+            "artículo 1º",
+            "artículos 30.",
+            "artículo 27"
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            69,
+            69,
+            69,
+            70
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Remítase",
+            "este",
+            "fallo",
+            ",",
+            "etc"
+          ],
+          "after": [
+            "La",
+            "anterior",
+            "dotación",
+            "fue",
+            "calculada"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            344,
+            345,
+            345,
+            346
+          ],
+          "spark": [
+            "3"
+          ],
+          "alternative": [
+            "30"
+          ],
+          "before": [
+            "lo",
+            "que",
+            "previenen",
+            "los",
+            "artículos"
+          ],
+          "after": [
+            "º",
+            ".",
+            "y",
+            "4",
+            "º"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            345,
+            346,
+            346,
+            346
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [],
+          "before": [
+            "que",
+            "previenen",
+            "los",
+            "artículos",
+            "3"
+          ],
+          "after": [
+            ".",
+            "y",
+            "4",
+            "º",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            348,
+            349,
+            348,
+            349
+          ],
+          "spark": [
+            "4"
+          ],
+          "alternative": [
+            "40"
+          ],
+          "before": [
+            "artículos",
+            "3",
+            "º",
+            ".",
+            "y"
+          ],
+          "after": [
+            "º",
+            ".",
+            "del",
+            "mismo",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            349,
+            350,
+            349,
+            349
+          ],
+          "spark": [
+            "º"
+          ],
+          "alternative": [],
+          "before": [
+            "3",
+            "º",
+            ".",
+            "y",
+            "4"
+          ],
+          "after": [
+            ".",
+            "del",
+            "mismo",
+            ",",
+            "considerarse"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            486,
+            487,
+            485,
+            486
+          ],
+          "spark": [
+            "suscrito"
+          ],
+          "alternative": [
+            "suscripto"
+          ],
+          "before": [
+            "diciembre",
+            "de",
+            "1933",
+            ",",
+            "el"
+          ],
+          "after": [
+            ",",
+            "Presidente",
+            "de",
+            "la",
+            "República"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            625,
+            626,
+            624,
+            625
+          ],
+          "spark": [
+            "Shermann"
+          ],
+          "alternative": [
+            "Sermann"
+          ],
+          "before": [
+            "del",
+            "señor",
+            "Merritt",
+            "M",
+            "."
+          ],
+          "after": [
+            ",",
+            "en",
+            "la",
+            "siguiente",
+            "forma"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            957,
+            958,
+            956,
+            956
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            "L",
+            ".",
+            "Rodríguez",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "—",
+            "Presidente"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            960,
+            961,
+            958,
+            958
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "—",
+            "Presidente",
+            "Constitucional",
+            "Substituto",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            976,
+            977,
+            973,
+            973
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            "—",
+            "Angel",
+            "Posada",
+            ".",
+            "—"
+          ],
+          "after": [
+            "Rúbrica",
+            ".",
+            "*",
+            "—",
+            "Jefe"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            979,
+            980,
+            975,
+            975
+          ],
+          "spark": [
+            "*"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "—",
+            "*",
+            "Rúbrica",
+            "."
+          ],
+          "after": [
+            "—",
+            "Jefe",
+            "del",
+            "Departamento",
+            "Agrario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1047,
+            1047,
+            1042,
+            1044
+          ],
+          "spark": [],
+          "alternative": [
+            "Puch",
+            "'"
+          ],
+          "before": [
+            "El",
+            "Crucero",
+            ",",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            "Pueblo",
+            "Viejo",
+            ",",
+            "Estado",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1047,
+            1048,
+            1044,
+            1045
+          ],
+          "spark": [
+            "Pueblo"
+          ],
+          "alternative": [
+            "o"
+          ],
+          "before": [
+            "El",
+            "Crucero",
+            ",",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            "Viejo",
+            ",",
+            "Estado",
+            "de",
+            "Veracruz"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-182633-531088",
+  "plan_sha256": "925e9128b781db03bf26603b3f6ded1cbc4fc9e4cfc39331e0ff47bb3144b62a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

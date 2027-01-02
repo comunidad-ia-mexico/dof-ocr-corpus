@@ -1,0 +1,227 @@
+{
+  "source": {
+    "edition_id": "27071934-MAT",
+    "year": 1934,
+    "page": 21,
+    "path": "1934/07/27071934-MAT.pdf",
+    "pdf_sha256": "70f7cf5702c4840b8189839d1142d147efd7340b7b4d2d4fc91f2b891e2ae2b5",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27071934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-182633-531088/images/27071934-MAT-p0021.png",
+    "rendered_sha256": "cb673a252422c580d814d919681a1a9e03df27ba096b26f91f6aebeaa0b04a7c",
+    "input_sha256": "cb673a252422c580d814d919681a1a9e03df27ba096b26f91f6aebeaa0b04a7c",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b29b671fb340580ec9aa1e7f6b72157247b2d1ac61064b5de0a5804891be0eaa",
+    "output_sha256": "a5848e5eccb28da44caf1f37a745fb479d73ab95e9f36f30e94aac6f6caf2e84",
+    "finish_reason": "stop",
+    "tokens": 2248,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 1,
+      "text": 4
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            10
+          ],
+          "spark": [
+            "4077"
+          ],
+          "alternative": [
+            "437"
+          ],
+          "before": [
+            "de",
+            "1934",
+            ".",
+            "DIARIO",
+            "OFICIAL"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "registro",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            415,
+            416,
+            415,
+            416
+          ],
+          "spark": [
+            "Narváez"
+          ],
+          "alternative": [
+            "Narvácz"
+          ],
+          "before": [
+            "\"",
+            ",",
+            ",",
+            "Juan",
+            "Romero"
+          ],
+          "after": [
+            ".",
+            "743",
+            "Rizador",
+            "para",
+            "las"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            435,
+            435,
+            435,
+            439
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            "Labios",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "745",
+            "Tabletas",
+            "\"",
+            "Mich",
+            "Birk"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            464,
+            465,
+            468,
+            469
+          ],
+          "spark": [
+            "Chenitra"
+          ],
+          "alternative": [
+            "Chemitra"
+          ],
+          "before": [
+            "y",
+            "Castaño",
+            "claro",
+            "Extranjero",
+            "."
+          ],
+          "after": [
+            "G",
+            ".",
+            "M",
+            ".",
+            "B"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            541,
+            541,
+            545,
+            551
+          ],
+          "spark": [],
+          "alternative": [
+            ",",
+            ",",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "before": [
+            ",",
+            ",",
+            "\"",
+            "Frescodor",
+            "\""
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "751"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-182633-531088",
+  "plan_sha256": "925e9128b781db03bf26603b3f6ded1cbc4fc9e4cfc39331e0ff47bb3144b62a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

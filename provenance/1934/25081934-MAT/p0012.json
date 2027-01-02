@@ -1,0 +1,399 @@
+{
+  "source": {
+    "edition_id": "25081934-MAT",
+    "year": 1934,
+    "page": 12,
+    "path": "1934/08/25081934-MAT.pdf",
+    "pdf_sha256": "51cbc7ba6160c7afa11f1564e97b724661469b23dce0580eadf4e034348a5d6d",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=25081934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-182633-531088/images/25081934-MAT-p0012.png",
+    "rendered_sha256": "706e9b871972ec28374c2f5c42f254fa5e97ac105a39066a5dfd6c4bb912c65d",
+    "input_sha256": "706e9b871972ec28374c2f5c42f254fa5e97ac105a39066a5dfd6c4bb912c65d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "bdf3b8d00571331a2cee842d41ad1af04747cb31db588a11f55b6f9f1b845f1f",
+    "output_sha256": "6dd95c362916d418a7e88d826b800c422afb48f788806928db81b9e31946f4f3",
+    "finish_reason": "stop",
+    "tokens": 2871,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 3,
+      "text": 2,
+      "number": 2
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          2,
+          [],
+          37
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              10,
+              4
+            ],
+            [
+              38,
+              8
+            ]
+          ],
+          [
+            [
+              10,
+              4
+            ],
+            [
+              39,
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "1",
+          [
+            [
+              2,
+              "Fondo de reserva general",
+              "d"
+            ],
+            [
+              2,
+              "Cuenta de ganancias y pérdidas",
+              "d"
+            ],
+            [
+              2,
+              "Fondo de Seguros contra accidentes",
+              "column 8"
+            ],
+            [
+              2,
+              "Accidentes",
+              "d"
+            ],
+            [
+              2,
+              "Letras a pagar",
+              "s"
+            ]
+          ],
+          [
+            [
+              2,
+              "Fondo de reserva general",
+              "d"
+            ],
+            [
+              2,
+              "Cuenta de ganancias y pérdidas",
+              "d"
+            ],
+            [
+              2,
+              "Fondo de Seguros contra accidentes",
+              "d"
+            ],
+            [
+              2,
+              "Accidentes",
+              "d"
+            ],
+            [
+              2,
+              "Letras a pagar",
+              "s"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "11",
+          [
+            [
+              1,
+              "Fondo de Vida \"West of England\" por separado",
+              "s"
+            ],
+            [
+              1,
+              "Fondo de Vida \"Edinburg,\" por separado",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de reserva general",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de Seguros contra accidentes",
+              "d"
+            ],
+            [
+              2,
+              "Fondo de Seguros contra accidentes",
+              "d"
+            ],
+            [
+              2,
+              "Dividendos e Intereses no reclamados, incluidos Intereses acumulados de obligaciones consolidadas",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de Vida \"West England\" según Balance por separado",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de Vida \"Edinburg\" según Balance por separado",
+              "s"
+            ]
+          ],
+          [
+            [
+              1,
+              "Fondo de Vida \"West of England\" por separado",
+              "s"
+            ],
+            [
+              1,
+              "Fondo de Vida \"Edinburg,\" por separado",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de reserva general",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de Seguros contra accidentes",
+              "d"
+            ],
+            [
+              2,
+              "Fondo de Seguros contra accidentes",
+              "s"
+            ],
+            [
+              2,
+              "Dividendos e Intereses no reclamados, incluidos Intereses acumulados de obligaciones consolidadas",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de Vida \"West England\" según Balance por separado",
+              "s"
+            ],
+            [
+              2,
+              "Fondo de Vida \"Edinburg\" según Balance por separado",
+              "s"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "£ 3.750,000",
+          [
+            [
+              2,
+              "Autorizado—1.500,000 Acciones de £ 210 s. cada una",
+              "£"
+            ]
+          ],
+          [
+            [
+              2,
+              "Autorizado—1.500,000 Acciones de £ 2 10 s. cada una",
+              "£"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            126,
+            128,
+            126,
+            126
+          ],
+          "spark": [
+            "PASIVO",
+            ":"
+          ],
+          "alternative": [],
+          "before": [
+            "UNION",
+            "ASSURANCE",
+            "COMPANY",
+            ",",
+            "LIMITED"
+          ],
+          "after": [
+            "£",
+            "s",
+            "d",
+            "£",
+            "s"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            134,
+            134,
+            132,
+            134
+          ],
+          "spark": [],
+          "alternative": [
+            "PASIVO",
+            ":"
+          ],
+          "before": [
+            "s",
+            "d",
+            "£",
+            "s",
+            "d"
+          ],
+          "after": [
+            "Capital",
+            "en",
+            "Acciones",
+            ":",
+            "Autorizado"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            144,
+            144,
+            144,
+            145
+          ],
+          "spark": [],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            "—",
+            "1.500,000",
+            "Acciones",
+            "de",
+            "£"
+          ],
+          "after": [
+            "210",
+            "s",
+            ".",
+            "cada",
+            "una"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            144,
+            145,
+            145,
+            146
+          ],
+          "spark": [
+            "210"
+          ],
+          "alternative": [
+            "10"
+          ],
+          "before": [
+            "—",
+            "1.500,000",
+            "Acciones",
+            "de",
+            "£"
+          ],
+          "after": [
+            "s",
+            ".",
+            "cada",
+            "una",
+            "£"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-182633-531088",
+  "plan_sha256": "925e9128b781db03bf26603b3f6ded1cbc4fc9e4cfc39331e0ff47bb3144b62a",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
