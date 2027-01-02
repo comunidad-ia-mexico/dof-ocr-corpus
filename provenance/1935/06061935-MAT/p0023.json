@@ -1,0 +1,1235 @@
+{
+  "source": {
+    "edition_id": "06061935-MAT",
+    "year": 1935,
+    "page": 23,
+    "path": "1935/06/06061935-MAT.pdf",
+    "pdf_sha256": "89fb28b0a0ead5bb944c447bc9b17a03027ccc966f492d0ff6bb63eb6dec1f6e",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=06061935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-014850-135725/images/06061935-MAT-p0023.png",
+    "rendered_sha256": "0e3df08ef7343dcc152e5350988a7ff190a2eaa739745eecbb159a1ba69a15bf",
+    "input_sha256": "0e3df08ef7343dcc152e5350988a7ff190a2eaa739745eecbb159a1ba69a15bf",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "afb06fee039d9c8ce6b06b49aa10951753b40f1a7cf49f1849f2fe952770cf72",
+    "output_sha256": "1c25adda3bbd7bfa31115d7106538d4d486bb42343c695566112d59fc78dbbc2",
+    "finish_reason": "stop",
+    "tokens": 1426,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "repeat",
+      "table"
+    ],
+    "reasons": [
+      "repeat",
+      "table"
+    ],
+    "counts": {
+      "repeat": 2,
+      "table": 2,
+      "text": 18,
+      "number": 3,
+      "block": 4
+    },
+    "findings": [
+      [
+        "repeat",
+        "spark",
+        "Repeated 64-word passage"
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "repeat",
+        "full",
+        "Repeated 64-word passage"
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              3,
+              9
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              8
+            ]
+          ],
+          [
+            [
+              3,
+              8
+            ],
+            [
+              2,
+              10
+            ],
+            [
+              2,
+              10
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            16,
+            18,
+            16,
+            16
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "VENTA",
+            "NUMERO",
+            "[",
+            "]",
+            "A"
+          ],
+          "after": [
+            "DE",
+            "[",
+            "]",
+            "DE",
+            "1933"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            22,
+            23,
+            20,
+            21
+          ],
+          "spark": [
+            "1933"
+          ],
+          "alternative": [
+            "193"
+          ],
+          "before": [
+            "]",
+            "DE",
+            "[",
+            "]",
+            "DE"
+          ],
+          "after": [
+            "[",
+            "]",
+            "FACTURA",
+            "NUMERO",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            89,
+            90,
+            87,
+            88
+          ],
+          "spark": [
+            "A"
+          ],
+          "alternative": [
+            "AZUCAR"
+          ],
+          "before": [
+            "ARON",
+            ")",
+            "[",
+            "]",
+            "CLASE"
+          ],
+          "after": [
+            "Z",
+            "U",
+            "C",
+            "A",
+            "R"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            90,
+            97,
+            88,
+            88
+          ],
+          "spark": [
+            "Z",
+            "U",
+            "C",
+            "A",
+            "R",
+            "FORMA",
+            "MARCA"
+          ],
+          "alternative": [],
+          "before": [
+            ")",
+            "[",
+            "]",
+            "CLASE",
+            "A"
+          ],
+          "after": [
+            "BULTOS",
+            "CAJAS",
+            "KILO",
+            "-",
+            "GRAMOS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            104,
+            104,
+            95,
+            97
+          ],
+          "spark": [],
+          "alternative": [
+            "FORMA",
+            "MARCA"
+          ],
+          "before": [
+            "KILO",
+            "-",
+            "GRAMOS",
+            "PRECIO",
+            "IMPORTE"
+          ],
+          "after": [
+            "FIRMA",
+            "DEL",
+            "VENDEDOR",
+            "EN",
+            "ESTE"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            136,
+            219,
+            129,
+            129
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "FACTURA",
+            "OFICIAL",
+            "NUMERO",
+            "[",
+            "]"
+          ],
+          "after": [
+            "A",
+            "[",
+            "]",
+            "DE",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            220,
+            222,
+            130,
+            130
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "A"
+          ],
+          "after": [
+            "DE",
+            "[",
+            "]",
+            "DE",
+            "1933"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            223,
+            225,
+            131,
+            131
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "A",
+            "[",
+            "]",
+            "DE"
+          ],
+          "after": [
+            "DE",
+            "1933",
+            "[",
+            "]",
+            "SR"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            226,
+            227,
+            132,
+            133
+          ],
+          "spark": [
+            "1933"
+          ],
+          "alternative": [
+            "193"
+          ],
+          "before": [
+            "]",
+            "DE",
+            "[",
+            "]",
+            "DE"
+          ],
+          "after": [
+            "[",
+            "]",
+            "SR",
+            "(",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            227,
+            229,
+            133,
+            133
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "DE",
+            "[",
+            "]",
+            "DE",
+            "1933"
+          ],
+          "after": [
+            "SR",
+            "(",
+            "S",
+            ")",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            291,
+            292,
+            195,
+            196
+          ],
+          "spark": [
+            "A"
+          ],
+          "alternative": [
+            "AZUCAR"
+          ],
+          "before": [
+            "(",
+            "ARON",
+            ")",
+            "[",
+            "]"
+          ],
+          "after": [
+            "Z",
+            "U",
+            "C",
+            "A",
+            "R"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            292,
+            297,
+            196,
+            196
+          ],
+          "spark": [
+            "Z",
+            "U",
+            "C",
+            "A",
+            "R"
+          ],
+          "alternative": [],
+          "before": [
+            "ARON",
+            ")",
+            "[",
+            "]",
+            "A"
+          ],
+          "after": [
+            "BULTOS",
+            "CAJAS",
+            "KILOGRAMOS",
+            "PRECIO",
+            "IMPORTE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            305,
+            306,
+            204,
+            204
+          ],
+          "spark": [
+            "ORIGINAL"
+          ],
+          "alternative": [],
+          "before": [
+            "PRECIO",
+            "IMPORTE",
+            "CLASE",
+            "FORMA",
+            "MARCA"
+          ],
+          "after": [
+            "FIRMA",
+            "DEL",
+            "VENDEDOR",
+            "NOTAS",
+            ":"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            349,
+            432,
+            247,
+            247
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "[",
+            "]",
+            "EN",
+            "[",
+            "]"
+          ],
+          "after": [
+            "CERTIFICA",
+            ":",
+            "QUE",
+            "EL",
+            "AZUCAR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            458,
+            460,
+            273,
+            273
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "CANCELADAS",
+            "EN",
+            "[",
+            "]",
+            "FIRMA"
+          ],
+          "after": [
+            "(",
+            "2",
+            ")",
+            "EN",
+            "EL"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            491,
+            574,
+            304,
+            304
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "FACTURA",
+            "OFICIAL",
+            "NUMERO",
+            "[",
+            "]"
+          ],
+          "after": [
+            "A",
+            "[",
+            "]",
+            "DE",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            575,
+            577,
+            305,
+            305
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            ".",
+            ".",
+            ".",
+            "A"
+          ],
+          "after": [
+            "DE",
+            "[",
+            "]",
+            "DE",
+            "1933"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            578,
+            580,
+            306,
+            306
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "A",
+            "[",
+            "]",
+            "DE"
+          ],
+          "after": [
+            "DE",
+            "1933",
+            "[",
+            "]",
+            "SR"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            581,
+            582,
+            307,
+            308
+          ],
+          "spark": [
+            "1933"
+          ],
+          "alternative": [
+            "193"
+          ],
+          "before": [
+            "]",
+            "DE",
+            "[",
+            "]",
+            "DE"
+          ],
+          "after": [
+            "[",
+            "]",
+            "SR",
+            "(",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            582,
+            584,
+            308,
+            308
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "DE",
+            "[",
+            "]",
+            "DE",
+            "1933"
+          ],
+          "after": [
+            "SR",
+            "(",
+            "S",
+            ")",
+            "["
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            646,
+            647,
+            370,
+            371
+          ],
+          "spark": [
+            "A"
+          ],
+          "alternative": [
+            "AZUCAR"
+          ],
+          "before": [
+            "(",
+            "ARON",
+            ")",
+            "[",
+            "]"
+          ],
+          "after": [
+            "Z",
+            "U",
+            "C",
+            "A",
+            "R"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            647,
+            652,
+            371,
+            371
+          ],
+          "spark": [
+            "Z",
+            "U",
+            "C",
+            "A",
+            "R"
+          ],
+          "alternative": [],
+          "before": [
+            "ARON",
+            ")",
+            "[",
+            "]",
+            "A"
+          ],
+          "after": [
+            "BULTOS",
+            "CAJAS",
+            "KILOGRAMOS",
+            "PRECIO",
+            "IMPORTE"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            660,
+            661,
+            379,
+            379
+          ],
+          "spark": [
+            "DUPLICADO"
+          ],
+          "alternative": [],
+          "before": [
+            "PRECIO",
+            "IMPORTE",
+            "CLASE",
+            "FORMA",
+            "MARCA"
+          ],
+          "after": [
+            "FIRMA",
+            "DEL",
+            "VENDEDOR",
+            "NOTAS",
+            ":"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            704,
+            787,
+            422,
+            422
+          ],
+          "spark": [
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            ".",
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "[",
+            "]",
+            "EN",
+            "[",
+            "]"
+          ],
+          "after": [
+            "CERTIFICA",
+            ":",
+            "QUE",
+            "EL",
+            "AZUCAR"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            813,
+            815,
+            448,
+            448
+          ],
+          "spark": [
+            "[",
+            "]"
+          ],
+          "alternative": [],
+          "before": [
+            "CANCELADAS",
+            "EN",
+            "[",
+            "]",
+            "FIRMA"
+          ],
+          "after": [
+            "La",
+            "imagen",
+            "que",
+            "se",
+            "muestra"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-014850-135725",
+  "plan_sha256": "26c1513297f6e7e0963c5dd9659ff5a7e3e79014bb17f468f4880d3acd908178",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

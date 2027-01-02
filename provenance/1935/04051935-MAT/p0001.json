@@ -1,0 +1,1469 @@
+{
+  "source": {
+    "edition_id": "04051935-MAT",
+    "year": 1935,
+    "page": 1,
+    "path": "1935/05/04051935-MAT.pdf",
+    "pdf_sha256": "2c5ec6170e63e3ef555f29a7d6d7c04ea1ea60ca76c49b54cf5925a286f95de2",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04051935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-014850-135725/images/04051935-MAT-p0001.png",
+    "rendered_sha256": "24664c094b3a46eb0212cd70792cae1a85fabd3b05b9c3d22d6dbaae4ad601e2",
+    "input_sha256": "24664c094b3a46eb0212cd70792cae1a85fabd3b05b9c3d22d6dbaae4ad601e2",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "2ea729924d1639ce3c31a0c7ff69da3beab24e4c7ffa0140e0f724c03c0800c9",
+    "output_sha256": "f8dc010e61c3a2cea1dab5d04c7bea62470722d73c3adb8b2538b53589431969",
+    "finish_reason": "stop",
+    "tokens": 1222,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 23,
+      "block": 3,
+      "number": 11,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          12
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              14,
+              3
+            ]
+          ],
+          [
+            [
+              21,
+              2
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            10,
+            11,
+            10,
+            11
+          ],
+          "spark": [
+            "the"
+          ],
+          "alternative": [
+            "Mexico"
+          ],
+          "before": [
+            ":",
+            "Coat",
+            "of",
+            "arms",
+            "of"
+          ],
+          "after": [
+            "United",
+            "Mexican",
+            "States",
+            "]",
+            "ORGANO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            11,
+            14,
+            11,
+            11
+          ],
+          "spark": [
+            "United",
+            "Mexican",
+            "States"
+          ],
+          "alternative": [],
+          "before": [
+            "Coat",
+            "of",
+            "arms",
+            "of",
+            "the"
+          ],
+          "after": [
+            "]",
+            "ORGANO",
+            "DEL",
+            "GOBIERNO",
+            "CONSTITUCIONAL"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            95,
+            124,
+            92,
+            92
+          ],
+          "spark": [
+            "Acuerdo",
+            "que",
+            "declara",
+            "caduco",
+            "el",
+            "contrato",
+            "-",
+            "concesión",
+            "celebrado",
+            "con",
+            "el",
+            "señor",
+            "José",
+            "Aguilar",
+            "P",
+            ".",
+            ",",
+            "para",
+            "la",
+            "explotación",
+            "de",
+            "una",
+            "planta",
+            "termoeléctrica",
+            "en",
+            "Tuxpan",
+            ",",
+            "Nayarit",
+            "70"
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "diciembre",
+            "de",
+            "1934",
+            "33"
+          ],
+          "after": [
+            "SECRETARIA",
+            "DE",
+            "RELACIONES",
+            "EXTERIORES",
+            "Exequatur"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            128,
+            129,
+            96,
+            97
+          ],
+          "spark": [
+            "Exequatur"
+          ],
+          "alternative": [
+            "Exequátur"
+          ],
+          "before": [
+            "70",
+            "SECRETARIA",
+            "DE",
+            "RELACIONES",
+            "EXTERIORES"
+          ],
+          "after": [
+            "número",
+            "12",
+            "concedido",
+            "al",
+            "señor"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            152,
+            170,
+            120,
+            120
+          ],
+          "spark": [
+            "Aviso",
+            "por",
+            "el",
+            "cual",
+            "se",
+            "comunica",
+            "la",
+            "reapertura",
+            "de",
+            "la",
+            "Agencia",
+            "de",
+            "Minería",
+            "en",
+            "Aiteaga",
+            ",",
+            "Michoacán",
+            "70"
+          ],
+          "alternative": [],
+          "before": [
+            "en",
+            "Mazatlán",
+            ",",
+            "Sin",
+            "68"
+          ],
+          "after": [
+            "SECRETARIA",
+            "DE",
+            "HACIENDA",
+            "Y",
+            "CREDITO"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            201,
+            202,
+            151,
+            152
+          ],
+          "spark": [
+            "Aviso"
+          ],
+          "alternative": [
+            "Decreto"
+          ],
+          "before": [
+            "del",
+            "templo",
+            "de",
+            "Guadalupe",
+            "68"
+          ],
+          "after": [
+            "que",
+            "incorpora",
+            "a",
+            "las",
+            "reservas"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            203,
+            218,
+            153,
+            168
+          ],
+          "spark": [
+            "incorpora",
+            "a",
+            "las",
+            "reservas",
+            "petroleras",
+            "nacionales",
+            "un",
+            "terreno",
+            "de",
+            "la",
+            "hacienda",
+            "Rascones",
+            ",",
+            "en",
+            "el"
+          ],
+          "alternative": [
+            "destina",
+            "al",
+            "servicio",
+            "de",
+            "la",
+            "Secretaría",
+            "de",
+            "Guerra",
+            "y",
+            "Marina",
+            "los",
+            "anexos",
+            "a",
+            "la",
+            "parroquia"
+          ],
+          "before": [
+            "de",
+            "Guadalupe",
+            "68",
+            "Aviso",
+            "que"
+          ],
+          "after": [
+            "Estado",
+            "de",
+            "San",
+            "Luis",
+            "Potosí"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            218,
+            219,
+            168,
+            168
+          ],
+          "spark": [
+            "Estado"
+          ],
+          "alternative": [],
+          "before": [
+            "hacienda",
+            "Rascones",
+            ",",
+            "en",
+            "el"
+          ],
+          "after": [
+            "de",
+            "San",
+            "Luis",
+            "Potosí",
+            "71"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            220,
+            224,
+            169,
+            173
+          ],
+          "spark": [
+            "San",
+            "Luis",
+            "Potosí",
+            "71"
+          ],
+          "alternative": [
+            "Sayula",
+            ",",
+            "Jal",
+            "68"
+          ],
+          "before": [
+            ",",
+            "en",
+            "el",
+            "Estado",
+            "de"
+          ],
+          "after": [
+            "Decreto",
+            "que",
+            "destina",
+            "al",
+            "servicio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            233,
+            243,
+            182,
+            192
+          ],
+          "spark": [
+            "Guerra",
+            "y",
+            "Marina",
+            "los",
+            "anexos",
+            "a",
+            "la",
+            "parroquia",
+            "de",
+            "Sayula"
+          ],
+          "alternative": [
+            "Educación",
+            "Pública",
+            "la",
+            "casa",
+            "cural",
+            "anexa",
+            "al",
+            "templo",
+            "en",
+            "Tetipac"
+          ],
+          "before": [
+            "servicio",
+            "de",
+            "la",
+            "Secretaría",
+            "de"
+          ],
+          "after": [
+            ",",
+            "Jal",
+            "68",
+            "DEPARTAMENTO",
+            "AGRARIO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            244,
+            246,
+            193,
+            195
+          ],
+          "spark": [
+            "Jal",
+            "68"
+          ],
+          "alternative": [
+            "Gro",
+            "69"
+          ],
+          "before": [
+            "la",
+            "parroquia",
+            "de",
+            "Sayula",
+            ","
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "AGRARIO",
+            "Decreto",
+            "que",
+            "destina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            246,
+            248,
+            195,
+            195
+          ],
+          "spark": [
+            "DEPARTAMENTO",
+            "AGRARIO"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "Sayula",
+            ",",
+            "Jal",
+            "68"
+          ],
+          "after": [
+            "Decreto",
+            "que",
+            "destina",
+            "al",
+            "servicio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            257,
+            258,
+            204,
+            205
+          ],
+          "spark": [
+            "Educación"
+          ],
+          "alternative": [
+            "Gobernación"
+          ],
+          "before": [
+            "servicio",
+            "de",
+            "la",
+            "Secretaría",
+            "de"
+          ],
+          "after": [
+            "Pública",
+            "la",
+            "casa",
+            "cural",
+            "anexa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            258,
+            259,
+            205,
+            205
+          ],
+          "spark": [
+            "Pública"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "la",
+            "Secretaría",
+            "de",
+            "Educación"
+          ],
+          "after": [
+            "la",
+            "casa",
+            "cural",
+            "anexa",
+            "al"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            261,
+            261,
+            207,
+            211
+          ],
+          "spark": [],
+          "alternative": [
+            "número",
+            "15",
+            "de",
+            "la"
+          ],
+          "before": [
+            "de",
+            "Educación",
+            "Pública",
+            "la",
+            "casa"
+          ],
+          "after": [
+            "cural",
+            "anexa",
+            "al",
+            "templo",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            261,
+            265,
+            211,
+            215
+          ],
+          "spark": [
+            "cural",
+            "anexa",
+            "al",
+            "templo"
+          ],
+          "alternative": [
+            "calle",
+            "Pino",
+            "Suárez",
+            ","
+          ],
+          "before": [
+            "de",
+            "Educación",
+            "Pública",
+            "la",
+            "casa"
+          ],
+          "after": [
+            "en",
+            "Tetipac",
+            ",",
+            "Gro",
+            "68"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            266,
+            267,
+            216,
+            217
+          ],
+          "spark": [
+            "Tetipac"
+          ],
+          "alternative": [
+            "Tlalpan"
+          ],
+          "before": [
+            "cural",
+            "anexa",
+            "al",
+            "templo",
+            "en"
+          ],
+          "after": [
+            ",",
+            "Gro",
+            "68",
+            "Resolución",
+            "en"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            268,
+            268,
+            218,
+            227
+          ],
+          "spark": [],
+          "alternative": [
+            "D",
+            ".",
+            "F",
+            "69",
+            "SECRETARIA",
+            "DE",
+            "LA",
+            "ECONOMIA",
+            "NACIONAL"
+          ],
+          "before": [
+            "al",
+            "templo",
+            "en",
+            "Tetipac",
+            ","
+          ],
+          "after": [
+            "Gro",
+            "68",
+            "Resolución",
+            "en",
+            "el"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            268,
+            272,
+            227,
+            231
+          ],
+          "spark": [
+            "Gro",
+            "68",
+            "Resolución",
+            "en"
+          ],
+          "alternative": [
+            "Acuerdo",
+            "que",
+            "declara",
+            "caduco"
+          ],
+          "before": [
+            "al",
+            "templo",
+            "en",
+            "Tetipac",
+            ","
+          ],
+          "after": [
+            "el",
+            "expediente",
+            "de",
+            "dotación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            273,
+            273,
+            232,
+            239
+          ],
+          "spark": [],
+          "alternative": [
+            "contrato",
+            "-",
+            "concesión",
+            "celebrado",
+            "con",
+            "el",
+            "señor"
+          ],
+          "before": [
+            "Gro",
+            "68",
+            "Resolución",
+            "en",
+            "el"
+          ],
+          "after": [
+            "expediente",
+            "de",
+            "dotación",
+            "de",
+            "tierras"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            273,
+            281,
+            239,
+            247
+          ],
+          "spark": [
+            "expediente",
+            "de",
+            "dotación",
+            "de",
+            "tierras",
+            "al",
+            "poblado",
+            "Plan"
+          ],
+          "alternative": [
+            "José",
+            "Aguilar",
+            "P",
+            ".",
+            ",",
+            "para",
+            "la",
+            "explotación"
+          ],
+          "before": [
+            "Gro",
+            "68",
+            "Resolución",
+            "en",
+            "el"
+          ],
+          "after": [
+            "de",
+            "Ayala",
+            ",",
+            "Estado",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            282,
+            282,
+            248,
+            252
+          ],
+          "spark": [],
+          "alternative": [
+            "una",
+            "planta",
+            "termoeléctrica",
+            "en"
+          ],
+          "before": [
+            "tierras",
+            "al",
+            "poblado",
+            "Plan",
+            "de"
+          ],
+          "after": [
+            "Ayala",
+            ",",
+            "Estado",
+            "de",
+            "Chiapas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            282,
+            283,
+            252,
+            253
+          ],
+          "spark": [
+            "Ayala"
+          ],
+          "alternative": [
+            "Tuxpan"
+          ],
+          "before": [
+            "tierras",
+            "al",
+            "poblado",
+            "Plan",
+            "de"
+          ],
+          "after": [
+            ",",
+            "Estado",
+            "de",
+            "Chiapas",
+            "71"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            284,
+            284,
+            254,
+            263
+          ],
+          "spark": [],
+          "alternative": [
+            "Nayarit",
+            "70",
+            "Aviso",
+            "por",
+            "el",
+            "cual",
+            "se",
+            "comunica",
+            "la"
+          ],
+          "before": [
+            "poblado",
+            "Plan",
+            "de",
+            "Ayala",
+            ","
+          ],
+          "after": [
+            "Estado",
+            "de",
+            "Chiapas",
+            "71",
+            "Decreto"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            284,
+            285,
+            263,
+            264
+          ],
+          "spark": [
+            "Estado"
+          ],
+          "alternative": [
+            "reapertura"
+          ],
+          "before": [
+            "poblado",
+            "Plan",
+            "de",
+            "Ayala",
+            ","
+          ],
+          "after": [
+            "de",
+            "Chiapas",
+            "71",
+            "Decreto",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            286,
+            286,
+            265,
+            272
+          ],
+          "spark": [],
+          "alternative": [
+            "la",
+            "Agencia",
+            "de",
+            "Minería",
+            "en",
+            "Arteaga",
+            ","
+          ],
+          "before": [
+            "de",
+            "Ayala",
+            ",",
+            "Estado",
+            "de"
+          ],
+          "after": [
+            "Chiapas",
+            "71",
+            "Decreto",
+            "que",
+            "destina"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            286,
+            289,
+            272,
+            275
+          ],
+          "spark": [
+            "Chiapas",
+            "71",
+            "Decreto"
+          ],
+          "alternative": [
+            "Michoacán",
+            "70",
+            "Aviso"
+          ],
+          "before": [
+            "de",
+            "Ayala",
+            ",",
+            "Estado",
+            "de"
+          ],
+          "after": [
+            "que",
+            "destina",
+            "al",
+            "servicio",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            290,
+            276,
+            281
+          ],
+          "spark": [],
+          "alternative": [
+            "incorpora",
+            "a",
+            "las",
+            "reservas",
+            "petroleras"
+          ],
+          "before": [
+            "de",
+            "Chiapas",
+            "71",
+            "Decreto",
+            "que"
+          ],
+          "after": [
+            "destina",
+            "al",
+            "servicio",
+            "de",
+            "la"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            290,
+            293,
+            281,
+            284
+          ],
+          "spark": [
+            "destina",
+            "al",
+            "servicio"
+          ],
+          "alternative": [
+            "nacionales",
+            "un",
+            "terreno"
+          ],
+          "before": [
+            "de",
+            "Chiapas",
+            "71",
+            "Decreto",
+            "que"
+          ],
+          "after": [
+            "de",
+            "la",
+            "Secretaría",
+            "de",
+            "Gobernación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            295,
+            295,
+            286,
+            291
+          ],
+          "spark": [],
+          "alternative": [
+            "hacienda",
+            "Rascones",
+            ",",
+            "en",
+            "el"
+          ],
+          "before": [
+            "destina",
+            "al",
+            "servicio",
+            "de",
+            "la"
+          ],
+          "after": [
+            "Secretaría",
+            "de",
+            "Gobernación",
+            "la",
+            "casa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            295,
+            296,
+            291,
+            292
+          ],
+          "spark": [
+            "Secretaría"
+          ],
+          "alternative": [
+            "Estado"
+          ],
+          "before": [
+            "destina",
+            "al",
+            "servicio",
+            "de",
+            "la"
+          ],
+          "after": [
+            "de",
+            "Gobernación",
+            "la",
+            "casa",
+            "número"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            297,
+            297,
+            293,
+            298
+          ],
+          "spark": [],
+          "alternative": [
+            "San",
+            "Luis",
+            "Potosí",
+            "71",
+            "DEPARTAMENTO"
+          ],
+          "before": [
+            "servicio",
+            "de",
+            "la",
+            "Secretaría",
+            "de"
+          ],
+          "after": [
+            "Gobernación",
+            "la",
+            "casa",
+            "número",
+            "15"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            297,
+            302,
+            298,
+            303
+          ],
+          "spark": [
+            "Gobernación",
+            "la",
+            "casa",
+            "número",
+            "15"
+          ],
+          "alternative": [
+            "AGRARIO",
+            "Resolución",
+            "en",
+            "el",
+            "expediente"
+          ],
+          "before": [
+            "servicio",
+            "de",
+            "la",
+            "Secretaría",
+            "de"
+          ],
+          "after": [
+            "de",
+            "la",
+            "calle",
+            "Pino",
+            "Suárez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            303,
+            303,
+            304,
+            305
+          ],
+          "spark": [],
+          "alternative": [
+            "dotación"
+          ],
+          "before": [
+            "la",
+            "casa",
+            "número",
+            "15",
+            "de"
+          ],
+          "after": [
+            "la",
+            "calle",
+            "Pino",
+            "Suárez",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            303,
+            310,
+            305,
+            312
+          ],
+          "spark": [
+            "la",
+            "calle",
+            "Pino",
+            "Suárez",
+            ",",
+            "en",
+            "Tlalpan"
+          ],
+          "alternative": [
+            "de",
+            "tierras",
+            "al",
+            "poblado",
+            "Plan",
+            "de",
+            "Ayala"
+          ],
+          "before": [
+            "la",
+            "casa",
+            "número",
+            "15",
+            "de"
+          ],
+          "after": [
+            ",",
+            "D",
+            ".",
+            "F",
+            "69"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            311,
+            315,
+            313,
+            317
+          ],
+          "spark": [
+            "D",
+            ".",
+            "F",
+            "69"
+          ],
+          "alternative": [
+            "Estado",
+            "de",
+            "Chiapas",
+            "71"
+          ],
+          "before": [
+            "Suárez",
+            ",",
+            "en",
+            "Tlalpan",
+            ","
+          ],
+          "after": [
+            "Resolución",
+            "en",
+            "el",
+            "expediente",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            371,
+            372,
+            373,
+            373
+          ],
+          "spark": [
+            "69"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "D",
+            ".",
+            "F",
+            "76"
+          ],
+          "after": [
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales",
+            "77"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "número",
+            "12",
+            "concedido",
+            "al",
+            "señor",
+            "André",
+            "Brichant",
+            ","
+          ],
+          129,
+          97
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-014850-135725",
+  "plan_sha256": "26c1513297f6e7e0963c5dd9659ff5a7e3e79014bb17f468f4880d3acd908178",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

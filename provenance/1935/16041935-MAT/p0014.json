@@ -1,0 +1,219 @@
+{
+  "source": {
+    "edition_id": "16041935-MAT",
+    "year": 1935,
+    "page": 14,
+    "path": "1935/04/16041935-MAT.pdf",
+    "pdf_sha256": "ba97c134bb909e1d6fd5198adc167ecf827efae15d56f5b122739196ca0baa63",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=16041935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-014850-135725/images/16041935-MAT-p0014.png",
+    "rendered_sha256": "1445b5a5d31c27fb9e48e0fd37d590b44f24160939ab8c482562854b13eba589",
+    "input_sha256": "1445b5a5d31c27fb9e48e0fd37d590b44f24160939ab8c482562854b13eba589",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "6ba842328225131798683773d4217381c5357a175f308a9b221a8bc5aae63a86",
+    "output_sha256": "ab36304e160229b4e1b304d53a91e3312a54fb00177025bc9b8470a1b6d3f9f0",
+    "finish_reason": "stop",
+    "tokens": 2547,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 5
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            9,
+            10,
+            9,
+            9
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "16",
+            "de",
+            "abril",
+            "de",
+            "1935"
+          ],
+          "after": [
+            "Núm",
+            ".",
+            "de",
+            "registro",
+            "Nombre"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            163,
+            161,
+            162
+          ],
+          "spark": [
+            "Urania"
+          ],
+          "alternative": [
+            "Uránia"
+          ],
+          "before": [
+            "-",
+            "T",
+            "Brillantina",
+            "Líquida",
+            "\""
+          ],
+          "after": [
+            "\"",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            670,
+            670,
+            669,
+            671
+          ],
+          "spark": [],
+          "alternative": [
+            "Theser",
+            "'"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Laboratorios"
+          ],
+          "after": [
+            "Thesers",
+            ".",
+            "2205",
+            "-",
+            "T"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            670,
+            671,
+            671,
+            672
+          ],
+          "spark": [
+            "Thesers"
+          ],
+          "alternative": [
+            "s"
+          ],
+          "before": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Laboratorios"
+          ],
+          "after": [
+            ".",
+            "2205",
+            "-",
+            "T",
+            "Talvo"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            918,
+            919,
+            919,
+            920
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [
+            ";"
+          ],
+          "before": [
+            "Cara",
+            "\"",
+            "Flores",
+            "del",
+            "Japón"
+          ],
+          "after": [
+            "\"",
+            "Colores",
+            ":",
+            "Blanco",
+            "y"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-014850-135725",
+  "plan_sha256": "26c1513297f6e7e0963c5dd9659ff5a7e3e79014bb17f468f4880d3acd908178",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

@@ -1,0 +1,202 @@
+{
+  "source": {
+    "edition_id": "13061935-MAT",
+    "year": 1935,
+    "page": 23,
+    "path": "1935/06/13061935-MAT.pdf",
+    "pdf_sha256": "375a63a319e1fc0c3738d0aaee2c03fcfe8bd6202d1d09d0754dde5e92a2c9bc",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=13061935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-014850-135725/images/13061935-MAT-p0023.png",
+    "rendered_sha256": "5af1bb14449ce3c218704efde73686bbdc1472bfd89edf864034edae3be92eb3",
+    "input_sha256": "5af1bb14449ce3c218704efde73686bbdc1472bfd89edf864034edae3be92eb3",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "b3a99af9c725e19056191890e8b2dcb65a2a3c3a98961fcdbe5d70c2fde60cda",
+    "output_sha256": "8600f59f5c92d8f5d43e83fc759593d4bd16d951343b4f7b7189d9b5d70b88b3",
+    "finish_reason": "stop",
+    "tokens": 1851,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 3,
+      "number": 1
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de febrero de 1935"
+      ],
+      [
+        "date",
+        "full",
+        "31 de febrero de 1935"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            446,
+            447,
+            446,
+            447
+          ],
+          "spark": [
+            "Apasco"
+          ],
+          "alternative": [
+            "Apaseo"
+          ],
+          "before": [
+            ",",
+            "en",
+            "el",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Decreto",
+            "número",
+            "107"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            898,
+            899,
+            898,
+            899
+          ],
+          "spark": [
+            "Tezoloapan"
+          ],
+          "alternative": [
+            "Tefoloapan"
+          ],
+          "before": [
+            "Blanca",
+            "en",
+            "el",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Decreto",
+            "número",
+            "46"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            945,
+            946,
+            945,
+            946
+          ],
+          "spark": [
+            "Tezoloapan"
+          ],
+          "alternative": [
+            "Tefoloapan"
+          ],
+          "before": [
+            ",",
+            "en",
+            "el",
+            "Municipio",
+            "de"
+          ],
+          "after": [
+            ".",
+            "—",
+            "Decreto",
+            "número",
+            "46"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            1046,
+            1047,
+            1046,
+            1047
+          ],
+          "spark": [
+            "10"
+          ],
+          "alternative": [
+            "16"
+          ],
+          "before": [
+            "—",
+            "Nº",
+            "7",
+            ",",
+            "de"
+          ],
+          "after": [
+            "de",
+            "febrero",
+            "de",
+            "1935",
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-014850-135725",
+  "plan_sha256": "26c1513297f6e7e0963c5dd9659ff5a7e3e79014bb17f468f4880d3acd908178",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

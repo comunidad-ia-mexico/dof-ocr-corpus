@@ -1,0 +1,259 @@
+{
+  "source": {
+    "edition_id": "04041935-MAT",
+    "year": 1935,
+    "page": 17,
+    "path": "1935/04/04041935-MAT.pdf",
+    "pdf_sha256": "a10bb0a9f59838171597f3556eabe49f3654821e83772692bd36e8e830fbc4be",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=04041935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-014850-135725/images/04041935-MAT-p0017.png",
+    "rendered_sha256": "727d7646d32c5736b3aa0cfd05e471467eddd87c80e7677548a40575166a743b",
+    "input_sha256": "727d7646d32c5736b3aa0cfd05e471467eddd87c80e7677548a40575166a743b",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ccf4dbe5d64f9232416b1d21f58c2d5ece6bd90d6d2dd9451cb02b3dc0546645",
+    "output_sha256": "0851fd7d422e4fb39c7331c7106a2d1e423188c5326294f1389fd6727dcc9aab",
+    "finish_reason": "stop",
+    "tokens": 1116,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 4,
+      "text": 1,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          14
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              20,
+              4
+            ]
+          ],
+          [
+            [
+              15,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 1,020.00",
+          [
+            [
+              1,
+              "",
+              "column 4"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Reducción"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 2,090.00",
+          [
+            [
+              1,
+              "",
+              "Reducción"
+            ],
+            [
+              1,
+              "",
+              "Reducción"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Reducción"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Del 16 de marzo al 31 de diciembre.",
+          [
+            [
+              1,
+              "",
+              "Subdivisión"
+            ]
+          ],
+          [
+            [
+              1,
+              "10112117",
+              "Subdivisión"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Del 1º de marzo al 31 de diciembre.",
+          [
+            [
+              1,
+              "",
+              "Subdivisión"
+            ]
+          ],
+          [
+            [
+              1,
+              "6210512",
+              "Subdivisión"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            6,
+            14,
+            6,
+            14
+          ],
+          "spark": [
+            "PODER",
+            "EJECUTIVO",
+            "FEDERAL",
+            "DE",
+            "LOS",
+            "ESTADOS",
+            "UNIDOS",
+            "MEXICANOS"
+          ],
+          "alternative": [
+            "Poder",
+            "Ejecutivo",
+            "Federal",
+            "de",
+            "los",
+            "Estados",
+            "Unidos",
+            "Mexicanos"
+          ],
+          "before": [
+            "OFICIAL",
+            "!",
+            "[",
+            "seal",
+            ":"
+          ],
+          "after": [
+            "]",
+            "ORGANO",
+            "DEL",
+            "GOBIERNO",
+            "CONSTITUCIONAL"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            63,
+            64,
+            63,
+            64
+          ],
+          "spark": [
+            "30"
+          ],
+          "alternative": [
+            "80"
+          ],
+          "before": [
+            "Tomo",
+            "LXXXIX",
+            "|",
+            "Núm",
+            "."
+          ],
+          "after": [
+            "PODER",
+            "EJECUTIVO",
+            "SECRETARIA",
+            "DE",
+            "HACIENDA"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-014850-135725",
+  "plan_sha256": "26c1513297f6e7e0963c5dd9659ff5a7e3e79014bb17f468f4880d3acd908178",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

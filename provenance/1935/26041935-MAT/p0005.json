@@ -1,0 +1,259 @@
+{
+  "source": {
+    "edition_id": "26041935-MAT",
+    "year": 1935,
+    "page": 5,
+    "path": "1935/04/26041935-MAT.pdf",
+    "pdf_sha256": "0fbdec74d9de7bdccc49bddbb4d57f67e11b1b4830299b247d8d03ea3f3cf0f2",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=26041935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-014850-135725/images/26041935-MAT-p0005.png",
+    "rendered_sha256": "b69777381ae78da3bf993dded21d848d0f78421c64cf57b1754cc9999ea50da8",
+    "input_sha256": "b69777381ae78da3bf993dded21d848d0f78421c64cf57b1754cc9999ea50da8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "389a3875737ae794c81a4acbddb0ebab712f6d231d4ad434b1c5bd6bbf05e327",
+    "output_sha256": "d28d1745ba5b3016577ab5a7256cbd18284779733b8d69cf8c8210005b61bdd9",
+    "finish_reason": "stop",
+    "tokens": 1476,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 4,
+    "flags": [
+      "date"
+    ],
+    "reasons": [
+      "date"
+    ],
+    "counts": {
+      "date": 2,
+      "text": 6
+    },
+    "findings": [
+      [
+        "date",
+        "spark",
+        "31 de abril de 1932"
+      ],
+      [
+        "date",
+        "full",
+        "31 de abril de 1932"
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            43,
+            44,
+            43,
+            44
+          ],
+          "spark": [
+            "empaadora"
+          ],
+          "alternative": [
+            "empacadora"
+          ],
+          "before": [
+            "concesiones",
+            "para",
+            "un",
+            "balneario",
+            "y"
+          ],
+          "after": [
+            "de",
+            "estas",
+            "mismas",
+            "aguas",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            75,
+            75,
+            75,
+            76
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "Guadalajara",
+            ",",
+            "Ja",
+            "'"
+          ],
+          "after": [
+            ",",
+            "a",
+            "5",
+            "de",
+            "febrero"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            448,
+            449,
+            449,
+            450
+          ],
+          "spark": [
+            "Galería"
+          ],
+          "alternative": [
+            "Galera"
+          ],
+          "before": [
+            "los",
+            "terrenos",
+            "denominados",
+            "\"",
+            "La"
+          ],
+          "after": [
+            ",",
+            "\"",
+            "\"",
+            "El",
+            "Molino"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            564,
+            565,
+            565,
+            565
+          ],
+          "spark": [
+            "("
+          ],
+          "alternative": [],
+          "before": [
+            "10",
+            "hectáreas",
+            ")",
+            ",",
+            "chile"
+          ],
+          "after": [
+            "1",
+            "hectárea",
+            ")",
+            "y",
+            "cebada"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            672,
+            672,
+            672,
+            673
+          ],
+          "spark": [],
+          "alternative": [
+            "SRIA"
+          ],
+          "before": [
+            ".",
+            "3",
+            "v",
+            ".",
+            "1"
+          ],
+          "after": [
+            "SECRETARÍA",
+            "DE",
+            "COMUNICACIONES",
+            "Y",
+            "OBRAS"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            672,
+            673,
+            673,
+            674
+          ],
+          "spark": [
+            "SECRETARÍA"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "3",
+            "v",
+            ".",
+            "1"
+          ],
+          "after": [
+            "DE",
+            "COMUNICACIONES",
+            "Y",
+            "OBRAS",
+            "PUBLICAS"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-014850-135725",
+  "plan_sha256": "26c1513297f6e7e0963c5dd9659ff5a7e3e79014bb17f468f4880d3acd908178",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
