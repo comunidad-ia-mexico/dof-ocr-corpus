@@ -1,0 +1,316 @@
+{
+  "source": {
+    "edition_id": "01111934-MAT",
+    "year": 1934,
+    "page": 14,
+    "path": "1934/11/01111934-MAT.pdf",
+    "pdf_sha256": "f2bc932a02ec2c48b510add5fe7c0c7e0b993e876a551796d639ab46fb5da6b8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01111934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-210244-571093/images/01111934-MAT-p0014.png",
+    "rendered_sha256": "66c410ccaaa82bae4c2aa0607c6218ba31b761c2f43008a25f0df90127a2d31e",
+    "input_sha256": "66c410ccaaa82bae4c2aa0607c6218ba31b761c2f43008a25f0df90127a2d31e",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "a155d9ec821820018bde82a2512cf9c54783790a38efdf231872a350baef86d6",
+    "output_sha256": "5a6acc7f4c50bf7de9b8b0e0d5fce7f812b36822cc5ad3ca108a64b59ae1c7af",
+    "finish_reason": "stop",
+    "tokens": 3911,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number-format": 1,
+      "placement": 1,
+      "text": 2,
+      "number": 5
+    },
+    "findings": [
+      [
+        "number-format",
+        "full",
+        [
+          "1.044,235.32"
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "355,704.30",
+          [
+            [
+              1,
+              "Invontarios",
+              "ACTIVO:"
+            ]
+          ],
+          [
+            [
+              1,
+              "Invantarios",
+              "ACTIVO:"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            67,
+            68,
+            67,
+            68
+          ],
+          "spark": [
+            "Invontarios"
+          ],
+          "alternative": [
+            "Invantarios"
+          ],
+          "before": [
+            "recibir",
+            ")",
+            ",",
+            ",",
+            "529.60"
+          ],
+          "after": [
+            ",",
+            ",",
+            "355,704.30",
+            "Materias",
+            "Primas"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            169,
+            170,
+            169,
+            170
+          ],
+          "spark": [
+            "5,444.36"
+          ],
+          "alternative": [
+            "5,444.56"
+          ],
+          "before": [
+            "6,822.62",
+            "Nuevos",
+            "telares",
+            ",",
+            ","
+          ],
+          "after": [
+            "Depósitos",
+            "para",
+            "Garantías",
+            "Diversos",
+            "."
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            202,
+            202,
+            202,
+            204
+          ],
+          "spark": [],
+          "alternative": [
+            "1",
+            "'"
+          ],
+          "before": [
+            "la",
+            "casa",
+            "Ruti",
+            ",",
+            ","
+          ],
+          "after": [
+            "1,000.00",
+            "Pozo",
+            "artesiano",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            202,
+            203,
+            204,
+            205
+          ],
+          "spark": [
+            "1,000.00"
+          ],
+          "alternative": [
+            "000.00"
+          ],
+          "before": [
+            "la",
+            "casa",
+            "Ruti",
+            ",",
+            ","
+          ],
+          "after": [
+            "Pozo",
+            "artesiano",
+            ",",
+            ",",
+            "619.07"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            213,
+            214,
+            215,
+            216
+          ],
+          "spark": [
+            "1,044,235.32"
+          ],
+          "alternative": [
+            "1.044,235.32"
+          ],
+          "before": [
+            "Refacciones",
+            ",",
+            ",",
+            "2,500.00",
+            "$"
+          ],
+          "after": [
+            "PASIVO",
+            ":",
+            "Fernando",
+            "Abogado",
+            "$"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            277,
+            278,
+            279,
+            280
+          ],
+          "spark": [
+            "1,044,235.32"
+          ],
+          "alternative": [
+            "1.044.235.32"
+          ],
+          "before": [
+            "1933",
+            ",",
+            ",",
+            "275,785.82",
+            "$"
+          ],
+          "after": [
+            "W",
+            ".",
+            "F",
+            ".",
+            "Porter"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            587,
+            588,
+            589,
+            590
+          ],
+          "spark": [
+            "Mariné"
+          ],
+          "alternative": [
+            "Marine"
+          ],
+          "before": [
+            "octubre",
+            "de",
+            "1934",
+            ".",
+            "José"
+          ],
+          "after": [
+            "—",
+            "Secretario",
+            ".",
+            "1",
+            "º"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-210244-571093",
+  "plan_sha256": "bc3879a96b9297f284d8d3502ccf9488e378f29ad93049702608abe595273650",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

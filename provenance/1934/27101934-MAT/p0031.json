@@ -1,0 +1,243 @@
+{
+  "source": {
+    "edition_id": "27101934-MAT",
+    "year": 1934,
+    "page": 31,
+    "path": "1934/10/27101934-MAT.pdf",
+    "pdf_sha256": "3cfa4ea9ff009c6febd8625ea40c91f78cfb7be347378d55680c5d316760a286",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=27101934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-210244-571093/images/27101934-MAT-p0031.png",
+    "rendered_sha256": "b5f2da83472efa7b98c0a2352948fb52db169e2089192d92b6549dead1c5f450",
+    "input_sha256": "b5f2da83472efa7b98c0a2352948fb52db169e2089192d92b6549dead1c5f450",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "7ea33036ec864e984c665ee6711b2b1ed98061e5850688cd612982ec7f09203f",
+    "output_sha256": "1c46582bba2beb2b3f9d1b472a5d65775009ab9e918d0f718490f14b771823e2",
+    "finish_reason": "stop",
+    "tokens": 2139,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "number-format",
+      "table"
+    ],
+    "reasons": [
+      "number-format",
+      "table"
+    ],
+    "counts": {
+      "number-format": 2,
+      "table": 2,
+      "placement": 2,
+      "number": 2,
+      "text": 1
+    },
+    "findings": [
+      [
+        "number-format",
+        "spark",
+        [
+          "2.270,937.97"
+        ]
+      ],
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          33
+        ]
+      ],
+      [
+        "number-format",
+        "full",
+        [
+          "2.270,937.97"
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              44,
+              4
+            ]
+          ],
+          [
+            [
+              44,
+              3
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 15,000.00",
+          [
+            [
+              1,
+              "",
+              "Ampliación"
+            ]
+          ],
+          [
+            [
+              1,
+              "6210212",
+              "Ampliación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          ",, 25,000.00",
+          [
+            [
+              1,
+              "6210212",
+              "Ampliación"
+            ]
+          ],
+          [
+            [
+              1,
+              "",
+              "Ampliación"
+            ]
+          ]
+        ]
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            514,
+            515,
+            514,
+            514
+          ],
+          "spark": [
+            "6210212"
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "traslado",
+            "de",
+            "fondos",
+            ":"
+          ],
+          "after": [
+            "2",
+            ".",
+            "—",
+            "Gastos",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            520,
+            521,
+            519,
+            520
+          ],
+          "spark": [
+            "traslado"
+          ],
+          "alternative": [
+            "traslación"
+          ],
+          "before": [
+            "2",
+            ".",
+            "—",
+            "Gastos",
+            "de"
+          ],
+          "after": [
+            ",",
+            ",",
+            "25,000.00",
+            "Compensación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            524,
+            524,
+            523,
+            524
+          ],
+          "spark": [],
+          "alternative": [
+            "6210212"
+          ],
+          "before": [
+            "de",
+            "traslado",
+            ",",
+            ",",
+            "25,000.00"
+          ],
+          "after": [
+            "Compensación",
+            "de",
+            "servicios",
+            ",",
+            ","
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-210244-571093",
+  "plan_sha256": "bc3879a96b9297f284d8d3502ccf9488e378f29ad93049702608abe595273650",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

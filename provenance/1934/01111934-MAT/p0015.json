@@ -1,0 +1,122 @@
+{
+  "source": {
+    "edition_id": "01111934-MAT",
+    "year": 1934,
+    "page": 15,
+    "path": "1934/11/01111934-MAT.pdf",
+    "pdf_sha256": "f2bc932a02ec2c48b510add5fe7c0c7e0b993e876a551796d639ab46fb5da6b8",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01111934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-210244-571093/images/01111934-MAT-p0015.png",
+    "rendered_sha256": "ba42f9cb9237f98da1a9f8f3c8220e011af5608aa9441d3924b8c6f5f13ca41a",
+    "input_sha256": "ba42f9cb9237f98da1a9f8f3c8220e011af5608aa9441d3924b8c6f5f13ca41a",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "57c75fadd5245437be40ac5c3a898c9f4403624ebc03f8e65d1523df83becae1",
+    "output_sha256": "204f58305e230e6b85cc56f71ad81eb1340b28d85bf7ee3b42b9c3975c3584f0",
+    "finish_reason": "stop",
+    "tokens": 8797,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 2
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            1491,
+            1492,
+            1491,
+            1491
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "5269",
+            ",",
+            "5271",
+            ",",
+            "5275"
+          ],
+          "after": [
+            "al",
+            "5281",
+            ",",
+            "5283",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            2024,
+            2025,
+            2023,
+            2023
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "6985",
+            ",",
+            "6987",
+            ",",
+            "6990"
+          ],
+          "after": [
+            "6995",
+            ",",
+            "7000",
+            "al",
+            "7005"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-210244-571093",
+  "plan_sha256": "bc3879a96b9297f284d8d3502ccf9488e378f29ad93049702608abe595273650",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

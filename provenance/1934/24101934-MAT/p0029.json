@@ -1,0 +1,280 @@
+{
+  "source": {
+    "edition_id": "24101934-MAT",
+    "year": 1934,
+    "page": 29,
+    "path": "1934/10/24101934-MAT.pdf",
+    "pdf_sha256": "fb8eceb73e512039fb68d485d7066a69f6cf6b9529579a7efff8f8582a74af28",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=24101934-MAT.pdf&anio=1934&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270101-210244-571093/images/24101934-MAT-p0029.png",
+    "rendered_sha256": "3c7ab59bcc29bd8e313a0d30237abc2ac10a1b62056201a57eb7b3c0adb3545d",
+    "input_sha256": "3c7ab59bcc29bd8e313a0d30237abc2ac10a1b62056201a57eb7b3c0adb3545d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e9d151cbe94e8fd4e11cd2254a52375abcabce0b60c6d6bea3a057b0cab90789",
+    "output_sha256": "1d80d3b99ffcc86c6dab3833cfcfbc83c6feddb5c3f34524c0276a6a6cbfa2f1",
+    "finish_reason": "stop",
+    "tokens": 1205,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "placement": 1,
+      "text": 5
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          38
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              20,
+              7
+            ]
+          ],
+          [
+            [
+              20,
+              5
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "Visita inmediata en caso de intoxicación aguda y cada 6 meses.",
+          [
+            [
+              1,
+              "",
+              "column 7"
+            ]
+          ],
+          [
+            [
+              1,
+              "41",
+              "Tiempo para las visitas periódicas"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            84,
+            85,
+            84,
+            85
+          ],
+          "spark": [
+            "denuncie"
+          ],
+          "alternative": [
+            "dénonce"
+          ],
+          "before": [
+            "Visita",
+            "inmediata",
+            "cuando",
+            "el",
+            "operario"
+          ],
+          "after": [
+            "o",
+            "presente",
+            "síntomas",
+            "de",
+            "intoxicación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            124,
+            125,
+            124,
+            125
+          ],
+          "spark": [
+            "denuncie"
+          ],
+          "alternative": [
+            "dénonce"
+          ],
+          "before": [
+            "Visita",
+            "inmediata",
+            "cuando",
+            "el",
+            "operario"
+          ],
+          "after": [
+            "o",
+            "presente",
+            "síntomas",
+            "de",
+            "intoxicación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            365,
+            366,
+            365,
+            366
+          ],
+          "spark": [
+            "caustica"
+          ],
+          "alternative": [
+            "cáustica"
+          ],
+          "before": [
+            "la",
+            "fabricación",
+            "de",
+            "la",
+            "sosa"
+          ],
+          "after": [
+            "por",
+            "métodos",
+            "de",
+            "electrólisis",
+            "con"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            452,
+            453,
+            452,
+            453
+          ],
+          "spark": [
+            "carburo"
+          ],
+          "alternative": [
+            "carbón"
+          ],
+          "before": [
+            "(",
+            "fosgenol",
+            "o",
+            "cloruro",
+            "de"
+          ],
+          "after": [
+            ")",
+            ".",
+            "Trabajadores",
+            "empleados",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            522,
+            522,
+            522,
+            533
+          ],
+          "spark": [],
+          "alternative": [
+            "b",
+            ")",
+            ".",
+            "—",
+            "En",
+            "las",
+            "manipulaciones",
+            "de",
+            "los",
+            "lingotes",
+            ";"
+          ],
+          "before": [
+            ".",
+            "Cada",
+            "6",
+            "meses",
+            "."
+          ],
+          "after": [
+            "No",
+            ".",
+            "Cada",
+            "6",
+            "meses"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270101-210244-571093",
+  "plan_sha256": "bc3879a96b9297f284d8d3502ccf9488e378f29ad93049702608abe595273650",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
