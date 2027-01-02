@@ -1,0 +1,777 @@
+{
+  "source": {
+    "edition_id": "19011935-MAT",
+    "year": 1935,
+    "page": 7,
+    "path": "1935/01/19011935-MAT.pdf",
+    "pdf_sha256": "aea27c24d4cc47846e23f1ea130613aa8d1d92b9e9fd2ce7e1a993f5c1c4849b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19011935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-000817-762016/images/19011935-MAT-p0007.png",
+    "rendered_sha256": "858237711deaedddf21ee2863a357a2d599fa80065e2791d6450e8a03cfe7425",
+    "input_sha256": "858237711deaedddf21ee2863a357a2d599fa80065e2791d6450e8a03cfe7425",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "32cdff2970f84ef41ce520b30f6d5399ee49ec4955dc700b199bb54fcb17ea25",
+    "output_sha256": "0caa890e1024a75800208b5d29d08bfd5544b56d58d95dc0c7b4e5ed25889ea3",
+    "finish_reason": "stop",
+    "tokens": 2601,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 23
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            154,
+            155,
+            154,
+            154
+          ],
+          "spark": [
+            "UBICACIONES"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "junio",
+            "de",
+            "1935",
+            "."
+          ],
+          "after": [
+            "Números",
+            "de",
+            "registro",
+            "Nombre",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            158,
+            158,
+            157,
+            158
+          ],
+          "spark": [],
+          "alternative": [
+            "UBICACIONES"
+          ],
+          "before": [
+            ".",
+            "UBICACIONES",
+            "Números",
+            "de",
+            "registro"
+          ],
+          "after": [
+            "Nombre",
+            "de",
+            "la",
+            "Fábrica",
+            "Municipios"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            214,
+            214,
+            215
+          ],
+          "spark": [],
+          "alternative": [
+            "Sucrs"
+          ],
+          "before": [
+            ".",
+            "Arizpe",
+            "y",
+            "Ramos",
+            ","
+          ],
+          "after": [
+            "Suers",
+            "”",
+            "2,250.00",
+            "”",
+            "3"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            214,
+            215,
+            215,
+            216
+          ],
+          "spark": [
+            "Suers"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "Arizpe",
+            "y",
+            "Ramos",
+            ","
+          ],
+          "after": [
+            "”",
+            "2,250.00",
+            "”",
+            "3",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            248,
+            248,
+            249,
+            250
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Parras",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "20,000.00",
+            "”",
+            "5",
+            "Bella"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            265,
+            265,
+            267,
+            268
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Saltillera",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "2,900.00",
+            "”",
+            "6",
+            "Río"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            288,
+            288,
+            291,
+            292
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Bravo",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "2,000.00",
+            "”",
+            "7",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            305,
+            305,
+            309,
+            310
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Torreón",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "5,200.00",
+            "”",
+            "8",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            337,
+            337,
+            342,
+            343
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Saltillo",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "1,200.00",
+            "”",
+            "11",
+            "Calcetera"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            373,
+            373,
+            379,
+            380
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Florido",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "2,900.00",
+            "”",
+            "2",
+            "Talamantes"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            407,
+            407,
+            414,
+            415
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Bravo",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "2,600.00",
+            "”",
+            "6",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            432,
+            432,
+            440,
+            441
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Aurrerá",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "4,000.00",
+            "”",
+            "3",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            451,
+            451,
+            460,
+            461
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Salvador",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "4,000.00",
+            "”",
+            "4",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            477,
+            478,
+            487,
+            488
+          ],
+          "spark": [
+            "Suers"
+          ],
+          "alternative": [
+            "Sucrs"
+          ],
+          "before": [
+            "Noriega",
+            "y",
+            "Cía",
+            ".",
+            ","
+          ],
+          "after": [
+            ".",
+            ",",
+            "S",
+            ".",
+            "en"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            484,
+            484,
+            494,
+            495
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "en",
+            "C"
+          ],
+          "after": [
+            "”",
+            "22,000.00",
+            "”",
+            "5",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            515,
+            515,
+            526,
+            527
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Perfeccionada",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "6,500.00",
+            "”",
+            "10",
+            "El"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            529,
+            529,
+            541,
+            542
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Angel",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "4,000.00",
+            "”",
+            "13",
+            "Santa"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            556,
+            556,
+            569,
+            570
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Tomacoco",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "1,300.00",
+            "”",
+            "16",
+            "Cía"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            580,
+            580,
+            594,
+            595
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Sierra",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "2,300.00",
+            "”",
+            "17",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            610,
+            610,
+            625,
+            626
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Hormiga",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "18,500.00",
+            "”",
+            "19",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            624,
+            624,
+            640,
+            641
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Magdalena",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "12,500.00",
+            "”",
+            "21",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            653,
+            653,
+            670,
+            671
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Francesa",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "”",
+            "17,000.00",
+            "”",
+            "33",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            671,
+            671,
+            689,
+            690
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "de",
+            "R",
+            ".",
+            "L"
+          ],
+          "after": [
+            "”",
+            "275.00",
+            "”",
+            "35",
+            "Tenancingo"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-000817-762016",
+  "plan_sha256": "6aedeeb1f0aaaa95d165ff067a0ac28e9ac4c599fd586e8558c5fab286d17d74",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

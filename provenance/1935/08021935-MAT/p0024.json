@@ -1,0 +1,1041 @@
+{
+  "source": {
+    "edition_id": "08021935-MAT",
+    "year": 1935,
+    "page": 24,
+    "path": "1935/02/08021935-MAT.pdf",
+    "pdf_sha256": "fe918547fb70500ee422ba1e989df97fa457f81ec155360165523ead62975695",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=08021935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-000817-762016/images/08021935-MAT-p0024.png",
+    "rendered_sha256": "1d9d3df6805e846f4e49428bf0e1facc300f448abe7cbd53d98f2454e39e8bf8",
+    "input_sha256": "1d9d3df6805e846f4e49428bf0e1facc300f448abe7cbd53d98f2454e39e8bf8",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "ad60571925dcc719b0ff58695859fc49be342db169690db2e895e570ea63ab77",
+    "output_sha256": "3fe335a1f4b861b6b2dd9ff3620c6721fa022f4862df1d6af2e5a6bfa8924621",
+    "finish_reason": "stop",
+    "tokens": 1523,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 1,
+      "placement": 3,
+      "text": 26
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          11
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "2a",
+          [
+            [
+              1,
+              "12489",
+              "Nombre del fabricante"
+            ],
+            [
+              1,
+              "",
+              "Nombre del fabricante"
+            ],
+            [
+              1,
+              "12497",
+              "Nombre del fabricante"
+            ],
+            [
+              1,
+              "12500",
+              "Nombre del fabricante"
+            ]
+          ],
+          [
+            [
+              1,
+              "12489",
+              "Leyenda"
+            ],
+            [
+              1,
+              "",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12497",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12500",
+              "Leyenda"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "3a",
+          [
+            [
+              1,
+              "12484",
+              "Nombre del fabricante"
+            ],
+            [
+              1,
+              "12488",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12492",
+              "Nombre del fabricante"
+            ],
+            [
+              1,
+              "12495",
+              "Nombre del fabricante"
+            ],
+            [
+              1,
+              "12502",
+              "Nombre del fabricante"
+            ]
+          ],
+          [
+            [
+              1,
+              "12484",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12488",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12492",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12495",
+              "Leyenda"
+            ],
+            [
+              1,
+              "12502",
+              "Leyenda"
+            ]
+          ]
+        ]
+      ],
+      [
+        "placement",
+        "full",
+        [
+          "4a",
+          [
+            [
+              1,
+              "12486",
+              "Nombre del fabricante"
+            ]
+          ],
+          [
+            [
+              1,
+              "12486",
+              "Leyenda"
+            ]
+          ]
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            68,
+            68,
+            71
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "Jarabe",
+            "y",
+            "Píldoras",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Dr",
+            ".",
+            "Juan",
+            "G"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            68,
+            69,
+            71,
+            72
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "Jarabe",
+            "y",
+            "Píldoras",
+            ",",
+            ","
+          ],
+          "after": [
+            "Dr",
+            ".",
+            "Juan",
+            "G",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            132,
+            132,
+            135,
+            138
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            ".",
+            "c",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Laboratorios",
+            "Corbiere",
+            "&",
+            "Lionnet"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            132,
+            133,
+            138,
+            139
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            ".",
+            "c",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "Laboratorios",
+            "Corbiere",
+            "&",
+            "Lionnet",
+            "4"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            184,
+            185,
+            190,
+            191
+          ],
+          "spark": [
+            "Gripe"
+          ],
+          "alternative": [
+            "Gripa"
+          ],
+          "before": [
+            "Grémy",
+            "\"",
+            "Nº",
+            "23",
+            "."
+          ],
+          "after": [
+            ",",
+            "Inyectable",
+            ",",
+            "Ampolletas",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            191,
+            191,
+            197,
+            200
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "Inyectable",
+            ",",
+            "Ampolletas",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Laboratorios",
+            "Grémy",
+            "2",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            191,
+            192,
+            200,
+            201
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "Inyectable",
+            ",",
+            "Ampolletas",
+            ",",
+            ","
+          ],
+          "after": [
+            "Laboratorios",
+            "Grémy",
+            "2",
+            "a",
+            "12490"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            236,
+            236,
+            245,
+            248
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "Inyectable",
+            ".",
+            "Ampolletas",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "A",
+            ".",
+            "Millet",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            236,
+            237,
+            248,
+            249
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "Inyectable",
+            ".",
+            "Ampolletas",
+            ",",
+            ","
+          ],
+          "after": [
+            "A",
+            ".",
+            "Millet",
+            ",",
+            "Concesionario"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            244,
+            247,
+            256,
+            256
+          ],
+          "spark": [
+            ",",
+            ",",
+            "\""
+          ],
+          "alternative": [],
+          "before": [
+            "Millet",
+            ",",
+            "Concesionario",
+            "3",
+            "a"
+          ],
+          "after": [
+            "Laboratorios",
+            "Grémy",
+            "2",
+            "a",
+            "12493"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            274,
+            274,
+            283,
+            284
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "para",
+            "los",
+            "Pies",
+            "\"",
+            "Comfort"
+          ],
+          "after": [
+            "\"",
+            "Extranjero",
+            ".",
+            "The",
+            "Forest"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            292,
+            292,
+            302,
+            305
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            ".",
+            "\"",
+            "Comprimidos",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Laboratorio",
+            "Francés",
+            "de",
+            "Productos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            292,
+            293,
+            305,
+            306
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            ".",
+            "\"",
+            "Comprimidos",
+            ",",
+            ","
+          ],
+          "after": [
+            "Laboratorio",
+            "Francés",
+            "de",
+            "Productos",
+            "Comprimidos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            322,
+            322,
+            335,
+            338
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "Broncolin",
+            ".",
+            "Jarabe",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Establecimientos",
+            "Mexicanos",
+            "Colliere",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            322,
+            323,
+            338,
+            339
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "Broncolin",
+            ".",
+            "Jarabe",
+            ",",
+            ","
+          ],
+          "after": [
+            "Establecimientos",
+            "Mexicanos",
+            "Colliere",
+            ",",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            349,
+            349,
+            365,
+            368
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "Carabela",
+            ".",
+            "\"",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Establecimientos",
+            "Mexicanos",
+            "Colliere",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            349,
+            350,
+            368,
+            369
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "Carabela",
+            ".",
+            "\"",
+            ",",
+            ","
+          ],
+          "after": [
+            "Establecimientos",
+            "Mexicanos",
+            "Colliere",
+            ",",
+            "S"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            368,
+            368,
+            387,
+            390
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "\"",
+            "Frascos",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "G",
+            ".",
+            "A",
+            "."
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            368,
+            369,
+            390,
+            391
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "\"",
+            "Frascos",
+            ".",
+            ",",
+            ","
+          ],
+          "after": [
+            "G",
+            ".",
+            "A",
+            ".",
+            "Sánchez"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            383,
+            384,
+            405,
+            406
+          ],
+          "spark": [
+            "Cacodilato"
+          ],
+          "alternative": [
+            "Cacdilato"
+          ],
+          "before": [
+            "Codex",
+            "\"",
+            "Nº",
+            "252",
+            "."
+          ],
+          "after": [
+            "de",
+            "Sodio",
+            "0.20",
+            ",",
+            "Cacodilato"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            388,
+            389,
+            410,
+            411
+          ],
+          "spark": [
+            "Cacodilato"
+          ],
+          "alternative": [
+            "Cacdilato"
+          ],
+          "before": [
+            "Cacodilato",
+            "de",
+            "Sodio",
+            "0.20",
+            ","
+          ],
+          "after": [
+            "de",
+            "Magnesio",
+            "0.10",
+            ",",
+            "Sulfato"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            418,
+            418,
+            440,
+            443
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ","
+          ],
+          "before": [
+            "c",
+            ".",
+            "c",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "Laboratorios",
+            "Codex",
+            "2",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            418,
+            419,
+            443,
+            444
+          ],
+          "spark": [
+            "\""
+          ],
+          "alternative": [
+            ")"
+          ],
+          "before": [
+            "c",
+            ".",
+            "c",
+            ",",
+            ","
+          ],
+          "after": [
+            "Laboratorios",
+            "Codex",
+            "2",
+            "a",
+            "12501"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            501,
+            501,
+            526,
+            527
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            ".",
+            "10",
+            "c",
+            ".",
+            "c"
+          ],
+          "after": [
+            ",",
+            ",",
+            "\"",
+            "\"",
+            "3"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            503,
+            503,
+            529,
+            537
+          ],
+          "spark": [],
+          "alternative": [
+            "(",
+            ",",
+            ",",
+            ")",
+            ",",
+            ",",
+            "(",
+            ","
+          ],
+          "before": [
+            "c",
+            ".",
+            "c",
+            ",",
+            ","
+          ],
+          "after": [
+            "\"",
+            "\"",
+            "3",
+            "a",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            503,
+            505,
+            537,
+            539
+          ],
+          "spark": [
+            "\"",
+            "\""
+          ],
+          "alternative": [
+            ",",
+            ")"
+          ],
+          "before": [
+            "c",
+            ".",
+            "c",
+            ",",
+            ","
+          ],
+          "after": [
+            "3",
+            "a",
+            "La",
+            "imagen",
+            "que"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-000817-762016",
+  "plan_sha256": "6aedeeb1f0aaaa95d165ff067a0ac28e9ac4c599fd586e8558c5fab286d17d74",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

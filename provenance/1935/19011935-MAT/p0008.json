@@ -1,0 +1,154 @@
+{
+  "source": {
+    "edition_id": "19011935-MAT",
+    "year": 1935,
+    "page": 8,
+    "path": "1935/01/19011935-MAT.pdf",
+    "pdf_sha256": "aea27c24d4cc47846e23f1ea130613aa8d1d92b9e9fd2ce7e1a993f5c1c4849b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19011935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-000817-762016/images/19011935-MAT-p0008.png",
+    "rendered_sha256": "f69b2de092f35db17ab4006c8c3c6906dd48248fe42b1730b375a819687df73d",
+    "input_sha256": "f69b2de092f35db17ab4006c8c3c6906dd48248fe42b1730b375a819687df73d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "d3d2ab0946f8f2e9d30771a4047b271e7b48fc8693585714a5c63ed679fe440f",
+    "output_sha256": "2b995559251d89ae84dd15f438609f90813c0733e16b72c7436db5e1a8769e71",
+    "finish_reason": "stop",
+    "tokens": 2338,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "manual",
+    "level": "yellow",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "text": 3
+    },
+    "findings": [
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            27,
+            28,
+            27,
+            27
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            "S",
+            ".",
+            "A",
+            ".",
+            "México"
+          ],
+          "after": [
+            "Districto",
+            "Federal",
+            ".",
+            "Sacos",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            30,
+            31,
+            29,
+            29
+          ],
+          "spark": [
+            "."
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "México",
+            ".",
+            "Districto",
+            "Federal"
+          ],
+          "after": [
+            "Sacos",
+            ",",
+            "S",
+            ".",
+            "A"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            400,
+            401,
+            398,
+            399
+          ],
+          "spark": [
+            "Dalíe"
+          ],
+          "alternative": [
+            "Dalie"
+          ],
+          "before": [
+            ".",
+            ",",
+            ",",
+            ",",
+            ","
+          ],
+          "after": [
+            "Morín",
+            "de",
+            "Huges",
+            "e",
+            "hija"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-000817-762016",
+  "plan_sha256": "6aedeeb1f0aaaa95d165ff067a0ac28e9ac4c599fd586e8558c5fab286d17d74",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

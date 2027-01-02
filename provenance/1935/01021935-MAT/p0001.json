@@ -1,0 +1,1626 @@
+{
+  "source": {
+    "edition_id": "01021935-MAT",
+    "year": 1935,
+    "page": 1,
+    "path": "1935/02/01021935-MAT.pdf",
+    "pdf_sha256": "18519a8ce9f5543ab20a376530916a6baa578c861852359c68076552662100d4",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=01021935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-000817-762016/images/01021935-MAT-p0001.png",
+    "rendered_sha256": "65df0d65873409897127431a8b260f571212ce1a8b9eb746ef8440db47412c3d",
+    "input_sha256": "65df0d65873409897127431a8b260f571212ce1a8b9eb746ef8440db47412c3d",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "74a89c6f67378340797363de7af4d91cb80aaaa7d4e4631e4141642af1f015b1",
+    "output_sha256": "f36b2eea59095c844ca353b24cfb0b11a6da7a2196ca7df8c225c13627579aa8",
+    "finish_reason": "stop",
+    "tokens": 1291,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 3,
+    "flags": [
+      "table"
+    ],
+    "reasons": [
+      "table"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 25,
+      "number": 13,
+      "block": 4,
+      "order": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          1
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          [
+            [
+              6,
+              4
+            ]
+          ],
+          []
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            6,
+            13,
+            6,
+            13
+          ],
+          "spark": [
+            "PODER",
+            "EJECUTIVO",
+            "DE",
+            "LOS",
+            "ESTADOS",
+            "UNIDOS",
+            "MEXICANOS"
+          ],
+          "alternative": [
+            "Poder",
+            "Ejecutivo",
+            "de",
+            "los",
+            "Estados",
+            "Unidos",
+            "Mexicanos"
+          ],
+          "before": [
+            "OFICIAL",
+            "!",
+            "[",
+            "seal",
+            ":"
+          ],
+          "after": [
+            "]",
+            "ORGANO",
+            "DEL",
+            "GOBIERNO",
+            "CONSTITUCIONAL"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            54,
+            55,
+            54,
+            55
+          ],
+          "spark": [
+            "1905"
+          ],
+          "alternative": [
+            "1935"
+          ],
+          "before": [
+            "10",
+            ".",
+            "DE",
+            "FEBRERO",
+            "DE"
+          ],
+          "after": [
+            "|",
+            "Tomo",
+            "LXXXVIII",
+            "|",
+            "Núm"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            67,
+            73,
+            67,
+            67
+          ],
+          "spark": [
+            "COMUNICACIONES",
+            "Y",
+            "OBRAS",
+            "PUBLICAS",
+            "SECRETARIA",
+            "DE"
+          ],
+          "alternative": [],
+          "before": [
+            "SUMARIO",
+            "PODER",
+            "EJECUTIVO",
+            "SECRETARIA",
+            "DE"
+          ],
+          "after": [
+            "HACIENDA",
+            "Y",
+            "CREDITO",
+            "PUBLICO",
+            "35"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            77,
+            77,
+            71,
+            72
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "DE",
+            "HACIENDA",
+            "Y",
+            "CREDITO",
+            "PUBLICO"
+          ],
+          "after": [
+            "35",
+            "02.01.01",
+            "DECRETO",
+            "que",
+            "destina"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            79,
+            79,
+            74,
+            75
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "Y",
+            "CREDITO",
+            "PUBLICO",
+            "35",
+            "02.01.01"
+          ],
+          "after": [
+            "DECRETO",
+            "que",
+            "destina",
+            "al",
+            "servicio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            79,
+            80,
+            75,
+            76
+          ],
+          "spark": [
+            "DECRETO"
+          ],
+          "alternative": [
+            "Decreto"
+          ],
+          "before": [
+            "Y",
+            "CREDITO",
+            "PUBLICO",
+            "35",
+            "02.01.01"
+          ],
+          "after": [
+            "que",
+            "destina",
+            "al",
+            "servicio",
+            "de"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            102,
+            102,
+            98,
+            102
+          ],
+          "spark": [],
+          "alternative": [
+            "1",
+            "*",
+            "402",
+            "*"
+          ],
+          "before": [
+            "\"",
+            "en",
+            "Puebla",
+            ",",
+            "Pue"
+          ],
+          "after": [
+            "DECRETO",
+            "que",
+            "destina",
+            "al",
+            "servicio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            102,
+            103,
+            102,
+            103
+          ],
+          "spark": [
+            "DECRETO"
+          ],
+          "alternative": [
+            "Decreto"
+          ],
+          "before": [
+            "\"",
+            "en",
+            "Puebla",
+            ",",
+            "Pue"
+          ],
+          "after": [
+            "que",
+            "destina",
+            "al",
+            "servicio",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            125,
+            125,
+            125,
+            126
+          ],
+          "spark": [],
+          "alternative": [
+            "2"
+          ],
+          "before": [
+            ",",
+            "en",
+            "Morelia",
+            ",",
+            "Michoacán"
+          ],
+          "after": [
+            "1",
+            "35",
+            "02.01.06",
+            "Notificación",
+            "a"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            125,
+            144,
+            126,
+            145
+          ],
+          "spark": [
+            "1",
+            "35",
+            "02.01.06",
+            "Notificación",
+            "a",
+            "los",
+            "que",
+            "se",
+            "crean",
+            "afectados",
+            "con",
+            "la",
+            "solicitud",
+            "del",
+            "señor",
+            "Francisco",
+            "Buch",
+            "de",
+            "Parada"
+          ],
+          "alternative": [
+            "SECRETARIA",
+            "DE",
+            "LA",
+            "ECONOMIA",
+            "NACIONAL",
+            "*",
+            "35",
+            "02.01.03",
+            "*",
+            "Acuerdo",
+            "que",
+            "declara",
+            "libre",
+            "e",
+            "incorporado",
+            "a",
+            "las",
+            "reservas",
+            "nacionales"
+          ],
+          "before": [
+            ",",
+            "en",
+            "Morelia",
+            ",",
+            "Michoacán"
+          ],
+          "after": [
+            ",",
+            "para",
+            "establecer",
+            "servicios",
+            "aéreos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            145,
+            152,
+            146,
+            153
+          ],
+          "spark": [
+            "para",
+            "establecer",
+            "servicios",
+            "aéreos",
+            "entre",
+            "varios",
+            "puntos"
+          ],
+          "alternative": [
+            "el",
+            "lote",
+            "minero",
+            "La",
+            "Abundancia",
+            ",",
+            "en"
+          ],
+          "before": [
+            "Francisco",
+            "Buch",
+            "de",
+            "Parada",
+            ","
+          ],
+          "after": [
+            "del",
+            "Estado",
+            "de",
+            "Veracruz",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            152,
+            157,
+            153,
+            153
+          ],
+          "spark": [
+            "del",
+            "Estado",
+            "de",
+            "Veracruz",
+            "y"
+          ],
+          "alternative": [],
+          "before": [
+            "servicios",
+            "aéreos",
+            "entre",
+            "varios",
+            "puntos"
+          ],
+          "after": [
+            "el",
+            "Distrito",
+            "Federal",
+            ".",
+            "3"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            158,
+            170,
+            154,
+            166
+          ],
+          "spark": [
+            "Distrito",
+            "Federal",
+            ".",
+            "3",
+            "SECRETARIA",
+            "DE",
+            "LA",
+            "ECONOMIA",
+            "NACIONAL",
+            "35",
+            "02.01.03",
+            "ACUERDO"
+          ],
+          "alternative": [
+            "Territorio",
+            "Norte",
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "2",
+            "*",
+            "Acuerdo",
+            "04",
+            "*",
+            "Acuerdo"
+          ],
+          "before": [
+            "Estado",
+            "de",
+            "Veracruz",
+            "y",
+            "el"
+          ],
+          "after": [
+            "que",
+            "declara",
+            "libre",
+            "e",
+            "incorporado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            183,
+            184,
+            179,
+            180
+          ],
+          "spark": [
+            "La"
+          ],
+          "alternative": [
+            "Vera"
+          ],
+          "before": [
+            "nacionales",
+            ",",
+            "el",
+            "lote",
+            "minero"
+          ],
+          "after": [
+            "Abundancia",
+            ",",
+            "en",
+            "el",
+            "Territorio"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            184,
+            185,
+            180,
+            180
+          ],
+          "spark": [
+            "Abundancia"
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "el",
+            "lote",
+            "minero",
+            "La"
+          ],
+          "after": [
+            ",",
+            "en",
+            "el",
+            "Territorio",
+            "Norte"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            188,
+            188,
+            183,
+            188
+          ],
+          "spark": [],
+          "alternative": [
+            "Estado",
+            "de",
+            "Guerrero",
+            "2",
+            "*"
+          ],
+          "before": [
+            "La",
+            "Abundancia",
+            ",",
+            "en",
+            "el"
+          ],
+          "after": [
+            "Territorio",
+            "Norte",
+            "de",
+            "la",
+            "Baja"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            188,
+            197,
+            188,
+            197
+          ],
+          "spark": [
+            "Territorio",
+            "Norte",
+            "de",
+            "la",
+            "Baja",
+            "California",
+            "2",
+            "DEPARTAMENTO",
+            "AGRARIO"
+          ],
+          "alternative": [
+            "35",
+            "02.01.04",
+            "*",
+            "SECRETARIA",
+            "DE",
+            "AGRICULTURA",
+            "Y",
+            "FOMENTO",
+            "*"
+          ],
+          "before": [
+            "La",
+            "Abundancia",
+            ",",
+            "en",
+            "el"
+          ],
+          "after": [
+            "35",
+            "02.01.07",
+            "Resolución",
+            "en",
+            "el"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            198,
+            198,
+            198,
+            201
+          ],
+          "spark": [],
+          "alternative": [
+            "02.01.05",
+            "*",
+            "Declaración"
+          ],
+          "before": [
+            "California",
+            "2",
+            "DEPARTAMENTO",
+            "AGRARIO",
+            "35"
+          ],
+          "after": [
+            "02.01.07",
+            "Resolución",
+            "en",
+            "el",
+            "expediente"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            198,
+            200,
+            201,
+            203
+          ],
+          "spark": [
+            "02.01.07",
+            "Resolución"
+          ],
+          "alternative": [
+            "de",
+            "deslinde"
+          ],
+          "before": [
+            "California",
+            "2",
+            "DEPARTAMENTO",
+            "AGRARIO",
+            "35"
+          ],
+          "after": [
+            "en",
+            "el",
+            "expediente",
+            "de",
+            "dotación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            201,
+            201,
+            204,
+            210
+          ],
+          "spark": [],
+          "alternative": [
+            "la",
+            "solicitud",
+            "del",
+            "señor",
+            "Ambrosio",
+            "Puente"
+          ],
+          "before": [
+            "AGRARIO",
+            "35",
+            "02.01.07",
+            "Resolución",
+            "en"
+          ],
+          "after": [
+            "el",
+            "expediente",
+            "de",
+            "dotación",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            201,
+            205,
+            210,
+            214
+          ],
+          "spark": [
+            "el",
+            "expediente",
+            "de",
+            "dotación"
+          ],
+          "alternative": [
+            ",",
+            "para",
+            "utilizar",
+            "agua"
+          ],
+          "before": [
+            "AGRARIO",
+            "35",
+            "02.01.07",
+            "Resolución",
+            "en"
+          ],
+          "after": [
+            "de",
+            "tierras",
+            "al",
+            "poblado",
+            "Tianquizolco"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            206,
+            210,
+            215,
+            219
+          ],
+          "spark": [
+            "tierras",
+            "al",
+            "poblado",
+            "Tianquizolco"
+          ],
+          "alternative": [
+            "los",
+            "manantiales",
+            "La",
+            "Fundición"
+          ],
+          "before": [
+            "el",
+            "expediente",
+            "de",
+            "dotación",
+            "de"
+          ],
+          "after": [
+            ",",
+            "Estado",
+            "de",
+            "Guerrero",
+            "3"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            211,
+            211,
+            220,
+            222
+          ],
+          "spark": [],
+          "alternative": [
+            "en",
+            "el"
+          ],
+          "before": [
+            "tierras",
+            "al",
+            "poblado",
+            "Tianquizolco",
+            ","
+          ],
+          "after": [
+            "Estado",
+            "de",
+            "Guerrero",
+            "3",
+            "35"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            213,
+            214,
+            224,
+            225
+          ],
+          "spark": [
+            "Guerrero"
+          ],
+          "alternative": [
+            "Morelos"
+          ],
+          "before": [
+            "poblado",
+            "Tianquizolco",
+            ",",
+            "Estado",
+            "de"
+          ],
+          "after": [
+            "3",
+            "35",
+            "02.01.04",
+            "ACUERDO",
+            "que"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            215,
+            215,
+            226,
+            233
+          ],
+          "spark": [],
+          "alternative": [
+            "SECRETARIA",
+            "DE",
+            "COMUNICACIONES",
+            "Y",
+            "OBRAS",
+            "PUBLICAS",
+            "*"
+          ],
+          "before": [
+            ",",
+            "Estado",
+            "de",
+            "Guerrero",
+            "3"
+          ],
+          "after": [
+            "35",
+            "02.01.04",
+            "ACUERDO",
+            "que",
+            "declara"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            216,
+            216,
+            234,
+            237
+          ],
+          "spark": [],
+          "alternative": [
+            "02.01.06",
+            "*",
+            "Notificación"
+          ],
+          "before": [
+            "Estado",
+            "de",
+            "Guerrero",
+            "3",
+            "35"
+          ],
+          "after": [
+            "02.01.04",
+            "ACUERDO",
+            "que",
+            "declara",
+            "libre"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            216,
+            218,
+            237,
+            239
+          ],
+          "spark": [
+            "02.01.04",
+            "ACUERDO"
+          ],
+          "alternative": [
+            "a",
+            "los"
+          ],
+          "before": [
+            "Estado",
+            "de",
+            "Guerrero",
+            "3",
+            "35"
+          ],
+          "after": [
+            "que",
+            "declara",
+            "libre",
+            "e",
+            "incorporado"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            219,
+            219,
+            240,
+            244
+          ],
+          "spark": [],
+          "alternative": [
+            "se",
+            "crean",
+            "afectados",
+            "con"
+          ],
+          "before": [
+            "3",
+            "35",
+            "02.01.04",
+            "ACUERDO",
+            "que"
+          ],
+          "after": [
+            "declara",
+            "libre",
+            "e",
+            "incorporado",
+            "a"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            219,
+            227,
+            244,
+            252
+          ],
+          "spark": [
+            "declara",
+            "libre",
+            "e",
+            "incorporado",
+            "a",
+            "las",
+            "reservas",
+            "nacionales"
+          ],
+          "alternative": [
+            "la",
+            "solicitud",
+            "del",
+            "señor",
+            "Francisco",
+            "Buch",
+            "de",
+            "Parada"
+          ],
+          "before": [
+            "3",
+            "35",
+            "02.01.04",
+            "ACUERDO",
+            "que"
+          ],
+          "after": [
+            ",",
+            "el",
+            "lote",
+            "minero",
+            "Vera"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            228,
+            228,
+            253,
+            265
+          ],
+          "spark": [],
+          "alternative": [
+            "para",
+            "establecer",
+            "servicios",
+            "aéreos",
+            "entre",
+            "varios",
+            "puntos",
+            "del",
+            "Estado",
+            "de",
+            "Veracruz",
+            "y"
+          ],
+          "before": [
+            "a",
+            "las",
+            "reservas",
+            "nacionales",
+            ","
+          ],
+          "after": [
+            "el",
+            "lote",
+            "minero",
+            "Vera",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            229,
+            266,
+            272
+          ],
+          "spark": [],
+          "alternative": [
+            "Distrito",
+            "Federal",
+            "3",
+            "DEPARTAMENTO",
+            "AGRARIO",
+            "*"
+          ],
+          "before": [
+            "las",
+            "reservas",
+            "nacionales",
+            ",",
+            "el"
+          ],
+          "after": [
+            "lote",
+            "minero",
+            "Vera",
+            ",",
+            "en"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            229,
+            233,
+            272,
+            276
+          ],
+          "spark": [
+            "lote",
+            "minero",
+            "Vera",
+            ","
+          ],
+          "alternative": [
+            "35",
+            "02.01.07",
+            "*",
+            "Resolución"
+          ],
+          "before": [
+            "las",
+            "reservas",
+            "nacionales",
+            ",",
+            "el"
+          ],
+          "after": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Guerrero"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            235,
+            235,
+            278,
+            287
+          ],
+          "spark": [],
+          "alternative": [
+            "expediente",
+            "de",
+            "dotación",
+            "de",
+            "tierras",
+            "al",
+            "poblado",
+            "Tianquizolco",
+            ","
+          ],
+          "before": [
+            "minero",
+            "Vera",
+            ",",
+            "en",
+            "el"
+          ],
+          "after": [
+            "Estado",
+            "de",
+            "Guerrero",
+            "2",
+            "DEPARTAMENTO"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            238,
+            239,
+            290,
+            291
+          ],
+          "spark": [
+            "2"
+          ],
+          "alternative": [
+            "3"
+          ],
+          "before": [
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Guerrero"
+          ],
+          "after": [
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL",
+            "35"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            243,
+            243,
+            295,
+            296
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "2",
+            "DEPARTAMENTO",
+            "DEL",
+            "DISTRITO",
+            "FEDERAL"
+          ],
+          "after": [
+            "35",
+            "02.01.08",
+            "Oficio",
+            "por",
+            "el"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            245,
+            245,
+            298,
+            299
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "DEL",
+            "DISTRITO",
+            "FEDERAL",
+            "35",
+            "02.01.08"
+          ],
+          "after": [
+            "Oficio",
+            "por",
+            "el",
+            "cual",
+            "se"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            264,
+            265,
+            318,
+            319
+          ],
+          "spark": [
+            "SECRETARIA"
+          ],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "Lic",
+            ".",
+            "Luis",
+            "Carral",
+            "5"
+          ],
+          "after": [
+            "DE",
+            "AGRICULTURA",
+            "Y",
+            "FOMENTO",
+            "35"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            265,
+            269,
+            319,
+            319
+          ],
+          "spark": [
+            "DE",
+            "AGRICULTURA",
+            "Y",
+            "FOMENTO"
+          ],
+          "alternative": [],
+          "before": [
+            ".",
+            "Luis",
+            "Carral",
+            "5",
+            "SECRETARIA"
+          ],
+          "after": [
+            "35",
+            "02.01.05",
+            "Declaración",
+            "de",
+            "desistimiento"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            270,
+            272,
+            320,
+            322
+          ],
+          "spark": [
+            "02.01.05",
+            "Declaración"
+          ],
+          "alternative": [
+            "02.01.09",
+            "*"
+          ],
+          "before": [
+            "DE",
+            "AGRICULTURA",
+            "Y",
+            "FOMENTO",
+            "35"
+          ],
+          "after": [
+            "de",
+            "desistimiento",
+            "en",
+            "la",
+            "solicitud"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            272,
+            297,
+            322,
+            322
+          ],
+          "spark": [
+            "de",
+            "desistimiento",
+            "en",
+            "la",
+            "solicitud",
+            "del",
+            "señor",
+            "Ambrosio",
+            "Puente",
+            ",",
+            "para",
+            "utilizar",
+            "agua",
+            "de",
+            "los",
+            "manantiales",
+            "La",
+            "Fundición",
+            ",",
+            "en",
+            "el",
+            "Estado",
+            "de",
+            "Morelos",
+            "3"
+          ],
+          "alternative": [],
+          "before": [
+            "Y",
+            "FOMENTO",
+            "35",
+            "02.01.05",
+            "Declaración"
+          ],
+          "after": [
+            "Oficio",
+            "por",
+            "el",
+            "cual",
+            "se"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            317,
+            317,
+            342,
+            343
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            ".",
+            "Luis",
+            "Chávez",
+            "Hayhoe",
+            "5"
+          ],
+          "after": [
+            "35",
+            "02.01.10",
+            "Avisos",
+            "Judiciales",
+            "y"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            319,
+            319,
+            345,
+            346
+          ],
+          "spark": [],
+          "alternative": [
+            "*"
+          ],
+          "before": [
+            "Chávez",
+            "Hayhoe",
+            "5",
+            "35",
+            "02.01.10"
+          ],
+          "after": [
+            "Avisos",
+            "Judiciales",
+            "y",
+            "Generales",
+            "5"
+          ]
+        }
+      ],
+      [
+        "order",
+        "full",
+        [
+          [
+            "las",
+            "reservas",
+            "nacionales",
+            ",",
+            "el",
+            "lote",
+            "minero",
+            "La"
+          ],
+          176,
+          142
+        ]
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-000817-762016",
+  "plan_sha256": "6aedeeb1f0aaaa95d165ff067a0ac28e9ac4c599fd586e8558c5fab286d17d74",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

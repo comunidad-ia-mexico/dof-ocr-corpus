@@ -1,0 +1,917 @@
+{
+  "source": {
+    "edition_id": "23011935-MAT",
+    "year": 1935,
+    "page": 20,
+    "path": "1935/01/23011935-MAT.pdf",
+    "pdf_sha256": "13a17be20729e847aa5499585db046e63445fa373c41e9b50e2e18e7abaf7464",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=23011935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-000817-762016/images/23011935-MAT-p0020.png",
+    "rendered_sha256": "31243cc9da76a2342c5a5a04051760dddd7bb4c8c5d4cbbb2f12527574d7971f",
+    "input_sha256": "31243cc9da76a2342c5a5a04051760dddd7bb4c8c5d4cbbb2f12527574d7971f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "e169d3ea8447c35212a27b4cc9f6a4d02d40468ffc7edc0da9e9d4428f516aae",
+    "output_sha256": "853514e07e6f6ce08d05978c60e1e983fa552d8180b3fd98f40e5e6a3ed0fea7",
+    "finish_reason": "stop",
+    "tokens": 1830,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "red",
+    "priority": 2,
+    "flags": [
+      "dense"
+    ],
+    "reasons": [
+      "dense"
+    ],
+    "counts": {
+      "number": 3,
+      "text": 23,
+      "block": 1
+    },
+    "findings": [
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "spark": [
+            "20"
+          ],
+          "alternative": [
+            "30"
+          ],
+          "before": [],
+          "after": [
+            "ASIGNACIONES",
+            "ANUALES",
+            "Nº",
+            "de",
+            "clasificación"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            3,
+            4,
+            3,
+            4
+          ],
+          "spark": [
+            "Nº"
+          ],
+          "alternative": [
+            "Número"
+          ],
+          "before": [
+            "20",
+            "ASIGNACIONES",
+            "ANUALES"
+          ],
+          "after": [
+            "de",
+            "clasificación",
+            "Cuota",
+            "mensual",
+            "ASIGNACIONES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            35,
+            36,
+            35,
+            35
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "5,000.00",
+            "15140410",
+            "Reparaciones",
+            ","
+          ],
+          "after": [
+            "5,000.00",
+            "$",
+            "10,000.00",
+            "$",
+            "286,260.00"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            44,
+            45,
+            43,
+            44
+          ],
+          "spark": [
+            ":"
+          ],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "$",
+            "286,260.00",
+            "CONSTRUCCIONES",
+            ".",
+            "Contratos"
+          ],
+          "after": [
+            "15330110",
+            "Obras",
+            "conforme",
+            "a",
+            "contrato"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            57,
+            58,
+            56,
+            56
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "25,000.00",
+            "$",
+            "25,000.00",
+            ","
+          ],
+          "after": [
+            "25,000.00",
+            "ADQUISICIONES",
+            ".",
+            "Artículos",
+            "de"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            82,
+            83,
+            80,
+            80
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "semillas",
+            "y",
+            "abonos",
+            ","
+          ],
+          "after": [
+            "5,000.00",
+            "15410310",
+            "Combustibles",
+            "y",
+            "lubricantes"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            91,
+            92,
+            88,
+            88
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "y",
+            "lubricantes",
+            ".",
+            ".",
+            ","
+          ],
+          "after": [
+            "5,000.00",
+            "15410610",
+            "Forrajes",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            96,
+            97,
+            92,
+            92
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "5,000.00",
+            "15410610",
+            "Forrajes",
+            ","
+          ],
+          "after": [
+            "2,000.00",
+            "15410710",
+            "Material",
+            "de",
+            "botiquín"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            103,
+            104,
+            98,
+            98
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "15410710",
+            "Material",
+            "de",
+            "botiquín",
+            ","
+          ],
+          "after": [
+            "1,000.00",
+            "15410910",
+            "Material",
+            "de",
+            "oficinas"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            110,
+            111,
+            104,
+            104
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "15410910",
+            "Material",
+            "de",
+            "oficinas",
+            ","
+          ],
+          "after": [
+            "6,000.00",
+            "15411110",
+            "Material",
+            "eléctrico",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            116,
+            117,
+            109,
+            109
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "6,000.00",
+            "15411110",
+            "Material",
+            "eléctrico",
+            ","
+          ],
+          "after": [
+            "2,000.00",
+            "15411510",
+            "Material",
+            "sanitario",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            122,
+            123,
+            114,
+            114
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "2,000.00",
+            "15411510",
+            "Material",
+            "sanitario",
+            ","
+          ],
+          "after": [
+            "300.00",
+            "15411810",
+            "Refacciones",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            127,
+            128,
+            118,
+            118
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "300.00",
+            "15411810",
+            "Refacciones",
+            ","
+          ],
+          "after": [
+            "3,000.00",
+            "$",
+            "48,300.00",
+            "Bienes",
+            "muebles"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            143,
+            144,
+            133,
+            133
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "1,000.00",
+            "15420410",
+            "Bibliotecas",
+            ","
+          ],
+          "after": [
+            "1,000.00",
+            "15420710",
+            "Herramientas",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            148,
+            149,
+            137,
+            137
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "1,000.00",
+            "15420710",
+            "Herramientas",
+            ","
+          ],
+          "after": [
+            "7,000.00",
+            "15420910",
+            "Instrumentos",
+            ",",
+            "aparatos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            157,
+            158,
+            145,
+            145
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "aparatos",
+            "y",
+            "maquinaria",
+            ","
+          ],
+          "after": [
+            "10,000.00",
+            "15421210",
+            "Muebles",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            162,
+            163,
+            149,
+            149
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "10,000.00",
+            "15421210",
+            "Muebles",
+            ","
+          ],
+          "after": [
+            "20,000.00",
+            "15421610",
+            "Vestuario",
+            "y",
+            "equipos"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            169,
+            170,
+            155,
+            155
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "15421610",
+            "Vestuario",
+            "y",
+            "equipos",
+            ","
+          ],
+          "after": [
+            "1,000.00",
+            ",",
+            ",",
+            "40,000.00",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            172,
+            173,
+            157,
+            157
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "equipos",
+            ",",
+            ",",
+            "1,000.00",
+            ","
+          ],
+          "after": [
+            "40,000.00",
+            ",",
+            ",",
+            "88,300.00",
+            "EROGACIONES"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            175,
+            176,
+            159,
+            159
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "1,000.00",
+            ",",
+            ",",
+            "40,000.00",
+            ","
+          ],
+          "after": [
+            "88,300.00",
+            "EROGACIONES",
+            "ESPECIALES",
+            ".",
+            "Erogaciones"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            190,
+            191,
+            173,
+            173
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "$",
+            "10,112.00",
+            "$",
+            "10,112.00",
+            ","
+          ],
+          "after": [
+            "10,112.00",
+            "$",
+            "409,672.00",
+            "IMPORTA",
+            "EL"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            205,
+            216,
+            187,
+            198
+          ],
+          "spark": [
+            "DIARIO",
+            "OFICIAL",
+            "Miércoles",
+            "23",
+            "de",
+            "enero",
+            "de",
+            "1935",
+            ".",
+            "La",
+            "imagen"
+          ],
+          "alternative": [
+            "Copia",
+            "DOF",
+            "20",
+            "-",
+            "32",
+            "|",
+            "DIARIO",
+            "OFICIAL",
+            "|",
+            "Miércoles",
+            "23"
+          ],
+          "before": [
+            "CUATROCIENTOS",
+            "SESENTA",
+            "MIL",
+            "PESOS",
+            "."
+          ],
+          "after": [
+            "que",
+            "se",
+            "muestra",
+            "se",
+            "originó"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            216,
+            221,
+            198,
+            198
+          ],
+          "spark": [
+            "que",
+            "se",
+            "muestra",
+            "se",
+            "originó"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "1935",
+            ".",
+            "La",
+            "imagen"
+          ],
+          "after": [
+            "de",
+            "un",
+            "proceso",
+            "de",
+            "digitalización"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            199,
+            200
+          ],
+          "spark": [
+            "un"
+          ],
+          "alternative": [
+            "enero"
+          ],
+          "before": [
+            "se",
+            "muestra",
+            "se",
+            "originó",
+            "de"
+          ],
+          "after": [
+            "proceso",
+            "de",
+            "digitalización",
+            "a",
+            "partir"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            223,
+            224,
+            200,
+            200
+          ],
+          "spark": [
+            "proceso"
+          ],
+          "alternative": [],
+          "before": [
+            "muestra",
+            "se",
+            "originó",
+            "de",
+            "un"
+          ],
+          "after": [
+            "de",
+            "digitalización",
+            "a",
+            "partir",
+            "del"
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            225,
+            226,
+            201,
+            202
+          ],
+          "spark": [
+            "digitalización"
+          ],
+          "alternative": [
+            "1935"
+          ],
+          "before": [
+            "originó",
+            "de",
+            "un",
+            "proceso",
+            "de"
+          ],
+          "after": [
+            "a",
+            "partir",
+            "del",
+            "original",
+            "que"
+          ]
+        }
+      ],
+      [
+        "block",
+        "full",
+        {
+          "tokens": [
+            226,
+            246,
+            202,
+            202
+          ],
+          "spark": [
+            "a",
+            "partir",
+            "del",
+            "original",
+            "que",
+            "refleja",
+            "el",
+            "estado",
+            "en",
+            "que",
+            "se",
+            "encuentra",
+            ".",
+            "Estamos",
+            "trabajando",
+            "para",
+            "mejorar",
+            "su",
+            "calidad",
+            "visual"
+          ],
+          "alternative": [],
+          "before": [
+            "de",
+            "un",
+            "proceso",
+            "de",
+            "digitalización"
+          ],
+          "after": [
+            "."
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-000817-762016",
+  "plan_sha256": "6aedeeb1f0aaaa95d165ff067a0ac28e9ac4c599fd586e8558c5fab286d17d74",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}

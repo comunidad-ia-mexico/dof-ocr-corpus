@@ -1,0 +1,602 @@
+{
+  "source": {
+    "edition_id": "19011935-MAT",
+    "year": 1935,
+    "page": 14,
+    "path": "1935/01/19011935-MAT.pdf",
+    "pdf_sha256": "aea27c24d4cc47846e23f1ea130613aa8d1d92b9e9fd2ce7e1a993f5c1c4849b",
+    "url": "https://diariooficial.gob.mx/abrirPDF.php?archivo=19011935-MAT.pdf&anio=1935&repo=repositorio/"
+  },
+  "input": {
+    "image": "production-20270102-000817-762016/images/19011935-MAT-p0014.png",
+    "rendered_sha256": "f6422cba8f19ec4171b6953cab8e0a091cbc7d838240dfcbca6413b301f2e62f",
+    "input_sha256": "f6422cba8f19ec4171b6953cab8e0a091cbc7d838240dfcbca6413b301f2e62f",
+    "clockwise": 0,
+    "dpi": 300,
+    "renderer": "pdftoppm (Poppler 24.02.0) -r 300 -png -singlefile",
+    "renderer_version": "pdftoppm version 24.02.0"
+  },
+  "extraction": {
+    "engine": "OCRia-1 native MLP FP8 K3 C32",
+    "model_repository": "llamaindex/OCRia-1",
+    "model_revision": "489f5fa8f63858545368b9aff44256bbea6e46bc",
+    "prompt_sha256": "907944f61490bf666cc93129d93d1537d9d6f872cc285c371c7889700b6f3e38",
+    "settings_sha256": "a9263238413888ffa3783248d006c0ccc87473e807e207dca535213c4c4ff64f",
+    "dtype_manifest_sha256": "800c7fcd9490552eff29bdac669ecaa905cc17cae7523eeaab846d2ce48e4cba",
+    "response_sha256": "173e7fa7953d3c94b1d98fec88d56868769660015f4baad552b0ea208f5063ad",
+    "output_sha256": "d7ee48ec456dad57d6b9259d7e8345a614a61a167cecee9c55df77ea87d9d732",
+    "finish_reason": "stop",
+    "tokens": 2660,
+    "rejected": null,
+    "mm_processor_kwargs": {
+      "images_kwargs": {
+        "size": {
+          "shortest_edge": 65536,
+          "longest_edge": 4194304
+        }
+      }
+    }
+  },
+  "review": {
+    "state": "api-approval-required",
+    "level": "orange",
+    "priority": 3,
+    "flags": [
+      "table",
+      "dense"
+    ],
+    "reasons": [
+      "table",
+      "dense"
+    ],
+    "counts": {
+      "table": 2,
+      "text": 16,
+      "number": 1
+    },
+    "findings": [
+      [
+        "table",
+        "spark",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "table",
+        "full",
+        [
+          1,
+          [],
+          2
+        ]
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            147,
+            148,
+            147,
+            148
+          ],
+          "spark": [
+            "Esmerita"
+          ],
+          "alternative": [
+            "Emetería"
+          ],
+          "before": [
+            ",",
+            "30.00",
+            ",",
+            ",",
+            "41"
+          ],
+          "after": [
+            "Atlantic",
+            ",",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            156,
+            157,
+            156,
+            157
+          ],
+          "spark": [
+            "Nuñez"
+          ],
+          "alternative": [
+            "Nuñiz"
+          ],
+          "before": [
+            ",",
+            ",",
+            "Pedro",
+            "G",
+            "."
+          ],
+          "after": [
+            ",",
+            ",",
+            "40.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "number",
+        "full",
+        {
+          "tokens": [
+            222,
+            223,
+            222,
+            223
+          ],
+          "spark": [
+            "48"
+          ],
+          "alternative": [
+            "43"
+          ],
+          "before": [
+            ",",
+            ",",
+            "100.00",
+            ",",
+            ","
+          ],
+          "after": [
+            "Sin",
+            "nombre",
+            ",",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            353,
+            353,
+            353,
+            354
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Toluca",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "5,500.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            373,
+            373,
+            374,
+            375
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Industrial",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "380.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            407,
+            407,
+            409,
+            410
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Textiles",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "5,000.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            430,
+            430,
+            433,
+            434
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Hondo",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "5,700.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            448,
+            448,
+            452,
+            453
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Colmena",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "}",
+            ",",
+            "8,000.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            449,
+            450,
+            454,
+            454
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "}"
+          ],
+          "after": [
+            "8,000.00",
+            ",",
+            ",",
+            "9",
+            "La"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            474,
+            474,
+            478,
+            479
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Miraflores",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "3,000.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            504,
+            504,
+            509,
+            510
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Providencia",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            "}",
+            ",",
+            "2,400.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            505,
+            506,
+            511,
+            511
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            ",",
+            "S",
+            ".",
+            "A",
+            "}"
+          ],
+          "after": [
+            "2,400.00",
+            ",",
+            ",",
+            "3",
+            "San"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            546,
+            547,
+            551,
+            551
+          ],
+          "spark": [
+            ","
+          ],
+          "alternative": [],
+          "before": [
+            "Nayarit",
+            "Sucesores",
+            "de",
+            "Aguirre",
+            "}"
+          ],
+          "after": [
+            "3,000.00",
+            ",",
+            ",",
+            "1",
+            "Jauja"
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            574,
+            574,
+            578,
+            579
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Monterrey",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "5,500.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            593,
+            593,
+            598,
+            599
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Cantú",
+            "Treviño",
+            "Hermanos",
+            ",",
+            "Sucrs"
+          ],
+          "after": [
+            ",",
+            ",",
+            "1,600.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            626,
+            626,
+            632,
+            633
+          ],
+          "spark": [],
+          "alternative": [
+            "."
+          ],
+          "before": [
+            "Textiles",
+            ",",
+            "S",
+            ".",
+            "A"
+          ],
+          "after": [
+            ",",
+            ",",
+            "1,200.00",
+            ",",
+            ","
+          ]
+        }
+      ],
+      [
+        "text",
+        "full",
+        {
+          "tokens": [
+            633,
+            634,
+            640,
+            641
+          ],
+          "spark": [
+            "Nortefía"
+          ],
+          "alternative": [
+            "Norteña"
+          ],
+          "before": [
+            "1,200.00",
+            ",",
+            ",",
+            "7",
+            "La"
+          ],
+          "after": [
+            ",",
+            ",",
+            ",",
+            ",",
+            "Ernesto"
+          ]
+        }
+      ]
+    ],
+    "retry": true
+  },
+  "attempt": "production-20270102-000817-762016",
+  "plan_sha256": "6aedeeb1f0aaaa95d165ff067a0ac28e9ac4c599fd586e8558c5fab286d17d74",
+  "human_review": "pending",
+  "quality_verified": false,
+  "training_eligible": false
+}
